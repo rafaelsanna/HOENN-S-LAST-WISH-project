@@ -56,10 +56,10 @@
                 ? pokemon.spriteArtists.join(' / ')
                 : 'Rafael Sanna';
             return '<div class="pokemon-info-card">' +
-                '<div class="pokemon-info-header"><div class="pokemon-sprite-large">' +
+                '<div class="pokemon-info-header"><div class="pokemon-sprite-column"><div class="pokemon-sprite-large">' +
                 '<img id="modal-sprite" src="' + escapeHtml(pokemon.sprite) + '" alt="' +
                 escapeHtml(pokemon.name) + '" width="64" height="64">' + shinyHtml +
-                '<p class="sprite-credit">Sprite by: ' + escapeHtml(artists) + '</p></div>' +
+                '</div><p class="sprite-credit">Sprite by: ' + escapeHtml(artists) + '</p></div>' +
                 '<div class="pokemon-title"><h2 id="modal-pokemon-name">' + escapeHtml(pokemon.name) + '</h2>' +
                 '<p class="species">' + escapeHtml(pokemon.species) + '</p><div class="types">' + typesHtml + '</div></div></div>' +
                 '<div class="pokemon-description"><h3>Description</h3><p>' + escapeHtml(pokemon.description) + '</p></div>' +

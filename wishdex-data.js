@@ -1718,7 +1718,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/15-frame.png?v=fdf84d07b983",
     "shinySprite": "images/wishdex/15-shiny.png?v=8d28b3206c45",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Ember"
     ],
     "types": [
       "Bug",
@@ -1787,7 +1787,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/16-frame.png?v=8040a7f51b96",
     "shinySprite": "images/wishdex/16-shiny.png?v=28304549a7f4",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Ember"
     ],
     "types": [
       "Bug",
@@ -1830,7 +1830,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/17-frame.png?v=9a63b6dd6b61",
     "shinySprite": "images/wishdex/17-shiny.png?v=a2696ea53421",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Ember"
     ],
     "types": [
       "Bug",
@@ -1873,7 +1873,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/18-frame.png?v=10e6a341283c",
     "shinySprite": "images/wishdex/18-shiny.png?v=0201ce18148e",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Ember"
     ],
     "types": [
       "Bug",
@@ -2017,7 +2017,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/19-frame.png?v=88c300f9cca8",
     "shinySprite": "images/wishdex/19-shiny.png?v=e6f071ddd245",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Ember"
     ],
     "types": [
       "Bug",
@@ -2281,7 +2281,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/21-frame.png?v=43d121178df5",
     "shinySprite": "images/wishdex/21-shiny.png?v=ad776243ff9e",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Eric Serbinenko"
     ],
     "types": [
       "Grass",
@@ -2413,7 +2413,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/22-frame.png?v=916000baaba2",
     "shinySprite": "images/wishdex/22-shiny.png?v=e730d2aa8375",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Eric Serbinenko"
     ],
     "types": [
       "Grass",
@@ -2681,7 +2681,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/24-frame.png?v=f410064ff078",
     "shinySprite": "images/wishdex/24-shiny.png?v=80bb6b59d9e2",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Gerbo"
     ],
     "types": [
       "Poison",
@@ -2790,7 +2790,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/25-frame.png?v=ec91ec28a1b8",
     "shinySprite": "images/wishdex/25-shiny.png?v=33c57e269e11",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Gerbo"
     ],
     "types": [
       "Poison",
@@ -2907,7 +2907,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/26-frame.png?v=8dcd9a799489",
     "shinySprite": "images/wishdex/26-shiny.png?v=17f6ae81c05b",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Gerbo"
     ],
     "types": [
       "Poison",
@@ -3301,7 +3301,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/30-frame.png?v=3047c26caa62",
     "shinySprite": "images/wishdex/30-shiny.png?v=6f47aa9caabc",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Eric Serbinenko"
     ],
     "types": [
       "Normal",
@@ -3466,7 +3466,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/31-frame.png?v=88d7782a1a38",
     "shinySprite": "images/wishdex/31-shiny.png?v=8911904d70e6",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Eric Serbinenko"
     ],
     "types": [
       "Normal",
@@ -4125,7 +4125,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/36-frame.png?v=9138b14d173e",
     "shinySprite": "images/wishdex/36-shiny.png?v=c8b7cf5f0456",
     "spriteArtists": [
-      "Eric Serbinenko"
+      "Number52"
     ],
     "types": [
       "Ghost",
@@ -4213,7 +4213,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/37-frame.png?v=b8a2f54354d9",
     "shinySprite": "images/wishdex/37-shiny.png?v=aa64cbbbf128",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Gerbo"
     ],
     "types": [
       "Water",
@@ -4307,7 +4307,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/39-frame.png?v=b0a354902b3e",
     "shinySprite": "images/wishdex/39-shiny.png?v=e27035ca9f56",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Eric Serbinenko"
     ],
     "types": [
       "Water",
@@ -4412,7 +4412,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/40-frame.png?v=5a8a83c838a5",
     "shinySprite": "images/wishdex/40-shiny.png?v=f0f41a4281c0",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Eric Serbinenko"
     ],
     "types": [
       "Water",
@@ -4525,7 +4525,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/41-frame.png?v=7c66fb197848",
     "shinySprite": "images/wishdex/41-shiny.png?v=81b586210924",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Eric Serbinenko"
     ],
     "types": [
       "Electric",
@@ -4952,7 +4952,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/44-frame.png?v=21d395bb5aa2",
     "shinySprite": "images/wishdex/44-shiny.png?v=bc1c9b287cb7",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Eric Serbinenko"
     ],
     "types": [
       "Rock",
@@ -5073,7 +5073,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/45-frame.png?v=803b96a21f6c",
     "shinySprite": "images/wishdex/45-shiny.png?v=c340284a60c5",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Eric Serbinenko"
     ],
     "types": [
       "Steel",
@@ -5217,7 +5217,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/46-frame.png?v=3d322cab9954",
     "shinySprite": "images/wishdex/46-shiny.png?v=4d2f11ebc016",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Eric Serbinenko"
     ],
     "types": [
       "Fire"
@@ -5345,7 +5345,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/47-frame.png?v=5dfafc380f93",
     "shinySprite": "images/wishdex/47-shiny.png?v=a6a82214b810",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Eric Serbinenko"
     ],
     "types": [
       "Fire"
@@ -5464,7 +5464,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/48-frame.png?v=4a1a5da80894",
     "shinySprite": "images/wishdex/48-shiny.png?v=47598517e61f",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Kazioko"
     ],
     "types": [
       "Rock",
@@ -5581,7 +5581,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/49-frame.png?v=ff7cd2ca2e9b",
     "shinySprite": "images/wishdex/49-shiny.png?v=a29ee695e9c2",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Kazioko"
     ],
     "types": [
       "Rock",
@@ -5701,7 +5701,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/50-frame.png?v=163c047468b1",
     "shinySprite": "images/wishdex/50-shiny.png?v=36177a7caa92",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Kazioko"
     ],
     "types": [
       "Fire",
@@ -5802,7 +5802,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/51-frame.png?v=f19d49f41d22",
     "shinySprite": "images/wishdex/51-shiny.png?v=fe2d894aa6af",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Kazioko"
     ],
     "types": [
       "Fire",
@@ -5931,7 +5931,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/52-frame.png?v=376767409cdd",
     "shinySprite": "images/wishdex/52-shiny.png?v=4ae7ae2c9d78",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Kazioko"
     ],
     "types": [
       "Fire",
@@ -6075,7 +6075,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/53-frame.png?v=b6581b06e2bc",
     "shinySprite": "images/wishdex/53-shiny.png?v=f996499440e9",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Eric Serbinenko"
     ],
     "types": [
       "Poison"
@@ -6191,7 +6191,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/54-frame.png?v=69873233fa3f",
     "shinySprite": "images/wishdex/54-shiny.png?v=cb9b0c564230",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Eric Serbinenko"
     ],
     "types": [
       "Poison",
@@ -6311,7 +6311,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/55-frame.png?v=6f0316902bd5",
     "shinySprite": "images/wishdex/55-shiny.png?v=b82d558f4186",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Doodleelias"
     ],
     "types": [
       "Water"
@@ -6431,7 +6431,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/56-frame.png?v=fc8f34681ee1",
     "shinySprite": "images/wishdex/56-shiny.png?v=35d9859237c9",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Doodleelias"
     ],
     "types": [
       "Water",
@@ -6579,7 +6579,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/57-frame.png?v=c6e5c782d30e",
     "shinySprite": "images/wishdex/57-shiny.png?v=f19f0e54dcea",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Kazioko"
     ],
     "types": [
       "Ice",
@@ -6696,7 +6696,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/58-frame.png?v=f7402abde2a6",
     "shinySprite": "images/wishdex/58-shiny.png?v=55cc2bd607ed",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Kazioko"
     ],
     "types": [
       "Ice",
@@ -6820,7 +6820,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/59-frame.png?v=d20620ef9abe",
     "shinySprite": "images/wishdex/59-shiny.png?v=0a308e2a57b1",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Kazioko"
     ],
     "types": [
       "Fire"
@@ -6948,7 +6948,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/60-frame.png?v=efe9c6642ee6",
     "shinySprite": "images/wishdex/60-shiny.png?v=f96b98f8f270",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Kazioko"
     ],
     "types": [
       "Fire",
@@ -7092,7 +7092,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/61-frame.png?v=70ca65660d3b",
     "shinySprite": "images/wishdex/61-shiny.png?v=27041f9af394",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Kazioko"
     ],
     "types": [
       "Ghost"
@@ -7244,7 +7244,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/62-frame.png?v=75849c447a6c",
     "shinySprite": "images/wishdex/62-shiny.png?v=2e3429be811a",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Kazioko"
     ],
     "types": [
       "Ghost"
@@ -8350,7 +8350,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/70-frame.png?v=737dcb145e41",
     "shinySprite": "images/wishdex/70-shiny.png?v=f84952b6678f",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Ember"
     ],
     "types": [
       "Grass",
@@ -8454,7 +8454,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/71-frame.png?v=ee3fab01e6dd",
     "shinySprite": "images/wishdex/71-shiny.png?v=bd3ef3665467",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Ember"
     ],
     "types": [
       "Poison",
@@ -8582,7 +8582,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/72-frame.png?v=207425e35870",
     "shinySprite": "images/wishdex/72-shiny.png?v=91a306f54ec7",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Eric Serbinenko"
     ],
     "types": [
       "Ice"
@@ -8845,6 +8845,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/74-frame.png?v=e44ee0ef927f",
     "shinySprite": "images/wishdex/74-shiny.png?v=508b28a21246",
     "spriteArtists": [
+      "Asturis",
       "Rafael Sanna"
     ],
     "types": [
@@ -8962,6 +8963,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/75-frame.png?v=bd51d4929d01",
     "shinySprite": "images/wishdex/75-shiny.png?v=2291c3e217ed",
     "spriteArtists": [
+      "Asturis",
       "Rafael Sanna"
     ],
     "types": [
@@ -9099,6 +9101,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/76-frame.png?v=30442867092f",
     "shinySprite": "images/wishdex/76-shiny.png?v=981037564ba0",
     "spriteArtists": [
+      "Asturis",
       "Rafael Sanna"
     ],
     "types": [
@@ -9235,6 +9238,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/77-frame.png?v=575989344d60",
     "shinySprite": "images/wishdex/77-shiny.png?v=4e8c4a120dbd",
     "spriteArtists": [
+      "Kazioko",
       "Rafael Sanna"
     ],
     "types": [
@@ -9303,6 +9307,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/78-frame.png?v=765212154039",
     "shinySprite": "images/wishdex/78-shiny.png?v=5a5f351b4abf",
     "spriteArtists": [
+      "Kazioko",
       "Rafael Sanna"
     ],
     "types": [
@@ -9386,6 +9391,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/79-frame.png?v=b7b1279f38e5",
     "shinySprite": "images/wishdex/79-shiny.png?v=1cf9090962d6",
     "spriteArtists": [
+      "Kazioko",
       "Rafael Sanna"
     ],
     "types": [
@@ -9510,6 +9516,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/80-frame.png?v=997f2eb613be",
     "shinySprite": "images/wishdex/80-shiny.png?v=0f7c7e42e682",
     "spriteArtists": [
+      "Kazioko",
       "Rafael Sanna"
     ],
     "types": [
@@ -10148,7 +10155,8 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/85-frame.png?v=db90e5c31868",
     "shinySprite": "images/wishdex/85-shiny.png?v=c9de1a71b4b9",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Rafael Sanna",
+      "Gerbo"
     ],
     "types": [
       "Dragon",
@@ -10561,7 +10569,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/90-frame.png?v=f11b6801f304",
     "shinySprite": "images/wishdex/90-shiny.png?v=11bf56c44b23",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Ember"
     ],
     "types": [
       "Ghost",
@@ -10673,7 +10681,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/91-frame.png?v=1186a6dfe3ff",
     "shinySprite": "images/wishdex/91-shiny.png?v=2756457dfd96",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Eric Serbinenko"
     ],
     "types": [
       "Water",
@@ -10945,7 +10953,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/93-frame.png?v=956da5db03f3",
     "shinySprite": "images/wishdex/93-shiny.png?v=8538cd99888f",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Doodleelias"
     ],
     "types": [
       "Ground",
@@ -13380,7 +13388,8 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/115-frame.png?v=829d2cbde384",
     "shinySprite": "images/wishdex/115-shiny.png?v=9d00ad48b8fb",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Rafael Sanna",
+      "Follygee"
     ],
     "types": [
       "Dragon",
@@ -13519,7 +13528,8 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/116-frame.png?v=9d26f01446de",
     "shinySprite": "images/wishdex/116-shiny.png?v=e439f98bbf31",
     "spriteArtists": [
-      "Rafael Sanna"
+      "Rafael Sanna",
+      "Follygee"
     ],
     "types": [
       "Dragon",

@@ -1648,8 +1648,12 @@ body.light-mode .pokemon-card:hover {
     flex-wrap: wrap;
 }
 
-.pokemon-sprite-large {
+.pokemon-sprite-column {
     flex-shrink: 0;
+    text-align: center;
+}
+
+.pokemon-sprite-large {
     background: #2d2d2d;
     border-radius: 15px;
     padding: 1rem;
