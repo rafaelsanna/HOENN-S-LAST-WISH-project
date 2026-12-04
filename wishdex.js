@@ -6,20 +6,40 @@
         const modal = document.getElementById('pokemon-modal');
         const modalBody = document.getElementById('modal-body');
         const closeButton = document.querySelector('.close-modal');
-        if (!modal || !modalBody || !closeButton || !Array.isArray(window.WISHDEX_DATA)) return;
+        const previousButton = document.querySelector('.modal-nav-previous');
+        const nextButton = document.querySelector('.modal-nav-next');
+        if (!modal || !modalBody || !closeButton || !previousButton || !nextButton || !Array.isArray(window.WISHDEX_DATA)) return;
 
         // Hidden records have no profiles and can never open a dialog.
-        const pokemonById = new Map(window.WISHDEX_DATA
-            .filter(function (pokemon) { return !pokemon.hidden; })
+        const visiblePokemon = window.WISHDEX_DATA.filter(function (pokemon) { return !pokemon.hidden; });
+        const pokemonById = new Map(visiblePokemon
             .map(function (pokemon) { return [String(pokemon.id), pokemon]; }));
+        const pokemonByName = new Map(visiblePokemon.map(function (pokemon) { return [pokemon.name, pokemon]; }));
         let previousFocus = null;
         let previousOverflow = '';
         let isOpen = false;
+        let currentPokemonIndex = -1;
 
         function escapeHtml(value) {
             return String(value).replace(/[&<>"']/g, function (character) {
                 return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[character];
             });
+        }
+
+        function evolutionTargetHtml(target) {
+            const targetPokemon = pokemonByName.get(target);
+            if (!targetPokemon) return escapeHtml(target);
+            return '<button type="button" class="evolution-link" data-pokemon-id="' +
+                escapeHtml(targetPokemon.id) + '">' + escapeHtml(target) + '</button>';
+        }
+
+        function updateNavigation() {
+            const atStart = currentPokemonIndex <= 0;
+            const atEnd = currentPokemonIndex === visiblePokemon.length - 1;
+            previousButton.disabled = atStart;
+            nextButton.disabled = atEnd;
+            previousButton.setAttribute('aria-label', atStart ? 'No previous Pokémon' : 'Previous Pokémon');
+            nextButton.setAttribute('aria-label', atEnd ? 'No next Pokémon' : 'Next Pokémon');
         }
 
         function renderPokemon(pokemon) {
@@ -36,7 +56,7 @@
             }).join('');
             const evolutionHtml = pokemon.evolutions.length
                 ? pokemon.evolutions.map(function (evolution) {
-                    return '<p>' + escapeHtml(evolution.method) + ' → ' + escapeHtml(evolution.target) + '</p>';
+                    return '<p>' + escapeHtml(evolution.method) + ' → ' + evolutionTargetHtml(evolution.target) + '</p>';
                 }).join('')
                 : '<p>Fully evolved</p>';
             const movesHtml = pokemon.moveset.map(function (move) {
@@ -75,6 +95,7 @@
         function openModal(id, card) {
             const pokemon = pokemonById.get(String(id));
             if (!pokemon) return;
+            currentPokemonIndex = visiblePokemon.indexOf(pokemon);
             if (!isOpen) {
                 previousFocus = card || document.activeElement;
                 previousOverflow = document.body.style.overflow;
@@ -84,6 +105,7 @@
             modal.setAttribute('aria-hidden', 'false');
             document.body.style.overflow = 'hidden';
             isOpen = true;
+            updateNavigation();
             modal.querySelector('.modal-content').scrollTop = 0;
             closeButton.focus();
 
@@ -101,6 +123,13 @@
                     shinyButton.title = label;
                 });
             }
+        }
+
+        function navigate(step) {
+            if (!isOpen) return;
+            const targetIndex = currentPokemonIndex + step;
+            if (targetIndex < 0 || targetIndex >= visiblePokemon.length) return;
+            openModal(visiblePokemon[targetIndex].id);
         }
 
         function closeModal() {
@@ -125,6 +154,13 @@
             card.addEventListener('focus', showFrame);
             card.addEventListener('blur', showNormal);
         });
+        previousButton.addEventListener('click', function () { navigate(-1); });
+        nextButton.addEventListener('click', function () { navigate(1); });
+        modalBody.addEventListener('click', function (event) {
+            const evolutionLink = event.target.closest('.evolution-link');
+            if (!evolutionLink) return;
+            openModal(evolutionLink.dataset.pokemonId);
+        });
         closeButton.addEventListener('click', closeModal);
         modal.addEventListener('click', function (event) {
             if (event.target === modal) closeModal();
@@ -134,8 +170,15 @@
             if (event.key === 'Escape') {
                 event.preventDefault();
                 closeModal();
+            } else if (event.key === 'ArrowLeft') {
+                event.preventDefault();
+                navigate(-1);
+            } else if (event.key === 'ArrowRight') {
+                event.preventDefault();
+                navigate(1);
             } else if (event.key === 'Tab') {
-                const focusable = Array.from(modal.querySelectorAll('button, [href], [tabindex="0"]'));
+                const focusable = Array.from(modal.querySelectorAll('button, [href], [tabindex="0"]'))
+                    .filter(function (element) { return !element.disabled; });
                 const first = focusable[0];
                 const last = focusable[focusable.length - 1];
                 if (event.shiftKey && document.activeElement === first) {
