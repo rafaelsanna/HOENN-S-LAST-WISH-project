@@ -131,6 +131,11 @@
             const battleSummary = options.length === 1
                 ? ' · ' + escapeHtml(options[0].battleType)
                 : ' · ' + escapeHtml(entry.hardSummary || 'Singles / Doubles 50/50');
+            const encounterButton = entry.rematch
+                ? (currentEncounter === 'rematch'
+                    ? '<button type="button" class="team-encounter-button" data-team-encounter="regular">Regular Team</button>'
+                    : '<button type="button" class="team-encounter-button team-rematch-button" data-team-encounter="rematch">Rematch · Spoiler</button>')
+                : '';
             return '<div class="team-modal-header">' +
                 '<div class="team-trainer-portrait">' + renderTrainerSprites(encounter) + '</div>' +
                 '<div class="team-modal-title"><p class="team-kicker">' + escapeHtml(entry.gym || entry.location || '') +
@@ -139,7 +144,7 @@
                 '<p class="team-badge">' + badge + typeLabel + battleSummary + '</p></div>' +
                 '</div>' +
                 '<div class="team-modal-controls"><div class="team-mode-switch" role="group" aria-label="Battle difficulty">' + modeButtons + '</div>' +
-                '<p class="team-mode-label">' + modeLabel + (options.length === 1 ? ' · ' + escapeHtml(options[0].battleType) : ' · ' + escapeHtml(entry.hardSummary || '50/50 Singles / Doubles')) + '</p></div>' +
+                '<div class="team-modal-control-actions"><p class="team-mode-label">' + modeLabel + (options.length === 1 ? ' · ' + escapeHtml(options[0].battleType) : ' · ' + escapeHtml(entry.hardSummary || '50/50 Singles / Doubles')) + '</p>' + encounterButton + '</div></div>' +
                 renderModeOptions(encounter, options, currentMode);
         }
 
@@ -225,12 +230,6 @@
             });
         });
 
-        document.querySelectorAll('.leader-team-rematch-button[data-rematch-id]').forEach(function (button) {
-            button.addEventListener('click', function () {
-                openTeam(button.dataset.rematchId, button, 'rematch', false);
-            });
-        });
-
         if (spoilerNo && spoilerYes) {
             spoilerNo.addEventListener('click', function () { finishSpoilerDecision(false); });
             spoilerYes.addEventListener('click', function () { finishSpoilerDecision(true); });
@@ -248,6 +247,19 @@
 
         modalBody.addEventListener('click', function (event) {
             const modeButton = event.target.closest('[data-team-mode]');
+            const encounterButton = event.target.closest('[data-team-encounter]');
+            if (encounterButton && currentLeader) {
+                const encounter = encounterButton.dataset.teamEncounter;
+                if (encounter === 'rematch') {
+                    requestSpoilerConfirmation(currentLeader.id, encounterButton, 'rematch');
+                } else {
+                    currentEncounter = 'regular';
+                    modalBody.innerHTML = renderTeam(currentLeader);
+                    modal.querySelector('.modal-content').scrollTop = 0;
+                    modalBody.querySelector('[data-team-encounter="regular"]').focus();
+                }
+                return;
+            }
             if (!modeButton || !currentLeader) return;
             currentMode = modeButton.dataset.teamMode;
             modalBody.innerHTML = renderTeam(currentLeader);

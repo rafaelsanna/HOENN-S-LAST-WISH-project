@@ -2285,8 +2285,7 @@ body.light-mode .modal .pokemon-title h2 {
     outline-offset: 5px;
 }
 
-.leader-team-rematch-button {
-    margin-top: 1rem;
+.team-encounter-button {
     padding: 0.45rem 0.8rem;
     border: 1px solid #8f52ad;
     border-radius: 999px;
@@ -2297,8 +2296,8 @@ body.light-mode .modal .pokemon-title h2 {
     font-size: 0.9rem;
 }
 
-.leader-team-rematch-button:hover,
-.leader-team-rematch-button:focus-visible {
+.team-encounter-button:hover,
+.team-encounter-button:focus-visible {
     background: var(--pokemon-purple);
     color: #ffffff;
     outline: none;
@@ -2583,6 +2582,13 @@ body.light-mode .modal .pokemon-title h2 {
     justify-content: space-between;
     gap: 1rem;
     padding: 1.25rem 0.5rem;
+}
+
+.team-modal-control-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 1rem;
 }
 
 .team-mode-switch {
@@ -2882,6 +2888,12 @@ body.light-mode .close-team-modal {
     .team-modal-controls {
         align-items: flex-start;
         flex-direction: column;
+    }
+
+    .team-modal-control-actions {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0.75rem;
     }
 }
 
