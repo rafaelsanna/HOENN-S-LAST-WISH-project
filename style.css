@@ -2436,6 +2436,70 @@ body.light-mode .modal .pokemon-title h2 {
     outline: none;
 }
 
+.spoiler-modal-content {
+    width: min(440px, 90vw);
+    max-width: 440px;
+    padding: 2rem;
+    border: 2px solid var(--pokemon-purple);
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 0 0 5px rgba(155, 89, 182, 0.08), 0 18px 55px rgba(0, 0, 0, 0.45);
+}
+
+.spoiler-label {
+    margin-bottom: 0.5rem;
+    color: #c486dc;
+    font-family: 'Tiny5', 'Oxanium', cursive;
+    font-size: 1.35rem;
+    letter-spacing: 0.08em;
+}
+
+.spoiler-modal-content h2 {
+    margin-bottom: 0.75rem;
+    color: #ffffff;
+    font-family: 'Tiny5', 'Oxanium', cursive;
+    font-size: 2rem;
+}
+
+.spoiler-question {
+    color: #d6d6d6;
+    font-size: 1rem;
+    line-height: 1.55;
+}
+
+.spoiler-actions {
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+}
+
+.spoiler-button {
+    min-width: 105px;
+    padding: 0.65rem 1rem;
+    border: 2px solid var(--pokemon-purple);
+    border-radius: 999px;
+    cursor: pointer;
+    font-family: 'Tiny5', 'Oxanium', cursive;
+    font-size: 1rem;
+}
+
+.spoiler-button-primary {
+    background: var(--pokemon-purple);
+    color: #ffffff;
+}
+
+.spoiler-button-secondary {
+    background: transparent;
+    color: #d7d7d7;
+}
+
+.spoiler-button:hover,
+.spoiler-button:focus-visible {
+    filter: brightness(1.18);
+    outline: none;
+}
+
 .team-modal-header {
     display: flex;
     align-items: center;

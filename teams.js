@@ -6,6 +6,9 @@
         const modal = document.getElementById('team-modal');
         const modalBody = document.getElementById('team-modal-body');
         const closeButton = document.querySelector('.close-team-modal');
+        const spoilerModal = document.getElementById('spoiler-modal');
+        const spoilerNo = document.getElementById('spoiler-no');
+        const spoilerYes = document.getElementById('spoiler-yes');
         if (!modal || !modalBody || !closeButton || !Array.isArray(window.TEAMS_DATA)) return;
 
         const entries = window.TEAMS_DATA;
@@ -16,7 +19,10 @@
         let currentMode = 'casual';
         let previousFocus = null;
         let previousOverflow = '';
+        let spoilerPreviousFocus = null;
+        let spoilerPreviousOverflow = '';
         let isOpen = false;
+        let spoilerDecision = null;
 
         function escapeHtml(value) {
             return String(value ?? '').replace(/[&<>"']/g, function (character) {
@@ -132,12 +138,45 @@
                 renderModeOptions(entry, options, currentMode);
         }
 
-        function openTeam(id, card) {
+        function finishSpoilerDecision(allow) {
+            if (!spoilerModal || !spoilerDecision) return;
+            const decision = spoilerDecision;
+            spoilerDecision = null;
+            spoilerModal.style.display = 'none';
+            spoilerModal.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = spoilerPreviousOverflow;
+            if (!allow && window.location.hash === '#stella') {
+                window.history.replaceState(null, '', window.location.pathname + window.location.search);
+            }
+            if (spoilerPreviousFocus) spoilerPreviousFocus.focus();
+            decision(allow);
+        }
+
+        function requestSpoilerConfirmation(id, card) {
+            if (!spoilerModal || !spoilerNo || !spoilerYes) {
+                if (window.confirm('SPOILER: this is the Champion battle. Do you want to continue?')) {
+                    openTeam(id, card, true);
+                }
+                return;
+            }
+            spoilerPreviousFocus = document.activeElement;
+            spoilerPreviousOverflow = document.body.style.overflow;
+            spoilerDecision = function (allow) {
+                if (allow) openTeam(id, card, true);
+            };
+            spoilerModal.style.display = 'flex';
+            spoilerModal.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden';
+            spoilerYes.focus();
+        }
+
+        function openTeam(id, card, skipSpoiler) {
             const entry = entriesById.get(String(id));
             if (!entry) return;
-            if (entry.role === 'Champion' && !window.confirm(
-                'SPOILER: this is the Champion battle. Do you want to continue?'
-            )) return;
+            if (entry.role === 'Champion' && !skipSpoiler) {
+                requestSpoilerConfirmation(id, card);
+                return;
+            }
             if (!isOpen) {
                 previousFocus = card || document.activeElement;
                 previousOverflow = document.body.style.overflow;
@@ -169,6 +208,14 @@
             });
         });
 
+        if (spoilerNo && spoilerYes) {
+            spoilerNo.addEventListener('click', function () { finishSpoilerDecision(false); });
+            spoilerYes.addEventListener('click', function () { finishSpoilerDecision(true); });
+            spoilerModal.addEventListener('click', function (event) {
+                if (event.target === spoilerModal) finishSpoilerDecision(false);
+            });
+        }
+
         const hashId = decodeURIComponent(window.location.hash.replace(/^#/, ''));
         if (hashId && entriesById.has(hashId)) {
             const hashCard = Array.from(document.querySelectorAll('.leader-team-card[data-leader-id]'))
@@ -189,6 +236,13 @@
             if (event.target === modal) closeModal();
         });
         document.addEventListener('keydown', function (event) {
+            if (spoilerDecision) {
+                if (event.key === 'Escape') {
+                    event.preventDefault();
+                    finishSpoilerDecision(false);
+                }
+                return;
+            }
             if (!isOpen) return;
             if (event.key === 'Escape') {
                 event.preventDefault();
