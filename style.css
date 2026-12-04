@@ -1944,7 +1944,7 @@ body.light-mode .pokemon-details {
     position: fixed;
     top: 50%;
     left: 50%;
-    width: min(760px, calc(100vw - 24px));
+    width: min(816px, calc(90vw + 116px));
     transform: translate(-50%, -50%);
     display: flex;
     justify-content: space-between;
@@ -1959,11 +1959,25 @@ body.light-mode .pokemon-details {
     border-radius: 50%;
     background: #363636;
     color: #ffffff;
-    font-size: 1.5rem;
-    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     cursor: pointer;
     pointer-events: auto;
     transition: background 0.2s ease, color 0.2s ease, opacity 0.2s ease;
+}
+
+.modal-nav-button span {
+    display: block;
+    width: 19px;
+    height: 25px;
+    background: #dce8ed;
+    clip-path: polygon(0 0, 42% 0, 100% 50%, 42% 100%, 0 100%, 58% 50%);
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.modal-nav-previous span {
+    transform: rotate(180deg);
 }
 
 .modal-nav-button:hover:not(:disabled),
@@ -1971,6 +1985,11 @@ body.light-mode .pokemon-details {
     background: var(--pokemon-purple);
     color: #2d2d2d;
     outline: none;
+}
+
+.modal-nav-button:hover:not(:disabled) span,
+.modal-nav-button:focus-visible:not(:disabled) span {
+    background: #2d2d2d;
 }
 
 .modal-nav-button:disabled {
