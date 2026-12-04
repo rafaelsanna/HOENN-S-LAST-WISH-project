@@ -2,319 +2,499 @@
 window.WISHDEX_DATA = [
   {
     "id": 1,
-    "name": "Treecko",
-    "species": "Wood Gecko Pokémon",
-    "sprite": "images/wishdex/01.png?v=b351645e8973",
-    "frameSprite": "images/wishdex/01-frame.png?v=2548fc0f78d3",
-    "shinySprite": "images/wishdex/01-shiny.png?v=3401171697b2",
+    "name": "Bulbasaur",
+    "species": "Toad Pokémon",
+    "sprite": "images/wishdex/01.png?v=51b3edebf85b",
+    "frameSprite": "images/wishdex/01-frame.png?v=9688fed4acb8",
+    "shinySprite": "images/wishdex/01-shiny.png?v=38e5ca74ea90",
     "spriteArtists": [
       "Rafael Sanna"
     ],
     "types": [
-      "Poison"
+      "Water"
     ],
-    "height": "0.5 m",
-    "weight": "5 kg",
+    "height": "0.7 m",
+    "weight": "6.9 kg",
     "abilities": [
-      "Poison Point",
-      "Toxic Debris",
-      "Unburden (Hidden)"
+      "Torrent",
+      "Swift Swim (Hidden)"
     ],
-    "description": "It makes its nest in a giant tree in the forest. It ferociously guards against anything nearing its territory. It is said to be the protector of the forest's trees.",
+    "description": "It lounges in muddy banks where water and earth meet. Its moist skin draws nutrient rich mud into its body, and when threat comes it burrows deep and surges out.",
     "evolutions": [
       {
-        "target": "Grovyle",
+        "target": "Ivysaur",
         "method": "Level 16"
       }
     ],
     "moveset": [
       {
         "level": 1,
-        "move": "Pound"
+        "move": "Tackle"
       },
       {
         "level": 1,
-        "move": "Leer"
-      },
-      {
-        "level": 1,
-        "move": "Poison Sting"
-      },
-      {
-        "level": 1,
-        "move": "Pin Missile"
-      },
-      {
-        "level": 3,
-        "move": "Smog"
+        "move": "Growl"
       },
       {
         "level": 6,
-        "move": "Quick Attack"
+        "move": "Water Gun"
       },
       {
         "level": 9,
-        "move": "Acid"
-      },
-      {
-        "level": 11,
-        "move": "Acid Spray"
+        "move": "Mud-Slap"
       },
       {
         "level": 12,
-        "move": "Detect"
+        "move": "Tail Slap"
       },
       {
         "level": 15,
-        "move": "Quick Guard"
+        "move": "Mud Shot"
       },
       {
         "level": 16,
-        "move": "Poison Tail"
+        "move": "Spikes"
       },
       {
         "level": 18,
-        "move": "Assurance"
+        "move": "Dig"
       },
       {
-        "level": 21,
-        "move": "Venoshock"
+        "level": 20,
+        "move": "Water Pulse"
       },
       {
-        "level": 24,
-        "move": "Toxic Spikes"
+        "level": 23,
+        "move": "Ancient Power"
+      },
+      {
+        "level": 25,
+        "move": "Take Down"
       },
       {
         "level": 27,
-        "move": "Double Team"
+        "move": "Aqua Ring"
       },
       {
         "level": 30,
-        "move": "Poison Jab"
+        "move": "Muddy Water"
       },
       {
-        "level": 33,
-        "move": "Screech"
+        "level": 31,
+        "move": "Soak"
       },
       {
-        "level": 36,
-        "move": "Endeavor"
+        "level": 35,
+        "move": "Earth Power"
       },
       {
-        "level": 39,
-        "move": "Sludge Bomb"
-      },
-      {
-        "level": 42,
-        "move": "Toxic"
-      },
-      {
-        "level": 45,
-        "move": "Sludge Wave"
+        "level": 40,
+        "move": "Hydro Pump"
       },
       {
         "level": 50,
-        "move": "Gunk Shot"
-      },
-      {
-        "level": 60,
-        "move": "Belch"
+        "move": "Hyper Voice"
       }
     ],
-    "hp": 40,
-    "attack": 45,
-    "defense": 35,
-    "speed": 75,
+    "hp": 45,
+    "attack": 49,
+    "defense": 49,
+    "speed": 45,
     "spAttack": 65,
-    "spDefense": 50
+    "spDefense": 65
   },
   {
     "id": 2,
-    "name": "Grovyle",
-    "species": "Wood Gecko Pokémon",
-    "sprite": "images/wishdex/02.png?v=9efd53516b44",
-    "frameSprite": "images/wishdex/02-frame.png?v=b9b3fba1ae41",
-    "shinySprite": "images/wishdex/02-shiny.png?v=5429c437af4e",
+    "name": "Ivysaur",
+    "species": "Toad Pokémon",
+    "sprite": "images/wishdex/02.png?v=fe02b1b52bf7",
+    "frameSprite": "images/wishdex/02-frame.png?v=529e86708406",
+    "shinySprite": "images/wishdex/02-shiny.png?v=03119a6cb9ab",
     "spriteArtists": [
       "Rafael Sanna"
     ],
     "types": [
-      "Poison"
+      "Water",
+      "Ground"
     ],
-    "height": "0.9 m",
-    "weight": "21.6 kg",
+    "height": "1 m",
+    "weight": "13 kg",
     "abilities": [
-      "Poison Point",
-      "Toxic Debris",
-      "Unburden (Hidden)"
+      "Torrent",
+      "Swift Swim (Hidden)"
     ],
-    "description": "Leaves grow out of this Pokémon's body. They help obscure a Grovyle from the eyes of its enemies while it is in a thickly overgrown forest.",
+    "description": "Its long tail helps it glide through muddy waters and balance on the ground. It can grow stronger by channeling the flow of earth and water through its sturdy body.",
     "evolutions": [
       {
-        "target": "Sceptile",
+        "target": "Venusaur",
         "method": "Level 36"
       }
     ],
     "moveset": [
       {
         "level": 1,
-        "move": "False Swipe"
+        "move": "Tackle"
       },
       {
         "level": 1,
-        "move": "Fury Cutter"
+        "move": "Growl"
       },
       {
         "level": 1,
-        "move": "X-Scissor"
+        "move": "Water Gun"
       },
       {
         "level": 1,
-        "move": "Pin Missile"
+        "move": "Mud-Slap"
       },
       {
         "level": 1,
-        "move": "Pound"
-      },
-      {
-        "level": 1,
-        "move": "Leer"
-      },
-      {
-        "level": 1,
-        "move": "Poison Sting"
-      },
-      {
-        "level": 6,
-        "move": "Smog"
-      },
-      {
-        "level": 9,
-        "move": "Quick Attack"
+        "move": "Dig"
       },
       {
         "level": 12,
-        "move": "Acid"
-      },
-      {
-        "level": 14,
-        "move": "Acid Spray"
+        "move": "Mud Shot"
       },
       {
         "level": 15,
-        "move": "Detect"
+        "move": "Mud Sport"
+      },
+      {
+        "level": 16,
+        "move": "Spikes"
       },
       {
         "level": 18,
-        "move": "Quick Guard"
+        "move": "Bubble Beam"
       },
       {
-        "level": 19,
-        "move": "Poison Tail"
-      },
-      {
-        "level": 21,
-        "move": "Assurance"
+        "level": 22,
+        "move": "Water Pulse"
       },
       {
         "level": 24,
-        "move": "Venoshock"
+        "move": "Ancient Power"
       },
       {
-        "level": 27,
-        "move": "Toxic Spikes"
+        "level": 26,
+        "move": "Take Down"
+      },
+      {
+        "level": 28,
+        "move": "Crunch"
       },
       {
         "level": 30,
-        "move": "Double Team"
+        "move": "Aqua Ring"
       },
       {
-        "level": 33,
-        "move": "Poison Jab"
+        "level": 32,
+        "move": "Muddy Water"
       },
       {
-        "level": 36,
-        "move": "Screech"
+        "level": 34,
+        "move": "Soak"
       },
       {
-        "level": 39,
-        "move": "Endeavor"
+        "level": 38,
+        "move": "Earth Power"
       },
       {
-        "level": 42,
-        "move": "Sludge Bomb"
+        "level": 44,
+        "move": "Rain Dance"
       },
       {
-        "level": 45,
-        "move": "Toxic"
+        "level": 50,
+        "move": "Hydro Pump"
       },
       {
-        "level": 48,
-        "move": "Sludge Wave"
+        "level": 52,
+        "move": "Headlong Rush"
       },
       {
-        "level": 53,
-        "move": "Gunk Shot"
-      },
-      {
-        "level": 63,
-        "move": "Belch"
+        "level": 60,
+        "move": "Hyper Voice"
       }
     ],
-    "hp": 50,
-    "attack": 65,
-    "defense": 40,
-    "speed": 100,
-    "spAttack": 90,
-    "spDefense": 60
+    "hp": 60,
+    "attack": 62,
+    "defense": 63,
+    "speed": 60,
+    "spAttack": 80,
+    "spDefense": 80
   },
   {
     "id": 3,
-    "name": "Sceptile",
-    "species": "Forest Pokémon",
-    "sprite": "images/wishdex/03.png?v=b113a71a04fe",
-    "frameSprite": "images/wishdex/03-frame.png?v=8f3d749f5a46",
-    "shinySprite": "images/wishdex/03-shiny.png?v=b0c5346513ea",
+    "name": "Venusaur",
+    "species": "Brute Pokémon",
+    "sprite": "images/wishdex/03.png?v=bf03b9e7e7e1",
+    "frameSprite": "images/wishdex/03-frame.png?v=e32a01c0ff48",
+    "shinySprite": "images/wishdex/03-shiny.png?v=ab4478623304",
     "spriteArtists": [
       "Rafael Sanna"
     ],
     "types": [
-      "Poison",
-      "Dragon"
+      "Water",
+      "Ground"
     ],
-    "height": "1.7 m",
-    "weight": "52.2 kg",
+    "height": "2 m",
+    "weight": "100 kg",
     "abilities": [
-      "Poison Point",
-      "Toxic Debris",
-      "Unburden (Hidden)"
+      "Torrent",
+      "Swift Swim (Hidden)"
     ],
-    "description": "In the jungle, its power is without equal. This Pokémon carefully grows trees and plants. It regulates its body temperature by basking in sunlight.",
+    "description": "A massive fin rises from its back like an ancient spine, letting it swim through swamps and mangroves. Its mighty roar can shake the earth and split the ground.",
     "evolutions": [],
     "moveset": [
       {
-        "level": 0,
-        "move": "Dragon Claw"
+        "level": 1,
+        "move": "Ancient Power"
       },
       {
         "level": 1,
-        "move": "False Swipe"
+        "move": "Crunch"
       },
       {
         "level": 1,
-        "move": "Fury Cutter"
+        "move": "Dig"
       },
       {
         "level": 1,
-        "move": "X-Scissor"
+        "move": "Growl"
       },
       {
         "level": 1,
-        "move": "Pin Missile"
+        "move": "Water Gun"
       },
       {
         "level": 1,
-        "move": "Pound"
+        "move": "Mud-Slap"
+      },
+      {
+        "level": 1,
+        "move": "Mud Shot"
+      },
+      {
+        "level": 1,
+        "move": "Mud Sport"
+      },
+      {
+        "level": 1,
+        "move": "Aqua Ring"
+      },
+      {
+        "level": 1,
+        "move": "Spikes"
+      },
+      {
+        "level": 1,
+        "move": "Roar"
+      },
+      {
+        "level": 1,
+        "move": "Soak"
+      },
+      {
+        "level": 18,
+        "move": "Bubble Beam"
+      },
+      {
+        "level": 22,
+        "move": "Water Pulse"
+      },
+      {
+        "level": 26,
+        "move": "Take Down"
+      },
+      {
+        "level": 30,
+        "move": "Muddy Water"
+      },
+      {
+        "level": 36,
+        "move": "Earth Power"
+      },
+      {
+        "level": 38,
+        "move": "Dragon Tail"
+      },
+      {
+        "level": 42,
+        "move": "Rain Dance"
+      },
+      {
+        "level": 45,
+        "move": "Roar"
+      },
+      {
+        "level": 48,
+        "move": "Earthquake"
+      },
+      {
+        "level": 54,
+        "move": "Hydro Pump"
+      },
+      {
+        "level": 56,
+        "move": "Headlong Rush"
+      },
+      {
+        "level": 60,
+        "move": "Fissure"
+      },
+      {
+        "level": 65,
+        "move": "Hyper Voice"
+      }
+    ],
+    "hp": 80,
+    "attack": 82,
+    "defense": 83,
+    "speed": 80,
+    "spAttack": 100,
+    "spDefense": 100
+  },
+  {
+    "id": 4,
+    "name": "Totodile",
+    "species": "Big Jaw Pokémon",
+    "sprite": "images/wishdex/04.png?v=a23ca06f33e0",
+    "frameSprite": "images/wishdex/04-frame.png?v=f27ecb350f59",
+    "shinySprite": "images/wishdex/04-shiny.png?v=046865415460",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
+    "types": [
+      "Fire"
+    ],
+    "height": "0.6 m",
+    "weight": "9.5 kg",
+    "abilities": [
+      "Blaze",
+      "Sheer Force (Hidden)"
+    ],
+    "description": "Despite its small body, Totodile's tail and mane burn intensely. While it may think it is just playfully embers, its flames have enough heat to cause serious burns.",
+    "evolutions": [
+      {
+        "target": "Croconaw",
+        "method": "Level 16"
+      }
+    ],
+    "moveset": [
+      {
+        "level": 1,
+        "move": "Scratch"
+      },
+      {
+        "level": 1,
+        "move": "Leer"
+      },
+      {
+        "level": 6,
+        "move": "Ember"
+      },
+      {
+        "level": 7,
+        "move": "Twister"
+      },
+      {
+        "level": 10,
+        "move": "Scary Face"
+      },
+      {
+        "level": 14,
+        "move": "Bite"
+      },
+      {
+        "level": 19,
+        "move": "Fire Fang"
+      },
+      {
+        "level": 22,
+        "move": "Fire Spin"
+      },
+      {
+        "level": 25,
+        "move": "Crunch"
+      },
+      {
+        "level": 29,
+        "move": "Dragon Tail"
+      },
+      {
+        "level": 30,
+        "move": "Lava Plume"
+      },
+      {
+        "level": 33,
+        "move": "Dragon Breath"
+      },
+      {
+        "level": 39,
+        "move": "Flamethrower"
+      },
+      {
+        "level": 41,
+        "move": "Dragon Pulse"
+      },
+      {
+        "level": 45,
+        "move": "Inferno"
+      },
+      {
+        "level": 50,
+        "move": "Fire Blast"
+      },
+      {
+        "level": 50,
+        "move": "Scale Shot"
+      },
+      {
+        "level": 64,
+        "move": "Eruption"
+      },
+      {
+        "level": 64,
+        "move": "Outrage"
+      }
+    ],
+    "hp": 50,
+    "attack": 55,
+    "defense": 54,
+    "speed": 43,
+    "spAttack": 64,
+    "spDefense": 48
+  },
+  {
+    "id": 5,
+    "name": "Croconaw",
+    "species": "Big Jaw Pokémon",
+    "sprite": "images/wishdex/05.png?v=02aa57653a4b",
+    "frameSprite": "images/wishdex/05-frame.png?v=fcb33e855efb",
+    "shinySprite": "images/wishdex/05-shiny.png?v=4ff2c200da66",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
+    "types": [
+      "Fire"
+    ],
+    "height": "1.1 m",
+    "weight": "25 kg",
+    "abilities": [
+      "Blaze",
+      "Sheer Force (Hidden)"
+    ],
+    "description": "When its flaming tail and mane flare up, its inner rage fuels inextinguishable fire. Those caught in its savage blaze suffer severe, unrelenting burns that never heal.",
+    "evolutions": [
+      {
+        "target": "Feraligatr",
+        "method": "Level 36"
+      }
+    ],
+    "moveset": [
+      {
+        "level": 1,
+        "move": "Scratch"
       },
       {
         "level": 1,
@@ -322,115 +502,202 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 1,
-        "move": "Poison Sting"
-      },
-      {
-        "level": 1,
-        "move": "Dragon Tail"
+        "move": "Ember"
       },
       {
         "level": 6,
-        "move": "Smog"
+        "move": "Ember"
+      },
+      {
+        "level": 7,
+        "move": "Twister"
       },
       {
         "level": 9,
-        "move": "Quick Attack"
+        "move": "Bite"
       },
       {
-        "level": 12,
-        "move": "Acid"
+        "level": 13,
+        "move": "Scary Face"
       },
       {
-        "level": 14,
-        "move": "Acid Spray"
-      },
-      {
-        "level": 15,
-        "move": "Detect"
-      },
-      {
-        "level": 18,
-        "move": "Quick Guard"
-      },
-      {
-        "level": 23,
-        "move": "Poison Tail"
+        "level": 19,
+        "move": "Fire Fang"
       },
       {
         "level": 25,
-        "move": "Assurance"
+        "move": "Fire Spin"
       },
       {
-        "level": 28,
-        "move": "Venoshock"
+        "level": 27,
+        "move": "Crunch"
+      },
+      {
+        "level": 30,
+        "move": "Dragon Tail"
       },
       {
         "level": 31,
-        "move": "Toxic Spikes"
+        "move": "Lava Plume"
       },
       {
-        "level": 34,
-        "move": "Double Team"
-      },
-      {
-        "level": 37,
-        "move": "Poison Jab"
-      },
-      {
-        "level": 40,
-        "move": "Screech"
-      },
-      {
-        "level": 41,
+        "level": 35,
         "move": "Dragon Breath"
       },
       {
         "level": 43,
-        "move": "Endeavor"
+        "move": "Flamethrower"
       },
       {
-        "level": 46,
-        "move": "Sludge Bomb"
-      },
-      {
-        "level": 47,
+        "level": 45,
         "move": "Dragon Pulse"
       },
       {
-        "level": 49,
-        "move": "Toxic"
+        "level": 50,
+        "move": "Inferno"
       },
       {
-        "level": 52,
-        "move": "Sludge Wave"
+        "level": 55,
+        "move": "Fire Blast"
       },
       {
         "level": 57,
-        "move": "Gunk Shot"
-      },
-      {
-        "level": 60,
         "move": "Scale Shot"
       },
       {
-        "level": 67,
-        "move": "Belch"
+        "level": 66,
+        "move": "Eruption"
+      },
+      {
+        "level": 70,
+        "move": "Outrage"
+      }
+    ],
+    "hp": 65,
+    "attack": 80,
+    "defense": 80,
+    "speed": 58,
+    "spAttack": 59,
+    "spDefense": 63
+  },
+  {
+    "id": 6,
+    "name": "Feraligatr",
+    "species": "Dragon Jaw Pokémon",
+    "sprite": "images/wishdex/06.png?v=1b8ae8ad8f3b",
+    "frameSprite": "images/wishdex/06-frame.png?v=fb5666e667b1",
+    "shinySprite": "images/wishdex/06-shiny.png?v=7f59ee77d132",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
+    "types": [
+      "Fire",
+      "Dragon"
+    ],
+    "height": "2.3 m",
+    "weight": "88.8 kg",
+    "abilities": [
+      "Blaze",
+      "Sheer Force (Hidden)"
+    ],
+    "description": "It opens its huge mouth wide, unleashing a dragon's fire that melts boulders. The more enraged it becomes in battle, the hotter its flames grow scorching all.",
+    "evolutions": [],
+    "moveset": [
+      {
+        "level": 1,
+        "move": "Scratch"
+      },
+      {
+        "level": 1,
+        "move": "Leer"
+      },
+      {
+        "level": 1,
+        "move": "Ember"
+      },
+      {
+        "level": 7,
+        "move": "Twister"
+      },
+      {
+        "level": 9,
+        "move": "Bite"
+      },
+      {
+        "level": 13,
+        "move": "Scary Face"
+      },
+      {
+        "level": 19,
+        "move": "Fire Fang"
+      },
+      {
+        "level": 20,
+        "move": "Dragon Rage"
+      },
+      {
+        "level": 25,
+        "move": "Fire Spin"
+      },
+      {
+        "level": 27,
+        "move": "Crunch"
+      },
+      {
+        "level": 30,
+        "move": "Dragon Tail"
+      },
+      {
+        "level": 33,
+        "move": "Lava Plume"
+      },
+      {
+        "level": 37,
+        "move": "Dragon Breath"
+      },
+      {
+        "level": 45,
+        "move": "Flamethrower"
+      },
+      {
+        "level": 48,
+        "move": "Dragon Pulse"
+      },
+      {
+        "level": 55,
+        "move": "Inferno"
+      },
+      {
+        "level": 60,
+        "move": "Fire Blast"
+      },
+      {
+        "level": 62,
+        "move": "Scale Shot"
+      },
+      {
+        "level": 70,
+        "move": "Eruption"
+      },
+      {
+        "level": 80,
+        "move": "Outrage"
       }
     ],
     "hp": 70,
-    "attack": 90,
-    "defense": 60,
-    "speed": 125,
-    "spAttack": 120,
-    "spDefense": 65
+    "attack": 100,
+    "defense": 70,
+    "speed": 80,
+    "spAttack": 130,
+    "spDefense": 80
   },
   {
-    "id": 4,
+    "id": 7,
     "name": "Torchic",
     "species": "Chick Pokémon",
-    "sprite": "images/wishdex/04.png?v=5f380f506b47",
-    "frameSprite": "images/wishdex/04-frame.png?v=6a2e177de21f",
-    "shinySprite": "images/wishdex/04-shiny.png?v=bd3d44d68cef",
+    "sprite": "images/wishdex/07.png?v=5f380f506b47",
+    "frameSprite": "images/wishdex/07-frame.png?v=6a2e177de21f",
+    "shinySprite": "images/wishdex/07-shiny.png?v=bd3d44d68cef",
     "spriteArtists": [
       "Rafael Sanna"
     ],
@@ -528,12 +795,12 @@ window.WISHDEX_DATA = [
     "spDefense": 50
   },
   {
-    "id": 5,
+    "id": 8,
     "name": "Combusken",
     "species": "Young Fowl Pokémon",
-    "sprite": "images/wishdex/05.png?v=5fcad492db3f",
-    "frameSprite": "images/wishdex/05-frame.png?v=1f0ebbeb8483",
-    "shinySprite": "images/wishdex/05-shiny.png?v=b1a3c467c49c",
+    "sprite": "images/wishdex/08.png?v=5fcad492db3f",
+    "frameSprite": "images/wishdex/08-frame.png?v=1f0ebbeb8483",
+    "shinySprite": "images/wishdex/08-shiny.png?v=b1a3c467c49c",
     "spriteArtists": [
       "Rafael Sanna"
     ],
@@ -655,12 +922,12 @@ window.WISHDEX_DATA = [
     "spDefense": 60
   },
   {
-    "id": 6,
+    "id": 9,
     "name": "Blaziken",
     "species": "Brave Bird Pokémon",
-    "sprite": "images/wishdex/06.png?v=cbc1b768debd",
-    "frameSprite": "images/wishdex/06-frame.png?v=84725f19b9b4",
-    "shinySprite": "images/wishdex/06-shiny.png?v=555f051f09f5",
+    "sprite": "images/wishdex/09.png?v=cbc1b768debd",
+    "frameSprite": "images/wishdex/09-frame.png?v=84725f19b9b4",
+    "shinySprite": "images/wishdex/09-shiny.png?v=555f051f09f5",
     "spriteArtists": [
       "Rafael Sanna"
     ],
@@ -776,384 +1043,6 @@ window.WISHDEX_DATA = [
     "speed": 110,
     "spAttack": 110,
     "spDefense": 70
-  },
-  {
-    "id": 7,
-    "name": "Mudkip",
-    "species": "Mud Fish Pokémon",
-    "sprite": "images/wishdex/07.png?v=63c2d13565b3",
-    "frameSprite": "images/wishdex/07-frame.png?v=0403db1ec84d",
-    "shinySprite": "images/wishdex/07-shiny.png?v=a44cf9acb4e0",
-    "spriteArtists": [
-      "Rafael Sanna"
-    ],
-    "types": [
-      "Dark",
-      "Ground"
-    ],
-    "height": "0.4 m",
-    "weight": "7.6 kg",
-    "abilities": [
-      "Rough Skin",
-      "Battle Armor",
-      "Damp (Hidden)"
-    ],
-    "description": "On land, it can powerfully lift large boulders by planting its four feet and heaving. It sleeps by burying itself in soil at the water's edge.",
-    "evolutions": [
-      {
-        "target": "Marshtomp",
-        "method": "Level 16"
-      }
-    ],
-    "moveset": [
-      {
-        "level": 1,
-        "move": "Tackle"
-      },
-      {
-        "level": 1,
-        "move": "Growl"
-      },
-      {
-        "level": 1,
-        "move": "Sand Tomb"
-      },
-      {
-        "level": 3,
-        "move": "Pin Missile"
-      },
-      {
-        "level": 6,
-        "move": "Rock Smash"
-      },
-      {
-        "level": 9,
-        "move": "Rock Throw"
-      },
-      {
-        "level": 11,
-        "move": "Bite"
-      },
-      {
-        "level": 12,
-        "move": "Protect"
-      },
-      {
-        "level": 15,
-        "move": "Thief"
-      },
-      {
-        "level": 18,
-        "move": "Bone Rush"
-      },
-      {
-        "level": 21,
-        "move": "Rock Slide"
-      },
-      {
-        "level": 24,
-        "move": "Spikes"
-      },
-      {
-        "level": 27,
-        "move": "Amnesia"
-      },
-      {
-        "level": 28,
-        "move": "Iron Defense"
-      },
-      {
-        "level": 30,
-        "move": "Crunch"
-      },
-      {
-        "level": 33,
-        "move": "Screech"
-      },
-      {
-        "level": 36,
-        "move": "Endeavor"
-      },
-      {
-        "level": 40,
-        "move": "Spiky Shield"
-      },
-      {
-        "level": 42,
-        "move": "Knock Off"
-      },
-      {
-        "level": 45,
-        "move": "Earth Power"
-      },
-      {
-        "level": 49,
-        "move": "Earthquake"
-      }
-    ],
-    "hp": 70,
-    "attack": 55,
-    "defense": 50,
-    "speed": 40,
-    "spAttack": 45,
-    "spDefense": 50
-  },
-  {
-    "id": 8,
-    "name": "Marshtomp",
-    "species": "Mud Fish Pokémon",
-    "sprite": "images/wishdex/08.png?v=e82f81c3dee1",
-    "frameSprite": "images/wishdex/08-frame.png?v=fbd34c0bd38f",
-    "shinySprite": "images/wishdex/08-shiny.png?v=987e5d5d55ae",
-    "spriteArtists": [
-      "Rafael Sanna"
-    ],
-    "types": [
-      "Dark",
-      "Ground"
-    ],
-    "height": "0.7 m",
-    "weight": "28 kg",
-    "abilities": [
-      "Rough Skin",
-      "Battle Armor",
-      "Damp (Hidden)"
-    ],
-    "description": "Its toughened hind legs enable it to stand upright. Because it weakens if its skin dries out, it replenishes fluids by playing in mud.",
-    "evolutions": [
-      {
-        "target": "Swampert",
-        "method": "Level 36"
-      }
-    ],
-    "moveset": [
-      {
-        "level": 0,
-        "move": "Mud Shot"
-      },
-      {
-        "level": 1,
-        "move": "Tackle"
-      },
-      {
-        "level": 1,
-        "move": "Growl"
-      },
-      {
-        "level": 1,
-        "move": "Sand Tomb"
-      },
-      {
-        "level": 3,
-        "move": "Pin Missile"
-      },
-      {
-        "level": 7,
-        "move": "Pin Missile"
-      },
-      {
-        "level": 10,
-        "move": "Rock Smash"
-      },
-      {
-        "level": 13,
-        "move": "Rock Throw"
-      },
-      {
-        "level": 15,
-        "move": "Bite"
-      },
-      {
-        "level": 16,
-        "move": "Protect"
-      },
-      {
-        "level": 19,
-        "move": "Thief"
-      },
-      {
-        "level": 22,
-        "move": "Bone Rush"
-      },
-      {
-        "level": 25,
-        "move": "Rock Slide"
-      },
-      {
-        "level": 28,
-        "move": "Spikes"
-      },
-      {
-        "level": 31,
-        "move": "Amnesia"
-      },
-      {
-        "level": 32,
-        "move": "Iron Defense"
-      },
-      {
-        "level": 34,
-        "move": "Crunch"
-      },
-      {
-        "level": 37,
-        "move": "Screech"
-      },
-      {
-        "level": 40,
-        "move": "Endeavor"
-      },
-      {
-        "level": 44,
-        "move": "Spiky Shield"
-      },
-      {
-        "level": 46,
-        "move": "Knock Off"
-      },
-      {
-        "level": 49,
-        "move": "Earth Power"
-      },
-      {
-        "level": 53,
-        "move": "Earthquake"
-      }
-    ],
-    "hp": 80,
-    "attack": 60,
-    "defense": 75,
-    "speed": 50,
-    "spAttack": 50,
-    "spDefense": 70
-  },
-  {
-    "id": 9,
-    "name": "Swampert",
-    "species": "Mud Fish Pokémon",
-    "sprite": "images/wishdex/09.png?v=0624852a3557",
-    "frameSprite": "images/wishdex/09-frame.png?v=e8e6620f1907",
-    "shinySprite": "images/wishdex/09-shiny.png?v=6c72895b5122",
-    "spriteArtists": [
-      "Rafael Sanna"
-    ],
-    "types": [
-      "Dark",
-      "Ground"
-    ],
-    "height": "1.5 m",
-    "weight": "81.9 kg",
-    "abilities": [
-      "Rough Skin",
-      "Battle Armor",
-      "Bulletproof (Hidden)"
-    ],
-    "description": "If it senses the approach of a storm and a tidal wave, it protects its seaside nest by piling up boulders. It swims as fast as a jet ski.",
-    "evolutions": [],
-    "moveset": [
-      {
-        "level": 1,
-        "move": "Mud Shot"
-      },
-      {
-        "level": 1,
-        "move": "Tackle"
-      },
-      {
-        "level": 1,
-        "move": "Growl"
-      },
-      {
-        "level": 1,
-        "move": "Sand Tomb"
-      },
-      {
-        "level": 3,
-        "move": "Pin Missile"
-      },
-      {
-        "level": 7,
-        "move": "Pin Missile"
-      },
-      {
-        "level": 19,
-        "move": "Rock Smash"
-      },
-      {
-        "level": 22,
-        "move": "Rock Throw"
-      },
-      {
-        "level": 24,
-        "move": "Bite"
-      },
-      {
-        "level": 25,
-        "move": "Protect"
-      },
-      {
-        "level": 28,
-        "move": "Thief"
-      },
-      {
-        "level": 31,
-        "move": "Bone Rush"
-      },
-      {
-        "level": 34,
-        "move": "Rock Slide"
-      },
-      {
-        "level": 37,
-        "move": "Spikes"
-      },
-      {
-        "level": 40,
-        "move": "Amnesia"
-      },
-      {
-        "level": 41,
-        "move": "Iron Defense"
-      },
-      {
-        "level": 43,
-        "move": "Crunch"
-      },
-      {
-        "level": 45,
-        "move": "Hammer Arm"
-      },
-      {
-        "level": 46,
-        "move": "Screech"
-      },
-      {
-        "level": 49,
-        "move": "Endeavor"
-      },
-      {
-        "level": 53,
-        "move": "Spiky Shield"
-      },
-      {
-        "level": 55,
-        "move": "Knock Off"
-      },
-      {
-        "level": 58,
-        "move": "Earth Power"
-      },
-      {
-        "level": 62,
-        "move": "Earthquake"
-      }
-    ],
-    "hp": 105,
-    "attack": 90,
-    "defense": 105,
-    "speed": 60,
-    "spAttack": 85,
-    "spDefense": 90
   },
   {
     "id": 10,
@@ -11428,499 +11317,179 @@ window.WISHDEX_DATA = [
   },
   {
     "id": 97,
-    "name": "Bulbasaur",
-    "species": "Toad Pokémon",
-    "sprite": "images/wishdex/97.png?v=51b3edebf85b",
-    "frameSprite": "images/wishdex/97-frame.png?v=9688fed4acb8",
-    "shinySprite": "images/wishdex/97-shiny.png?v=38e5ca74ea90",
+    "name": "Treecko",
+    "species": "Wood Gecko Pokémon",
+    "sprite": "images/wishdex/97.png?v=b351645e8973",
+    "frameSprite": "images/wishdex/97-frame.png?v=2548fc0f78d3",
+    "shinySprite": "images/wishdex/97-shiny.png?v=3401171697b2",
     "spriteArtists": [
       "Rafael Sanna"
     ],
     "types": [
-      "Water"
+      "Poison"
     ],
-    "height": "0.7 m",
-    "weight": "6.9 kg",
+    "height": "0.5 m",
+    "weight": "5 kg",
     "abilities": [
-      "Torrent",
-      "Swift Swim (Hidden)"
+      "Poison Point",
+      "Toxic Debris",
+      "Unburden (Hidden)"
     ],
-    "description": "It lounges in muddy banks where water and earth meet. Its moist skin draws nutrient rich mud into its body, and when threat comes it burrows deep and surges out.",
+    "description": "It makes its nest in a giant tree in the forest. It ferociously guards against anything nearing its territory. It is said to be the protector of the forest's trees.",
     "evolutions": [
       {
-        "target": "Ivysaur",
+        "target": "Grovyle",
         "method": "Level 16"
       }
     ],
     "moveset": [
       {
         "level": 1,
-        "move": "Tackle"
+        "move": "Pound"
       },
       {
         "level": 1,
-        "move": "Growl"
+        "move": "Leer"
+      },
+      {
+        "level": 1,
+        "move": "Poison Sting"
+      },
+      {
+        "level": 1,
+        "move": "Pin Missile"
+      },
+      {
+        "level": 3,
+        "move": "Smog"
       },
       {
         "level": 6,
-        "move": "Water Gun"
+        "move": "Quick Attack"
       },
       {
         "level": 9,
-        "move": "Mud-Slap"
+        "move": "Acid"
+      },
+      {
+        "level": 11,
+        "move": "Acid Spray"
       },
       {
         "level": 12,
-        "move": "Tail Slap"
+        "move": "Detect"
       },
       {
         "level": 15,
-        "move": "Mud Shot"
+        "move": "Quick Guard"
       },
       {
         "level": 16,
-        "move": "Spikes"
+        "move": "Poison Tail"
       },
       {
         "level": 18,
-        "move": "Dig"
+        "move": "Assurance"
       },
       {
-        "level": 20,
-        "move": "Water Pulse"
-      },
-      {
-        "level": 23,
-        "move": "Ancient Power"
-      },
-      {
-        "level": 25,
-        "move": "Take Down"
-      },
-      {
-        "level": 27,
-        "move": "Aqua Ring"
-      },
-      {
-        "level": 30,
-        "move": "Muddy Water"
-      },
-      {
-        "level": 31,
-        "move": "Soak"
-      },
-      {
-        "level": 35,
-        "move": "Earth Power"
-      },
-      {
-        "level": 40,
-        "move": "Hydro Pump"
-      },
-      {
-        "level": 50,
-        "move": "Hyper Voice"
-      }
-    ],
-    "hp": 45,
-    "attack": 49,
-    "defense": 49,
-    "speed": 45,
-    "spAttack": 65,
-    "spDefense": 65
-  },
-  {
-    "id": 98,
-    "name": "Ivysaur",
-    "species": "Toad Pokémon",
-    "sprite": "images/wishdex/98.png?v=fe02b1b52bf7",
-    "frameSprite": "images/wishdex/98-frame.png?v=529e86708406",
-    "shinySprite": "images/wishdex/98-shiny.png?v=03119a6cb9ab",
-    "spriteArtists": [
-      "Rafael Sanna"
-    ],
-    "types": [
-      "Water",
-      "Ground"
-    ],
-    "height": "1 m",
-    "weight": "13 kg",
-    "abilities": [
-      "Torrent",
-      "Swift Swim (Hidden)"
-    ],
-    "description": "Its long tail helps it glide through muddy waters and balance on the ground. It can grow stronger by channeling the flow of earth and water through its sturdy body.",
-    "evolutions": [
-      {
-        "target": "Venusaur",
-        "method": "Level 36"
-      }
-    ],
-    "moveset": [
-      {
-        "level": 1,
-        "move": "Tackle"
-      },
-      {
-        "level": 1,
-        "move": "Growl"
-      },
-      {
-        "level": 1,
-        "move": "Water Gun"
-      },
-      {
-        "level": 1,
-        "move": "Mud-Slap"
-      },
-      {
-        "level": 1,
-        "move": "Dig"
-      },
-      {
-        "level": 12,
-        "move": "Mud Shot"
-      },
-      {
-        "level": 15,
-        "move": "Mud Sport"
-      },
-      {
-        "level": 16,
-        "move": "Spikes"
-      },
-      {
-        "level": 18,
-        "move": "Bubble Beam"
-      },
-      {
-        "level": 22,
-        "move": "Water Pulse"
+        "level": 21,
+        "move": "Venoshock"
       },
       {
         "level": 24,
-        "move": "Ancient Power"
+        "move": "Toxic Spikes"
       },
       {
-        "level": 26,
-        "move": "Take Down"
-      },
-      {
-        "level": 28,
-        "move": "Crunch"
+        "level": 27,
+        "move": "Double Team"
       },
       {
         "level": 30,
-        "move": "Aqua Ring"
-      },
-      {
-        "level": 32,
-        "move": "Muddy Water"
-      },
-      {
-        "level": 34,
-        "move": "Soak"
-      },
-      {
-        "level": 38,
-        "move": "Earth Power"
-      },
-      {
-        "level": 44,
-        "move": "Rain Dance"
-      },
-      {
-        "level": 50,
-        "move": "Hydro Pump"
-      },
-      {
-        "level": 52,
-        "move": "Headlong Rush"
-      },
-      {
-        "level": 60,
-        "move": "Hyper Voice"
-      }
-    ],
-    "hp": 60,
-    "attack": 62,
-    "defense": 63,
-    "speed": 60,
-    "spAttack": 80,
-    "spDefense": 80
-  },
-  {
-    "id": 99,
-    "name": "Venusaur",
-    "species": "Brute Pokémon",
-    "sprite": "images/wishdex/99.png?v=bf03b9e7e7e1",
-    "frameSprite": "images/wishdex/99-frame.png?v=e32a01c0ff48",
-    "shinySprite": "images/wishdex/99-shiny.png?v=ab4478623304",
-    "spriteArtists": [
-      "Rafael Sanna"
-    ],
-    "types": [
-      "Water",
-      "Ground"
-    ],
-    "height": "2 m",
-    "weight": "100 kg",
-    "abilities": [
-      "Torrent",
-      "Swift Swim (Hidden)"
-    ],
-    "description": "A massive fin rises from its back like an ancient spine, letting it swim through swamps and mangroves. Its mighty roar can shake the earth and split the ground.",
-    "evolutions": [],
-    "moveset": [
-      {
-        "level": 1,
-        "move": "Ancient Power"
-      },
-      {
-        "level": 1,
-        "move": "Crunch"
-      },
-      {
-        "level": 1,
-        "move": "Dig"
-      },
-      {
-        "level": 1,
-        "move": "Growl"
-      },
-      {
-        "level": 1,
-        "move": "Water Gun"
-      },
-      {
-        "level": 1,
-        "move": "Mud-Slap"
-      },
-      {
-        "level": 1,
-        "move": "Mud Shot"
-      },
-      {
-        "level": 1,
-        "move": "Mud Sport"
-      },
-      {
-        "level": 1,
-        "move": "Aqua Ring"
-      },
-      {
-        "level": 1,
-        "move": "Spikes"
-      },
-      {
-        "level": 1,
-        "move": "Roar"
-      },
-      {
-        "level": 1,
-        "move": "Soak"
-      },
-      {
-        "level": 18,
-        "move": "Bubble Beam"
-      },
-      {
-        "level": 22,
-        "move": "Water Pulse"
-      },
-      {
-        "level": 26,
-        "move": "Take Down"
-      },
-      {
-        "level": 30,
-        "move": "Muddy Water"
-      },
-      {
-        "level": 36,
-        "move": "Earth Power"
-      },
-      {
-        "level": 38,
-        "move": "Dragon Tail"
-      },
-      {
-        "level": 42,
-        "move": "Rain Dance"
-      },
-      {
-        "level": 45,
-        "move": "Roar"
-      },
-      {
-        "level": 48,
-        "move": "Earthquake"
-      },
-      {
-        "level": 54,
-        "move": "Hydro Pump"
-      },
-      {
-        "level": 56,
-        "move": "Headlong Rush"
-      },
-      {
-        "level": 60,
-        "move": "Fissure"
-      },
-      {
-        "level": 65,
-        "move": "Hyper Voice"
-      }
-    ],
-    "hp": 80,
-    "attack": 82,
-    "defense": 83,
-    "speed": 80,
-    "spAttack": 100,
-    "spDefense": 100
-  },
-  {
-    "id": 100,
-    "name": "Totodile",
-    "species": "Big Jaw Pokémon",
-    "sprite": "images/wishdex/100.png?v=a23ca06f33e0",
-    "frameSprite": "images/wishdex/100-frame.png?v=f27ecb350f59",
-    "shinySprite": "images/wishdex/100-shiny.png?v=046865415460",
-    "spriteArtists": [
-      "Rafael Sanna"
-    ],
-    "types": [
-      "Fire"
-    ],
-    "height": "0.6 m",
-    "weight": "9.5 kg",
-    "abilities": [
-      "Blaze",
-      "Sheer Force (Hidden)"
-    ],
-    "description": "Despite its small body, Totodile's tail and mane burn intensely. While it may think it is just playfully embers, its flames have enough heat to cause serious burns.",
-    "evolutions": [
-      {
-        "target": "Croconaw",
-        "method": "Level 16"
-      }
-    ],
-    "moveset": [
-      {
-        "level": 1,
-        "move": "Scratch"
-      },
-      {
-        "level": 1,
-        "move": "Leer"
-      },
-      {
-        "level": 6,
-        "move": "Ember"
-      },
-      {
-        "level": 7,
-        "move": "Twister"
-      },
-      {
-        "level": 10,
-        "move": "Scary Face"
-      },
-      {
-        "level": 14,
-        "move": "Bite"
-      },
-      {
-        "level": 19,
-        "move": "Fire Fang"
-      },
-      {
-        "level": 22,
-        "move": "Fire Spin"
-      },
-      {
-        "level": 25,
-        "move": "Crunch"
-      },
-      {
-        "level": 29,
-        "move": "Dragon Tail"
-      },
-      {
-        "level": 30,
-        "move": "Lava Plume"
+        "move": "Poison Jab"
       },
       {
         "level": 33,
-        "move": "Dragon Breath"
+        "move": "Screech"
+      },
+      {
+        "level": 36,
+        "move": "Endeavor"
       },
       {
         "level": 39,
-        "move": "Flamethrower"
+        "move": "Sludge Bomb"
       },
       {
-        "level": 41,
-        "move": "Dragon Pulse"
+        "level": 42,
+        "move": "Toxic"
       },
       {
         "level": 45,
-        "move": "Inferno"
+        "move": "Sludge Wave"
       },
       {
         "level": 50,
-        "move": "Fire Blast"
+        "move": "Gunk Shot"
       },
       {
-        "level": 50,
-        "move": "Scale Shot"
-      },
-      {
-        "level": 64,
-        "move": "Eruption"
-      },
-      {
-        "level": 64,
-        "move": "Outrage"
+        "level": 60,
+        "move": "Belch"
       }
     ],
-    "hp": 50,
-    "attack": 55,
-    "defense": 54,
-    "speed": 43,
-    "spAttack": 64,
-    "spDefense": 48
+    "hp": 40,
+    "attack": 45,
+    "defense": 35,
+    "speed": 75,
+    "spAttack": 65,
+    "spDefense": 50
   },
   {
-    "id": 101,
-    "name": "Croconaw",
-    "species": "Big Jaw Pokémon",
-    "sprite": "images/wishdex/101.png?v=02aa57653a4b",
-    "frameSprite": "images/wishdex/101-frame.png?v=fcb33e855efb",
-    "shinySprite": "images/wishdex/101-shiny.png?v=4ff2c200da66",
+    "id": 98,
+    "name": "Grovyle",
+    "species": "Wood Gecko Pokémon",
+    "sprite": "images/wishdex/98.png?v=9efd53516b44",
+    "frameSprite": "images/wishdex/98-frame.png?v=b9b3fba1ae41",
+    "shinySprite": "images/wishdex/98-shiny.png?v=5429c437af4e",
     "spriteArtists": [
       "Rafael Sanna"
     ],
     "types": [
-      "Fire"
+      "Poison"
     ],
-    "height": "1.1 m",
-    "weight": "25 kg",
+    "height": "0.9 m",
+    "weight": "21.6 kg",
     "abilities": [
-      "Blaze",
-      "Sheer Force (Hidden)"
+      "Poison Point",
+      "Toxic Debris",
+      "Unburden (Hidden)"
     ],
-    "description": "When its flaming tail and mane flare up, its inner rage fuels inextinguishable fire. Those caught in its savage blaze suffer severe, unrelenting burns that never heal.",
+    "description": "Leaves grow out of this Pokémon's body. They help obscure a Grovyle from the eyes of its enemies while it is in a thickly overgrown forest.",
     "evolutions": [
       {
-        "target": "Feraligatr",
+        "target": "Sceptile",
         "method": "Level 36"
       }
     ],
     "moveset": [
       {
         "level": 1,
-        "move": "Scratch"
+        "move": "False Swipe"
+      },
+      {
+        "level": 1,
+        "move": "Fury Cutter"
+      },
+      {
+        "level": 1,
+        "move": "X-Scissor"
+      },
+      {
+        "level": 1,
+        "move": "Pin Missile"
+      },
+      {
+        "level": 1,
+        "move": "Pound"
       },
       {
         "level": 1,
@@ -11928,194 +11497,625 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 1,
-        "move": "Ember"
+        "move": "Poison Sting"
       },
       {
         "level": 6,
-        "move": "Ember"
-      },
-      {
-        "level": 7,
-        "move": "Twister"
+        "move": "Smog"
       },
       {
         "level": 9,
-        "move": "Bite"
+        "move": "Quick Attack"
       },
       {
-        "level": 13,
-        "move": "Scary Face"
+        "level": 12,
+        "move": "Acid"
+      },
+      {
+        "level": 14,
+        "move": "Acid Spray"
+      },
+      {
+        "level": 15,
+        "move": "Detect"
+      },
+      {
+        "level": 18,
+        "move": "Quick Guard"
       },
       {
         "level": 19,
-        "move": "Fire Fang"
+        "move": "Poison Tail"
       },
       {
-        "level": 25,
-        "move": "Fire Spin"
+        "level": 21,
+        "move": "Assurance"
+      },
+      {
+        "level": 24,
+        "move": "Venoshock"
       },
       {
         "level": 27,
-        "move": "Crunch"
+        "move": "Toxic Spikes"
       },
       {
         "level": 30,
+        "move": "Double Team"
+      },
+      {
+        "level": 33,
+        "move": "Poison Jab"
+      },
+      {
+        "level": 36,
+        "move": "Screech"
+      },
+      {
+        "level": 39,
+        "move": "Endeavor"
+      },
+      {
+        "level": 42,
+        "move": "Sludge Bomb"
+      },
+      {
+        "level": 45,
+        "move": "Toxic"
+      },
+      {
+        "level": 48,
+        "move": "Sludge Wave"
+      },
+      {
+        "level": 53,
+        "move": "Gunk Shot"
+      },
+      {
+        "level": 63,
+        "move": "Belch"
+      }
+    ],
+    "hp": 50,
+    "attack": 65,
+    "defense": 40,
+    "speed": 100,
+    "spAttack": 90,
+    "spDefense": 60
+  },
+  {
+    "id": 99,
+    "name": "Sceptile",
+    "species": "Forest Pokémon",
+    "sprite": "images/wishdex/99.png?v=b113a71a04fe",
+    "frameSprite": "images/wishdex/99-frame.png?v=8f3d749f5a46",
+    "shinySprite": "images/wishdex/99-shiny.png?v=b0c5346513ea",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
+    "types": [
+      "Poison",
+      "Dragon"
+    ],
+    "height": "1.7 m",
+    "weight": "52.2 kg",
+    "abilities": [
+      "Poison Point",
+      "Toxic Debris",
+      "Unburden (Hidden)"
+    ],
+    "description": "In the jungle, its power is without equal. This Pokémon carefully grows trees and plants. It regulates its body temperature by basking in sunlight.",
+    "evolutions": [],
+    "moveset": [
+      {
+        "level": 0,
+        "move": "Dragon Claw"
+      },
+      {
+        "level": 1,
+        "move": "False Swipe"
+      },
+      {
+        "level": 1,
+        "move": "Fury Cutter"
+      },
+      {
+        "level": 1,
+        "move": "X-Scissor"
+      },
+      {
+        "level": 1,
+        "move": "Pin Missile"
+      },
+      {
+        "level": 1,
+        "move": "Pound"
+      },
+      {
+        "level": 1,
+        "move": "Leer"
+      },
+      {
+        "level": 1,
+        "move": "Poison Sting"
+      },
+      {
+        "level": 1,
         "move": "Dragon Tail"
       },
       {
-        "level": 31,
-        "move": "Lava Plume"
+        "level": 6,
+        "move": "Smog"
       },
       {
-        "level": 35,
+        "level": 9,
+        "move": "Quick Attack"
+      },
+      {
+        "level": 12,
+        "move": "Acid"
+      },
+      {
+        "level": 14,
+        "move": "Acid Spray"
+      },
+      {
+        "level": 15,
+        "move": "Detect"
+      },
+      {
+        "level": 18,
+        "move": "Quick Guard"
+      },
+      {
+        "level": 23,
+        "move": "Poison Tail"
+      },
+      {
+        "level": 25,
+        "move": "Assurance"
+      },
+      {
+        "level": 28,
+        "move": "Venoshock"
+      },
+      {
+        "level": 31,
+        "move": "Toxic Spikes"
+      },
+      {
+        "level": 34,
+        "move": "Double Team"
+      },
+      {
+        "level": 37,
+        "move": "Poison Jab"
+      },
+      {
+        "level": 40,
+        "move": "Screech"
+      },
+      {
+        "level": 41,
         "move": "Dragon Breath"
       },
       {
         "level": 43,
-        "move": "Flamethrower"
+        "move": "Endeavor"
       },
       {
-        "level": 45,
+        "level": 46,
+        "move": "Sludge Bomb"
+      },
+      {
+        "level": 47,
         "move": "Dragon Pulse"
       },
       {
-        "level": 50,
-        "move": "Inferno"
+        "level": 49,
+        "move": "Toxic"
       },
       {
-        "level": 55,
-        "move": "Fire Blast"
+        "level": 52,
+        "move": "Sludge Wave"
       },
       {
         "level": 57,
+        "move": "Gunk Shot"
+      },
+      {
+        "level": 60,
         "move": "Scale Shot"
       },
       {
-        "level": 66,
-        "move": "Eruption"
-      },
-      {
-        "level": 70,
-        "move": "Outrage"
+        "level": 67,
+        "move": "Belch"
       }
     ],
-    "hp": 65,
-    "attack": 80,
-    "defense": 80,
-    "speed": 58,
-    "spAttack": 59,
-    "spDefense": 63
+    "hp": 70,
+    "attack": 90,
+    "defense": 60,
+    "speed": 125,
+    "spAttack": 120,
+    "spDefense": 65
   },
   {
-    "id": 102,
-    "name": "Feraligatr",
-    "species": "Dragon Jaw Pokémon",
-    "sprite": "images/wishdex/102.png?v=1b8ae8ad8f3b",
-    "frameSprite": "images/wishdex/102-frame.png?v=fb5666e667b1",
-    "shinySprite": "images/wishdex/102-shiny.png?v=7f59ee77d132",
+    "id": 100,
+    "name": "Mudkip",
+    "species": "Mud Fish Pokémon",
+    "sprite": "images/wishdex/100.png?v=63c2d13565b3",
+    "frameSprite": "images/wishdex/100-frame.png?v=0403db1ec84d",
+    "shinySprite": "images/wishdex/100-shiny.png?v=a44cf9acb4e0",
     "spriteArtists": [
       "Rafael Sanna"
     ],
     "types": [
-      "Fire",
-      "Dragon"
+      "Dark",
+      "Ground"
     ],
-    "height": "2.3 m",
-    "weight": "88.8 kg",
+    "height": "0.4 m",
+    "weight": "7.6 kg",
     "abilities": [
-      "Blaze",
-      "Sheer Force (Hidden)"
+      "Rough Skin",
+      "Battle Armor",
+      "Damp (Hidden)"
     ],
-    "description": "It opens its huge mouth wide, unleashing a dragon's fire that melts boulders. The more enraged it becomes in battle, the hotter its flames grow scorching all.",
+    "description": "On land, it can powerfully lift large boulders by planting its four feet and heaving. It sleeps by burying itself in soil at the water's edge.",
+    "evolutions": [
+      {
+        "target": "Marshtomp",
+        "method": "Level 16"
+      }
+    ],
+    "moveset": [
+      {
+        "level": 1,
+        "move": "Tackle"
+      },
+      {
+        "level": 1,
+        "move": "Growl"
+      },
+      {
+        "level": 1,
+        "move": "Sand Tomb"
+      },
+      {
+        "level": 3,
+        "move": "Pin Missile"
+      },
+      {
+        "level": 6,
+        "move": "Rock Smash"
+      },
+      {
+        "level": 9,
+        "move": "Rock Throw"
+      },
+      {
+        "level": 11,
+        "move": "Bite"
+      },
+      {
+        "level": 12,
+        "move": "Protect"
+      },
+      {
+        "level": 15,
+        "move": "Thief"
+      },
+      {
+        "level": 18,
+        "move": "Bone Rush"
+      },
+      {
+        "level": 21,
+        "move": "Rock Slide"
+      },
+      {
+        "level": 24,
+        "move": "Spikes"
+      },
+      {
+        "level": 27,
+        "move": "Amnesia"
+      },
+      {
+        "level": 28,
+        "move": "Iron Defense"
+      },
+      {
+        "level": 30,
+        "move": "Crunch"
+      },
+      {
+        "level": 33,
+        "move": "Screech"
+      },
+      {
+        "level": 36,
+        "move": "Endeavor"
+      },
+      {
+        "level": 40,
+        "move": "Spiky Shield"
+      },
+      {
+        "level": 42,
+        "move": "Knock Off"
+      },
+      {
+        "level": 45,
+        "move": "Earth Power"
+      },
+      {
+        "level": 49,
+        "move": "Earthquake"
+      }
+    ],
+    "hp": 70,
+    "attack": 55,
+    "defense": 50,
+    "speed": 40,
+    "spAttack": 45,
+    "spDefense": 50
+  },
+  {
+    "id": 101,
+    "name": "Marshtomp",
+    "species": "Mud Fish Pokémon",
+    "sprite": "images/wishdex/101.png?v=e82f81c3dee1",
+    "frameSprite": "images/wishdex/101-frame.png?v=fbd34c0bd38f",
+    "shinySprite": "images/wishdex/101-shiny.png?v=987e5d5d55ae",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
+    "types": [
+      "Dark",
+      "Ground"
+    ],
+    "height": "0.7 m",
+    "weight": "28 kg",
+    "abilities": [
+      "Rough Skin",
+      "Battle Armor",
+      "Damp (Hidden)"
+    ],
+    "description": "Its toughened hind legs enable it to stand upright. Because it weakens if its skin dries out, it replenishes fluids by playing in mud.",
+    "evolutions": [
+      {
+        "target": "Swampert",
+        "method": "Level 36"
+      }
+    ],
+    "moveset": [
+      {
+        "level": 0,
+        "move": "Mud Shot"
+      },
+      {
+        "level": 1,
+        "move": "Tackle"
+      },
+      {
+        "level": 1,
+        "move": "Growl"
+      },
+      {
+        "level": 1,
+        "move": "Sand Tomb"
+      },
+      {
+        "level": 3,
+        "move": "Pin Missile"
+      },
+      {
+        "level": 7,
+        "move": "Pin Missile"
+      },
+      {
+        "level": 10,
+        "move": "Rock Smash"
+      },
+      {
+        "level": 13,
+        "move": "Rock Throw"
+      },
+      {
+        "level": 15,
+        "move": "Bite"
+      },
+      {
+        "level": 16,
+        "move": "Protect"
+      },
+      {
+        "level": 19,
+        "move": "Thief"
+      },
+      {
+        "level": 22,
+        "move": "Bone Rush"
+      },
+      {
+        "level": 25,
+        "move": "Rock Slide"
+      },
+      {
+        "level": 28,
+        "move": "Spikes"
+      },
+      {
+        "level": 31,
+        "move": "Amnesia"
+      },
+      {
+        "level": 32,
+        "move": "Iron Defense"
+      },
+      {
+        "level": 34,
+        "move": "Crunch"
+      },
+      {
+        "level": 37,
+        "move": "Screech"
+      },
+      {
+        "level": 40,
+        "move": "Endeavor"
+      },
+      {
+        "level": 44,
+        "move": "Spiky Shield"
+      },
+      {
+        "level": 46,
+        "move": "Knock Off"
+      },
+      {
+        "level": 49,
+        "move": "Earth Power"
+      },
+      {
+        "level": 53,
+        "move": "Earthquake"
+      }
+    ],
+    "hp": 80,
+    "attack": 60,
+    "defense": 75,
+    "speed": 50,
+    "spAttack": 50,
+    "spDefense": 70
+  },
+  {
+    "id": 102,
+    "name": "Swampert",
+    "species": "Mud Fish Pokémon",
+    "sprite": "images/wishdex/102.png?v=0624852a3557",
+    "frameSprite": "images/wishdex/102-frame.png?v=e8e6620f1907",
+    "shinySprite": "images/wishdex/102-shiny.png?v=6c72895b5122",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
+    "types": [
+      "Dark",
+      "Ground"
+    ],
+    "height": "1.5 m",
+    "weight": "81.9 kg",
+    "abilities": [
+      "Rough Skin",
+      "Battle Armor",
+      "Bulletproof (Hidden)"
+    ],
+    "description": "If it senses the approach of a storm and a tidal wave, it protects its seaside nest by piling up boulders. It swims as fast as a jet ski.",
     "evolutions": [],
     "moveset": [
       {
         "level": 1,
-        "move": "Scratch"
+        "move": "Mud Shot"
       },
       {
         "level": 1,
-        "move": "Leer"
+        "move": "Tackle"
       },
       {
         "level": 1,
-        "move": "Ember"
+        "move": "Growl"
+      },
+      {
+        "level": 1,
+        "move": "Sand Tomb"
+      },
+      {
+        "level": 3,
+        "move": "Pin Missile"
       },
       {
         "level": 7,
-        "move": "Twister"
-      },
-      {
-        "level": 9,
-        "move": "Bite"
-      },
-      {
-        "level": 13,
-        "move": "Scary Face"
+        "move": "Pin Missile"
       },
       {
         "level": 19,
-        "move": "Fire Fang"
+        "move": "Rock Smash"
       },
       {
-        "level": 20,
-        "move": "Dragon Rage"
+        "level": 22,
+        "move": "Rock Throw"
+      },
+      {
+        "level": 24,
+        "move": "Bite"
       },
       {
         "level": 25,
-        "move": "Fire Spin"
+        "move": "Protect"
       },
       {
-        "level": 27,
-        "move": "Crunch"
+        "level": 28,
+        "move": "Thief"
       },
       {
-        "level": 30,
-        "move": "Dragon Tail"
+        "level": 31,
+        "move": "Bone Rush"
       },
       {
-        "level": 33,
-        "move": "Lava Plume"
+        "level": 34,
+        "move": "Rock Slide"
       },
       {
         "level": 37,
-        "move": "Dragon Breath"
+        "move": "Spikes"
+      },
+      {
+        "level": 40,
+        "move": "Amnesia"
+      },
+      {
+        "level": 41,
+        "move": "Iron Defense"
+      },
+      {
+        "level": 43,
+        "move": "Crunch"
       },
       {
         "level": 45,
-        "move": "Flamethrower"
+        "move": "Hammer Arm"
       },
       {
-        "level": 48,
-        "move": "Dragon Pulse"
+        "level": 46,
+        "move": "Screech"
+      },
+      {
+        "level": 49,
+        "move": "Endeavor"
+      },
+      {
+        "level": 53,
+        "move": "Spiky Shield"
       },
       {
         "level": 55,
-        "move": "Inferno"
+        "move": "Knock Off"
       },
       {
-        "level": 60,
-        "move": "Fire Blast"
+        "level": 58,
+        "move": "Earth Power"
       },
       {
         "level": 62,
-        "move": "Scale Shot"
-      },
-      {
-        "level": 70,
-        "move": "Eruption"
-      },
-      {
-        "level": 80,
-        "move": "Outrage"
+        "move": "Earthquake"
       }
     ],
-    "hp": 70,
-    "attack": 100,
-    "defense": 70,
-    "speed": 80,
-    "spAttack": 130,
-    "spDefense": 80
+    "hp": 105,
+    "attack": 90,
+    "defense": 105,
+    "speed": 60,
+    "spAttack": 85,
+    "spDefense": 90
   },
   {
     "id": 103,
