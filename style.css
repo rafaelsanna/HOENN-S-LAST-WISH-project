@@ -2134,6 +2134,20 @@ body.light-mode .modal .pokemon-title h2 {
     margin-bottom: 0.75rem;
 }
 
+.teams-back-link {
+    display: inline-block;
+    margin-bottom: 1rem;
+    color: #c486dc;
+    font-family: 'Tiny5', 'Oxanium', cursive;
+    font-size: 1.05rem;
+    text-decoration: none;
+}
+
+.teams-back-link:hover,
+.teams-back-link:focus-visible {
+    color: #ffffff;
+}
+
 .teams-header p {
     max-width: 760px;
     margin: 0 auto;
@@ -2143,6 +2157,87 @@ body.light-mode .modal .pokemon-title h2 {
 
 .leader-teams-section {
     padding: 0 0 5rem;
+}
+
+.team-categories-section {
+    padding: 0 0 5rem;
+}
+
+.team-categories-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.team-category-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 290px;
+    padding: 1.5rem;
+    border: 2px solid #444;
+    border-radius: 16px;
+    background: #303030;
+    color: #e0e0e0;
+    text-decoration: none;
+    transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.team-category-card:hover,
+.team-category-card:focus-visible {
+    transform: translateY(-4px);
+    border-color: var(--pokemon-purple);
+    background: linear-gradient(135deg, rgba(137, 77, 168, 0.42), #303030 72%);
+    outline: none;
+}
+
+.team-category-art {
+    display: flex;
+    align-items: flex-end;
+    min-height: 92px;
+    margin-bottom: 1.15rem;
+}
+
+.team-category-art img {
+    width: 96px;
+    height: 96px;
+    image-rendering: pixelated;
+    object-fit: contain;
+}
+
+.team-category-art .team-category-badge {
+    width: 16px;
+    height: 16px;
+    margin: 0 0.75rem 0.85rem -0.35rem;
+}
+
+.team-category-art-elite img + img {
+    margin-left: 0.25rem;
+}
+
+.team-category-kicker {
+    margin-bottom: 0.3rem;
+    color: #c486dc;
+    font-family: 'Tiny5', 'Oxanium', cursive;
+    font-size: 1rem;
+}
+
+.team-category-card h2 {
+    margin-bottom: 0.45rem;
+    font-size: 1.8rem;
+}
+
+.team-category-card p:not(.team-category-kicker) {
+    color: #bdbdbd;
+    line-height: 1.55;
+}
+
+.team-category-cta {
+    display: block;
+    margin-top: auto;
+    padding-top: 1.25rem;
+    color: #c486dc;
+    font-family: 'Tiny5', 'Oxanium', cursive;
+    font-size: 1rem;
 }
 
 .leader-teams-grid {
@@ -2217,6 +2312,36 @@ body.light-mode .modal .pokemon-title h2 {
 .leader-team-card[data-types~="water"]:focus-visible {
     background: linear-gradient(135deg, rgba(74, 144, 226, 0.58), #303030 72%);
     border-color: #8fc5ff;
+}
+
+.leader-team-card[data-types~="bug"]:hover,
+.leader-team-card[data-types~="bug"]:focus-visible {
+    background: linear-gradient(135deg, rgba(116, 151, 47, 0.58), #303030 72%);
+    border-color: #a9c95d;
+}
+
+.leader-team-card[data-types~="ghost"]:hover,
+.leader-team-card[data-types~="ghost"]:focus-visible {
+    background: linear-gradient(135deg, rgba(110, 89, 148, 0.58), #303030 72%);
+    border-color: #ae91d6;
+}
+
+.leader-team-card[data-types~="ice"]:hover,
+.leader-team-card[data-types~="ice"]:focus-visible {
+    background: linear-gradient(135deg, rgba(93, 177, 190, 0.58), #303030 72%);
+    border-color: #91e2eb;
+}
+
+.leader-team-card[data-types~="dragon"]:hover,
+.leader-team-card[data-types~="dragon"]:focus-visible {
+    background: linear-gradient(135deg, rgba(92, 67, 170, 0.58), #303030 72%);
+    border-color: #9e88f0;
+}
+
+.leader-team-card[data-types~="steel"]:hover,
+.leader-team-card[data-types~="steel"]:focus-visible {
+    background: linear-gradient(135deg, rgba(107, 125, 143, 0.58), #303030 72%);
+    border-color: #a9c0d3;
 }
 
 .leader-team-card[data-types~="fairy"][data-types~="dark"]:hover,
@@ -2384,6 +2509,59 @@ body.light-mode .modal .pokemon-title h2 {
     font-style: italic;
 }
 
+.team-single-mode-heading {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 0.75rem;
+}
+
+.team-variant-note {
+    margin: 0 0 1rem;
+    padding: 0.8rem 1rem;
+    border: 1px solid #5e4470;
+    border-radius: 10px;
+    background: rgba(132, 76, 158, 0.12);
+    color: #d4b1df;
+    line-height: 1.5;
+}
+
+.team-variant-section + .team-variant-section {
+    margin-top: 1.5rem;
+}
+
+.team-variant-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 0.8rem;
+    color: #c486dc;
+    font-family: 'Tiny5', 'Oxanium', cursive;
+    font-size: 1.35rem;
+}
+
+.team-battle-type {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.22rem 0.6rem;
+    border: 1px solid #8f52ad;
+    border-radius: 999px;
+    color: #f0d8f8;
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.team-section-divider {
+    grid-column: 1 / -1;
+    margin: 1rem 0 -0.4rem;
+    color: #c486dc;
+    font-family: 'Tiny5', 'Oxanium', cursive;
+    font-size: 1.6rem;
+}
+
 .team-members-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -2520,6 +2698,7 @@ body.light-mode .modal .pokemon-title h2 {
 }
 
 body.light-mode .leader-team-card,
+body.light-mode .team-category-card,
 body.light-mode .team-member-card,
 body.light-mode .team-trainer-portrait {
     background: #ffffff;
@@ -2527,6 +2706,7 @@ body.light-mode .team-trainer-portrait {
 }
 
 body.light-mode .leader-team-header p,
+body.light-mode .team-category-card p:not(.team-category-kicker),
 body.light-mode .team-modal-title .team-kicker,
 body.light-mode .team-mode-label,
 body.light-mode .team-member-heading p,
@@ -2553,9 +2733,16 @@ body.light-mode .close-team-modal {
     }
 
     .leader-teams-grid,
+    .team-categories-grid,
     .team-members-grid,
     .team-opponent-groups {
         grid-template-columns: 1fr;
+    }
+
+    .team-variant-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0.45rem;
     }
 
     .team-modal-content {

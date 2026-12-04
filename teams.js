@@ -1,4 +1,4 @@
-// Gym team cards and detail modal.
+// Team cards and detail modal shared by Gym Leader and Elite Four pages.
 (function () {
     'use strict';
 
@@ -8,9 +8,9 @@
         const closeButton = document.querySelector('.close-team-modal');
         if (!modal || !modalBody || !closeButton || !Array.isArray(window.TEAMS_DATA)) return;
 
-        const leaders = window.TEAMS_DATA;
-        const leadersById = new Map(leaders.map(function (leader) {
-            return [leader.id, leader];
+        const entries = window.TEAMS_DATA;
+        const entriesById = new Map(entries.map(function (entry) {
+            return [entry.id, entry];
         }));
         let currentLeader = null;
         let currentMode = 'casual';
@@ -61,7 +61,7 @@
                 '</article>';
         }
 
-        function renderMembers(members) {
+        function renderMemberGroups(members) {
             const grouped = new Map();
             members.forEach(function (member) {
                 const groupName = member.trainer || '';
@@ -78,8 +78,34 @@
             }).join('') + '</div>';
         }
 
-        function renderTeam(leader) {
-            const members = leader[currentMode] || [];
+        function modeOptions(entry, mode) {
+            const value = entry[mode] || [];
+            if (value.length && value[0].members) return value;
+            return [{
+                label: mode === 'casual' ? 'Casual team' : 'Hard team',
+                battleType: entry[mode + 'BattleType'] || 'Singles',
+                members: value
+            }];
+        }
+
+        function renderModeOptions(entry, options, mode) {
+            if (options.length === 1) {
+                const option = options[0];
+                return '<div class="team-single-mode-heading"><span class="team-battle-type">' +
+                    escapeHtml(option.battleType) + '</span></div>' + renderMemberGroups(option.members);
+            }
+            const note = mode === 'hard'
+                ? '<p class="team-variant-note">' + escapeHtml(entry.hardNote || 'Hard battles use a 50/50 roll between Singles and Doubles. Both possible teams are shown because the format cannot be predicted before the battle.') + '</p>'
+                : '';
+            return note + options.map(function (option) {
+                return '<section class="team-variant-section"><h3 class="team-variant-heading"><span>' +
+                    escapeHtml(option.label) + '</span><span class="team-battle-type">' +
+                    escapeHtml(option.battleType) + '</span></h3>' + renderMemberGroups(option.members) + '</section>';
+            }).join('');
+        }
+
+        function renderTeam(entry) {
+            const options = modeOptions(entry, currentMode);
             const modeLabel = currentMode === 'casual' ? 'Casual' : 'Hard';
             const modeButtons = ['casual', 'hard'].map(function (mode) {
                 const label = mode === 'casual' ? 'Casual' : 'Hard';
@@ -87,29 +113,35 @@
                 return '<button type="button" class="team-mode-button' + (selected ? ' active' : '') +
                     '" data-team-mode="' + mode + '" aria-pressed="' + selected + '">' + label + '</button>';
             }).join('');
+            const badge = entry.badge ? '<img src="' + escapeHtml(entry.badgeSprite) +
+                '" alt="" class="team-badge-sprite" width="16" height="16">' + escapeHtml(entry.badge) :
+                '<span>' + escapeHtml(entry.role || 'Battle team') + '</span>';
+            const typeLabel = entry.type ? ' · ' + escapeHtml(entry.type) +
+                (entry.type.indexOf('&') !== -1 ? ' specialists' : ' specialist') : '';
+            const battleSummary = options.length === 1
+                ? ' · ' + escapeHtml(options[0].battleType)
+                : ' · ' + escapeHtml(entry.hardSummary || 'Singles / Doubles 50/50');
             return '<div class="team-modal-header">' +
-                '<div class="team-trainer-portrait">' + renderTrainerSprites(leader) + '</div>' +
-                '<div class="team-modal-title"><p class="team-kicker">' + escapeHtml(leader.gym) +
-                '</p><h2 id="team-modal-title">' + escapeHtml(leader.name) + '</h2>' +
-                '<p class="team-badge"><img src="' + escapeHtml(leader.badgeSprite) + '" alt="" class="team-badge-sprite" width="16" height="16">' +
-                escapeHtml(leader.badge) + ' · ' + escapeHtml(leader.type) +
-                (leader.type.indexOf('&') !== -1 ? ' specialists' : ' specialist') + '</p></div>' +
+                '<div class="team-trainer-portrait">' + renderTrainerSprites(entry) + '</div>' +
+                '<div class="team-modal-title"><p class="team-kicker">' + escapeHtml(entry.gym || entry.location || '') +
+                '</p><h2 id="team-modal-title">' + escapeHtml(entry.name) + '</h2>' +
+                '<p class="team-badge">' + badge + typeLabel + battleSummary + '</p></div>' +
                 '</div>' +
                 '<div class="team-modal-controls"><div class="team-mode-switch" role="group" aria-label="Battle difficulty">' + modeButtons + '</div>' +
-                '<p class="team-mode-label">' + modeLabel + ' team</p></div>' +
-                renderMembers(members);
+                '<p class="team-mode-label">' + modeLabel + (options.length === 1 ? ' · ' + escapeHtml(options[0].battleType) : ' · ' + escapeHtml(entry.hardSummary || '50/50 Singles / Doubles')) + '</p></div>' +
+                renderModeOptions(entry, options, currentMode);
         }
 
         function openTeam(id, card) {
-            const leader = leadersById.get(String(id));
-            if (!leader) return;
+            const entry = entriesById.get(String(id));
+            if (!entry) return;
             if (!isOpen) {
                 previousFocus = card || document.activeElement;
                 previousOverflow = document.body.style.overflow;
             }
-            currentLeader = leader;
+            currentLeader = entry;
             currentMode = 'casual';
-            modalBody.innerHTML = renderTeam(leader);
+            modalBody.innerHTML = renderTeam(entry);
             modal.style.display = 'flex';
             modal.setAttribute('aria-hidden', 'false');
             document.body.style.overflow = 'hidden';

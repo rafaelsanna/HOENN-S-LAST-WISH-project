@@ -128,6 +128,8 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       }
     ],
+    "casualBattleType": "Singles",
+    "hardBattleType": "Singles",
     "trainerName": "Terra",
     "trainerSprites": [
       "images/teams/trainers/leader_roxanne.png?v=8594feaffc70"
@@ -300,6 +302,8 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/coba_berry.png?v=1ae89c7a1cb0"
       }
     ],
+    "casualBattleType": "Singles",
+    "hardBattleType": "Singles",
     "trainerName": "Renton",
     "trainerSprites": [
       "images/teams/trainers/leader_brawly.png?v=67fab6c3cc57"
@@ -528,6 +532,8 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/damp_rock.png?v=90e0d62a7543"
       }
     ],
+    "casualBattleType": "Singles",
+    "hardBattleType": "Singles",
     "trainerName": "Den",
     "trainerSprites": [
       "images/teams/trainers/leader_wattson.png?v=a98311c3c868"
@@ -755,6 +761,8 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"
       }
     ],
+    "casualBattleType": "Singles",
+    "hardBattleType": "Singles",
     "trainerName": "Amaterasu",
     "trainerSprites": [
       "images/teams/trainers/leader_flannery.png?v=8e2cf2531d7e"
@@ -997,6 +1005,8 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
       }
     ],
+    "casualBattleType": "Doubles",
+    "hardBattleType": "Doubles",
     "trainerName": "Calendula",
     "trainerSprites": [
       "images/teams/trainers/leader_norman.png?v=15afd91d807c"
@@ -1248,6 +1258,8 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/heavy_duty_boots.png?v=71428d95f93f"
       }
     ],
+    "casualBattleType": "Singles",
+    "hardBattleType": "Singles",
     "trainerName": "Taka",
     "trainerSprites": [
       "images/teams/trainers/leader_winona.png?v=9a66e38c87b9"
@@ -1504,6 +1516,8 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/white_herb.png?v=5ec8cdd9006d"
       }
     ],
+    "casualBattleType": "Doubles",
+    "hardBattleType": "Doubles",
     "trainerName": "Soul",
     "trainerSprites": [
       "images/teams/trainers/soul.png?v=15d9a793345a",
@@ -1755,6 +1769,8 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"
       }
     ],
+    "casualBattleType": "Singles",
+    "hardBattleType": "Singles",
     "trainerName": "Rio",
     "trainerSprites": [
       "images/teams/trainers/leader_juan.png?v=f6c3d55848f3"
