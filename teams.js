@@ -135,6 +135,9 @@
         function openTeam(id, card) {
             const entry = entriesById.get(String(id));
             if (!entry) return;
+            if (entry.role === 'Champion' && !window.confirm(
+                'SPOILER: this is the Champion battle. Do you want to continue?'
+            )) return;
             if (!isOpen) {
                 previousFocus = card || document.activeElement;
                 previousOverflow = document.body.style.overflow;
@@ -165,6 +168,13 @@
                 openTeam(card.dataset.leaderId, card);
             });
         });
+
+        const hashId = decodeURIComponent(window.location.hash.replace(/^#/, ''));
+        if (hashId && entriesById.has(hashId)) {
+            const hashCard = Array.from(document.querySelectorAll('.leader-team-card[data-leader-id]'))
+                .find(function (card) { return card.dataset.leaderId === hashId; });
+            openTeam(hashId, hashCard);
+        }
 
         modalBody.addEventListener('click', function (event) {
             const modeButton = event.target.closest('[data-team-mode]');

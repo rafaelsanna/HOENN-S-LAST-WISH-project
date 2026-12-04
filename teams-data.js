@@ -1520,8 +1520,7 @@ window.TEAMS_DATA = [
     "hardBattleType": "Doubles",
     "trainerName": "Soul",
     "trainerSprites": [
-      "images/teams/trainers/soul.png?v=15d9a793345a",
-      "images/teams/trainers/luna.png?v=8542b5c49878"
+      "images/soulluna.png?v=910f4f849f33"
     ],
     "badgeSprite": "images/teams/badges/mind.png?v=944b852db115"
   },

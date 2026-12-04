@@ -2205,6 +2205,20 @@ body.light-mode .modal .pokemon-title h2 {
     object-fit: contain;
 }
 
+.team-category-sprite-link {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    line-height: 0;
+}
+
+.team-category-sprite-link:hover img,
+.team-category-sprite-link:focus-visible img {
+    transform: translateY(-3px);
+}
+
 .team-category-art-elite {
     grid-template-columns: repeat(5, 64px);
     justify-content: center;
@@ -2234,6 +2248,7 @@ body.light-mode .modal .pokemon-title h2 {
     color: #c486dc;
     font-family: 'Tiny5', 'Oxanium', cursive;
     font-size: 1rem;
+    text-decoration: none;
 }
 
 .leader-teams-grid {
