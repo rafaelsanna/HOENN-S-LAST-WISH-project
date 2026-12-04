@@ -2208,6 +2208,12 @@ body.light-mode .modal .pokemon-title h2 {
     object-fit: contain;
 }
 
+.team-category-art .team-category-combined-sprite {
+    grid-column: span 2;
+    width: 128px;
+    max-width: none;
+}
+
 .team-category-art-elite {
     grid-template-columns: repeat(5, 64px);
     justify-content: center;
