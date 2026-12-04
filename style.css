@@ -2117,6 +2117,322 @@ body.light-mode .modal .pokemon-title h2 {
     color: #2c3e50 !important;
 }
 
+/* ===== GYM TEAMS ===== */
+.teams-header {
+    padding: 140px 0 3rem;
+    text-align: center;
+    background: linear-gradient(180deg, rgba(42, 30, 55, 0.9), rgba(36, 36, 36, 0));
+}
+
+.teams-header .wishdex-logo-link {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+}
+
+.teams-header h1 {
+    font-size: clamp(2rem, 5vw, 3.4rem);
+    margin-bottom: 0.75rem;
+}
+
+.teams-header p {
+    max-width: 760px;
+    margin: 0 auto;
+    color: #c8c8c8;
+    font-size: 1.05rem;
+}
+
+.leader-teams-section {
+    padding: 0 0 5rem;
+}
+
+.leader-teams-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.leader-team-card {
+    width: 100%;
+    padding: 1.5rem;
+    border: 2px solid #444;
+    border-radius: 16px;
+    background: #303030;
+    color: #e0e0e0;
+    text-align: left;
+    cursor: pointer;
+    transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.leader-team-card:hover,
+.leader-team-card:focus-visible {
+    transform: translateY(-4px);
+    border-color: var(--pokemon-purple);
+    background: #363636;
+    outline: none;
+}
+
+.leader-team-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.leader-team-sprite,
+.team-trainer-sprite {
+    image-rendering: pixelated;
+    object-fit: contain;
+}
+
+.leader-team-header h2 {
+    font-size: 1.55rem;
+    margin-bottom: 0.25rem;
+}
+
+.leader-team-header p {
+    color: #bcbcbc;
+    font-size: 0.9rem;
+}
+
+.leader-team-card-cta {
+    display: block;
+    margin-top: 1.25rem;
+    color: #c486dc;
+    font-family: 'Tiny5', 'Oxanium', cursive;
+    font-size: 1rem;
+}
+
+.team-modal-content {
+    width: min(1000px, 94vw);
+    max-width: 1000px;
+    padding: 1.5rem;
+}
+
+.team-modal-header {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 0.75rem 3rem 1.25rem 0.5rem;
+    border-bottom: 1px solid #464646;
+}
+
+.team-trainer-portrait {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    min-width: 150px;
+    min-height: 90px;
+    padding: 0.5rem;
+    border: 2px solid var(--pokemon-purple);
+    border-radius: 14px;
+    background: #363636;
+}
+
+.team-trainer-portrait .team-trainer-sprite + .team-trainer-sprite {
+    margin-left: -0.35rem;
+}
+
+.team-modal-title .team-kicker {
+    margin-bottom: 0.35rem;
+    color: #bfbfbf;
+    font-size: 0.95rem;
+}
+
+.team-modal-title h2 {
+    margin-bottom: 0.35rem;
+    font-size: 2.4rem;
+}
+
+.team-badge {
+    color: #c486dc;
+}
+
+.team-modal-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.25rem 0.5rem;
+}
+
+.team-mode-switch {
+    display: inline-flex;
+    gap: 0.4rem;
+    padding: 0.3rem;
+    border: 1px solid #4b4b4b;
+    border-radius: 999px;
+    background: #242424;
+}
+
+.team-mode-button {
+    min-width: 90px;
+    padding: 0.55rem 1rem;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: #cfcfcf;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 600;
+}
+
+.team-mode-button:hover,
+.team-mode-button:focus-visible,
+.team-mode-button.active {
+    background: var(--pokemon-purple);
+    color: #ffffff;
+    outline: none;
+}
+
+.team-mode-label {
+    color: #aaa;
+    font-style: italic;
+}
+
+.team-members-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.team-member-card {
+    padding: 1rem;
+    border: 1px solid #494949;
+    border-radius: 14px;
+    background: #363636;
+}
+
+.team-member-heading {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    min-height: 76px;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid #4a4a4a;
+}
+
+.team-member-sprite {
+    width: 64px;
+    height: 64px;
+    image-rendering: pixelated;
+    object-fit: contain;
+}
+
+.team-member-heading h3 {
+    font-size: 1.25rem;
+}
+
+.team-member-heading p,
+.team-member-details p {
+    color: #bdbdbd;
+    font-size: 0.9rem;
+}
+
+.team-member-details {
+    display: grid;
+    gap: 0.75rem;
+    padding: 0.85rem 0;
+}
+
+.team-member-details h4,
+.team-moves h4 {
+    margin-bottom: 0.2rem;
+    color: #c486dc;
+    font-family: 'Tiny5', 'Oxanium', cursive;
+    font-size: 1rem;
+}
+
+.team-held-item {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    min-height: 32px;
+    color: #e0e0e0;
+    font-size: 0.88rem;
+}
+
+.team-held-item img {
+    width: 32px;
+    height: 32px;
+    image-rendering: pixelated;
+    object-fit: contain;
+}
+
+.team-held-item-none {
+    color: #999;
+    font-style: italic;
+}
+
+.team-moves {
+    padding-top: 0.75rem;
+    border-top: 1px solid #4a4a4a;
+}
+
+.team-moves ul {
+    display: grid;
+    gap: 0.25rem;
+    padding-left: 1.1rem;
+    color: #e0e0e0;
+    font-size: 0.88rem;
+}
+
+body.light-mode .leader-team-card,
+body.light-mode .team-member-card,
+body.light-mode .team-trainer-portrait {
+    background: #ffffff;
+    color: #2c3e50;
+}
+
+body.light-mode .leader-team-header p,
+body.light-mode .team-modal-title .team-kicker,
+body.light-mode .team-mode-label,
+body.light-mode .team-member-heading p,
+body.light-mode .team-member-details p {
+    color: #596473;
+}
+
+body.light-mode .team-mode-switch {
+    background: #eef1f4;
+}
+
+body.light-mode .team-held-item,
+body.light-mode .team-moves ul {
+    color: #2c3e50;
+}
+
+@media (max-width: 768px) {
+    .teams-header {
+        padding-top: 105px;
+    }
+
+    .leader-teams-grid,
+    .team-members-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team-modal-content {
+        padding: 1rem;
+    }
+
+    .team-modal-header {
+        align-items: flex-start;
+        gap: 0.85rem;
+        padding-right: 2.5rem;
+    }
+
+    .team-trainer-portrait {
+        min-width: 110px;
+    }
+
+    .team-modal-title h2 {
+        font-size: 1.8rem;
+    }
+
+    .team-modal-controls {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
 body.light-mode .modal h3 {
     color: var(--pokemon-purple) !important;
 }
