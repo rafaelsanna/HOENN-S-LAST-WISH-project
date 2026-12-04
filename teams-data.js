@@ -20,6 +20,10 @@ window.TEAMS_DATA = [
           "Rock Tomb",
           "Ingrain"
         ],
+        "types": [
+          "Rock",
+          "Grass"
+        ],
         "sprite": "images/teams/pokemon/lileep.png?v=a154b8462041"
       },
       {
@@ -35,7 +39,11 @@ window.TEAMS_DATA = [
           "Stealth Rock",
           "Refresh"
         ],
-        "sprite": "images/teams/pokemon/corsola.png?v=6bf8df2afd24"
+        "types": [
+          "Water",
+          "Rock"
+        ],
+        "sprite": "images/teams/pokemon/corsola.png?v=d6bd811ee02d"
       },
       {
         "name": "Nosepass",
@@ -49,6 +57,10 @@ window.TEAMS_DATA = [
           "Rock Throw",
           "Harden",
           "Block"
+        ],
+        "types": [
+          "Rock",
+          "Psychic"
         ],
         "sprite": "images/teams/pokemon/nosepass.png?v=964ced646316",
         "itemSprite": "images/teams/items/oran_berry.png?v=dff54609a2c3"
@@ -68,6 +80,10 @@ window.TEAMS_DATA = [
           "Ancient Power",
           "Recover"
         ],
+        "types": [
+          "Rock",
+          "Grass"
+        ],
         "sprite": "images/teams/pokemon/lileep.png?v=a154b8462041",
         "itemSprite": "images/teams/items/focus_band.png?v=3b94d3889605"
       },
@@ -84,6 +100,10 @@ window.TEAMS_DATA = [
           "Bulldoze",
           "Rock Tomb"
         ],
+        "types": [
+          "Ground",
+          "Flying"
+        ],
         "sprite": "images/teams/pokemon/gligar.png?v=bdf4690fcac7",
         "itemSprite": "images/teams/items/salac_berry.png?v=0b76f71e2df8"
       },
@@ -99,6 +119,10 @@ window.TEAMS_DATA = [
           "Ancient Power",
           "Calm Mind",
           "Shock Wave"
+        ],
+        "types": [
+          "Rock",
+          "Psychic"
         ],
         "sprite": "images/teams/pokemon/nosepass.png?v=964ced646316",
         "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
@@ -130,6 +154,9 @@ window.TEAMS_DATA = [
           "Focus Energy",
           "Leer"
         ],
+        "types": [
+          "Fighting"
+        ],
         "sprite": "images/teams/pokemon/mankey.png?v=0b77351eb863"
       },
       {
@@ -144,6 +171,10 @@ window.TEAMS_DATA = [
           "Power-Up Punch",
           "Mega Drain",
           "Leech Seed"
+        ],
+        "types": [
+          "Grass",
+          "Fighting"
         ],
         "sprite": "images/teams/pokemon/breloom.png?v=ed5abf785c5b"
       },
@@ -160,6 +191,10 @@ window.TEAMS_DATA = [
           "Horn Leech",
           "Endure"
         ],
+        "types": [
+          "Bug",
+          "Fighting"
+        ],
         "sprite": "images/teams/pokemon/heracross.png?v=5c39cc16522e"
       },
       {
@@ -174,6 +209,10 @@ window.TEAMS_DATA = [
           "Dig",
           "Rollout",
           "Power-Up Punch"
+        ],
+        "types": [
+          "Ground",
+          "Fighting"
         ],
         "sprite": "images/teams/pokemon/furret.png?v=6de50110ecd3",
         "itemSprite": "images/teams/items/expert_belt.png?v=3ccf6a09b9dc"
@@ -193,6 +232,10 @@ window.TEAMS_DATA = [
           "Fire Punch",
           "Ice Punch"
         ],
+        "types": [
+          "Water",
+          "Electric"
+        ],
         "sprite": "images/teams/pokemon/poliwhirl.png?v=97b87783b42d",
         "itemSprite": "images/teams/items/eviolite.png?v=000a3192429c"
       },
@@ -208,6 +251,10 @@ window.TEAMS_DATA = [
           "Aerial Ace",
           "Rock Tomb",
           "Bullet Seed"
+        ],
+        "types": [
+          "Grass",
+          "Fighting"
         ],
         "sprite": "images/teams/pokemon/breloom.png?v=ed5abf785c5b",
         "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
@@ -225,6 +272,10 @@ window.TEAMS_DATA = [
           "Ice Punch",
           "Thunder Punch"
         ],
+        "types": [
+          "Ground",
+          "Fighting"
+        ],
         "sprite": "images/teams/pokemon/furret.png?v=6de50110ecd3",
         "itemSprite": "images/teams/items/expert_belt.png?v=3ccf6a09b9dc"
       },
@@ -240,6 +291,10 @@ window.TEAMS_DATA = [
           "Bug Bite",
           "Bullet Seed",
           "Rock Tomb"
+        ],
+        "types": [
+          "Bug",
+          "Fighting"
         ],
         "sprite": "images/teams/pokemon/heracross.png?v=5c39cc16522e",
         "itemSprite": "images/teams/items/coba_berry.png?v=1ae89c7a1cb0"
@@ -271,6 +326,9 @@ window.TEAMS_DATA = [
           "Super Fang",
           "Wish"
         ],
+        "types": [
+          "Electric"
+        ],
         "sprite": "images/teams/pokemon/plusle.png?v=54de1d7d9a1b"
       },
       {
@@ -285,6 +343,9 @@ window.TEAMS_DATA = [
           "Nuzzle",
           "Fake Tears",
           "Swift"
+        ],
+        "types": [
+          "Electric"
         ],
         "sprite": "images/teams/pokemon/minun.png?v=7e6b4679cc7a"
       },
@@ -301,6 +362,10 @@ window.TEAMS_DATA = [
           "Chilling Water",
           "Metronome"
         ],
+        "types": [
+          "Bug",
+          "Electric"
+        ],
         "sprite": "images/teams/pokemon/volbeat.png?v=3935f75e8b6e"
       },
       {
@@ -316,6 +381,10 @@ window.TEAMS_DATA = [
           "Iron Head",
           "Magnet Rise"
         ],
+        "types": [
+          "Electric",
+          "Steel"
+        ],
         "sprite": "images/teams/pokemon/magnezone.png?v=83c20450ff45"
       },
       {
@@ -330,6 +399,10 @@ window.TEAMS_DATA = [
           "Water Pulse",
           "Encore",
           "Icy Wind"
+        ],
+        "types": [
+          "Water",
+          "Electric"
         ],
         "sprite": "images/teams/pokemon/politoed.png?v=3ce8c9baaf3e",
         "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
@@ -349,7 +422,11 @@ window.TEAMS_DATA = [
           "Stealth Rock",
           "Explosion"
         ],
-        "sprite": "images/teams/pokemon/electrode.png?v=1be9644f8f5c",
+        "types": [
+          "Rock",
+          "Dark"
+        ],
+        "sprite": "images/teams/pokemon/electrode.png?v=788a81b0d2f9",
         "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
       },
       {
@@ -364,6 +441,10 @@ window.TEAMS_DATA = [
           "Silver Wind",
           "Dazzling Gleam",
           "Discharge"
+        ],
+        "types": [
+          "Bug",
+          "Electric"
         ],
         "sprite": "images/teams/pokemon/volbeat.png?v=3935f75e8b6e",
         "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
@@ -381,6 +462,9 @@ window.TEAMS_DATA = [
           "Ice Punch",
           "Fire Punch"
         ],
+        "types": [
+          "Electric"
+        ],
         "sprite": "images/teams/pokemon/electabuzz.png?v=aa3e43157a40",
         "itemSprite": "images/teams/items/eviolite.png?v=000a3192429c"
       },
@@ -396,6 +480,9 @@ window.TEAMS_DATA = [
           "Discharge",
           "Fire Fang",
           "Ice Fang"
+        ],
+        "types": [
+          "Electric"
         ],
         "sprite": "images/teams/pokemon/manectric.png?v=9695be648098",
         "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
@@ -413,6 +500,10 @@ window.TEAMS_DATA = [
           "Volt Switch",
           "Magnet Rise"
         ],
+        "types": [
+          "Electric",
+          "Steel"
+        ],
         "sprite": "images/teams/pokemon/magnezone.png?v=83c20450ff45",
         "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"
       },
@@ -428,6 +519,10 @@ window.TEAMS_DATA = [
           "Icy Wind",
           "Water Pulse",
           "Discharge"
+        ],
+        "types": [
+          "Water",
+          "Electric"
         ],
         "sprite": "images/teams/pokemon/politoed.png?v=3ce8c9baaf3e",
         "itemSprite": "images/teams/items/damp_rock.png?v=90e0d62a7543"
@@ -459,6 +554,10 @@ window.TEAMS_DATA = [
           "Rest",
           "Roar"
         ],
+        "types": [
+          "Fire",
+          "Fighting"
+        ],
         "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e"
       },
       {
@@ -474,7 +573,10 @@ window.TEAMS_DATA = [
           "Morning Sun",
           "Wild Charge"
         ],
-        "sprite": "images/teams/pokemon/arcanine.png?v=0bb8ff81fad9"
+        "types": [
+          "Fire"
+        ],
+        "sprite": "images/teams/pokemon/arcanine.png?v=e4dd7e74ffd9"
       },
       {
         "name": "Flareon",
@@ -488,6 +590,9 @@ window.TEAMS_DATA = [
           "Fiery Dance",
           "Protect",
           "Quick Attack"
+        ],
+        "types": [
+          "Fire"
         ],
         "sprite": "images/teams/pokemon/flareon.png?v=cc19c94a4fd0"
       },
@@ -504,6 +609,10 @@ window.TEAMS_DATA = [
           "Fiery Dance",
           "Trailblaze"
         ],
+        "types": [
+          "Dark",
+          "Fire"
+        ],
         "sprite": "images/teams/pokemon/houndoom.png?v=85eed183d086"
       },
       {
@@ -519,7 +628,11 @@ window.TEAMS_DATA = [
           "Energy Ball",
           "Overheat"
         ],
-        "sprite": "images/teams/pokemon/ninetales.png?v=f79da8b5579a",
+        "types": [
+          "Fire",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/ninetales.png?v=e4864bd761a6",
         "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       }
     ],
@@ -537,6 +650,9 @@ window.TEAMS_DATA = [
           "Fiery Dance",
           "Baton Pass"
         ],
+        "types": [
+          "Normal"
+        ],
         "sprite": "images/teams/pokemon/smeargle.png?v=223a4bf32a18",
         "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
       },
@@ -553,7 +669,11 @@ window.TEAMS_DATA = [
           "Torch song",
           "Scorching Sands"
         ],
-        "sprite": "images/teams/pokemon/ninetales.png?v=f79da8b5579a",
+        "types": [
+          "Fire",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/ninetales.png?v=e4864bd761a6",
         "itemSprite": "images/teams/items/throat_spray.png?v=3db22dfa8c5c"
       },
       {
@@ -568,6 +688,10 @@ window.TEAMS_DATA = [
           "Earthquake",
           "Close Combat",
           "Wild Charge"
+        ],
+        "types": [
+          "Fire",
+          "Fighting"
         ],
         "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e",
         "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
@@ -585,7 +709,10 @@ window.TEAMS_DATA = [
           "Close Combat",
           "Wild Charge"
         ],
-        "sprite": "images/teams/pokemon/arcanine.png?v=0bb8ff81fad9",
+        "types": [
+          "Fire"
+        ],
+        "sprite": "images/teams/pokemon/arcanine.png?v=e4dd7e74ffd9",
         "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
       },
       {
@@ -600,6 +727,9 @@ window.TEAMS_DATA = [
           "Temper Flare",
           "Will-O-Wisp",
           "Protect"
+        ],
+        "types": [
+          "Fire"
         ],
         "sprite": "images/teams/pokemon/flareon.png?v=cc19c94a4fd0",
         "itemSprite": "images/teams/items/toxic_orb.png?v=694b9eae4a61"
@@ -616,6 +746,10 @@ window.TEAMS_DATA = [
           "Dark Pulse",
           "Fiery Dance",
           "Sludge Bomb"
+        ],
+        "types": [
+          "Dark",
+          "Fire"
         ],
         "sprite": "images/teams/pokemon/houndoom.png?v=85eed183d086",
         "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"
@@ -645,6 +779,9 @@ window.TEAMS_DATA = [
           "Wish",
           "Last Resort"
         ],
+        "types": [
+          "Normal"
+        ],
         "sprite": "images/teams/pokemon/eevee.png?v=9c59086cf56e",
         "itemSprite": "images/teams/items/eviolite.png?v=000a3192429c"
       },
@@ -661,6 +798,9 @@ window.TEAMS_DATA = [
           "Shadow Claw",
           "U-turn"
         ],
+        "types": [
+          "Normal"
+        ],
         "sprite": "images/teams/pokemon/ambipom.png?v=bc544e1033e8"
       },
       {
@@ -676,6 +816,9 @@ window.TEAMS_DATA = [
           "Tri Attack",
           "Thunderbolt"
         ],
+        "types": [
+          "Normal"
+        ],
         "sprite": "images/teams/pokemon/porygon2.png?v=f6bf4964d745"
       },
       {
@@ -690,6 +833,9 @@ window.TEAMS_DATA = [
           "Heal Bell",
           "Body Slam",
           "Healing Wish"
+        ],
+        "types": [
+          "Normal"
         ],
         "sprite": "images/teams/pokemon/chansey.png?v=370412736313",
         "itemSprite": "images/teams/items/eviolite.png?v=000a3192429c"
@@ -707,6 +853,9 @@ window.TEAMS_DATA = [
           "Body Slam",
           "Sleep Talk"
         ],
+        "types": [
+          "Normal"
+        ],
         "sprite": "images/teams/pokemon/munchlax.png?v=8cba94d66221",
         "itemSprite": "images/teams/items/eviolite.png?v=000a3192429c"
       },
@@ -722,6 +871,9 @@ window.TEAMS_DATA = [
           "Shadow Claw",
           "Facade",
           "Protect"
+        ],
+        "types": [
+          "Normal"
         ],
         "sprite": "images/teams/pokemon/obstagoon.png?v=f0c3cc08a129",
         "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
@@ -741,6 +893,9 @@ window.TEAMS_DATA = [
           "Taunt",
           "U-turn"
         ],
+        "types": [
+          "Normal"
+        ],
         "sprite": "images/teams/pokemon/ambipom.png?v=bc544e1033e8",
         "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
       },
@@ -756,6 +911,9 @@ window.TEAMS_DATA = [
           "Recover",
           "Tri Attack",
           "Thunderbolt"
+        ],
+        "types": [
+          "Normal"
         ],
         "sprite": "images/teams/pokemon/porygon2.png?v=f6bf4964d745",
         "itemSprite": "images/teams/items/eviolite.png?v=000a3192429c"
@@ -773,6 +931,10 @@ window.TEAMS_DATA = [
           "Thunder Wave",
           "Trick Room"
         ],
+        "types": [
+          "Normal",
+          "Psychic"
+        ],
         "sprite": "images/teams/pokemon/farigiraf.png?v=bebf99fd50ef",
         "itemSprite": "images/teams/items/leftovers.png?v=e6f6ab9c500d"
       },
@@ -789,7 +951,11 @@ window.TEAMS_DATA = [
           "Crunch",
           "Ice Punch"
         ],
-        "sprite": "images/teams/pokemon/ursaluna.png?v=835ebd8aa22b",
+        "types": [
+          "Ghost",
+          "Normal"
+        ],
+        "sprite": "images/teams/pokemon/ursaluna.png?v=0279a2d65ec8",
         "itemSprite": "images/teams/items/flame_orb.png?v=ca8e42db782e"
       },
       {
@@ -804,6 +970,9 @@ window.TEAMS_DATA = [
           "Curse",
           "Body Slam",
           "Fire Punch"
+        ],
+        "types": [
+          "Normal"
         ],
         "sprite": "images/teams/pokemon/snorlax.png?v=eac4d154c130",
         "itemSprite": "images/teams/items/chesto_berry.png?v=25e40105ac2e"
@@ -820,6 +989,9 @@ window.TEAMS_DATA = [
           "Shadow Claw",
           "Facade",
           "Strength"
+        ],
+        "types": [
+          "Normal"
         ],
         "sprite": "images/teams/pokemon/obstagoon.png?v=f0c3cc08a129",
         "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
@@ -851,6 +1023,10 @@ window.TEAMS_DATA = [
           "Icy Wind",
           "Soft-Boiled"
         ],
+        "types": [
+          "Flying",
+          "Fairy"
+        ],
         "sprite": "images/teams/pokemon/wigglytuff.png?v=35b13c0cc72f"
       },
       {
@@ -865,6 +1041,10 @@ window.TEAMS_DATA = [
           "Moonblast",
           "Dragon Pulse",
           "Heat Wave"
+        ],
+        "types": [
+          "Dragon",
+          "Fairy"
         ],
         "sprite": "images/teams/pokemon/altaria.png?v=f4b9c2e7b883"
       },
@@ -881,6 +1061,10 @@ window.TEAMS_DATA = [
           "U-turn",
           "Earthquake"
         ],
+        "types": [
+          "Ground",
+          "Flying"
+        ],
         "sprite": "images/teams/pokemon/gliscor.png?v=437b6a5fd6ca"
       },
       {
@@ -895,6 +1079,10 @@ window.TEAMS_DATA = [
           "Roost",
           "Acrobatics",
           "Whirlpool"
+        ],
+        "types": [
+          "Water",
+          "Flying"
         ],
         "sprite": "images/teams/pokemon/mantine.png?v=b786aba9a500"
       },
@@ -911,6 +1099,10 @@ window.TEAMS_DATA = [
           "Acrobatics",
           "Leech Seed"
         ],
+        "types": [
+          "Grass",
+          "Flying"
+        ],
         "sprite": "images/teams/pokemon/tropius.png?v=ecf8e27e5c62"
       },
       {
@@ -925,6 +1117,10 @@ window.TEAMS_DATA = [
           "Bug Buzz",
           "Air Slash",
           "Roost"
+        ],
+        "types": [
+          "Bug",
+          "Flying"
         ],
         "sprite": "images/teams/pokemon/arboliva.png?v=f810db2ab210",
         "itemSprite": "images/teams/items/heavy_duty_boots.png?v=71428d95f93f"
@@ -944,6 +1140,10 @@ window.TEAMS_DATA = [
           "Air Slash",
           "Tailwind"
         ],
+        "types": [
+          "Flying",
+          "Fairy"
+        ],
         "sprite": "images/teams/pokemon/wigglytuff.png?v=35b13c0cc72f",
         "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       },
@@ -959,6 +1159,10 @@ window.TEAMS_DATA = [
           "Return",
           "Acrobatics",
           "Roost"
+        ],
+        "types": [
+          "Dragon",
+          "Fairy"
         ],
         "sprite": "images/teams/pokemon/altaria.png?v=f4b9c2e7b883",
         "itemSprite": "images/teams/items/babiri_berry.png?v=5541cf051218"
@@ -976,6 +1180,10 @@ window.TEAMS_DATA = [
           "Swords Dance",
           "Earthquake"
         ],
+        "types": [
+          "Ground",
+          "Flying"
+        ],
         "sprite": "images/teams/pokemon/gliscor.png?v=437b6a5fd6ca",
         "itemSprite": "images/teams/items/toxic_orb.png?v=694b9eae4a61"
       },
@@ -991,6 +1199,10 @@ window.TEAMS_DATA = [
           "Waterfall",
           "Acrobatics",
           "Ice Fang"
+        ],
+        "types": [
+          "Water",
+          "Flying"
         ],
         "sprite": "images/teams/pokemon/gyarados.png?v=7fd37f6ffe9e",
         "itemSprite": "images/teams/items/wacan_berry.png?v=3dd5beab0c3e"
@@ -1008,6 +1220,10 @@ window.TEAMS_DATA = [
           "Acrobatics",
           "Earth Power"
         ],
+        "types": [
+          "Grass",
+          "Flying"
+        ],
         "sprite": "images/teams/pokemon/blaziken.png?v=890b495675c6",
         "itemSprite": "images/teams/items/yache_berry.png?v=c466d46072b1"
       },
@@ -1023,6 +1239,10 @@ window.TEAMS_DATA = [
           "Bug Buzz",
           "Air Slash",
           "Quiver Dance"
+        ],
+        "types": [
+          "Bug",
+          "Flying"
         ],
         "sprite": "images/teams/pokemon/arboliva.png?v=f810db2ab210",
         "itemSprite": "images/teams/items/heavy_duty_boots.png?v=71428d95f93f"
@@ -1055,6 +1275,9 @@ window.TEAMS_DATA = [
           "Helping Hand"
         ],
         "trainer": "Soul",
+        "types": [
+          "Fairy"
+        ],
         "sprite": "images/teams/pokemon/sylveon.png?v=15f5ba20f66a"
       },
       {
@@ -1071,6 +1294,9 @@ window.TEAMS_DATA = [
           "Moonlight"
         ],
         "trainer": "Soul",
+        "types": [
+          "Fairy"
+        ],
         "sprite": "images/teams/pokemon/clefable.png?v=0eb99c6f3288"
       },
       {
@@ -1087,6 +1313,10 @@ window.TEAMS_DATA = [
           "Protect"
         ],
         "trainer": "Soul",
+        "types": [
+          "Fairy",
+          "Ghost"
+        ],
         "sprite": "images/teams/pokemon/gorebyss.png?v=5224442e9231",
         "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       },
@@ -1104,6 +1334,9 @@ window.TEAMS_DATA = [
           "Foul Play"
         ],
         "trainer": "Luna",
+        "types": [
+          "Dark"
+        ],
         "sprite": "images/teams/pokemon/umbreon.png?v=1b1f40ea9588"
       },
       {
@@ -1120,6 +1353,9 @@ window.TEAMS_DATA = [
           "Night Slash"
         ],
         "trainer": "Luna",
+        "types": [
+          "Dark"
+        ],
         "sprite": "images/teams/pokemon/absol.png?v=8aaa58bf2525"
       },
       {
@@ -1136,6 +1372,10 @@ window.TEAMS_DATA = [
           "Shadow Sneak"
         ],
         "trainer": "Luna",
+        "types": [
+          "Dark",
+          "Ghost"
+        ],
         "sprite": "images/teams/pokemon/huntail.png?v=c2e3d20003ec",
         "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       }
@@ -1155,6 +1395,9 @@ window.TEAMS_DATA = [
           "Shadow Ball"
         ],
         "trainer": "Soul",
+        "types": [
+          "Fairy"
+        ],
         "sprite": "images/teams/pokemon/sylveon.png?v=15f5ba20f66a",
         "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
       },
@@ -1172,6 +1415,9 @@ window.TEAMS_DATA = [
           "Helping Hand"
         ],
         "trainer": "Soul",
+        "types": [
+          "Fairy"
+        ],
         "sprite": "images/teams/pokemon/clefable.png?v=0eb99c6f3288",
         "itemSprite": "images/teams/items/ability_shield.png?v=65bbc3799d80"
       },
@@ -1189,6 +1435,10 @@ window.TEAMS_DATA = [
           "Protect"
         ],
         "trainer": "Soul",
+        "types": [
+          "Fairy",
+          "Ghost"
+        ],
         "sprite": "images/teams/pokemon/gorebyss.png?v=5224442e9231",
         "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
       },
@@ -1206,6 +1456,9 @@ window.TEAMS_DATA = [
           "Foul Play"
         ],
         "trainer": "Luna",
+        "types": [
+          "Dark"
+        ],
         "sprite": "images/teams/pokemon/umbreon.png?v=1b1f40ea9588",
         "itemSprite": "images/teams/items/leftovers.png?v=e6f6ab9c500d"
       },
@@ -1223,6 +1476,9 @@ window.TEAMS_DATA = [
           "Close Combat"
         ],
         "trainer": "Luna",
+        "types": [
+          "Dark"
+        ],
         "sprite": "images/teams/pokemon/absol.png?v=8aaa58bf2525",
         "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
       },
@@ -1240,6 +1496,10 @@ window.TEAMS_DATA = [
           "Shadow Sneak"
         ],
         "trainer": "Luna",
+        "types": [
+          "Dark",
+          "Ghost"
+        ],
         "sprite": "images/teams/pokemon/huntail.png?v=c2e3d20003ec",
         "itemSprite": "images/teams/items/white_herb.png?v=5ec8cdd9006d"
       }
@@ -1271,6 +1531,10 @@ window.TEAMS_DATA = [
           "Air Slash",
           "Roost"
         ],
+        "types": [
+          "Water",
+          "Flying"
+        ],
         "sprite": "images/teams/pokemon/pelipper.png?v=5dbe81448c2e"
       },
       {
@@ -1285,6 +1549,10 @@ window.TEAMS_DATA = [
           "Waterfall",
           "Flip Turn",
           "Crunch"
+        ],
+        "types": [
+          "Water",
+          "Ground"
         ],
         "sprite": "images/teams/pokemon/venusaur.png?v=4f88cee3ac79"
       },
@@ -1301,6 +1569,10 @@ window.TEAMS_DATA = [
           "Flip Turn",
           "Fake Out"
         ],
+        "types": [
+          "Water",
+          "Grass"
+        ],
         "sprite": "images/teams/pokemon/ludicolo.png?v=05ad5220bb57"
       },
       {
@@ -1315,6 +1587,10 @@ window.TEAMS_DATA = [
           "Surf",
           "Psyshock",
           "Power Gem"
+        ],
+        "types": [
+          "Water",
+          "Psychic"
         ],
         "sprite": "images/teams/pokemon/starmie.png?v=8bb49517d60f"
       },
@@ -1331,6 +1607,10 @@ window.TEAMS_DATA = [
           "Icy Wind",
           "Volt Switch"
         ],
+        "types": [
+          "Water",
+          "Electric"
+        ],
         "sprite": "images/teams/pokemon/lanturn.png?v=d225a4cadab1"
       },
       {
@@ -1345,6 +1625,10 @@ window.TEAMS_DATA = [
           "Surf",
           "Flip Turn",
           "Sing"
+        ],
+        "types": [
+          "Water",
+          "Fairy"
         ],
         "sprite": "images/teams/pokemon/cursola.png?v=00c7644a0cb3"
       }
@@ -1363,6 +1647,10 @@ window.TEAMS_DATA = [
           "Hurricane",
           "Roost"
         ],
+        "types": [
+          "Water",
+          "Flying"
+        ],
         "sprite": "images/teams/pokemon/pelipper.png?v=5dbe81448c2e",
         "itemSprite": "images/teams/items/damp_rock.png?v=90e0d62a7543"
       },
@@ -1378,6 +1666,10 @@ window.TEAMS_DATA = [
           "Hyper Voice",
           "Wish",
           "Sing"
+        ],
+        "types": [
+          "Water",
+          "Fairy"
         ],
         "sprite": "images/teams/pokemon/cursola.png?v=00c7644a0cb3",
         "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
@@ -1395,6 +1687,10 @@ window.TEAMS_DATA = [
           "Flip Turn",
           "Crunch"
         ],
+        "types": [
+          "Water",
+          "Ground"
+        ],
         "sprite": "images/teams/pokemon/venusaur.png?v=4f88cee3ac79",
         "itemSprite": "images/teams/items/rindo_berry.png?v=86a5b0637d3c"
       },
@@ -1410,6 +1706,10 @@ window.TEAMS_DATA = [
           "Giga Drain",
           "Ice Beam",
           "Rain Dance"
+        ],
+        "types": [
+          "Water",
+          "Grass"
         ],
         "sprite": "images/teams/pokemon/ludicolo.png?v=05ad5220bb57",
         "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
@@ -1427,6 +1727,10 @@ window.TEAMS_DATA = [
           "X-Scissor",
           "Stone Edge"
         ],
+        "types": [
+          "Rock",
+          "Bug"
+        ],
         "sprite": "images/teams/pokemon/armaldo.png?v=3eb2dfff3f80",
         "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
       },
@@ -1442,6 +1746,10 @@ window.TEAMS_DATA = [
           "Thunder",
           "Weather Ball",
           "Ice Beam"
+        ],
+        "types": [
+          "Water",
+          "Electric"
         ],
         "sprite": "images/teams/pokemon/lanturn.png?v=d225a4cadab1",
         "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"

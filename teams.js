@@ -44,10 +44,15 @@
                 return '<li>' + escapeHtml(move) + '</li>';
             }).join('');
             const level = member.level === null ? '—' : member.level;
+            const types = (member.types || []).map(function (type) {
+                return '<span class="team-member-type type-' + escapeHtml(type.toLowerCase()) + '">' +
+                    escapeHtml(type) + '</span>';
+            }).join('');
             return '<article class="team-member-card">' +
                 '<div class="team-member-heading"><img src="' + escapeHtml(member.sprite) +
                 '" alt="' + escapeHtml(member.name) + '" class="team-member-sprite" width="64" height="64">' +
-                '<div><h3>' + escapeHtml(member.name) + '</h3><p>Level ' + escapeHtml(level) + '</p></div></div>' +
+                '<div><div class="team-member-name-row"><h3>' + escapeHtml(member.name) + '</h3>' +
+                '<div class="team-member-types">' + types + '</div></div><p>Level ' + escapeHtml(level) + '</p></div></div>' +
                 '<div class="team-member-details">' +
                 '<div><h4>Ability</h4><p>' + escapeHtml(member.ability || '—') + '</p></div>' +
                 '<div><h4>Held item</h4>' + renderHeldItem(member) + '</div>' +

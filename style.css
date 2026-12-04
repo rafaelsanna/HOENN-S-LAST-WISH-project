@@ -2441,6 +2441,30 @@ body.light-mode .modal .pokemon-title h2 {
     font-size: 1.25rem;
 }
 
+.team-member-name-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.45rem;
+}
+
+.team-member-types {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.2rem;
+}
+
+.team-member-type {
+    padding: 0.12rem 0.38rem;
+    border-radius: 999px;
+    color: #ffffff;
+    font-size: 0.64rem;
+    font-weight: 700;
+    line-height: 1.25;
+    white-space: nowrap;
+}
+
 .team-member-heading p,
 .team-member-details p {
     color: #bdbdbd;
