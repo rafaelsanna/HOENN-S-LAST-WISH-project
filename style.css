@@ -2192,26 +2192,17 @@ body.light-mode .modal .pokemon-title h2 {
 
 .team-category-art {
     display: grid;
-    grid-template-columns: repeat(9, minmax(0, 1fr));
+    grid-template-columns: repeat(8, 64px);
     align-items: end;
     gap: 0;
     min-height: 64px;
+    justify-content: center;
     margin-bottom: 1.15rem;
 }
 
 .team-category-art img {
-    width: 100%;
-    max-width: 64px;
-    height: 64px;
-    justify-self: center;
     image-rendering: pixelated;
     object-fit: contain;
-}
-
-.team-category-art .team-category-combined-sprite {
-    grid-column: span 2;
-    width: 128px;
-    max-width: none;
 }
 
 .team-category-art-elite {
