@@ -17,6 +17,7 @@
         }));
         let currentLeader = null;
         let currentMode = 'casual';
+        let currentEncounter = 'regular';
         let previousFocus = null;
         let previousOverflow = '';
         let spoilerPreviousFocus = null;
@@ -111,7 +112,8 @@
         }
 
         function renderTeam(entry) {
-            const options = modeOptions(entry, currentMode);
+            const encounter = currentEncounter === 'rematch' && entry.rematch ? entry.rematch : entry;
+            const options = modeOptions(encounter, currentMode);
             const modeLabel = currentMode === 'casual' ? 'Casual' : 'Hard';
             const modeButtons = ['casual', 'hard'].map(function (mode) {
                 const label = mode === 'casual' ? 'Casual' : 'Hard';
@@ -119,7 +121,9 @@
                 return '<button type="button" class="team-mode-button' + (selected ? ' active' : '') +
                     '" data-team-mode="' + mode + '" aria-pressed="' + selected + '">' + label + '</button>';
             }).join('');
-            const badge = entry.badge ? '<img src="' + escapeHtml(entry.badgeSprite) +
+            const badge = currentEncounter === 'rematch'
+                ? '<span>Special Rematch</span>'
+                : entry.badge ? '<img src="' + escapeHtml(entry.badgeSprite) +
                 '" alt="" class="team-badge-sprite" width="16" height="16">' + escapeHtml(entry.badge) :
                 '<span>' + escapeHtml(entry.role || 'Battle team') + '</span>';
             const typeLabel = entry.type ? ' · ' + escapeHtml(entry.type) +
@@ -128,14 +132,15 @@
                 ? ' · ' + escapeHtml(options[0].battleType)
                 : ' · ' + escapeHtml(entry.hardSummary || 'Singles / Doubles 50/50');
             return '<div class="team-modal-header">' +
-                '<div class="team-trainer-portrait">' + renderTrainerSprites(entry) + '</div>' +
+                '<div class="team-trainer-portrait">' + renderTrainerSprites(encounter) + '</div>' +
                 '<div class="team-modal-title"><p class="team-kicker">' + escapeHtml(entry.gym || entry.location || '') +
+                (currentEncounter === 'rematch' ? ' · Special Rematch' : '') +
                 '</p><h2 id="team-modal-title">' + escapeHtml(entry.name) + '</h2>' +
                 '<p class="team-badge">' + badge + typeLabel + battleSummary + '</p></div>' +
                 '</div>' +
                 '<div class="team-modal-controls"><div class="team-mode-switch" role="group" aria-label="Battle difficulty">' + modeButtons + '</div>' +
                 '<p class="team-mode-label">' + modeLabel + (options.length === 1 ? ' · ' + escapeHtml(options[0].battleType) : ' · ' + escapeHtml(entry.hardSummary || '50/50 Singles / Doubles')) + '</p></div>' +
-                renderModeOptions(entry, options, currentMode);
+                renderModeOptions(encounter, options, currentMode);
         }
 
         function finishSpoilerDecision(allow) {
@@ -152,17 +157,28 @@
             decision(allow);
         }
 
-        function requestSpoilerConfirmation(id, card) {
+        function requestSpoilerConfirmation(id, card, encounter) {
             if (!spoilerModal || !spoilerNo || !spoilerYes) {
-                if (window.confirm('SPOILER: this is the Champion battle. Do you want to continue?')) {
-                    openTeam(id, card, true);
+                const message = encounter === 'rematch'
+                    ? 'SPOILER: this is a special Gym Leader rematch. Do you want to continue?'
+                    : 'SPOILER: this is the Champion battle. Do you want to continue?';
+                if (window.confirm(message)) {
+                    openTeam(id, card, encounter, true);
                 }
                 return;
+            }
+            const spoilerTitle = document.getElementById('spoiler-modal-title');
+            const spoilerQuestion = document.querySelector('.spoiler-question');
+            if (spoilerTitle) spoilerTitle.textContent = encounter === 'rematch' ? 'Special Rematch' : 'Champion Battle';
+            if (spoilerQuestion) {
+                spoilerQuestion.textContent = encounter === 'rematch'
+                    ? 'This is a special Gym Leader rematch. Do you want to continue?'
+                    : 'This is the Champion battle. Do you want to continue?';
             }
             spoilerPreviousFocus = document.activeElement;
             spoilerPreviousOverflow = document.body.style.overflow;
             spoilerDecision = function (allow) {
-                if (allow) openTeam(id, card, true);
+                if (allow) openTeam(id, card, encounter, true);
             };
             spoilerModal.style.display = 'flex';
             spoilerModal.setAttribute('aria-hidden', 'false');
@@ -170,11 +186,11 @@
             spoilerYes.focus();
         }
 
-        function openTeam(id, card, skipSpoiler) {
+        function openTeam(id, card, encounter, skipSpoiler) {
             const entry = entriesById.get(String(id));
             if (!entry) return;
-            if (entry.role === 'Champion' && !skipSpoiler) {
-                requestSpoilerConfirmation(id, card);
+            if ((entry.role === 'Champion' || encounter === 'rematch') && !skipSpoiler) {
+                requestSpoilerConfirmation(id, card, encounter);
                 return;
             }
             if (!isOpen) {
@@ -183,6 +199,7 @@
             }
             currentLeader = entry;
             currentMode = 'casual';
+            currentEncounter = encounter;
             modalBody.innerHTML = renderTeam(entry);
             modal.style.display = 'flex';
             modal.setAttribute('aria-hidden', 'false');
@@ -202,9 +219,15 @@
             if (previousFocus) previousFocus.focus();
         }
 
-        document.querySelectorAll('.leader-team-card[data-leader-id]').forEach(function (card) {
+        document.querySelectorAll('.leader-team-card-main[data-leader-id]').forEach(function (card) {
             card.addEventListener('click', function () {
-                openTeam(card.dataset.leaderId, card);
+                openTeam(card.dataset.leaderId, card, 'regular', false);
+            });
+        });
+
+        document.querySelectorAll('.leader-team-rematch-button[data-rematch-id]').forEach(function (button) {
+            button.addEventListener('click', function () {
+                openTeam(button.dataset.rematchId, button, 'rematch', false);
             });
         });
 
@@ -218,9 +241,9 @@
 
         const hashId = decodeURIComponent(window.location.hash.replace(/^#/, ''));
         if (hashId && entriesById.has(hashId)) {
-            const hashCard = Array.from(document.querySelectorAll('.leader-team-card[data-leader-id]'))
+            const hashCard = Array.from(document.querySelectorAll('.leader-team-card-main[data-leader-id]'))
                 .find(function (card) { return card.dataset.leaderId === hashId; });
-            openTeam(hashId, hashCard);
+            openTeam(hashId, hashCard, 'regular', false);
         }
 
         modalBody.addEventListener('click', function (event) {

@@ -2265,8 +2265,43 @@ body.light-mode .modal .pokemon-title h2 {
     background: #303030;
     color: #e0e0e0;
     text-align: left;
-    cursor: pointer;
     transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.leader-team-card-main {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    font: inherit;
+    text-align: left;
+}
+
+.leader-team-card-main:focus-visible {
+    outline: 2px solid var(--pokemon-purple);
+    outline-offset: 5px;
+}
+
+.leader-team-rematch-button {
+    margin-top: 1rem;
+    padding: 0.45rem 0.8rem;
+    border: 1px solid #8f52ad;
+    border-radius: 999px;
+    background: rgba(132, 76, 158, 0.12);
+    color: #d3a7e2;
+    cursor: pointer;
+    font-family: 'Tiny5', 'Oxanium', cursive;
+    font-size: 0.9rem;
+}
+
+.leader-team-rematch-button:hover,
+.leader-team-rematch-button:focus-visible {
+    background: var(--pokemon-purple);
+    color: #ffffff;
+    outline: none;
 }
 
 .leader-team-card:hover,

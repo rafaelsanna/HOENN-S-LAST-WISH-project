@@ -130,6 +130,257 @@ window.TEAMS_DATA = [
     ],
     "casualBattleType": "Singles",
     "hardBattleType": "Singles",
+    "rematch": {
+      "casual": [
+        {
+          "name": "Cradily",
+          "item": "Leftovers",
+          "level": 80,
+          "ability": "Storm Drain",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Giga Drain",
+            "Ancient Power",
+            "Recover",
+            "Stealth Rock"
+          ],
+          "types": [
+            "Rock",
+            "Grass"
+          ],
+          "sprite": "images/teams/pokemon/cradily.png?v=d8791983a34f",
+          "itemSprite": "images/teams/items/leftovers.png?v=e6f6ab9c500d"
+        },
+        {
+          "name": "Aerodactyl",
+          "item": "Hard Stone",
+          "level": 80,
+          "ability": "Pressure",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Rock Polish",
+            "Rock Slide",
+            "Agility",
+            "Fly"
+          ],
+          "types": [
+            "Rock",
+            "Flying"
+          ],
+          "sprite": "images/teams/pokemon/aerodactyl.png?v=0708524f386a",
+          "itemSprite": "images/teams/items/hard_stone.png?v=7bdbfb3d732a"
+        },
+        {
+          "name": "Magcargo",
+          "item": "Sitrus Berry",
+          "level": 80,
+          "ability": "Earth Eater",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Clear Smog",
+            "Sludge Wave",
+            "Ancient Power",
+            "Toxic"
+          ],
+          "types": [
+            "Poison",
+            "Rock"
+          ],
+          "sprite": "images/teams/pokemon/magcargo.png?v=fb947cbe79f4",
+          "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+        },
+        {
+          "name": "Rhyperior",
+          "item": "Rocky Helmet",
+          "level": 80,
+          "ability": "Solid Rock",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Earthquake",
+            "Rock Slide",
+            "Megahorn",
+            "Protect"
+          ],
+          "types": [
+            "Ground",
+            "Rock"
+          ],
+          "sprite": "images/teams/pokemon/rhyperior.png?v=e072dc1d4280",
+          "itemSprite": "images/teams/items/rocky_helmet.png?v=aa9b2e438794"
+        },
+        {
+          "name": "Probopass",
+          "item": "Power Herb",
+          "level": 80,
+          "ability": "Sturdy",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Meteor Beam",
+            "Flash Cannon",
+            "Psyshock",
+            "Calm Mind"
+          ],
+          "types": [
+            "Steel",
+            "Psychic"
+          ],
+          "sprite": "images/teams/pokemon/probopass.png?v=9f1183074f9b",
+          "itemSprite": "images/teams/items/power_herb.png?v=13e123a37f8c"
+        },
+        {
+          "name": "Tyranitar",
+          "item": "Smooth Rock",
+          "level": 80,
+          "ability": "Sand Stream",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Rock Slide",
+            "Crunch",
+            "Fire Punch",
+            "Dragon Tail"
+          ],
+          "types": [
+            "Rock",
+            "Dark"
+          ],
+          "sprite": "images/teams/pokemon/tyranitar.png?v=3231eb2a7d36",
+          "itemSprite": "images/teams/items/smooth_rock.png?v=ca722d416de8"
+        }
+      ],
+      "hard": [
+        {
+          "name": "Electrode",
+          "item": "Custap Berry",
+          "level": 80,
+          "ability": "Sturdy",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Spikes",
+            "Stealth Rock",
+            "Memento",
+            "Explosion"
+          ],
+          "types": [
+            "Rock",
+            "Dark"
+          ],
+          "sprite": "images/teams/pokemon/electrode.png?v=788a81b0d2f9",
+          "itemSprite": "images/teams/items/custap_berry.png?v=90fae214e8df"
+        },
+        {
+          "name": "Tyranitar",
+          "item": "Smooth Rock",
+          "level": 80,
+          "ability": "Sand Stream",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Rock Slide",
+            "Crunch",
+            "Pursuit",
+            "Dragon Tail"
+          ],
+          "types": [
+            "Rock",
+            "Dark"
+          ],
+          "sprite": "images/teams/pokemon/tyranitar.png?v=3231eb2a7d36",
+          "itemSprite": "images/teams/items/smooth_rock.png?v=ca722d416de8"
+        },
+        {
+          "name": "Gliscor",
+          "item": "Sitrus Berry",
+          "level": 80,
+          "ability": "Sand Veil",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Acrobatics",
+            "Roost",
+            "Earthquake",
+            "Swords Dance"
+          ],
+          "types": [
+            "Ground",
+            "Flying"
+          ],
+          "sprite": "images/teams/pokemon/gliscor.png?v=437b6a5fd6ca",
+          "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+        },
+        {
+          "name": "Cradily",
+          "item": "Leftovers",
+          "level": 80,
+          "ability": "Storm Drain",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Leech Seed",
+            "Protect",
+            "Recover",
+            "Toxic"
+          ],
+          "types": [
+            "Rock",
+            "Grass"
+          ],
+          "sprite": "images/teams/pokemon/cradily.png?v=d8791983a34f",
+          "itemSprite": "images/teams/items/leftovers.png?v=e6f6ab9c500d"
+        },
+        {
+          "name": "Rhyperior",
+          "item": "Weakness Policy",
+          "level": 80,
+          "ability": "Solid Rock",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Earthquake",
+            "Stone Edge",
+            "Hammer Arm",
+            "Ice Punch"
+          ],
+          "types": [
+            "Ground",
+            "Rock"
+          ],
+          "sprite": "images/teams/pokemon/rhyperior.png?v=e072dc1d4280",
+          "itemSprite": "images/teams/items/weakness_policy.png?v=e84279238c11"
+        },
+        {
+          "name": "Probopass",
+          "item": "Power Herb",
+          "level": 80,
+          "ability": "Levitate",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Meteor Beam",
+            "Psyshock",
+            "Calm Mind",
+            "Flash Cannon"
+          ],
+          "types": [
+            "Steel",
+            "Psychic"
+          ],
+          "sprite": "images/teams/pokemon/probopass.png?v=9f1183074f9b",
+          "itemSprite": "images/teams/items/power_herb.png?v=13e123a37f8c"
+        }
+      ],
+      "casualBattleType": "Singles",
+      "hardBattleType": "Singles",
+      "trainerSprites": [
+        "images/teams/trainers/leader_roxanne.png?v=8594feaffc70"
+      ]
+    },
     "trainerName": "Terra",
     "trainerSprites": [
       "images/teams/trainers/leader_roxanne.png?v=8594feaffc70"
@@ -304,6 +555,266 @@ window.TEAMS_DATA = [
     ],
     "casualBattleType": "Singles",
     "hardBattleType": "Singles",
+    "rematch": {
+      "casual": [
+        {
+          "name": "Hariyama",
+          "item": "Muscle Band",
+          "level": 80,
+          "ability": "Thick Fat",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Fake Out",
+            "Drain Punch",
+            "Knock Off",
+            "Helping Hand"
+          ],
+          "trainer": "Renton",
+          "types": [
+            "Fighting"
+          ],
+          "sprite": "images/teams/pokemon/hariyama.png?v=76c8c6fa2692",
+          "itemSprite": "images/teams/items/muscle_band.png?v=46a2bb9396ec"
+        },
+        {
+          "name": "Furret",
+          "item": "Punching Glove",
+          "level": 80,
+          "ability": "Adaptability",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Mach Punch",
+            "Power-Up Punch",
+            "Sucker Punch",
+            "Helping Hand"
+          ],
+          "trainer": "Renton",
+          "types": [
+            "Ground",
+            "Fighting"
+          ],
+          "sprite": "images/teams/pokemon/furret.png?v=6de50110ecd3",
+          "itemSprite": "images/teams/items/punching_glove.png?v=5b71a6d66083"
+        },
+        {
+          "name": "Breloom",
+          "item": "Expert Belt",
+          "level": 80,
+          "ability": "Technician",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Mach Punch",
+            "Drain Punch",
+            "Bullet Seed",
+            "Helping Hand"
+          ],
+          "trainer": "Renton",
+          "types": [
+            "Grass",
+            "Fighting"
+          ],
+          "sprite": "images/teams/pokemon/breloom.png?v=ed5abf785c5b",
+          "itemSprite": "images/teams/items/expert_belt.png?v=3ccf6a09b9dc"
+        },
+        {
+          "name": "Ninetales",
+          "item": "Heat Rock",
+          "level": 80,
+          "ability": "Drought",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Heat Wave",
+            "Solar Beam",
+            "Will-O-Wisp",
+            "Dazzling Gleam"
+          ],
+          "trainer": "Amaterasu",
+          "types": [
+            "Fire",
+            "Fairy"
+          ],
+          "sprite": "images/teams/pokemon/ninetales.png?v=e4864bd761a6",
+          "itemSprite": "images/teams/items/heat_rock.png?v=501bce71f3bc"
+        },
+        {
+          "name": "Arcanine",
+          "item": "Sitrus Berry",
+          "level": 80,
+          "ability": "Intimidate",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Flare Blitz",
+            "Extreme Speed",
+            "Roar",
+            "Will-O-Wisp"
+          ],
+          "trainer": "Amaterasu",
+          "types": [
+            "Fire"
+          ],
+          "sprite": "images/teams/pokemon/arcanine.png?v=e4dd7e74ffd9",
+          "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+        },
+        {
+          "name": "Granbull",
+          "item": "Life Orb",
+          "level": 80,
+          "ability": "Intimidate",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Close Combat",
+            "Flare Blitz",
+            "Drain Punch",
+            "Thunder Punch"
+          ],
+          "trainer": "Amaterasu",
+          "types": [
+            "Fire",
+            "Fighting"
+          ],
+          "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e",
+          "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+        }
+      ],
+      "hard": [
+        {
+          "name": "Hariyama",
+          "item": "Sitrus Berry",
+          "level": 80,
+          "ability": "Thick Fat",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Fake Out",
+            "Knock Off",
+            "Helping Hand",
+            "Wide Guard"
+          ],
+          "trainer": "Renton",
+          "types": [
+            "Fighting"
+          ],
+          "sprite": "images/teams/pokemon/hariyama.png?v=76c8c6fa2692",
+          "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+        },
+        {
+          "name": "Furret",
+          "item": "Life Orb",
+          "level": 80,
+          "ability": "Adaptability",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Follow Me",
+            "High Jump Kick",
+            "Fire Punch",
+            "Stomping Tantrum"
+          ],
+          "trainer": "Renton",
+          "types": [
+            "Ground",
+            "Fighting"
+          ],
+          "sprite": "images/teams/pokemon/furret.png?v=6de50110ecd3",
+          "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+        },
+        {
+          "name": "Breloom",
+          "item": "Focus Sash",
+          "level": 80,
+          "ability": "Technician",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Spore",
+            "Mach Punch",
+            "Bullet Seed",
+            "Rock Slide"
+          ],
+          "trainer": "Renton",
+          "types": [
+            "Grass",
+            "Fighting"
+          ],
+          "sprite": "images/teams/pokemon/breloom.png?v=ed5abf785c5b",
+          "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
+        },
+        {
+          "name": "Ninetales",
+          "item": "Heat Rock",
+          "level": 80,
+          "ability": "Drought",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Heat Wave",
+            "Solar Beam",
+            "Nasty Plot",
+            "Dazzling Gleam"
+          ],
+          "trainer": "Amaterasu",
+          "types": [
+            "Fire",
+            "Fairy"
+          ],
+          "sprite": "images/teams/pokemon/ninetales.png?v=e4864bd761a6",
+          "itemSprite": "images/teams/items/heat_rock.png?v=501bce71f3bc"
+        },
+        {
+          "name": "Arcanine",
+          "item": "Leftovers",
+          "level": 80,
+          "ability": "Intimidate",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Flare Blitz",
+            "Extreme Speed",
+            "Will-O-Wisp",
+            "Protect"
+          ],
+          "trainer": "Amaterasu",
+          "types": [
+            "Fire"
+          ],
+          "sprite": "images/teams/pokemon/arcanine.png?v=e4dd7e74ffd9",
+          "itemSprite": "images/teams/items/leftovers.png?v=e6f6ab9c500d"
+        },
+        {
+          "name": "Granbull",
+          "item": "Assault Vest",
+          "level": 80,
+          "ability": "Intimidate",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Crunch",
+            "Temper Flare",
+            "Drain Punch",
+            "Thunder Punch"
+          ],
+          "trainer": "Amaterasu",
+          "types": [
+            "Fire",
+            "Fighting"
+          ],
+          "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e",
+          "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
+        }
+      ],
+      "casualBattleType": "Doubles",
+      "hardBattleType": "Doubles",
+      "trainerSprites": [
+        "images/teams/trainers/leader_brawly.png?v=67fab6c3cc57",
+        "images/teams/trainers/leader_flannery.png?v=8e2cf2531d7e"
+      ]
+    },
     "trainerName": "Renton",
     "trainerSprites": [
       "images/teams/trainers/leader_brawly.png?v=67fab6c3cc57"
@@ -534,6 +1045,253 @@ window.TEAMS_DATA = [
     ],
     "casualBattleType": "Singles",
     "hardBattleType": "Singles",
+    "rematch": {
+      "casual": [
+        {
+          "name": "Politoed",
+          "item": "Damp Rock",
+          "level": 80,
+          "ability": "Drizzle",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Muddy Water",
+            "Icy Wind",
+            "Helping Hand",
+            "Thunder"
+          ],
+          "types": [
+            "Water",
+            "Electric"
+          ],
+          "sprite": "images/teams/pokemon/politoed.png?v=3ce8c9baaf3e",
+          "itemSprite": "images/teams/items/damp_rock.png?v=90e0d62a7543"
+        },
+        {
+          "name": "Volbeat",
+          "item": "Sitrus Berry",
+          "level": 80,
+          "ability": "Prankster",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Helping Hand",
+            "Tailwind",
+            "Discharge",
+            "Protect"
+          ],
+          "types": [
+            "Bug",
+            "Electric"
+          ],
+          "sprite": "images/teams/pokemon/volbeat.png?v=3935f75e8b6e",
+          "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+        },
+        {
+          "name": "Seviper",
+          "item": "Rocky Helmet",
+          "level": 80,
+          "ability": "Earth Eater",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Wild Charge",
+            "Stomping Tantrum",
+            "Coil",
+            "Sucker Punch"
+          ],
+          "types": [
+            "Ground",
+            "Electric"
+          ],
+          "sprite": "images/teams/pokemon/seviper.png?v=4ddcba69ee87",
+          "itemSprite": "images/teams/items/rocky_helmet.png?v=aa9b2e438794"
+        },
+        {
+          "name": "Electivire",
+          "item": "Heavy-Duty Boots",
+          "level": 80,
+          "ability": "Static",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Thunder Punch",
+            "Ice Punch",
+            "Fire Punch",
+            "Protect"
+          ],
+          "types": [
+            "Electric"
+          ],
+          "sprite": "images/teams/pokemon/electivire.png?v=a42c195f6653",
+          "itemSprite": "images/teams/items/heavy_duty_boots.png?v=71428d95f93f"
+        },
+        {
+          "name": "Manectric",
+          "item": "Expert Belt",
+          "level": 80,
+          "ability": "Intimidate",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Discharge",
+            "Volt Switch",
+            "Flamethrower",
+            "Protect"
+          ],
+          "types": [
+            "Electric"
+          ],
+          "sprite": "images/teams/pokemon/manectric.png?v=9695be648098",
+          "itemSprite": "images/teams/items/expert_belt.png?v=3ccf6a09b9dc"
+        },
+        {
+          "name": "Magnezone",
+          "item": "Air Balloon",
+          "level": 80,
+          "ability": "Analytic",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Discharge",
+            "Flash Cannon",
+            "Volt Switch",
+            "Protect"
+          ],
+          "types": [
+            "Electric",
+            "Steel"
+          ],
+          "sprite": "images/teams/pokemon/magnezone.png?v=83c20450ff45",
+          "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"
+        }
+      ],
+      "hard": [
+        {
+          "name": "Poliwrath",
+          "item": "Terrain Extender",
+          "level": 80,
+          "ability": "Electric Surge",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Thunder Punch",
+            "Drain Punch",
+            "Rock Slide",
+            "Helping Hand"
+          ],
+          "types": [
+            "Electric",
+            "Fighting"
+          ],
+          "sprite": "images/teams/pokemon/poliwrath.png?v=e944013ea4bd",
+          "itemSprite": "images/teams/items/terrain_extender.png?v=0997b24e42eb"
+        },
+        {
+          "name": "Politoed",
+          "item": "Electric Seed",
+          "level": 80,
+          "ability": "Drizzle",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Weather Ball",
+            "Rising Voltage",
+            "Icy Wind",
+            "Helping Hand"
+          ],
+          "types": [
+            "Water",
+            "Electric"
+          ],
+          "sprite": "images/teams/pokemon/politoed.png?v=3ce8c9baaf3e",
+          "itemSprite": "images/teams/items/electric_seed.png?v=6716c1033412"
+        },
+        {
+          "name": "Manectric",
+          "item": "Life Orb",
+          "level": 80,
+          "ability": "Intimidate",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Discharge",
+            "Rising Voltage",
+            "Flamethrower",
+            "Protect"
+          ],
+          "types": [
+            "Electric"
+          ],
+          "sprite": "images/teams/pokemon/manectric.png?v=9695be648098",
+          "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+        },
+        {
+          "name": "Seviper",
+          "item": "Assault Vest",
+          "level": 80,
+          "ability": "Earth Eater",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Aqua Tail",
+            "Stomping Tantrum",
+            "Wild Charge",
+            "Dragon Tail"
+          ],
+          "types": [
+            "Ground",
+            "Electric"
+          ],
+          "sprite": "images/teams/pokemon/seviper.png?v=4ddcba69ee87",
+          "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
+        },
+        {
+          "name": "Electabuzz",
+          "item": "Eviolite",
+          "level": 80,
+          "ability": "Static",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Follow Me",
+            "Discharge",
+            "Knock Off",
+            "Protect"
+          ],
+          "types": [
+            "Electric"
+          ],
+          "sprite": "images/teams/pokemon/electabuzz.png?v=aa3e43157a40",
+          "itemSprite": "images/teams/items/eviolite.png?v=000a3192429c"
+        },
+        {
+          "name": "Magnezone",
+          "item": "Air Balloon",
+          "level": 80,
+          "ability": "Magnet Pull",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Rising Voltage",
+            "Flash Cannon",
+            "Body Press",
+            "Protect"
+          ],
+          "types": [
+            "Electric",
+            "Steel"
+          ],
+          "sprite": "images/teams/pokemon/magnezone.png?v=83c20450ff45",
+          "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"
+        }
+      ],
+      "casualBattleType": "Doubles",
+      "hardBattleType": "Doubles",
+      "trainerSprites": [
+        "images/teams/trainers/leader_wattson.png?v=a98311c3c868"
+      ]
+    },
     "trainerName": "Den",
     "trainerSprites": [
       "images/teams/trainers/leader_wattson.png?v=a98311c3c868"
@@ -763,6 +1521,266 @@ window.TEAMS_DATA = [
     ],
     "casualBattleType": "Singles",
     "hardBattleType": "Singles",
+    "rematch": {
+      "casual": [
+        {
+          "name": "Ninetales",
+          "item": "Heat Rock",
+          "level": 80,
+          "ability": "Drought",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Heat Wave",
+            "Solar Beam",
+            "Will-O-Wisp",
+            "Dazzling Gleam"
+          ],
+          "trainer": "Amaterasu",
+          "types": [
+            "Fire",
+            "Fairy"
+          ],
+          "sprite": "images/teams/pokemon/ninetales.png?v=e4864bd761a6",
+          "itemSprite": "images/teams/items/heat_rock.png?v=501bce71f3bc"
+        },
+        {
+          "name": "Arcanine",
+          "item": "Sitrus Berry",
+          "level": 80,
+          "ability": "Intimidate",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Flare Blitz",
+            "Extreme Speed",
+            "Roar",
+            "Will-O-Wisp"
+          ],
+          "trainer": "Amaterasu",
+          "types": [
+            "Fire"
+          ],
+          "sprite": "images/teams/pokemon/arcanine.png?v=e4dd7e74ffd9",
+          "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+        },
+        {
+          "name": "Granbull",
+          "item": "Life Orb",
+          "level": 80,
+          "ability": "Intimidate",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Close Combat",
+            "Flare Blitz",
+            "Drain Punch",
+            "Thunder Punch"
+          ],
+          "trainer": "Amaterasu",
+          "types": [
+            "Fire",
+            "Fighting"
+          ],
+          "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e",
+          "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+        },
+        {
+          "name": "Hariyama",
+          "item": "Muscle Band",
+          "level": 80,
+          "ability": "Thick Fat",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Fake Out",
+            "Drain Punch",
+            "Knock Off",
+            "Helping Hand"
+          ],
+          "trainer": "Renton",
+          "types": [
+            "Fighting"
+          ],
+          "sprite": "images/teams/pokemon/hariyama.png?v=76c8c6fa2692",
+          "itemSprite": "images/teams/items/muscle_band.png?v=46a2bb9396ec"
+        },
+        {
+          "name": "Furret",
+          "item": "Punching Glove",
+          "level": 80,
+          "ability": "Adaptability",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Mach Punch",
+            "Power-Up Punch",
+            "Sucker Punch",
+            "Helping Hand"
+          ],
+          "trainer": "Renton",
+          "types": [
+            "Ground",
+            "Fighting"
+          ],
+          "sprite": "images/teams/pokemon/furret.png?v=6de50110ecd3",
+          "itemSprite": "images/teams/items/punching_glove.png?v=5b71a6d66083"
+        },
+        {
+          "name": "Breloom",
+          "item": "Expert Belt",
+          "level": 80,
+          "ability": "Technician",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Mach Punch",
+            "Drain Punch",
+            "Bullet Seed",
+            "Helping Hand"
+          ],
+          "trainer": "Renton",
+          "types": [
+            "Grass",
+            "Fighting"
+          ],
+          "sprite": "images/teams/pokemon/breloom.png?v=ed5abf785c5b",
+          "itemSprite": "images/teams/items/expert_belt.png?v=3ccf6a09b9dc"
+        }
+      ],
+      "hard": [
+        {
+          "name": "Ninetales",
+          "item": "Heat Rock",
+          "level": 80,
+          "ability": "Drought",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Heat Wave",
+            "Solar Beam",
+            "Nasty Plot",
+            "Dazzling Gleam"
+          ],
+          "trainer": "Amaterasu",
+          "types": [
+            "Fire",
+            "Fairy"
+          ],
+          "sprite": "images/teams/pokemon/ninetales.png?v=e4864bd761a6",
+          "itemSprite": "images/teams/items/heat_rock.png?v=501bce71f3bc"
+        },
+        {
+          "name": "Arcanine",
+          "item": "Leftovers",
+          "level": 80,
+          "ability": "Intimidate",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Flare Blitz",
+            "Extreme Speed",
+            "Will-O-Wisp",
+            "Protect"
+          ],
+          "trainer": "Amaterasu",
+          "types": [
+            "Fire"
+          ],
+          "sprite": "images/teams/pokemon/arcanine.png?v=e4dd7e74ffd9",
+          "itemSprite": "images/teams/items/leftovers.png?v=e6f6ab9c500d"
+        },
+        {
+          "name": "Granbull",
+          "item": "Assault Vest",
+          "level": 80,
+          "ability": "Intimidate",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Crunch",
+            "Temper Flare",
+            "Drain Punch",
+            "Thunder Punch"
+          ],
+          "trainer": "Amaterasu",
+          "types": [
+            "Fire",
+            "Fighting"
+          ],
+          "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e",
+          "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
+        },
+        {
+          "name": "Hariyama",
+          "item": "Sitrus Berry",
+          "level": 80,
+          "ability": "Thick Fat",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Fake Out",
+            "Knock Off",
+            "Helping Hand",
+            "Wide Guard"
+          ],
+          "trainer": "Renton",
+          "types": [
+            "Fighting"
+          ],
+          "sprite": "images/teams/pokemon/hariyama.png?v=76c8c6fa2692",
+          "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+        },
+        {
+          "name": "Furret",
+          "item": "Life Orb",
+          "level": 80,
+          "ability": "Adaptability",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Follow Me",
+            "High Jump Kick",
+            "Fire Punch",
+            "Stomping Tantrum"
+          ],
+          "trainer": "Renton",
+          "types": [
+            "Ground",
+            "Fighting"
+          ],
+          "sprite": "images/teams/pokemon/furret.png?v=6de50110ecd3",
+          "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+        },
+        {
+          "name": "Breloom",
+          "item": "Focus Sash",
+          "level": 80,
+          "ability": "Technician",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Spore",
+            "Mach Punch",
+            "Bullet Seed",
+            "Rock Slide"
+          ],
+          "trainer": "Renton",
+          "types": [
+            "Grass",
+            "Fighting"
+          ],
+          "sprite": "images/teams/pokemon/breloom.png?v=ed5abf785c5b",
+          "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
+        }
+      ],
+      "casualBattleType": "Doubles",
+      "hardBattleType": "Doubles",
+      "trainerSprites": [
+        "images/teams/trainers/leader_flannery.png?v=8e2cf2531d7e",
+        "images/teams/trainers/leader_brawly.png?v=67fab6c3cc57"
+      ]
+    },
     "trainerName": "Amaterasu",
     "trainerSprites": [
       "images/teams/trainers/leader_flannery.png?v=8e2cf2531d7e"
@@ -1007,6 +2025,263 @@ window.TEAMS_DATA = [
     ],
     "casualBattleType": "Doubles",
     "hardBattleType": "Doubles",
+    "rematch": {
+      "casual": [
+        {
+          "name": "Ambipom",
+          "item": "Focus Sash",
+          "level": 80,
+          "ability": "Technician",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Fake Out",
+            "Double Hit",
+            "Knock Off",
+            "U-turn"
+          ],
+          "trainer": "Calendula",
+          "types": [
+            "Normal"
+          ],
+          "sprite": "images/teams/pokemon/ambipom.png?v=bc544e1033e8",
+          "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
+        },
+        {
+          "name": "Snorlax",
+          "item": "Chesto Berry",
+          "level": 80,
+          "ability": "Thick Fat",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Body Slam",
+            "Rest",
+            "Curse",
+            "Protect"
+          ],
+          "trainer": "Calendula",
+          "types": [
+            "Normal"
+          ],
+          "sprite": "images/teams/pokemon/snorlax.png?v=eac4d154c130",
+          "itemSprite": "images/teams/items/chesto_berry.png?v=25e40105ac2e"
+        },
+        {
+          "name": "Slaking",
+          "item": "Sitrus Berry",
+          "level": 80,
+          "ability": "Truant",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Facade",
+            "Shadow Claw",
+            "Fire Punch",
+            "Protect"
+          ],
+          "trainer": "Calendula",
+          "types": [
+            "Normal"
+          ],
+          "sprite": "images/teams/pokemon/slaking.png?v=9771e9126283",
+          "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+        },
+        {
+          "name": "Porygon2",
+          "item": "Eviolite",
+          "level": 80,
+          "ability": "Trace",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Icy Wind",
+            "Recover",
+            "Tri Attack",
+            "Thunderbolt"
+          ],
+          "trainer": "Acacia",
+          "types": [
+            "Normal"
+          ],
+          "sprite": "images/teams/pokemon/porygon2.png?v=f6bf4964d745",
+          "itemSprite": "images/teams/items/eviolite.png?v=000a3192429c"
+        },
+        {
+          "name": "Gardevoir",
+          "item": "Wise Glasses",
+          "level": 80,
+          "ability": "Synchronize",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Psychic",
+            "Dazzling Gleam",
+            "Helping Hand",
+            "Protect"
+          ],
+          "trainer": "Acacia",
+          "types": [
+            "Bug",
+            "Fairy"
+          ],
+          "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df",
+          "itemSprite": "images/teams/items/wise_glasses.png?v=f17a4d76ed69"
+        },
+        {
+          "name": "Venusaur",
+          "item": "Sitrus Berry",
+          "level": 80,
+          "ability": "Chlorophyll",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Giga Drain",
+            "Sludge Bomb",
+            "Sleep Powder",
+            "Protect"
+          ],
+          "trainer": "Acacia",
+          "types": [
+            "Water",
+            "Ground"
+          ],
+          "sprite": "images/teams/pokemon/venusaur.png?v=4f88cee3ac79",
+          "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+        }
+      ],
+      "hard": [
+        {
+          "name": "Ambipom",
+          "item": "Focus Sash",
+          "level": 80,
+          "ability": "Technician",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Fake Out",
+            "Knock Off",
+            "Taunt",
+            "U-turn"
+          ],
+          "trainer": "Calendula",
+          "types": [
+            "Normal"
+          ],
+          "sprite": "images/teams/pokemon/ambipom.png?v=bc544e1033e8",
+          "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
+        },
+        {
+          "name": "Snorlax",
+          "item": "Leftovers",
+          "level": 80,
+          "ability": "Thick Fat",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Body Slam",
+            "Rest",
+            "Curse",
+            "Protect"
+          ],
+          "trainer": "Calendula",
+          "types": [
+            "Normal"
+          ],
+          "sprite": "images/teams/pokemon/snorlax.png?v=eac4d154c130",
+          "itemSprite": "images/teams/items/leftovers.png?v=e6f6ab9c500d"
+        },
+        {
+          "name": "Slaking",
+          "item": "Sitrus Berry",
+          "level": 80,
+          "ability": "Truant",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Facade",
+            "Shadow Claw",
+            "Fire Punch",
+            "Protect"
+          ],
+          "trainer": "Calendula",
+          "types": [
+            "Normal"
+          ],
+          "sprite": "images/teams/pokemon/slaking.png?v=9771e9126283",
+          "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+        },
+        {
+          "name": "Indeedee-F",
+          "item": "Psychic Seed",
+          "level": 80,
+          "ability": "Psychic Surge",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Expanding Force",
+            "Follow Me",
+            "Helping Hand",
+            "Protect"
+          ],
+          "trainer": "Acacia",
+          "types": [
+            "Psychic",
+            "Normal"
+          ],
+          "sprite": "images/teams/pokemon/indeedee-f.png?v=8c6b00224af8",
+          "itemSprite": "images/teams/items/psychic_seed.png?v=19f917410a0b"
+        },
+        {
+          "name": "Gardevoir",
+          "item": "Life Orb",
+          "level": 80,
+          "ability": "Synchronize",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Expanding Force",
+            "Dazzling Gleam",
+            "Focus Blast",
+            "Protect"
+          ],
+          "trainer": "Acacia",
+          "types": [
+            "Bug",
+            "Fairy"
+          ],
+          "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df",
+          "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+        },
+        {
+          "name": "Venusaur",
+          "item": "Life Orb",
+          "level": 80,
+          "ability": "Chlorophyll",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Giga Drain",
+            "Sludge Bomb",
+            "Sleep Powder",
+            "Protect"
+          ],
+          "trainer": "Acacia",
+          "types": [
+            "Water",
+            "Ground"
+          ],
+          "sprite": "images/teams/pokemon/venusaur.png?v=4f88cee3ac79",
+          "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+        }
+      ],
+      "casualBattleType": "Doubles",
+      "hardBattleType": "Doubles",
+      "trainerSprites": [
+        "images/teams/trainers/leader_norman.png?v=15afd91d807c",
+        "images/teams/trainers/acacia.png?v=f8bba6b401db"
+      ]
+    },
     "trainerName": "Calendula",
     "trainerSprites": [
       "images/teams/trainers/leader_norman.png?v=15afd91d807c"
@@ -1260,6 +2535,257 @@ window.TEAMS_DATA = [
     ],
     "casualBattleType": "Singles",
     "hardBattleType": "Singles",
+    "rematch": {
+      "casual": [
+        {
+          "name": "Wigglytuff",
+          "item": "Sitrus Berry",
+          "level": 80,
+          "ability": "Competitive",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Moonblast",
+            "Heat Wave",
+            "Icy Wind",
+            "Protect"
+          ],
+          "types": [
+            "Flying",
+            "Fairy"
+          ],
+          "sprite": "images/teams/pokemon/wigglytuff.png?v=35b13c0cc72f",
+          "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+        },
+        {
+          "name": "Altaria",
+          "item": "Lum Berry",
+          "level": 80,
+          "ability": "Pixilate",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Hyper Voice",
+            "Roost",
+            "Tailwind",
+            "Protect"
+          ],
+          "types": [
+            "Dragon",
+            "Fairy"
+          ],
+          "sprite": "images/teams/pokemon/altaria.png?v=f4b9c2e7b883",
+          "itemSprite": "images/teams/items/lum_berry.png?v=2aa76ed0d398"
+        },
+        {
+          "name": "Gliscor",
+          "item": "Toxic Orb",
+          "level": 80,
+          "ability": "Poison Heal",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Earthquake",
+            "Facade",
+            "U-turn",
+            "Protect"
+          ],
+          "types": [
+            "Ground",
+            "Flying"
+          ],
+          "sprite": "images/teams/pokemon/gliscor.png?v=437b6a5fd6ca",
+          "itemSprite": "images/teams/items/toxic_orb.png?v=694b9eae4a61"
+        },
+        {
+          "name": "Mantine",
+          "item": "Leftovers",
+          "level": 80,
+          "ability": "Water Absorb",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Surf",
+            "Hurricane",
+            "Roost",
+            "Haze"
+          ],
+          "types": [
+            "Water",
+            "Flying"
+          ],
+          "sprite": "images/teams/pokemon/mantine.png?v=b786aba9a500",
+          "itemSprite": "images/teams/items/leftovers.png?v=e6f6ab9c500d"
+        },
+        {
+          "name": "Tropius",
+          "item": "Sitrus Berry",
+          "level": 80,
+          "ability": "Chlorophyll",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Air Slash",
+            "Giga Drain",
+            "Leech Seed",
+            "Protect"
+          ],
+          "types": [
+            "Grass",
+            "Flying"
+          ],
+          "sprite": "images/teams/pokemon/tropius.png?v=ecf8e27e5c62",
+          "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+        },
+        {
+          "name": "Arboliva",
+          "item": "Heavy-Duty Boots",
+          "level": 80,
+          "ability": "Water Bubble",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Energy Ball",
+            "Hyper Voice",
+            "Earth Power",
+            "Protect"
+          ],
+          "types": [
+            "Bug",
+            "Flying"
+          ],
+          "sprite": "images/teams/pokemon/arboliva.png?v=f810db2ab210",
+          "itemSprite": "images/teams/items/heavy_duty_boots.png?v=71428d95f93f"
+        }
+      ],
+      "hard": [
+        {
+          "name": "Wigglytuff",
+          "item": "Life Orb",
+          "level": 80,
+          "ability": "Competitive",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Moonblast",
+            "Heat Wave",
+            "Icy Wind",
+            "Protect"
+          ],
+          "types": [
+            "Flying",
+            "Fairy"
+          ],
+          "sprite": "images/teams/pokemon/wigglytuff.png?v=35b13c0cc72f",
+          "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+        },
+        {
+          "name": "Altaria",
+          "item": "Leftovers",
+          "level": 80,
+          "ability": "Pixilate",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Hyper Voice",
+            "Roost",
+            "Tailwind",
+            "Protect"
+          ],
+          "types": [
+            "Dragon",
+            "Fairy"
+          ],
+          "sprite": "images/teams/pokemon/altaria.png?v=f4b9c2e7b883",
+          "itemSprite": "images/teams/items/leftovers.png?v=e6f6ab9c500d"
+        },
+        {
+          "name": "Gliscor",
+          "item": "Toxic Orb",
+          "level": 80,
+          "ability": "Poison Heal",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Earthquake",
+            "Facade",
+            "Knock Off",
+            "Protect"
+          ],
+          "types": [
+            "Ground",
+            "Flying"
+          ],
+          "sprite": "images/teams/pokemon/gliscor.png?v=437b6a5fd6ca",
+          "itemSprite": "images/teams/items/toxic_orb.png?v=694b9eae4a61"
+        },
+        {
+          "name": "Mantine",
+          "item": "Assault Vest",
+          "level": 80,
+          "ability": "Water Absorb",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Surf",
+            "Hurricane",
+            "Ice Beam",
+            "Haze"
+          ],
+          "types": [
+            "Water",
+            "Flying"
+          ],
+          "sprite": "images/teams/pokemon/mantine.png?v=b786aba9a500",
+          "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
+        },
+        {
+          "name": "Gyarados",
+          "item": "Wacan Berry",
+          "level": 80,
+          "ability": "Intimidate",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Waterfall",
+            "Ice Fang",
+            "Earthquake",
+            "Protect"
+          ],
+          "types": [
+            "Water",
+            "Flying"
+          ],
+          "sprite": "images/teams/pokemon/gyarados.png?v=7fd37f6ffe9e",
+          "itemSprite": "images/teams/items/wacan_berry.png?v=3dd5beab0c3e"
+        },
+        {
+          "name": "Arboliva",
+          "item": "Life Orb",
+          "level": 80,
+          "ability": "Water Bubble",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Energy Ball",
+            "Hyper Voice",
+            "Earth Power",
+            "Protect"
+          ],
+          "types": [
+            "Bug",
+            "Flying"
+          ],
+          "sprite": "images/teams/pokemon/arboliva.png?v=f810db2ab210",
+          "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+        }
+      ],
+      "casualBattleType": "Singles",
+      "hardBattleType": "Singles",
+      "trainerSprites": [
+        "images/teams/trainers/leader_winona.png?v=9a66e38c87b9"
+      ]
+    },
     "trainerName": "Taka",
     "trainerSprites": [
       "images/teams/trainers/leader_winona.png?v=9a66e38c87b9"
@@ -1518,6 +3044,261 @@ window.TEAMS_DATA = [
     ],
     "casualBattleType": "Doubles",
     "hardBattleType": "Doubles",
+    "rematch": {
+      "casual": [
+        {
+          "name": "Sylveon",
+          "item": "Wise Glasses",
+          "level": 80,
+          "ability": "Pixilate",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Hyper Voice",
+            "Moonblast",
+            "Helping Hand",
+            "Protect"
+          ],
+          "trainer": "Soul",
+          "types": [
+            "Fairy"
+          ],
+          "sprite": "images/teams/pokemon/sylveon.png?v=15f5ba20f66a",
+          "itemSprite": "images/teams/items/wise_glasses.png?v=f17a4d76ed69"
+        },
+        {
+          "name": "Clefable",
+          "item": "Sitrus Berry",
+          "level": 80,
+          "ability": "Magic Guard",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Follow Me",
+            "Moonblast",
+            "Helping Hand",
+            "Protect"
+          ],
+          "trainer": "Soul",
+          "types": [
+            "Fairy"
+          ],
+          "sprite": "images/teams/pokemon/clefable.png?v=0eb99c6f3288",
+          "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+        },
+        {
+          "name": "Gardevoir",
+          "item": "Life Orb",
+          "level": 80,
+          "ability": "Synchronize",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Psychic",
+            "Dazzling Gleam",
+            "Focus Blast",
+            "Protect"
+          ],
+          "trainer": "Soul",
+          "types": [
+            "Bug",
+            "Fairy"
+          ],
+          "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df",
+          "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+        },
+        {
+          "name": "Umbreon",
+          "item": "Leftovers",
+          "level": 80,
+          "ability": "Synchronize",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Wish",
+            "Protect",
+            "Helping Hand",
+            "Foul Play"
+          ],
+          "trainer": "Luna",
+          "types": [
+            "Dark"
+          ],
+          "sprite": "images/teams/pokemon/umbreon.png?v=1b1f40ea9588",
+          "itemSprite": "images/teams/items/leftovers.png?v=e6f6ab9c500d"
+        },
+        {
+          "name": "Absol",
+          "item": "Focus Sash",
+          "level": 80,
+          "ability": "Magic Bounce",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Sucker Punch",
+            "Knock Off",
+            "Play Rough",
+            "Protect"
+          ],
+          "trainer": "Luna",
+          "types": [
+            "Dark"
+          ],
+          "sprite": "images/teams/pokemon/absol.png?v=8aaa58bf2525",
+          "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
+        },
+        {
+          "name": "Houndoom",
+          "item": "Life Orb",
+          "level": 80,
+          "ability": "Flash Fire",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Heat Wave",
+            "Dark Pulse",
+            "Snarl",
+            "Protect"
+          ],
+          "trainer": "Luna",
+          "types": [
+            "Dark",
+            "Fire"
+          ],
+          "sprite": "images/teams/pokemon/houndoom.png?v=85eed183d086",
+          "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+        }
+      ],
+      "hard": [
+        {
+          "name": "Sylveon",
+          "item": "Assault Vest",
+          "level": 80,
+          "ability": "Pixilate",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Hyper Voice",
+            "Moonblast",
+            "Psyshock",
+            "Shadow Ball"
+          ],
+          "trainer": "Soul",
+          "types": [
+            "Fairy"
+          ],
+          "sprite": "images/teams/pokemon/sylveon.png?v=15f5ba20f66a",
+          "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
+        },
+        {
+          "name": "Clefable",
+          "item": "Ability Shield",
+          "level": 80,
+          "ability": "Magic Guard",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Follow Me",
+            "Moonblast",
+            "Helping Hand",
+            "Protect"
+          ],
+          "trainer": "Soul",
+          "types": [
+            "Fairy"
+          ],
+          "sprite": "images/teams/pokemon/clefable.png?v=0eb99c6f3288",
+          "itemSprite": "images/teams/items/ability_shield.png?v=65bbc3799d80"
+        },
+        {
+          "name": "Gardevoir",
+          "item": "Life Orb",
+          "level": 80,
+          "ability": "Synchronize",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Psychic",
+            "Dazzling Gleam",
+            "Focus Blast",
+            "Protect"
+          ],
+          "trainer": "Soul",
+          "types": [
+            "Bug",
+            "Fairy"
+          ],
+          "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df",
+          "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+        },
+        {
+          "name": "Umbreon",
+          "item": "Leftovers",
+          "level": 80,
+          "ability": "Synchronize",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Wish",
+            "Protect",
+            "Helping Hand",
+            "Foul Play"
+          ],
+          "trainer": "Luna",
+          "types": [
+            "Dark"
+          ],
+          "sprite": "images/teams/pokemon/umbreon.png?v=1b1f40ea9588",
+          "itemSprite": "images/teams/items/leftovers.png?v=e6f6ab9c500d"
+        },
+        {
+          "name": "Absol",
+          "item": "Life Orb",
+          "level": 80,
+          "ability": "Magic Bounce",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Sucker Punch",
+            "Knock Off",
+            "Play Rough",
+            "Protect"
+          ],
+          "trainer": "Luna",
+          "types": [
+            "Dark"
+          ],
+          "sprite": "images/teams/pokemon/absol.png?v=8aaa58bf2525",
+          "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+        },
+        {
+          "name": "Houndoom",
+          "item": "Focus Sash",
+          "level": 80,
+          "ability": "Flash Fire",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Heat Wave",
+            "Dark Pulse",
+            "Snarl",
+            "Protect"
+          ],
+          "trainer": "Luna",
+          "types": [
+            "Dark",
+            "Fire"
+          ],
+          "sprite": "images/teams/pokemon/houndoom.png?v=85eed183d086",
+          "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
+        }
+      ],
+      "casualBattleType": "Doubles",
+      "hardBattleType": "Doubles",
+      "trainerSprites": [
+        "images/soulluna.png?v=910f4f849f33"
+      ]
+    },
     "trainerName": "Soul",
     "trainerSprites": [
       "images/soulluna.png?v=910f4f849f33"
@@ -1770,6 +3551,255 @@ window.TEAMS_DATA = [
     ],
     "casualBattleType": "Singles",
     "hardBattleType": "Singles",
+    "rematch": {
+      "casual": [
+        {
+          "name": "Pelipper",
+          "item": "Damp Rock",
+          "level": 80,
+          "ability": "Drizzle",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Hurricane",
+            "Surf",
+            "Tailwind",
+            "Protect"
+          ],
+          "types": [
+            "Water",
+            "Flying"
+          ],
+          "sprite": "images/teams/pokemon/pelipper.png?v=5dbe81448c2e",
+          "itemSprite": "images/teams/items/damp_rock.png?v=90e0d62a7543"
+        },
+        {
+          "name": "Ludicolo",
+          "item": "Life Orb",
+          "level": 80,
+          "ability": "Swift Swim",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Surf",
+            "Giga Drain",
+            "Ice Beam",
+            "Protect"
+          ],
+          "types": [
+            "Water",
+            "Grass"
+          ],
+          "sprite": "images/teams/pokemon/ludicolo.png?v=05ad5220bb57",
+          "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+        },
+        {
+          "name": "Lanturn",
+          "item": "Assault Vest",
+          "level": 80,
+          "ability": "Volt Absorb",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Surf",
+            "Thunder",
+            "Ice Beam",
+            "Volt Switch"
+          ],
+          "types": [
+            "Water",
+            "Electric"
+          ],
+          "sprite": "images/teams/pokemon/lanturn.png?v=d225a4cadab1",
+          "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
+        },
+        {
+          "name": "Starmie",
+          "item": "Focus Sash",
+          "level": 80,
+          "ability": "Natural Cure",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Surf",
+            "Psyshock",
+            "Thunder",
+            "Recover"
+          ],
+          "types": [
+            "Water",
+            "Psychic"
+          ],
+          "sprite": "images/teams/pokemon/starmie.png?v=8bb49517d60f",
+          "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
+        },
+        {
+          "name": "Milotic",
+          "item": "Leftovers",
+          "level": 80,
+          "ability": "Competitive",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Scald",
+            "Ice Beam",
+            "Recover",
+            "Haze"
+          ],
+          "types": [
+            "Water"
+          ],
+          "sprite": "images/teams/pokemon/milotic.png?v=0dca6495d9c4",
+          "itemSprite": "images/teams/items/leftovers.png?v=e6f6ab9c500d"
+        },
+        {
+          "name": "Kingdra",
+          "item": "Life Orb",
+          "level": 80,
+          "ability": "Swift Swim",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Hydro Pump",
+            "Draco Meteor",
+            "Ice Beam",
+            "Protect"
+          ],
+          "types": [
+            "Water",
+            "Dragon"
+          ],
+          "sprite": "images/teams/pokemon/kingdra.png?v=c211dec11f4c",
+          "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+        }
+      ],
+      "hard": [
+        {
+          "name": "Pelipper",
+          "item": "Damp Rock",
+          "level": 80,
+          "ability": "Drizzle",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Hurricane",
+            "Surf",
+            "Tailwind",
+            "Protect"
+          ],
+          "types": [
+            "Water",
+            "Flying"
+          ],
+          "sprite": "images/teams/pokemon/pelipper.png?v=5dbe81448c2e",
+          "itemSprite": "images/teams/items/damp_rock.png?v=90e0d62a7543"
+        },
+        {
+          "name": "Ludicolo",
+          "item": "Life Orb",
+          "level": 80,
+          "ability": "Swift Swim",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Surf",
+            "Giga Drain",
+            "Ice Beam",
+            "Protect"
+          ],
+          "types": [
+            "Water",
+            "Grass"
+          ],
+          "sprite": "images/teams/pokemon/ludicolo.png?v=05ad5220bb57",
+          "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+        },
+        {
+          "name": "Lanturn",
+          "item": "Assault Vest",
+          "level": 80,
+          "ability": "Volt Absorb",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Surf",
+            "Thunder",
+            "Ice Beam",
+            "Volt Switch"
+          ],
+          "types": [
+            "Water",
+            "Electric"
+          ],
+          "sprite": "images/teams/pokemon/lanturn.png?v=d225a4cadab1",
+          "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
+        },
+        {
+          "name": "Starmie",
+          "item": "Focus Sash",
+          "level": 80,
+          "ability": "Natural Cure",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Surf",
+            "Thunder",
+            "Psyshock",
+            "Recover"
+          ],
+          "types": [
+            "Water",
+            "Psychic"
+          ],
+          "sprite": "images/teams/pokemon/starmie.png?v=8bb49517d60f",
+          "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
+        },
+        {
+          "name": "Milotic",
+          "item": "Leftovers",
+          "level": 80,
+          "ability": "Competitive",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Scald",
+            "Ice Beam",
+            "Recover",
+            "Haze"
+          ],
+          "types": [
+            "Water"
+          ],
+          "sprite": "images/teams/pokemon/milotic.png?v=0dca6495d9c4",
+          "itemSprite": "images/teams/items/leftovers.png?v=e6f6ab9c500d"
+        },
+        {
+          "name": "Kingdra",
+          "item": "Life Orb",
+          "level": 80,
+          "ability": "Swift Swim",
+          "ball": null,
+          "shiny": false,
+          "moves": [
+            "Hydro Pump",
+            "Draco Meteor",
+            "Ice Beam",
+            "Protect"
+          ],
+          "types": [
+            "Water",
+            "Dragon"
+          ],
+          "sprite": "images/teams/pokemon/kingdra.png?v=c211dec11f4c",
+          "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+        }
+      ],
+      "casualBattleType": "Singles",
+      "hardBattleType": "Singles",
+      "trainerSprites": [
+        "images/teams/trainers/leader_juan.png?v=f6c3d55848f3"
+      ]
+    },
     "trainerName": "Rio",
     "trainerSprites": [
       "images/teams/trainers/leader_juan.png?v=f6c3d55848f3"
