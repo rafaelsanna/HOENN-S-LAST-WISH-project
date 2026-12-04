@@ -1649,11 +1649,14 @@ body.light-mode .pokemon-card:hover {
 }
 
 .pokemon-sprite-column {
+    width: 156px;
     flex-shrink: 0;
     text-align: center;
 }
 
 .pokemon-sprite-large {
+    width: 156px;
+    height: 156px;
     background: #2d2d2d;
     border-radius: 15px;
     padding: 1rem;
@@ -1668,6 +1671,8 @@ body.light-mode .pokemon-card:hover {
 }
 
 .sprite-credit {
+    display: block;
+    width: 100%;
     margin: 0.45rem 0 0;
     color: #a9a9a9;
     font-size: 0.78rem;
@@ -2155,7 +2160,9 @@ body.light-mode .move-name {
 /* ===== SHINY TOGGLE BUTTON ===== */
 .pokemon-sprite-large {
     position: relative;
-    display: inline-block;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .shiny-toggle {
