@@ -86,7 +86,7 @@
                 '<div class="team-trainer-portrait">' + renderTrainerSprites(leader) + '</div>' +
                 '<div class="team-modal-title"><p class="team-kicker">' + escapeHtml(leader.gym) +
                 '</p><h2 id="team-modal-title">' + escapeHtml(leader.name) + '</h2>' +
-                '<p class="team-badge"><img src="' + escapeHtml(leader.badgeSprite) + '" alt="" class="team-badge-sprite" width="32" height="32">' +
+                '<p class="team-badge"><img src="' + escapeHtml(leader.badgeSprite) + '" alt="" class="team-badge-sprite" width="16" height="16">' +
                 escapeHtml(leader.badge) + ' · ' + escapeHtml(leader.type) +
                 (leader.type.indexOf('&') !== -1 ? ' specialists' : ' specialist') + '</p></div>' +
                 '</div>' +

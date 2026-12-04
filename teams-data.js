@@ -51,7 +51,7 @@ window.TEAMS_DATA = [
           "Block"
         ],
         "sprite": "images/teams/pokemon/nosepass.png?v=964ced646316",
-        "itemSprite": "images/teams/items/oran_berry.png?v=aff49f199fe0"
+        "itemSprite": "images/teams/items/oran_berry.png?v=dff54609a2c3"
       }
     ],
     "hard": [
@@ -69,7 +69,7 @@ window.TEAMS_DATA = [
           "Recover"
         ],
         "sprite": "images/teams/pokemon/lileep.png?v=a154b8462041",
-        "itemSprite": "images/teams/items/focus_band.png?v=e621944731f9"
+        "itemSprite": "images/teams/items/focus_band.png?v=3b94d3889605"
       },
       {
         "name": "Gligar",
@@ -85,7 +85,7 @@ window.TEAMS_DATA = [
           "Rock Tomb"
         ],
         "sprite": "images/teams/pokemon/gligar.png?v=bdf4690fcac7",
-        "itemSprite": "images/teams/items/salac_berry.png?v=a3181cd46cdb"
+        "itemSprite": "images/teams/items/salac_berry.png?v=0b76f71e2df8"
       },
       {
         "name": "Nosepass",
@@ -101,7 +101,7 @@ window.TEAMS_DATA = [
           "Shock Wave"
         ],
         "sprite": "images/teams/pokemon/nosepass.png?v=964ced646316",
-        "itemSprite": "images/teams/items/sitrus_berry.png?v=1ea1d0027ca1"
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       }
     ],
     "trainerName": "Terra",
@@ -176,7 +176,7 @@ window.TEAMS_DATA = [
           "Power-Up Punch"
         ],
         "sprite": "images/teams/pokemon/furret.png?v=6de50110ecd3",
-        "itemSprite": "images/teams/items/expert_belt.png?v=068c9910a747"
+        "itemSprite": "images/teams/items/expert_belt.png?v=3ccf6a09b9dc"
       }
     ],
     "hard": [
@@ -194,7 +194,7 @@ window.TEAMS_DATA = [
           "Ice Punch"
         ],
         "sprite": "images/teams/pokemon/poliwhirl.png?v=97b87783b42d",
-        "itemSprite": "images/teams/items/eviolite.png?v=6fda340a06f8"
+        "itemSprite": "images/teams/items/eviolite.png?v=000a3192429c"
       },
       {
         "name": "Breloom",
@@ -210,7 +210,7 @@ window.TEAMS_DATA = [
           "Bullet Seed"
         ],
         "sprite": "images/teams/pokemon/breloom.png?v=ed5abf785c5b",
-        "itemSprite": "images/teams/items/focus_sash.png?v=33608ceb9e98"
+        "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
       },
       {
         "name": "Furret",
@@ -226,7 +226,7 @@ window.TEAMS_DATA = [
           "Thunder Punch"
         ],
         "sprite": "images/teams/pokemon/furret.png?v=6de50110ecd3",
-        "itemSprite": "images/teams/items/expert_belt.png?v=068c9910a747"
+        "itemSprite": "images/teams/items/expert_belt.png?v=3ccf6a09b9dc"
       },
       {
         "name": "Heracross",
@@ -242,7 +242,7 @@ window.TEAMS_DATA = [
           "Rock Tomb"
         ],
         "sprite": "images/teams/pokemon/heracross.png?v=5c39cc16522e",
-        "itemSprite": "images/teams/items/coba_berry.png?v=a5eac74d1a71"
+        "itemSprite": "images/teams/items/coba_berry.png?v=1ae89c7a1cb0"
       }
     ],
     "trainerName": "Renton",
@@ -332,7 +332,7 @@ window.TEAMS_DATA = [
           "Icy Wind"
         ],
         "sprite": "images/teams/pokemon/politoed.png?v=3ce8c9baaf3e",
-        "itemSprite": "images/teams/items/sitrus_berry.png?v=1ea1d0027ca1"
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       }
     ],
     "hard": [
@@ -350,7 +350,7 @@ window.TEAMS_DATA = [
           "Explosion"
         ],
         "sprite": "images/teams/pokemon/electrode.png?v=1be9644f8f5c",
-        "itemSprite": "images/teams/items/focus_sash.png?v=33608ceb9e98"
+        "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
       },
       {
         "name": "Volbeat",
@@ -366,7 +366,7 @@ window.TEAMS_DATA = [
           "Discharge"
         ],
         "sprite": "images/teams/pokemon/volbeat.png?v=3935f75e8b6e",
-        "itemSprite": "images/teams/items/sitrus_berry.png?v=1ea1d0027ca1"
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       },
       {
         "name": "Electabuzz",
@@ -382,7 +382,7 @@ window.TEAMS_DATA = [
           "Fire Punch"
         ],
         "sprite": "images/teams/pokemon/electabuzz.png?v=aa3e43157a40",
-        "itemSprite": "images/teams/items/eviolite.png?v=6fda340a06f8"
+        "itemSprite": "images/teams/items/eviolite.png?v=000a3192429c"
       },
       {
         "name": "Manectric",
@@ -398,7 +398,7 @@ window.TEAMS_DATA = [
           "Ice Fang"
         ],
         "sprite": "images/teams/pokemon/manectric.png?v=9695be648098",
-        "itemSprite": "images/teams/items/life_orb.png?v=58af6ebcb0e0"
+        "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
       },
       {
         "name": "Magnezone",
@@ -414,7 +414,7 @@ window.TEAMS_DATA = [
           "Magnet Rise"
         ],
         "sprite": "images/teams/pokemon/magnezone.png?v=83c20450ff45",
-        "itemSprite": "images/teams/items/air_balloon.png?v=1a2343a01e0a"
+        "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"
       },
       {
         "name": "Politoed",
@@ -430,7 +430,7 @@ window.TEAMS_DATA = [
           "Discharge"
         ],
         "sprite": "images/teams/pokemon/politoed.png?v=3ce8c9baaf3e",
-        "itemSprite": "images/teams/items/damp_rock.png?v=766322710b07"
+        "itemSprite": "images/teams/items/damp_rock.png?v=90e0d62a7543"
       }
     ],
     "trainerName": "Den",
@@ -520,7 +520,7 @@ window.TEAMS_DATA = [
           "Overheat"
         ],
         "sprite": "images/teams/pokemon/ninetales.png?v=f79da8b5579a",
-        "itemSprite": "images/teams/items/sitrus_berry.png?v=1ea1d0027ca1"
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       }
     ],
     "hard": [
@@ -538,7 +538,7 @@ window.TEAMS_DATA = [
           "Baton Pass"
         ],
         "sprite": "images/teams/pokemon/smeargle.png?v=223a4bf32a18",
-        "itemSprite": "images/teams/items/focus_sash.png?v=33608ceb9e98"
+        "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
       },
       {
         "name": "Ninetales",
@@ -554,7 +554,7 @@ window.TEAMS_DATA = [
           "Scorching Sands"
         ],
         "sprite": "images/teams/pokemon/ninetales.png?v=f79da8b5579a",
-        "itemSprite": "images/teams/items/throat_spray.png?v=3b6fc7c5024d"
+        "itemSprite": "images/teams/items/throat_spray.png?v=3db22dfa8c5c"
       },
       {
         "name": "Granbull",
@@ -570,7 +570,7 @@ window.TEAMS_DATA = [
           "Wild Charge"
         ],
         "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e",
-        "itemSprite": "images/teams/items/sitrus_berry.png?v=1ea1d0027ca1"
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       },
       {
         "name": "Arcanine",
@@ -586,7 +586,7 @@ window.TEAMS_DATA = [
           "Wild Charge"
         ],
         "sprite": "images/teams/pokemon/arcanine.png?v=0bb8ff81fad9",
-        "itemSprite": "images/teams/items/assault_vest.png?v=fc6a6966e146"
+        "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
       },
       {
         "name": "Flareon",
@@ -602,7 +602,7 @@ window.TEAMS_DATA = [
           "Protect"
         ],
         "sprite": "images/teams/pokemon/flareon.png?v=cc19c94a4fd0",
-        "itemSprite": "images/teams/items/toxic_orb.png?v=91de70d19756"
+        "itemSprite": "images/teams/items/toxic_orb.png?v=694b9eae4a61"
       },
       {
         "name": "Houndoom",
@@ -618,7 +618,7 @@ window.TEAMS_DATA = [
           "Sludge Bomb"
         ],
         "sprite": "images/teams/pokemon/houndoom.png?v=85eed183d086",
-        "itemSprite": "images/teams/items/air_balloon.png?v=1a2343a01e0a"
+        "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"
       }
     ],
     "trainerName": "Amaterasu",
@@ -646,7 +646,7 @@ window.TEAMS_DATA = [
           "Last Resort"
         ],
         "sprite": "images/teams/pokemon/eevee.png?v=9c59086cf56e",
-        "itemSprite": "images/teams/items/eviolite.png?v=6fda340a06f8"
+        "itemSprite": "images/teams/items/eviolite.png?v=000a3192429c"
       },
       {
         "name": "Ambipom",
@@ -692,7 +692,7 @@ window.TEAMS_DATA = [
           "Healing Wish"
         ],
         "sprite": "images/teams/pokemon/chansey.png?v=370412736313",
-        "itemSprite": "images/teams/items/eviolite.png?v=6fda340a06f8"
+        "itemSprite": "images/teams/items/eviolite.png?v=000a3192429c"
       },
       {
         "name": "Munchlax",
@@ -708,7 +708,7 @@ window.TEAMS_DATA = [
           "Sleep Talk"
         ],
         "sprite": "images/teams/pokemon/munchlax.png?v=8cba94d66221",
-        "itemSprite": "images/teams/items/eviolite.png?v=6fda340a06f8"
+        "itemSprite": "images/teams/items/eviolite.png?v=000a3192429c"
       },
       {
         "name": "Obstagoon",
@@ -724,7 +724,7 @@ window.TEAMS_DATA = [
           "Protect"
         ],
         "sprite": "images/teams/pokemon/obstagoon.png?v=f0c3cc08a129",
-        "itemSprite": "images/teams/items/sitrus_berry.png?v=1ea1d0027ca1"
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       }
     ],
     "hard": [
@@ -742,7 +742,7 @@ window.TEAMS_DATA = [
           "U-turn"
         ],
         "sprite": "images/teams/pokemon/ambipom.png?v=bc544e1033e8",
-        "itemSprite": "images/teams/items/focus_sash.png?v=33608ceb9e98"
+        "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
       },
       {
         "name": "Porygon2",
@@ -758,7 +758,7 @@ window.TEAMS_DATA = [
           "Thunderbolt"
         ],
         "sprite": "images/teams/pokemon/porygon2.png?v=f6bf4964d745",
-        "itemSprite": "images/teams/items/eviolite.png?v=6fda340a06f8"
+        "itemSprite": "images/teams/items/eviolite.png?v=000a3192429c"
       },
       {
         "name": "Farigiraf",
@@ -774,7 +774,7 @@ window.TEAMS_DATA = [
           "Trick Room"
         ],
         "sprite": "images/teams/pokemon/farigiraf.png?v=bebf99fd50ef",
-        "itemSprite": "images/teams/items/leftovers.png?v=8e23ed4a6f0b"
+        "itemSprite": "images/teams/items/leftovers.png?v=e6f6ab9c500d"
       },
       {
         "name": "Ursaluna",
@@ -790,7 +790,7 @@ window.TEAMS_DATA = [
           "Ice Punch"
         ],
         "sprite": "images/teams/pokemon/ursaluna.png?v=835ebd8aa22b",
-        "itemSprite": "images/teams/items/flame_orb.png?v=4e4895398eb9"
+        "itemSprite": "images/teams/items/flame_orb.png?v=ca8e42db782e"
       },
       {
         "name": "Snorlax",
@@ -806,7 +806,7 @@ window.TEAMS_DATA = [
           "Fire Punch"
         ],
         "sprite": "images/teams/pokemon/snorlax.png?v=eac4d154c130",
-        "itemSprite": "images/teams/items/chesto_berry.png?v=20a6083e8cc4"
+        "itemSprite": "images/teams/items/chesto_berry.png?v=25e40105ac2e"
       },
       {
         "name": "Obstagoon",
@@ -822,7 +822,7 @@ window.TEAMS_DATA = [
           "Strength"
         ],
         "sprite": "images/teams/pokemon/obstagoon.png?v=f0c3cc08a129",
-        "itemSprite": "images/teams/items/life_orb.png?v=58af6ebcb0e0"
+        "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
       }
     ],
     "trainerName": "Calendula",
@@ -927,7 +927,7 @@ window.TEAMS_DATA = [
           "Roost"
         ],
         "sprite": "images/teams/pokemon/arboliva.png?v=f810db2ab210",
-        "itemSprite": "images/teams/items/heavy_duty_boots.png?v=d5644fcd8a5b"
+        "itemSprite": "images/teams/items/heavy_duty_boots.png?v=71428d95f93f"
       }
     ],
     "hard": [
@@ -945,7 +945,7 @@ window.TEAMS_DATA = [
           "Tailwind"
         ],
         "sprite": "images/teams/pokemon/wigglytuff.png?v=35b13c0cc72f",
-        "itemSprite": "images/teams/items/sitrus_berry.png?v=1ea1d0027ca1"
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       },
       {
         "name": "Altaria",
@@ -961,7 +961,7 @@ window.TEAMS_DATA = [
           "Roost"
         ],
         "sprite": "images/teams/pokemon/altaria.png?v=f4b9c2e7b883",
-        "itemSprite": "images/teams/items/babiri_berry.png?v=d4369fa02f70"
+        "itemSprite": "images/teams/items/babiri_berry.png?v=5541cf051218"
       },
       {
         "name": "Gliscor",
@@ -977,7 +977,7 @@ window.TEAMS_DATA = [
           "Earthquake"
         ],
         "sprite": "images/teams/pokemon/gliscor.png?v=437b6a5fd6ca",
-        "itemSprite": "images/teams/items/toxic_orb.png?v=91de70d19756"
+        "itemSprite": "images/teams/items/toxic_orb.png?v=694b9eae4a61"
       },
       {
         "name": "Gyarados",
@@ -993,7 +993,7 @@ window.TEAMS_DATA = [
           "Ice Fang"
         ],
         "sprite": "images/teams/pokemon/gyarados.png?v=7fd37f6ffe9e",
-        "itemSprite": "images/teams/items/wacan_berry.png?v=9a82cacb6959"
+        "itemSprite": "images/teams/items/wacan_berry.png?v=3dd5beab0c3e"
       },
       {
         "name": "Blaziken",
@@ -1009,7 +1009,7 @@ window.TEAMS_DATA = [
           "Earth Power"
         ],
         "sprite": "images/teams/pokemon/blaziken.png?v=890b495675c6",
-        "itemSprite": "images/teams/items/yache_berry.png?v=6b02c7b17f7c"
+        "itemSprite": "images/teams/items/yache_berry.png?v=c466d46072b1"
       },
       {
         "name": "Arboliva",
@@ -1025,7 +1025,7 @@ window.TEAMS_DATA = [
           "Quiver Dance"
         ],
         "sprite": "images/teams/pokemon/arboliva.png?v=f810db2ab210",
-        "itemSprite": "images/teams/items/heavy_duty_boots.png?v=d5644fcd8a5b"
+        "itemSprite": "images/teams/items/heavy_duty_boots.png?v=71428d95f93f"
       }
     ],
     "trainerName": "Taka",
@@ -1088,7 +1088,7 @@ window.TEAMS_DATA = [
         ],
         "trainer": "Soul",
         "sprite": "images/teams/pokemon/gorebyss.png?v=5224442e9231",
-        "itemSprite": "images/teams/items/sitrus_berry.png?v=1ea1d0027ca1"
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       },
       {
         "name": "Umbreon",
@@ -1137,7 +1137,7 @@ window.TEAMS_DATA = [
         ],
         "trainer": "Luna",
         "sprite": "images/teams/pokemon/huntail.png?v=c2e3d20003ec",
-        "itemSprite": "images/teams/items/sitrus_berry.png?v=1ea1d0027ca1"
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       }
     ],
     "hard": [
@@ -1156,7 +1156,7 @@ window.TEAMS_DATA = [
         ],
         "trainer": "Soul",
         "sprite": "images/teams/pokemon/sylveon.png?v=15f5ba20f66a",
-        "itemSprite": "images/teams/items/assault_vest.png?v=fc6a6966e146"
+        "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
       },
       {
         "name": "Clefable",
@@ -1173,7 +1173,7 @@ window.TEAMS_DATA = [
         ],
         "trainer": "Soul",
         "sprite": "images/teams/pokemon/clefable.png?v=0eb99c6f3288",
-        "itemSprite": "images/teams/items/ability_shield.png?v=66812b4ee0f3"
+        "itemSprite": "images/teams/items/ability_shield.png?v=65bbc3799d80"
       },
       {
         "name": "Gorebyss",
@@ -1190,7 +1190,7 @@ window.TEAMS_DATA = [
         ],
         "trainer": "Soul",
         "sprite": "images/teams/pokemon/gorebyss.png?v=5224442e9231",
-        "itemSprite": "images/teams/items/focus_sash.png?v=33608ceb9e98"
+        "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
       },
       {
         "name": "Umbreon",
@@ -1207,7 +1207,7 @@ window.TEAMS_DATA = [
         ],
         "trainer": "Luna",
         "sprite": "images/teams/pokemon/umbreon.png?v=1b1f40ea9588",
-        "itemSprite": "images/teams/items/leftovers.png?v=8e23ed4a6f0b"
+        "itemSprite": "images/teams/items/leftovers.png?v=e6f6ab9c500d"
       },
       {
         "name": "Absol",
@@ -1224,7 +1224,7 @@ window.TEAMS_DATA = [
         ],
         "trainer": "Luna",
         "sprite": "images/teams/pokemon/absol.png?v=8aaa58bf2525",
-        "itemSprite": "images/teams/items/life_orb.png?v=58af6ebcb0e0"
+        "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
       },
       {
         "name": "Huntail",
@@ -1241,7 +1241,7 @@ window.TEAMS_DATA = [
         ],
         "trainer": "Luna",
         "sprite": "images/teams/pokemon/huntail.png?v=c2e3d20003ec",
-        "itemSprite": "images/teams/items/in_battle_herb.png?v=b6588c9a4dad"
+        "itemSprite": "images/teams/items/white_herb.png?v=5ec8cdd9006d"
       }
     ],
     "trainerName": "Soul",
@@ -1364,7 +1364,7 @@ window.TEAMS_DATA = [
           "Roost"
         ],
         "sprite": "images/teams/pokemon/pelipper.png?v=5dbe81448c2e",
-        "itemSprite": "images/teams/items/damp_rock.png?v=766322710b07"
+        "itemSprite": "images/teams/items/damp_rock.png?v=90e0d62a7543"
       },
       {
         "name": "Cursola",
@@ -1380,7 +1380,7 @@ window.TEAMS_DATA = [
           "Sing"
         ],
         "sprite": "images/teams/pokemon/cursola.png?v=00c7644a0cb3",
-        "itemSprite": "images/teams/items/sitrus_berry.png?v=1ea1d0027ca1"
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       },
       {
         "name": "Venusaur",
@@ -1396,7 +1396,7 @@ window.TEAMS_DATA = [
           "Crunch"
         ],
         "sprite": "images/teams/pokemon/venusaur.png?v=4f88cee3ac79",
-        "itemSprite": "images/teams/items/rindo_berry.png?v=7f0e57fa953d"
+        "itemSprite": "images/teams/items/rindo_berry.png?v=86a5b0637d3c"
       },
       {
         "name": "Ludicolo",
@@ -1412,7 +1412,7 @@ window.TEAMS_DATA = [
           "Rain Dance"
         ],
         "sprite": "images/teams/pokemon/ludicolo.png?v=05ad5220bb57",
-        "itemSprite": "images/teams/items/life_orb.png?v=58af6ebcb0e0"
+        "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
       },
       {
         "name": "Armaldo",
@@ -1428,7 +1428,7 @@ window.TEAMS_DATA = [
           "Stone Edge"
         ],
         "sprite": "images/teams/pokemon/armaldo.png?v=3eb2dfff3f80",
-        "itemSprite": "images/teams/items/assault_vest.png?v=fc6a6966e146"
+        "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
       },
       {
         "name": "Lanturn",
@@ -1444,7 +1444,7 @@ window.TEAMS_DATA = [
           "Ice Beam"
         ],
         "sprite": "images/teams/pokemon/lanturn.png?v=d225a4cadab1",
-        "itemSprite": "images/teams/items/air_balloon.png?v=1a2343a01e0a"
+        "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"
       }
     ],
     "trainerName": "Rio",

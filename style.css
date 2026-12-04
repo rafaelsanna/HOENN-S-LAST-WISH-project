@@ -2258,8 +2258,8 @@ body.light-mode .modal .pokemon-title h2 {
 
 .leader-team-badge,
 .team-badge-sprite {
-    width: 32px;
-    height: 32px;
+    width: 16px;
+    height: 16px;
     image-rendering: pixelated;
     object-fit: contain;
 }
