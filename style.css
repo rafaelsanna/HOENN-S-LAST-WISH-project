@@ -2192,18 +2192,25 @@ body.light-mode .modal .pokemon-title h2 {
 
 .team-category-art {
     display: grid;
-    grid-template-columns: repeat(5, 64px);
+    grid-template-columns: repeat(9, minmax(0, 1fr));
     align-items: end;
-    gap: 0.15rem;
-    min-height: 130px;
+    gap: 0;
+    min-height: 64px;
     margin-bottom: 1.15rem;
 }
 
 .team-category-art img {
-    width: 64px;
+    width: 100%;
+    max-width: 64px;
     height: 64px;
+    justify-self: center;
     image-rendering: pixelated;
     object-fit: contain;
+}
+
+.team-category-art-elite {
+    grid-template-columns: repeat(5, 64px);
+    justify-content: center;
 }
 
 .team-category-kicker {
@@ -2735,6 +2742,12 @@ body.light-mode .close-team-modal {
         align-items: flex-start;
         flex-direction: column;
         gap: 0.45rem;
+    }
+
+    .team-category-art-gym {
+        grid-template-columns: repeat(5, 64px);
+        justify-content: center;
+        min-height: 130px;
     }
 
     .team-modal-content {
