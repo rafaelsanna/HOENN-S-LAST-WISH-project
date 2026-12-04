@@ -2191,27 +2191,19 @@ body.light-mode .modal .pokemon-title h2 {
 }
 
 .team-category-art {
-    display: flex;
-    align-items: flex-end;
-    min-height: 92px;
+    display: grid;
+    grid-template-columns: repeat(5, 64px);
+    align-items: end;
+    gap: 0.15rem;
+    min-height: 130px;
     margin-bottom: 1.15rem;
 }
 
 .team-category-art img {
-    width: 96px;
-    height: 96px;
+    width: 64px;
+    height: 64px;
     image-rendering: pixelated;
     object-fit: contain;
-}
-
-.team-category-art .team-category-badge {
-    width: 16px;
-    height: 16px;
-    margin: 0 0.75rem 0.85rem -0.35rem;
-}
-
-.team-category-art-elite img + img {
-    margin-left: 0.25rem;
 }
 
 .team-category-kicker {

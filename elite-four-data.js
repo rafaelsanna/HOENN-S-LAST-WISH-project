@@ -2061,7 +2061,7 @@ window.TEAMS_DATA = [
       }
     ],
     "trainerSprites": [
-      "images/teams/trainers/champion_wallace.png?v=b0ac3898a116"
+      "images/teams/trainers/steven.png?v=0e87c7375b7b"
     ]
   }
 ];
