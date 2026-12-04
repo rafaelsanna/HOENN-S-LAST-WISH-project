@@ -2078,8 +2078,7 @@ body.light-mode .pokemon-details {
     color: var(--pokemon-blue);
     font: inherit;
     cursor: pointer;
-    text-decoration: underline;
-    text-underline-offset: 2px;
+    text-decoration: none;
 }
 
 .evolution-link:hover,
