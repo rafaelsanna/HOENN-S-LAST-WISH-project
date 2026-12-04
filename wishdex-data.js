@@ -457,9 +457,9 @@ window.WISHDEX_DATA = [
     "id": 5,
     "name": "Croconaw",
     "species": "Big Jaw Pokémon",
-    "sprite": "images/wishdex/05.png?v=6e03a06e2ef2",
-    "frameSprite": "images/wishdex/05-frame.png?v=49651c16b018",
-    "shinySprite": "images/wishdex/05-shiny.png?v=140bf0e5be32",
+    "sprite": "images/wishdex/05.png?v=02aa57653a4b",
+    "frameSprite": "images/wishdex/05-frame.png?v=fcb33e855efb",
+    "shinySprite": "images/wishdex/05-shiny.png?v=4ff2c200da66",
     "types": [
       "Fire"
     ],
@@ -2456,9 +2456,9 @@ window.WISHDEX_DATA = [
     "id": 22,
     "name": "Poliwag",
     "species": "Tadpole Pokémon",
-    "sprite": "images/wishdex/22.png?v=7cf5ac2eab08",
-    "frameSprite": "images/wishdex/22-frame.png?v=a4f5ee9575d0",
-    "shinySprite": "images/wishdex/22-shiny.png?v=286ec4a77aa5",
+    "sprite": "images/wishdex/22.png?v=de5f273b180a",
+    "frameSprite": "images/wishdex/22-frame.png?v=b0a354902b3e",
+    "shinySprite": "images/wishdex/22-shiny.png?v=e27035ca9f56",
     "types": [
       "Water",
       "Electric"
@@ -3848,7 +3848,7 @@ window.WISHDEX_DATA = [
   {
     "id": 33,
     "name": "Skitty",
-    "species": "Kitten Pokémon",
+    "species": "Ninja Kitten Pokémon",
     "sprite": "images/wishdex/33.png?v=17f8cca2297d",
     "frameSprite": "images/wishdex/33-frame.png?v=3047c26caa62",
     "shinySprite": "images/wishdex/33-shiny.png?v=6f47aa9caabc",
@@ -4022,7 +4022,7 @@ window.WISHDEX_DATA = [
     "weight": "32.6 kg",
     "abilities": [
       "Sharpness",
-      "Normalize",
+      "Infiltrator",
       "Wonder Skin (Hidden)"
     ],
     "description": "Its bladed tail, forged through countless battles, gleams with deadly pride. It strikes with blinding speed and precision a true master of the silent kill.",
@@ -5275,9 +5275,9 @@ window.WISHDEX_DATA = [
     "id": 45,
     "name": "Torkoal",
     "species": "Coal Pokémon",
-    "sprite": "images/wishdex/45.png?v=7d09e804c4f5",
-    "frameSprite": "images/wishdex/45-frame.png?v=b9c0a264f569",
-    "shinySprite": "images/wishdex/45-shiny.png?v=2631177aba29",
+    "sprite": "images/wishdex/45.png?v=342f28bf5943",
+    "frameSprite": "images/wishdex/45-frame.png?v=207425e35870",
+    "shinySprite": "images/wishdex/45-shiny.png?v=91a306f54ec7",
     "types": [
       "Ice"
     ],
@@ -5293,7 +5293,7 @@ window.WISHDEX_DATA = [
     "moveset": [
       {
         "level": 1,
-        "move": "Ember"
+        "move": "Powder Snow"
       },
       {
         "level": 1,
@@ -5317,7 +5317,7 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 20,
-        "move": "Flame Wheel"
+        "move": "Ice Spinner"
       },
       {
         "level": 24,
@@ -5325,7 +5325,7 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 28,
-        "move": "Lava Plume"
+        "move": "Freeze-Dry"
       },
       {
         "level": 32,
@@ -5337,7 +5337,7 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 40,
-        "move": "Flamethrower"
+        "move": "Ice Beam"
       },
       {
         "level": 44,
@@ -5345,7 +5345,7 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 48,
-        "move": "Heat Wave"
+        "move": "Frost Breath"
       },
       {
         "level": 52,
@@ -5353,7 +5353,7 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 56,
-        "move": "Inferno"
+        "move": "Sheer Cold"
       },
       {
         "level": 60,
@@ -5361,7 +5361,7 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 64,
-        "move": "Eruption"
+        "move": "Blizzard"
       }
     ],
     "hp": 70,
@@ -5375,9 +5375,9 @@ window.WISHDEX_DATA = [
     "id": 46,
     "name": "Vulpix",
     "species": "Fox Pokémon",
-    "sprite": "images/wishdex/46.png?v=767f264e27df",
-    "frameSprite": "images/wishdex/46-frame.png?v=4dd54a5b4e11",
-    "shinySprite": "images/wishdex/46-shiny.png?v=d8a0fcdc0d46",
+    "sprite": "images/wishdex/46.png?v=b9d814d35e3f",
+    "frameSprite": "images/wishdex/46-frame.png?v=1c0fdda4a709",
+    "shinySprite": "images/wishdex/46-shiny.png?v=e7ce7359b178",
     "types": [
       "Fire",
       "Fairy"
@@ -6438,7 +6438,7 @@ window.WISHDEX_DATA = [
     "height": "1 m",
     "weight": "28.4 kg",
     "abilities": [
-      "Swarm",
+      "Telepathy",
       "Compound Eyes",
       "Dragon's Maw (Hidden)"
     ],
@@ -9414,7 +9414,7 @@ window.WISHDEX_DATA = [
     "frameSprite": "images/wishdex/80-frame.png?v=e8e6620f1907",
     "shinySprite": "images/wishdex/80-shiny.png?v=6c72895b5122",
     "types": [
-      "Water",
+      "Dark",
       "Ground"
     ],
     "height": "1.5 m",
@@ -11244,7 +11244,7 @@ window.WISHDEX_DATA = [
   {
     "id": 98,
     "name": "Teddiursa",
-    "species": "Little Bear Pokémon",
+    "species": "Teddy Bear Pokémon",
     "sprite": "images/wishdex/98.png?v=9d01980c3e1a",
     "frameSprite": "images/wishdex/98-frame.png?v=e44ee0ef927f",
     "shinySprite": "images/wishdex/98-shiny.png?v=508b28a21246",
@@ -11256,7 +11256,7 @@ window.WISHDEX_DATA = [
     "weight": "8.8 kg",
     "abilities": [
       "Pickup",
-      "Quick Feet",
+      "Bulletproof",
       "Honey Gather (Hidden)"
     ],
     "description": "It licks its palms that are sweetened by being soaked in honey. A Teddiursa makes its own honey by blending fruits and pollen collected by Beedrill.",
@@ -11296,6 +11296,10 @@ window.WISHDEX_DATA = [
         "move": "Payback"
       },
       {
+        "level": 15,
+        "move": "Trick-or-Treat"
+      },
+      {
         "level": 17,
         "move": "Sweet Scent"
       },
@@ -11316,6 +11320,10 @@ window.WISHDEX_DATA = [
         "move": "Charm"
       },
       {
+        "level": 33,
+        "move": "Shadow Punch"
+      },
+      {
         "level": 37,
         "move": "Rest"
       },
@@ -11324,21 +11332,33 @@ window.WISHDEX_DATA = [
         "move": "Snore"
       },
       {
-        "level": 41,
+        "level": 37,
         "move": "Thrash"
+      },
+      {
+        "level": 40,
+        "move": "Destiny Bond"
+      },
+      {
+        "level": 56,
+        "move": "Phantom Force"
+      },
+      {
+        "level": 60,
+        "move": "Poltergeist"
       }
     ],
     "hp": 60,
     "attack": 80,
-    "defense": 50,
+    "defense": 40,
     "speed": 40,
     "spAttack": 50,
-    "spDefense": 50
+    "spDefense": 60
   },
   {
     "id": 99,
     "name": "Ursaring",
-    "species": "Hibernator Pokémon",
+    "species": "Cursed Bear Pokémon",
     "sprite": "images/wishdex/99.png?v=282569665767",
     "frameSprite": "images/wishdex/99-frame.png?v=bd51d4929d01",
     "shinySprite": "images/wishdex/99-shiny.png?v=2291c3e217ed",
@@ -11350,8 +11370,8 @@ window.WISHDEX_DATA = [
     "weight": "125.8 kg",
     "abilities": [
       "Guts",
-      "Quick Feet",
-      "Unnerve (Hidden)"
+      "Bulletproof",
+      "Mind's Eye (Hidden)"
     ],
     "description": "In forests, it is said that there are many streams and towering trees where an Ursaring gathers food. It walks through its forest collecting food every day.",
     "evolutions": [
@@ -11361,6 +11381,14 @@ window.WISHDEX_DATA = [
       }
     ],
     "moveset": [
+      {
+        "level": 0,
+        "move": "Shadow Claw"
+      },
+      {
+        "level": 1,
+        "move": "Trick-or-Treat"
+      },
       {
         "level": 1,
         "move": "Scratch"
@@ -11380,6 +11408,10 @@ window.WISHDEX_DATA = [
       {
         "level": 1,
         "move": "Fake Tears"
+      },
+      {
+        "level": 1,
+        "move": "Bite"
       },
       {
         "level": 8,
@@ -11406,8 +11438,20 @@ window.WISHDEX_DATA = [
         "move": "Play Rough"
       },
       {
+        "level": 33,
+        "move": "Shadow Punch"
+      },
+      {
         "level": 35,
         "move": "Scary Face"
+      },
+      {
+        "level": 37,
+        "move": "Thrash"
+      },
+      {
+        "level": 39,
+        "move": "Crunch"
       },
       {
         "level": 41,
@@ -11418,29 +11462,37 @@ window.WISHDEX_DATA = [
         "move": "Snore"
       },
       {
+        "level": 43,
+        "move": "Destiny Bond"
+      },
+      {
         "level": 48,
         "move": "High Horsepower"
       },
       {
         "level": 56,
-        "move": "Thrash"
+        "move": "Phantom Force"
       },
       {
         "level": 64,
         "move": "Hammer Arm"
+      },
+      {
+        "level": 68,
+        "move": "Poltergeist"
       }
     ],
     "hp": 90,
     "attack": 130,
-    "defense": 75,
+    "defense": 65,
     "speed": 55,
     "spAttack": 75,
-    "spDefense": 75
+    "spDefense": 85
   },
   {
     "id": 100,
     "name": "Ursaluna",
-    "species": "Peat Pokémon",
+    "species": "Cursed Bear Pokémon",
     "sprite": "images/wishdex/100.png?v=7a5137da4314",
     "frameSprite": "images/wishdex/100-frame.png?v=30442867092f",
     "shinySprite": "images/wishdex/100-shiny.png?v=981037564ba0",
@@ -11453,7 +11505,7 @@ window.WISHDEX_DATA = [
     "abilities": [
       "Guts",
       "Bulletproof",
-      "Unnerve (Hidden)"
+      "Mind's Eye (Hidden)"
     ],
     "description": "Swampy terrain gives Ursaluna its burly physique and newfound capacity to manipulate peat at will.",
     "evolutions": [],
@@ -11461,6 +11513,14 @@ window.WISHDEX_DATA = [
       {
         "level": 0,
         "move": "Headlong Rush"
+      },
+      {
+        "level": 1,
+        "move": "Shadow Claw"
+      },
+      {
+        "level": 1,
+        "move": "Trick-or-Treat"
       },
       {
         "level": 1,
@@ -11481,6 +11541,10 @@ window.WISHDEX_DATA = [
       {
         "level": 1,
         "move": "Lick"
+      },
+      {
+        "level": 1,
+        "move": "Bite"
       },
       {
         "level": 8,
@@ -11507,8 +11571,20 @@ window.WISHDEX_DATA = [
         "move": "Play Rough"
       },
       {
+        "level": 33,
+        "move": "Shadow Punch"
+      },
+      {
         "level": 35,
         "move": "Scary Face"
+      },
+      {
+        "level": 37,
+        "move": "Thrash"
+      },
+      {
+        "level": 39,
+        "move": "Crunch"
       },
       {
         "level": 41,
@@ -11519,24 +11595,32 @@ window.WISHDEX_DATA = [
         "move": "Snore"
       },
       {
+        "level": 43,
+        "move": "Destiny Bond"
+      },
+      {
         "level": 48,
         "move": "High Horsepower"
       },
       {
         "level": 56,
-        "move": "Thrash"
+        "move": "Phantom Force"
       },
       {
         "level": 64,
         "move": "Hammer Arm"
+      },
+      {
+        "level": 70,
+        "move": "Poltergeist"
       }
     ],
     "hp": 130,
     "attack": 140,
-    "defense": 105,
+    "defense": 85,
     "speed": 50,
     "spAttack": 45,
-    "spDefense": 80
+    "spDefense": 100
   },
   {
     "id": 101,
@@ -11544,7 +11628,7 @@ window.WISHDEX_DATA = [
     "species": "Big Horn Pokémon",
     "sprite": "images/wishdex/101.png?v=4e677f6d7947",
     "frameSprite": "images/wishdex/101-frame.png?v=f42ab9c894ed",
-    "shinySprite": "images/wishdex/101-shiny.png?v=884dbbe1e93c",
+    "shinySprite": "images/wishdex/101-shiny.png?v=0ab0a1d1d81d",
     "types": [
       "Normal",
       "Grass"
@@ -11638,7 +11722,7 @@ window.WISHDEX_DATA = [
     "species": "Big Horn Pokémon",
     "sprite": "images/wishdex/102.png?v=db9640cb674a",
     "frameSprite": "images/wishdex/102-frame.png?v=c83bbbf4d8b1",
-    "shinySprite": "images/wishdex/102-shiny.png?v=ddee6c9171d9",
+    "shinySprite": "images/wishdex/102-shiny.png?v=aca0c3f47d58",
     "types": [
       "Psychic",
       "Grass"
@@ -11691,7 +11775,7 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 27,
-        "move": "Calm Mind"
+        "move": "Bulk Up"
       },
       {
         "level": 32,
@@ -11719,10 +11803,1509 @@ window.WISHDEX_DATA = [
       }
     ],
     "hp": 103,
-    "attack": 105,
+    "attack": 110,
     "defense": 72,
-    "speed": 65,
-    "spAttack": 105,
+    "speed": 105,
+    "spAttack": 60,
     "spDefense": 75
+  },
+  {
+    "id": 103,
+    "name": "Charmander",
+    "species": "Lizard Pokémon",
+    "sprite": "images/wishdex/103.png?v=b010ba697d90",
+    "frameSprite": "images/wishdex/103-frame.png?v=7234555b06d2",
+    "shinySprite": null,
+    "types": [
+      "Fairy"
+    ],
+    "height": "0.6 m",
+    "weight": "8.5 kg",
+    "abilities": [
+      "Natural Cure",
+      "Serene Grace (Hidden)"
+    ],
+    "description": "The flame that burns at the tip of its tail is an indication of its emotions. The flame wavers when Charmander is happy, and blazes when it is enraged.",
+    "evolutions": [
+      {
+        "target": "Charmeleon",
+        "method": "Level 16"
+      }
+    ],
+    "moveset": [
+      {
+        "level": 1,
+        "move": "Scratch"
+      },
+      {
+        "level": 1,
+        "move": "Growl"
+      },
+      {
+        "level": 1,
+        "move": "Dragon Rage"
+      },
+      {
+        "level": 4,
+        "move": "Fairy Wind"
+      },
+      {
+        "level": 12,
+        "move": "Dragon Breath"
+      },
+      {
+        "level": 17,
+        "move": "Disarming Voice"
+      },
+      {
+        "level": 20,
+        "move": "Slash"
+      },
+      {
+        "level": 24,
+        "move": "Draining Kiss"
+      },
+      {
+        "level": 28,
+        "move": "Scary Face"
+      },
+      {
+        "level": 32,
+        "move": "Dragon Tail"
+      },
+      {
+        "level": 36,
+        "move": "Dragon Claw"
+      },
+      {
+        "level": 40,
+        "move": "Play Rough"
+      }
+    ],
+    "hp": 39,
+    "attack": 52,
+    "defense": 43,
+    "speed": 65,
+    "spAttack": 60,
+    "spDefense": 50
+  },
+  {
+    "id": 104,
+    "name": "Charmeleon",
+    "species": "Flame Pokémon",
+    "sprite": "images/wishdex/104.png?v=96fe54b531ce",
+    "frameSprite": "images/wishdex/104-frame.png?v=80d71ebf000e",
+    "shinySprite": null,
+    "types": [
+      "Fairy"
+    ],
+    "height": "1.1 m",
+    "weight": "19 kg",
+    "abilities": [
+      "Natural Cure",
+      "Serene Grace (Hidden)"
+    ],
+    "description": "Without pity, its sharp claws destroy foes. If it encounters a strong enemy, it becomes agitated, and the flame on its tail flares with a bluish white color.",
+    "evolutions": [
+      {
+        "target": "Charizard",
+        "method": "Level 36"
+      }
+    ],
+    "moveset": [
+      {
+        "level": 1,
+        "move": "Scratch"
+      },
+      {
+        "level": 1,
+        "move": "Growl"
+      },
+      {
+        "level": 1,
+        "move": "Dragon Rage"
+      },
+      {
+        "level": 1,
+        "move": "Fairy Wind"
+      },
+      {
+        "level": 12,
+        "move": "Dragon Breath"
+      },
+      {
+        "level": 19,
+        "move": "Disarming Voice"
+      },
+      {
+        "level": 24,
+        "move": "Slash"
+      },
+      {
+        "level": 30,
+        "move": "Draining Kiss"
+      },
+      {
+        "level": 37,
+        "move": "Scary Face"
+      },
+      {
+        "level": 42,
+        "move": "Dragon Tail"
+      },
+      {
+        "level": 48,
+        "move": "Dragon Claw"
+      },
+      {
+        "level": 54,
+        "move": "Play Rough"
+      }
+    ],
+    "hp": 58,
+    "attack": 64,
+    "defense": 58,
+    "speed": 80,
+    "spAttack": 80,
+    "spDefense": 65
+  },
+  {
+    "id": 105,
+    "name": "Charizard",
+    "species": "Flame Pokémon",
+    "sprite": "images/wishdex/105.png?v=1e3e24eb5b55",
+    "frameSprite": "images/wishdex/105-frame.png?v=5144f61928cc",
+    "shinySprite": "images/wishdex/105-shiny.png?v=4b4a4c880a2e",
+    "types": [
+      "Fairy",
+      "Dragon"
+    ],
+    "height": "1.7 m",
+    "weight": "90.5 kg",
+    "abilities": [
+      "Levitate",
+      "Serene Grace (Hidden)"
+    ],
+    "description": "A Charizard flies about in search of strong opponents. It breathes intense flames that can melt any material. However, it will never torch a weaker foe.",
+    "evolutions": [],
+    "moveset": [
+      {
+        "level": 0,
+        "move": "Air Slash"
+      },
+      {
+        "level": 1,
+        "move": "Scratch"
+      },
+      {
+        "level": 1,
+        "move": "Growl"
+      },
+      {
+        "level": 1,
+        "move": "Dragon Rage"
+      },
+      {
+        "level": 1,
+        "move": "Fairy Wind"
+      },
+      {
+        "level": 1,
+        "move": "Heat Wave"
+      },
+      {
+        "level": 1,
+        "move": "Dragon Claw"
+      },
+      {
+        "level": 12,
+        "move": "Dragon Breath"
+      },
+      {
+        "level": 19,
+        "move": "Disarming Voice"
+      },
+      {
+        "level": 24,
+        "move": "Slash"
+      },
+      {
+        "level": 30,
+        "move": "Draining Kiss"
+      },
+      {
+        "level": 39,
+        "move": "Scary Face"
+      },
+      {
+        "level": 42,
+        "move": "Dragon Tail"
+      },
+      {
+        "level": 46,
+        "move": "Dazzling Gleam"
+      },
+      {
+        "level": 50,
+        "move": "Dragon Pulse"
+      },
+      {
+        "level": 54,
+        "move": "Dragon Claw"
+      },
+      {
+        "level": 58,
+        "move": "Tailwind"
+      },
+      {
+        "level": 62,
+        "move": "Play Rough"
+      },
+      {
+        "level": 65,
+        "move": "Moonblast"
+      },
+      {
+        "level": 70,
+        "move": "Draco Meteor"
+      },
+      {
+        "level": 73,
+        "move": "Outrage"
+      },
+      {
+        "level": 76,
+        "move": "Hurricane"
+      },
+      {
+        "level": 80,
+        "move": "Dragon Dance"
+      }
+    ],
+    "hp": 78,
+    "attack": 64,
+    "defense": 78,
+    "speed": 100,
+    "spAttack": 129,
+    "spDefense": 85
+  },
+  {
+    "id": 106,
+    "name": "Squirtle",
+    "species": "Tiny Turtle Pokémon",
+    "sprite": "images/wishdex/106.png?v=c3cb61816315",
+    "frameSprite": "images/wishdex/106-frame.png?v=dff8fb376d7f",
+    "shinySprite": "images/wishdex/106-shiny.png?v=251c2a710705",
+    "types": [
+      "Rock",
+      "Steel"
+    ],
+    "height": "0.5 m",
+    "weight": "9 kg",
+    "abilities": [
+      "Solid Rock",
+      "Filter",
+      "Sturdy (Hidden)"
+    ],
+    "description": "Its shell is not just for protection. Its rounded shape and the grooves on its surface minimize resistance in water, enabling Squirtle to swim at high speeds.",
+    "evolutions": [
+      {
+        "target": "Wartortle",
+        "method": "Level 16"
+      }
+    ],
+    "moveset": [
+      {
+        "level": 1,
+        "move": "Tackle"
+      },
+      {
+        "level": 1,
+        "move": "Tail Whip"
+      },
+      {
+        "level": 3,
+        "move": "Rock Throw"
+      },
+      {
+        "level": 6,
+        "move": "Withdraw"
+      },
+      {
+        "level": 9,
+        "move": "Rapid Spin"
+      },
+      {
+        "level": 12,
+        "move": "Bite"
+      },
+      {
+        "level": 15,
+        "move": "Metal Claw"
+      },
+      {
+        "level": 18,
+        "move": "Protect"
+      },
+      {
+        "level": 21,
+        "move": "Rock Tomb"
+      },
+      {
+        "level": 24,
+        "move": "Ancient Power"
+      },
+      {
+        "level": 27,
+        "move": "Sandstorm"
+      },
+      {
+        "level": 30,
+        "move": "Iron Defense"
+      },
+      {
+        "level": 33,
+        "move": "Rock Slide"
+      },
+      {
+        "level": 36,
+        "move": "Iron Head"
+      }
+    ],
+    "hp": 44,
+    "attack": 48,
+    "defense": 65,
+    "speed": 43,
+    "spAttack": 50,
+    "spDefense": 64
+  },
+  {
+    "id": 107,
+    "name": "Wartortle",
+    "species": "Turtle Pokémon",
+    "sprite": "images/wishdex/107.png?v=f4f19c3aa64e",
+    "frameSprite": "images/wishdex/107-frame.png?v=430cfe176e0d",
+    "shinySprite": "images/wishdex/107-shiny.png?v=67eabfad6d0d",
+    "types": [
+      "Rock",
+      "Steel"
+    ],
+    "height": "1 m",
+    "weight": "22.5 kg",
+    "abilities": [
+      "Solid Rock",
+      "Filter",
+      "Sturdy (Hidden)"
+    ],
+    "description": "Its large tail is covered with rich, thick fur that deepens in color with age. The scratches on its shell are evidence of this Pokémon's toughness in battle.",
+    "evolutions": [
+      {
+        "target": "Blastoise",
+        "method": "Level 36"
+      }
+    ],
+    "moveset": [
+      {
+        "level": 0,
+        "move": "Stealth Rock"
+      },
+      {
+        "level": 1,
+        "move": "Stealth Rock"
+      },
+      {
+        "level": 1,
+        "move": "Tackle"
+      },
+      {
+        "level": 1,
+        "move": "Tail Whip"
+      },
+      {
+        "level": 1,
+        "move": "Rock Throw"
+      },
+      {
+        "level": 1,
+        "move": "Withdraw"
+      },
+      {
+        "level": 9,
+        "move": "Rapid Spin"
+      },
+      {
+        "level": 12,
+        "move": "Bite"
+      },
+      {
+        "level": 15,
+        "move": "Metal Claw"
+      },
+      {
+        "level": 20,
+        "move": "Protect"
+      },
+      {
+        "level": 25,
+        "move": "Rock Tomb"
+      },
+      {
+        "level": 30,
+        "move": "Ancient Power"
+      },
+      {
+        "level": 35,
+        "move": "Sandstorm"
+      },
+      {
+        "level": 40,
+        "move": "Iron Defense"
+      },
+      {
+        "level": 45,
+        "move": "Rock Slide"
+      },
+      {
+        "level": 50,
+        "move": "Iron Head"
+      }
+    ],
+    "hp": 59,
+    "attack": 63,
+    "defense": 80,
+    "speed": 58,
+    "spAttack": 65,
+    "spDefense": 80
+  },
+  {
+    "id": 108,
+    "name": "Blastoise",
+    "species": "Shellfish Pokémon",
+    "sprite": "images/wishdex/108.png?v=9230b372a2ff",
+    "frameSprite": "images/wishdex/108-frame.png?v=3c297cd31f6f",
+    "shinySprite": "images/wishdex/108-shiny.png?v=c363c11200d1",
+    "types": [
+      "Rock",
+      "Steel"
+    ],
+    "height": "1.6 m",
+    "weight": "355.5 kg",
+    "abilities": [
+      "Solid Rock",
+      "Filter",
+      "Mega Launcher (Hidden)"
+    ],
+    "description": "The waterspouts that protrude from its shell are highly accurate. Their bullets of water can precisely nail tin cans from a distance of over 160 feet.",
+    "evolutions": [],
+    "moveset": [
+      {
+        "level": 0,
+        "move": "Flash Cannon"
+      },
+      {
+        "level": 1,
+        "move": "Stealth Rock"
+      },
+      {
+        "level": 1,
+        "move": "Flash Cannon"
+      },
+      {
+        "level": 1,
+        "move": "Tackle"
+      },
+      {
+        "level": 1,
+        "move": "Tail Whip"
+      },
+      {
+        "level": 1,
+        "move": "Rock Throw"
+      },
+      {
+        "level": 1,
+        "move": "Withdraw"
+      },
+      {
+        "level": 9,
+        "move": "Rapid Spin"
+      },
+      {
+        "level": 12,
+        "move": "Bite"
+      },
+      {
+        "level": 15,
+        "move": "Metal Claw"
+      },
+      {
+        "level": 20,
+        "move": "Protect"
+      },
+      {
+        "level": 25,
+        "move": "Rock Tomb"
+      },
+      {
+        "level": 30,
+        "move": "Ancient Power"
+      },
+      {
+        "level": 35,
+        "move": "Sandstorm"
+      },
+      {
+        "level": 38,
+        "move": "Rock Slide"
+      },
+      {
+        "level": 42,
+        "move": "Iron Defense"
+      },
+      {
+        "level": 45,
+        "move": "Iron Head"
+      },
+      {
+        "level": 48,
+        "move": "Power Gem"
+      },
+      {
+        "level": 51,
+        "move": "Dark Pulse"
+      },
+      {
+        "level": 54,
+        "move": "Heavy Slam"
+      },
+      {
+        "level": 57,
+        "move": "Dragon Pulse"
+      },
+      {
+        "level": 60,
+        "move": "Body Press"
+      },
+      {
+        "level": 63,
+        "move": "Aura Sphere"
+      },
+      {
+        "level": 66,
+        "move": "Stone Edge"
+      },
+      {
+        "level": 69,
+        "move": "Earth Power"
+      },
+      {
+        "level": 72,
+        "move": "Meteor Beam"
+      },
+      {
+        "level": 75,
+        "move": "Head Smash"
+      },
+      {
+        "level": 78,
+        "move": "Steel Beam"
+      },
+      {
+        "level": 80,
+        "move": "Shell Smash"
+      }
+    ],
+    "hp": 79,
+    "attack": 83,
+    "defense": 100,
+    "speed": 78,
+    "spAttack": 85,
+    "spDefense": 105
+  },
+  {
+    "id": 109,
+    "name": "Cyndaquil",
+    "species": "Ice Mouse Pokémon",
+    "sprite": "images/wishdex/109.png?v=0c29be650721",
+    "frameSprite": "images/wishdex/109-frame.png?v=c613f988008c",
+    "shinySprite": "images/wishdex/109-shiny.png?v=aa1cba790f2b",
+    "types": [
+      "Ice"
+    ],
+    "height": "0.5 m",
+    "weight": "7.9 kg",
+    "abilities": [
+      "Slush Rush",
+      "Snow Cloak",
+      "Refrigerate (Hidden)"
+    ],
+    "description": "Sharp ice spikes grow from its back. When enraged, its body temperature drops to extreme lows, freezing the very air surrounding its body.",
+    "evolutions": [
+      {
+        "target": "Quilava",
+        "method": "Level 14"
+      }
+    ],
+    "moveset": [
+      {
+        "level": 1,
+        "move": "Ice Ball"
+      },
+      {
+        "level": 1,
+        "move": "Leer"
+      },
+      {
+        "level": 3,
+        "move": "Echoed Voice"
+      },
+      {
+        "level": 6,
+        "move": "Mist"
+      },
+      {
+        "level": 10,
+        "move": "Powder Snow"
+      },
+      {
+        "level": 13,
+        "move": "Quick Attack"
+      },
+      {
+        "level": 19,
+        "move": "Icy Wind"
+      },
+      {
+        "level": 22,
+        "move": "Defense Curl"
+      },
+      {
+        "level": 28,
+        "move": "Ice Shard"
+      },
+      {
+        "level": 31,
+        "move": "Swift"
+      },
+      {
+        "level": 37,
+        "move": "Freeze-Dry"
+      },
+      {
+        "level": 40,
+        "move": "Ice Beam"
+      },
+      {
+        "level": 46,
+        "move": "Hyper Voice"
+      },
+      {
+        "level": 49,
+        "move": "Snowscape"
+      },
+      {
+        "level": 55,
+        "move": "Double-Edge"
+      },
+      {
+        "level": 58,
+        "move": "Blizzard"
+      },
+      {
+        "level": 64,
+        "move": "Sheer Cold"
+      },
+      {
+        "level": 80,
+        "move": "Boomburst"
+      }
+    ],
+    "hp": 39,
+    "attack": 50,
+    "defense": 43,
+    "speed": 60,
+    "spAttack": 67,
+    "spDefense": 50
+  },
+  {
+    "id": 110,
+    "name": "Quilava",
+    "species": "Glacier Pokémon",
+    "sprite": "images/wishdex/110.png?v=7847b8ce4773",
+    "frameSprite": "images/wishdex/110-frame.png?v=e77c4deaf150",
+    "shinySprite": "images/wishdex/110-shiny.png?v=f5101ba0f6a2",
+    "types": [
+      "Ice"
+    ],
+    "height": "0.9 m",
+    "weight": "19 kg",
+    "abilities": [
+      "Slush Rush",
+      "Snow Cloak",
+      "Refrigerate (Hidden)"
+    ],
+    "description": "It intimidates foes with massive spikes of ice protruding from its back. Its body reaches such low temperatures that even the moisture in the air freezes.",
+    "evolutions": [
+      {
+        "target": "Typhlosion",
+        "method": "Level 36"
+      }
+    ],
+    "moveset": [
+      {
+        "level": 1,
+        "move": "Ice Ball"
+      },
+      {
+        "level": 1,
+        "move": "Leer"
+      },
+      {
+        "level": 1,
+        "move": "Mist"
+      },
+      {
+        "level": 5,
+        "move": "Echoed Voice"
+      },
+      {
+        "level": 10,
+        "move": "Powder Snow"
+      },
+      {
+        "level": 13,
+        "move": "Quick Attack"
+      },
+      {
+        "level": 20,
+        "move": "Icy Wind"
+      },
+      {
+        "level": 24,
+        "move": "Defense Curl"
+      },
+      {
+        "level": 31,
+        "move": "Swift"
+      },
+      {
+        "level": 35,
+        "move": "Ice Shard"
+      },
+      {
+        "level": 42,
+        "move": "Freeze-Dry"
+      },
+      {
+        "level": 46,
+        "move": "Ice Beam"
+      },
+      {
+        "level": 53,
+        "move": "Hyper Voice"
+      },
+      {
+        "level": 57,
+        "move": "Snowscape"
+      },
+      {
+        "level": 64,
+        "move": "Double-Edge"
+      },
+      {
+        "level": 68,
+        "move": "Blizzard"
+      },
+      {
+        "level": 75,
+        "move": "Sheer Cold"
+      },
+      {
+        "level": 80,
+        "move": "Boomburst"
+      }
+    ],
+    "hp": 58,
+    "attack": 64,
+    "defense": 58,
+    "speed": 70,
+    "spAttack": 90,
+    "spDefense": 65
+  },
+  {
+    "id": 111,
+    "name": "Typhlosion",
+    "species": "Glacier Pokémon",
+    "sprite": "images/wishdex/111.png?v=fb5e098d4c06",
+    "frameSprite": "images/wishdex/111-frame.png?v=f04dfc373c3f",
+    "shinySprite": "images/wishdex/111-shiny.png?v=eb664b3ab7fc",
+    "types": [
+      "Ice"
+    ],
+    "height": "1.7 m",
+    "weight": "79.5 kg",
+    "abilities": [
+      "Slush Rush",
+      "Snow Cloak",
+      "Refrigerate (Hidden)"
+    ],
+    "description": "It conceals itself behind curtains of ice formed by the intense cold it radiates. Typhlosion unleashes freezing blasts that turn everything around it to ice.",
+    "evolutions": [],
+    "moveset": [
+      {
+        "level": 0,
+        "move": "Haze"
+      },
+      {
+        "level": 1,
+        "move": "Haze"
+      },
+      {
+        "level": 1,
+        "move": "Ice Ball"
+      },
+      {
+        "level": 1,
+        "move": "Double-Edge"
+      },
+      {
+        "level": 1,
+        "move": "Leer"
+      },
+      {
+        "level": 1,
+        "move": "Powder Snow"
+      },
+      {
+        "level": 1,
+        "move": "Mist"
+      },
+      {
+        "level": 5,
+        "move": "Echoed Voice"
+      },
+      {
+        "level": 13,
+        "move": "Quick Attack"
+      },
+      {
+        "level": 20,
+        "move": "Icy Wind"
+      },
+      {
+        "level": 24,
+        "move": "Defense Curl"
+      },
+      {
+        "level": 31,
+        "move": "Swift"
+      },
+      {
+        "level": 35,
+        "move": "Ice Shard"
+      },
+      {
+        "level": 43,
+        "move": "Freeze-Dry"
+      },
+      {
+        "level": 48,
+        "move": "Ice Beam"
+      },
+      {
+        "level": 56,
+        "move": "Hyper Voice"
+      },
+      {
+        "level": 61,
+        "move": "Snowscape"
+      },
+      {
+        "level": 74,
+        "move": "Blizzard"
+      },
+      {
+        "level": 75,
+        "move": "Sheer Cold"
+      },
+      {
+        "level": 80,
+        "move": "Boomburst"
+      }
+    ],
+    "hp": 78,
+    "attack": 74,
+    "defense": 68,
+    "speed": 90,
+    "spAttack": 129,
+    "spDefense": 95
+  },
+  {
+    "id": 112,
+    "name": "Chikorita",
+    "species": "Leaf Pokémon",
+    "sprite": "images/wishdex/112.png?v=08c7daa3f576",
+    "frameSprite": "images/wishdex/112-frame.png?v=4fe7b59af6de",
+    "shinySprite": "images/wishdex/112-shiny.png?v=9969e927f61e",
+    "types": [
+      "Psychic",
+      "Fairy"
+    ],
+    "height": "0.9 m",
+    "weight": "6.4 kg",
+    "abilities": [
+      "Magic Guard",
+      "Trace",
+      "Psychic Surge (Hidden)"
+    ],
+    "description": "It waves its leaf around to keep foes at bay. However, a sweet fragrance also wafts from the leaf, creating a friendly atmosphere that becalms the battlers.",
+    "evolutions": [
+      {
+        "target": "Bayleef",
+        "method": "Level 16"
+      }
+    ],
+    "moveset": [
+      {
+        "level": 1,
+        "move": "Tackle"
+      },
+      {
+        "level": 1,
+        "move": "Growl"
+      },
+      {
+        "level": 6,
+        "move": "Confusion"
+      },
+      {
+        "level": 9,
+        "move": "Fairy Wind"
+      },
+      {
+        "level": 12,
+        "move": "Moonlight"
+      },
+      {
+        "level": 17,
+        "move": "Reflect"
+      },
+      {
+        "level": 20,
+        "move": "Psybeam"
+      },
+      {
+        "level": 23,
+        "move": "Draining Kiss"
+      },
+      {
+        "level": 28,
+        "move": "Power Gem"
+      },
+      {
+        "level": 31,
+        "move": "Light Screen"
+      },
+      {
+        "level": 34,
+        "move": "Psyshock"
+      },
+      {
+        "level": 39,
+        "move": "Safeguard"
+      },
+      {
+        "level": 42,
+        "move": "Psychic"
+      },
+      {
+        "level": 45,
+        "move": "Moonblast"
+      }
+    ],
+    "hp": 45,
+    "attack": 39,
+    "defense": 65,
+    "speed": 45,
+    "spAttack": 59,
+    "spDefense": 65
+  },
+  {
+    "id": 113,
+    "name": "Bayleef",
+    "species": "Leaf Pokémon",
+    "sprite": "images/wishdex/113.png?v=49a40646f1fa",
+    "frameSprite": "images/wishdex/113-frame.png?v=4fe7b59af6de",
+    "shinySprite": "images/wishdex/113-shiny.png?v=fde8d3ab916e",
+    "types": [
+      "Psychic",
+      "Fairy"
+    ],
+    "height": "1.2 m",
+    "weight": "15.8 kg",
+    "abilities": [
+      "Magic Guard",
+      "Trace",
+      "Psychic Surge (Hidden)"
+    ],
+    "description": "A Bayleef's neck is ringed by curled-up leaves. Inside each leaf is a small tree shoot. The fragrance of this shoot makes people peppy.",
+    "evolutions": [
+      {
+        "target": "Meganium",
+        "method": "Level 32"
+      }
+    ],
+    "moveset": [
+      {
+        "level": 0,
+        "move": "Magical Leaf"
+      },
+      {
+        "level": 1,
+        "move": "Magical Leaf"
+      },
+      {
+        "level": 1,
+        "move": "Tackle"
+      },
+      {
+        "level": 1,
+        "move": "Growl"
+      },
+      {
+        "level": 1,
+        "move": "Confusion"
+      },
+      {
+        "level": 1,
+        "move": "Fairy Wind"
+      },
+      {
+        "level": 12,
+        "move": "Moonlight"
+      },
+      {
+        "level": 18,
+        "move": "Reflect"
+      },
+      {
+        "level": 22,
+        "move": "Psybeam"
+      },
+      {
+        "level": 26,
+        "move": "Draining Kiss"
+      },
+      {
+        "level": 32,
+        "move": "Power Gem"
+      },
+      {
+        "level": 36,
+        "move": "Light Screen"
+      },
+      {
+        "level": 40,
+        "move": "Psyshock"
+      },
+      {
+        "level": 46,
+        "move": "Safeguard"
+      },
+      {
+        "level": 50,
+        "move": "Psychic"
+      },
+      {
+        "level": 54,
+        "move": "Moonblast"
+      }
+    ],
+    "hp": 60,
+    "attack": 52,
+    "defense": 80,
+    "speed": 60,
+    "spAttack": 73,
+    "spDefense": 80
+  },
+  {
+    "id": 114,
+    "name": "Meganium",
+    "species": "Herb Pokémon",
+    "sprite": "images/wishdex/114.png?v=9d4224a3a714",
+    "frameSprite": "images/wishdex/114-frame.png?v=2f8545415518",
+    "shinySprite": "images/wishdex/114-shiny.png?v=0f059bad7e84",
+    "types": [
+      "Grass"
+    ],
+    "height": "1.8 m",
+    "weight": "100.5 kg",
+    "abilities": [
+      "Magic Guard",
+      "Trace",
+      "Psychic Surge (Hidden)"
+    ],
+    "description": "The fragrance of a Meganium's flower soothes and calms emotions. In battle, it gives off more of its becalming scent to blunt the foe's fighting spirit.",
+    "evolutions": [],
+    "moveset": [
+      {
+        "level": 0,
+        "move": "Dazzling Gleam"
+      },
+      {
+        "level": 1,
+        "move": "Magical Leaf"
+      },
+      {
+        "level": 1,
+        "move": "Tackle"
+      },
+      {
+        "level": 1,
+        "move": "Growl"
+      },
+      {
+        "level": 1,
+        "move": "Confusion"
+      },
+      {
+        "level": 1,
+        "move": "Fairy Wind"
+      },
+      {
+        "level": 1,
+        "move": "Dazzling Gleam"
+      },
+      {
+        "level": 12,
+        "move": "Moonlight"
+      },
+      {
+        "level": 18,
+        "move": "Reflect"
+      },
+      {
+        "level": 22,
+        "move": "Psybeam"
+      },
+      {
+        "level": 26,
+        "move": "Draining Kiss"
+      },
+      {
+        "level": 34,
+        "move": "Power Gem"
+      },
+      {
+        "level": 40,
+        "move": "Light Screen"
+      },
+      {
+        "level": 46,
+        "move": "Psyshock"
+      },
+      {
+        "level": 54,
+        "move": "Safeguard"
+      },
+      {
+        "level": 60,
+        "move": "Psychic"
+      },
+      {
+        "level": 65,
+        "move": "Moonblast"
+      },
+      {
+        "level": 70,
+        "move": "Calm Mind"
+      },
+      {
+        "level": 75,
+        "move": "Mystical Fire"
+      },
+      {
+        "level": 80,
+        "move": "Expanding Force"
+      }
+    ],
+    "hp": 80,
+    "attack": 62,
+    "defense": 90,
+    "speed": 80,
+    "spAttack": 103,
+    "spDefense": 110
+  },
+  {
+    "id": 115,
+    "name": "Latios",
+    "species": "Eon Pokémon",
+    "sprite": "images/wishdex/115.png?v=85483ef5600a",
+    "frameSprite": "images/wishdex/115-frame.png?v=180523058767",
+    "shinySprite": "images/wishdex/115-shiny.png?v=58d5aba4c2d4",
+    "types": [
+      "Dragon",
+      "Fire"
+    ],
+    "height": "2 m",
+    "weight": "60 kg",
+    "abilities": [
+      "Levitate",
+      "Solar Power (Hidden)"
+    ],
+    "description": "Even in hiding, it can detect the locations of others and sense their emotions since it has telepathy. Its intelligence allows it to understand human languages.",
+    "evolutions": [],
+    "moveset": [
+      {
+        "level": 1,
+        "move": "Scary Face"
+      },
+      {
+        "level": 1,
+        "move": "Ember"
+      },
+      {
+        "level": 1,
+        "move": "Dragon Rage"
+      },
+      {
+        "level": 5,
+        "move": "Helping Hand"
+      },
+      {
+        "level": 10,
+        "move": "Morning Sun"
+      },
+      {
+        "level": 15,
+        "move": "Incinerate"
+      },
+      {
+        "level": 20,
+        "move": "Tailwind"
+      },
+      {
+        "level": 25,
+        "move": "Dragon Breath"
+      },
+      {
+        "level": 27,
+        "move": "Flame Charge"
+      },
+      {
+        "level": 30,
+        "move": "Ally Switch"
+      },
+      {
+        "level": 35,
+        "move": "Stored Power"
+      },
+      {
+        "level": 35,
+        "move": "Luster Purge"
+      },
+      {
+        "level": 37,
+        "move": "Heat Wave"
+      },
+      {
+        "level": 40,
+        "move": "Sunny Day"
+      },
+      {
+        "level": 43,
+        "move": "Will-O-Wisp"
+      },
+      {
+        "level": 45,
+        "move": "Dragon Pulse"
+      },
+      {
+        "level": 48,
+        "move": "Flamethrower"
+      },
+      {
+        "level": 50,
+        "move": "Heal Pulse"
+      },
+      {
+        "level": 55,
+        "move": "Simple Beam"
+      },
+      {
+        "level": 60,
+        "move": "Psychic"
+      },
+      {
+        "level": 62,
+        "move": "Fire Blast"
+      },
+      {
+        "level": 65,
+        "move": "Power Split"
+      },
+      {
+        "level": 65,
+        "move": "Flare Blitz"
+      },
+      {
+        "level": 70,
+        "move": "Memento"
+      },
+      {
+        "level": 75,
+        "move": "Dragon Dance"
+      },
+      {
+        "level": 80,
+        "move": "Draco Meteor"
+      },
+      {
+        "level": 85,
+        "move": "Inferno"
+      }
+    ],
+    "hp": 80,
+    "attack": 110,
+    "defense": 70,
+    "speed": 120,
+    "spAttack": 130,
+    "spDefense": 90
+  },
+  {
+    "id": 116,
+    "name": "Latias",
+    "species": "Eon Pokémon",
+    "sprite": "images/wishdex/116.png?v=94d1d4201ce4",
+    "frameSprite": "images/wishdex/116-frame.png?v=829d2cbde384",
+    "shinySprite": "images/wishdex/116-shiny.png?v=9d00ad48b8fb",
+    "types": [
+      "Dragon",
+      "Fire"
+    ],
+    "height": "1.4 m",
+    "weight": "40 kg",
+    "abilities": [
+      "Levitate",
+      "Solar Power (Hidden)"
+    ],
+    "description": "They make a small herd of only several members. They rarely make contact with people or other Pokémon. They disappear if they sense enemies.",
+    "evolutions": [],
+    "moveset": [
+      {
+        "level": 1,
+        "move": "Charm"
+      },
+      {
+        "level": 1,
+        "move": "Ember"
+      },
+      {
+        "level": 1,
+        "move": "Dragon Rage"
+      },
+      {
+        "level": 5,
+        "move": "Helping Hand"
+      },
+      {
+        "level": 10,
+        "move": "Morning Sun"
+      },
+      {
+        "level": 15,
+        "move": "Incinerate"
+      },
+      {
+        "level": 20,
+        "move": "Tailwind"
+      },
+      {
+        "level": 25,
+        "move": "Dragon Breath"
+      },
+      {
+        "level": 27,
+        "move": "Flame Charge"
+      },
+      {
+        "level": 30,
+        "move": "Wish"
+      },
+      {
+        "level": 35,
+        "move": "Stored Power"
+      },
+      {
+        "level": 35,
+        "move": "Mist Ball"
+      },
+      {
+        "level": 37,
+        "move": "Heat Wave"
+      },
+      {
+        "level": 40,
+        "move": "Sunny Day"
+      },
+      {
+        "level": 43,
+        "move": "Will-O-Wisp"
+      },
+      {
+        "level": 45,
+        "move": "Dragon Pulse"
+      },
+      {
+        "level": 48,
+        "move": "Flamethrower"
+      },
+      {
+        "level": 50,
+        "move": "Heal Pulse"
+      },
+      {
+        "level": 55,
+        "move": "Reflect Type"
+      },
+      {
+        "level": 60,
+        "move": "Psychic"
+      },
+      {
+        "level": 62,
+        "move": "Fire Blast"
+      },
+      {
+        "level": 65,
+        "move": "Guard Split"
+      },
+      {
+        "level": 65,
+        "move": "Flare Blitz"
+      },
+      {
+        "level": 70,
+        "move": "Healing Wish"
+      },
+      {
+        "level": 75,
+        "move": "Dragon Dance"
+      },
+      {
+        "level": 80,
+        "move": "Draco Meteor"
+      },
+      {
+        "level": 85,
+        "move": "Inferno"
+      }
+    ],
+    "hp": 80,
+    "attack": 60,
+    "defense": 90,
+    "speed": 110,
+    "spAttack": 130,
+    "spDefense": 130
   }
 ];
