@@ -106,7 +106,7 @@ window.TEAMS_DATA = [
     ],
     "trainerName": "Terra",
     "trainerSprites": [
-      "images/teams/trainers/leader_roxanne.png?v=13f4ff8e616c"
+      "images/teams/trainers/leader_roxanne.png?v=8594feaffc70"
     ]
   },
   {
@@ -246,7 +246,7 @@ window.TEAMS_DATA = [
     ],
     "trainerName": "Renton",
     "trainerSprites": [
-      "images/teams/trainers/leader_brawly.png?v=be96c8a22637"
+      "images/teams/trainers/leader_brawly.png?v=67fab6c3cc57"
     ]
   },
   {
@@ -433,7 +433,7 @@ window.TEAMS_DATA = [
     ],
     "trainerName": "Den",
     "trainerSprites": [
-      "images/teams/trainers/leader_wattson.png?v=e271b0ef245d"
+      "images/teams/trainers/leader_wattson.png?v=a98311c3c868"
     ]
   },
   {
@@ -620,7 +620,7 @@ window.TEAMS_DATA = [
     ],
     "trainerName": "Amaterasu",
     "trainerSprites": [
-      "images/teams/trainers/leader_flannery.png?v=1d6f0d49ad41"
+      "images/teams/trainers/leader_flannery.png?v=8e2cf2531d7e"
     ]
   },
   {
@@ -823,7 +823,7 @@ window.TEAMS_DATA = [
     ],
     "trainerName": "Calendula",
     "trainerSprites": [
-      "images/teams/trainers/leader_norman.png?v=e65e4ecfddc5"
+      "images/teams/trainers/leader_norman.png?v=15afd91d807c"
     ]
   },
   {
@@ -1025,7 +1025,7 @@ window.TEAMS_DATA = [
     ],
     "trainerName": "Taka",
     "trainerSprites": [
-      "images/teams/trainers/leader_winona.png?v=5403a9cf867a"
+      "images/teams/trainers/leader_winona.png?v=9a66e38c87b9"
     ]
   },
   {
@@ -1134,8 +1134,8 @@ window.TEAMS_DATA = [
     ],
     "trainerName": "Soul",
     "trainerSprites": [
-      "images/teams/trainers/soul.png?v=19da8b777c8f",
-      "images/teams/trainers/luna.png?v=fc7603261e3a"
+      "images/teams/trainers/soul.png?v=15d9a793345a",
+      "images/teams/trainers/luna.png?v=8542b5c49878"
     ]
   },
   {
@@ -1336,7 +1336,7 @@ window.TEAMS_DATA = [
     ],
     "trainerName": "Rio",
     "trainerSprites": [
-      "images/teams/trainers/leader_juan.png?v=80f2c354dc21"
+      "images/teams/trainers/leader_juan.png?v=f6c3d55848f3"
     ]
   }
 ];
