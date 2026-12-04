@@ -1486,6 +1486,7 @@ body.light-mode .download-btn.hackdex-download {
 
 .wishdex-grid .pokemon-card-name {
     color: #ffffff;
+    font-family: 'Tiny5', 'Oxanium', cursive;
     font-size: 1.1rem;
     font-weight: 700;
 }
@@ -1941,13 +1942,15 @@ body.light-mode .pokemon-details {
 }
 
 .modal-navigation {
-    position: absolute;
-    top: 15px;
+    position: fixed;
+    top: 50%;
     left: 50%;
-    transform: translateX(-50%);
+    width: min(760px, calc(100vw - 24px));
+    transform: translate(-50%, -50%);
     display: flex;
-    gap: 0.5rem;
-    z-index: 10;
+    justify-content: space-between;
+    pointer-events: none;
+    z-index: 2010;
 }
 
 .modal-nav-button {
@@ -1960,6 +1963,7 @@ body.light-mode .pokemon-details {
     font-size: 1.5rem;
     line-height: 1;
     cursor: pointer;
+    pointer-events: auto;
     transition: background 0.2s ease, color 0.2s ease, opacity 0.2s ease;
 }
 
@@ -2010,7 +2014,7 @@ body.light-mode .pokemon-details {
 .modal .pokemon-info-card {
     background: transparent;
     border: none;
-    padding: 4.5rem 1.5rem 1.5rem;
+    padding: 1.5rem;
     max-width: 100%;
     margin: 0;
 }
@@ -2119,6 +2123,10 @@ body.light-mode .modal .detail-item h4 {
     .modal .pokemon-info-header {
         justify-content: center;
         text-align: center;
+    }
+
+    .modal-navigation {
+        width: calc(100vw - 24px);
     }
     
     .modal .stat {

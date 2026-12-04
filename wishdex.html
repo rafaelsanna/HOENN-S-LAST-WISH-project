@@ -540,12 +540,12 @@
 
     <!-- MODAL (popup) -->
     <div id="pokemon-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modal-pokemon-name">
+        <div class="modal-navigation" aria-label="WishDex navigation">
+            <button type="button" class="modal-nav-button modal-nav-previous" aria-label="Previous Pokémon">←</button>
+            <button type="button" class="modal-nav-button modal-nav-next" aria-label="Next Pokémon">→</button>
+        </div>
         <div class="modal-content">
             <button type="button" class="close-modal" aria-label="Close Pokémon details">&times;</button>
-            <div class="modal-navigation" aria-label="WishDex navigation">
-                <button type="button" class="modal-nav-button modal-nav-previous" aria-label="Previous Pokémon">←</button>
-                <button type="button" class="modal-nav-button modal-nav-next" aria-label="Next Pokémon">→</button>
-            </div>
             <div id="modal-body">
                 <div class="loading">Loading...</div>
             </div>
