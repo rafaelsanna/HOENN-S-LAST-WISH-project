@@ -2138,8 +2138,16 @@ body.light-mode .modal .detail-item h4 {
     }
     
     .modal .pokemon-info-header {
-        justify-content: center;
-        text-align: center;
+        justify-content: flex-start;
+        text-align: left;
+        flex-wrap: nowrap;
+        gap: 1rem;
+        padding-right: 0;
+    }
+
+    .modal .pokemon-title {
+        min-width: 0;
+        flex: 1;
     }
 
     .modal-navigation {
