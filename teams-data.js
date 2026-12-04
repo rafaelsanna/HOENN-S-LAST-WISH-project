@@ -107,7 +107,8 @@ window.TEAMS_DATA = [
     "trainerName": "Terra",
     "trainerSprites": [
       "images/teams/trainers/leader_roxanne.png?v=8594feaffc70"
-    ]
+    ],
+    "badgeSprite": "images/teams/badges/stone.png?v=afbf2c938ac7"
   },
   {
     "id": "brawly",
@@ -120,7 +121,7 @@ window.TEAMS_DATA = [
         "name": "Mankey",
         "item": null,
         "level": 22,
-        "ability": null,
+        "ability": "Vital Spirit",
         "ball": "Heavy Ball",
         "shiny": false,
         "moves": [
@@ -150,7 +151,7 @@ window.TEAMS_DATA = [
         "name": "Heracross",
         "item": null,
         "level": 23,
-        "ability": null,
+        "ability": "Swarm",
         "ball": "Heavy Ball",
         "shiny": false,
         "moves": [
@@ -247,7 +248,8 @@ window.TEAMS_DATA = [
     "trainerName": "Renton",
     "trainerSprites": [
       "images/teams/trainers/leader_brawly.png?v=67fab6c3cc57"
-    ]
+    ],
+    "badgeSprite": "images/teams/badges/knuckle.png?v=317ad588d095"
   },
   {
     "id": "wattson",
@@ -290,7 +292,7 @@ window.TEAMS_DATA = [
         "name": "Volbeat",
         "item": null,
         "level": 32,
-        "ability": null,
+        "ability": "Volt Absorb",
         "ball": "Fast Ball",
         "shiny": false,
         "moves": [
@@ -305,7 +307,7 @@ window.TEAMS_DATA = [
         "name": "Magnezone",
         "item": null,
         "level": 33,
-        "ability": null,
+        "ability": "Magnet Pull",
         "ball": "Fast Ball",
         "shiny": false,
         "moves": [
@@ -320,7 +322,7 @@ window.TEAMS_DATA = [
         "name": "Politoed",
         "item": "Sitrus Berry",
         "level": 34,
-        "ability": null,
+        "ability": "Volt Absorb",
         "ball": "Fast Ball",
         "shiny": false,
         "moves": [
@@ -434,7 +436,8 @@ window.TEAMS_DATA = [
     "trainerName": "Den",
     "trainerSprites": [
       "images/teams/trainers/leader_wattson.png?v=a98311c3c868"
-    ]
+    ],
+    "badgeSprite": "images/teams/badges/dynamo.png?v=1722f8da5985"
   },
   {
     "id": "flannery",
@@ -447,7 +450,7 @@ window.TEAMS_DATA = [
         "name": "Granbull",
         "item": null,
         "level": 41,
-        "ability": null,
+        "ability": "Intimidate",
         "ball": "Love Ball",
         "shiny": false,
         "moves": [
@@ -462,7 +465,7 @@ window.TEAMS_DATA = [
         "name": "Arcanine",
         "item": null,
         "level": 40,
-        "ability": null,
+        "ability": "Intimidate",
         "ball": "Love Ball",
         "shiny": false,
         "moves": [
@@ -477,7 +480,7 @@ window.TEAMS_DATA = [
         "name": "Flareon",
         "item": null,
         "level": 40,
-        "ability": null,
+        "ability": "Flash Fire",
         "ball": "Love Ball",
         "shiny": false,
         "moves": [
@@ -492,7 +495,7 @@ window.TEAMS_DATA = [
         "name": "Houndoom",
         "item": null,
         "level": 40,
-        "ability": null,
+        "ability": "Unnerve",
         "ball": "Love Ball",
         "shiny": false,
         "moves": [
@@ -507,7 +510,7 @@ window.TEAMS_DATA = [
         "name": "Ninetales",
         "item": "Sitrus Berry",
         "level": 42,
-        "ability": null,
+        "ability": "Flash Fire",
         "ball": "Love Ball",
         "shiny": false,
         "moves": [
@@ -621,7 +624,8 @@ window.TEAMS_DATA = [
     "trainerName": "Amaterasu",
     "trainerSprites": [
       "images/teams/trainers/leader_flannery.png?v=8e2cf2531d7e"
-    ]
+    ],
+    "badgeSprite": "images/teams/badges/heat.png?v=b13964268265"
   },
   {
     "id": "norman",
@@ -648,7 +652,7 @@ window.TEAMS_DATA = [
         "name": "Ambipom",
         "item": null,
         "level": 43,
-        "ability": null,
+        "ability": "Technician",
         "ball": "Heal Ball",
         "shiny": false,
         "moves": [
@@ -663,7 +667,7 @@ window.TEAMS_DATA = [
         "name": "Porygon2",
         "item": null,
         "level": 44,
-        "ability": null,
+        "ability": "Trace",
         "ball": "Heal Ball",
         "shiny": false,
         "moves": [
@@ -678,7 +682,7 @@ window.TEAMS_DATA = [
         "name": "Chansey",
         "item": "Eviolite",
         "level": 44,
-        "ability": null,
+        "ability": "Natural Cure",
         "ball": "Heal Ball",
         "shiny": false,
         "moves": [
@@ -694,7 +698,7 @@ window.TEAMS_DATA = [
         "name": "Munchlax",
         "item": "Eviolite",
         "level": 43,
-        "ability": null,
+        "ability": "Pickup",
         "ball": "Heal Ball",
         "shiny": false,
         "moves": [
@@ -824,7 +828,8 @@ window.TEAMS_DATA = [
     "trainerName": "Calendula",
     "trainerSprites": [
       "images/teams/trainers/leader_norman.png?v=15afd91d807c"
-    ]
+    ],
+    "badgeSprite": "images/teams/badges/balance.png?v=8c7986646ec3"
   },
   {
     "id": "winona",
@@ -837,7 +842,7 @@ window.TEAMS_DATA = [
         "name": "Wigglytuff",
         "item": null,
         "level": 47,
-        "ability": null,
+        "ability": "Cute Charm",
         "ball": "Quick Ball",
         "shiny": false,
         "moves": [
@@ -852,7 +857,7 @@ window.TEAMS_DATA = [
         "name": "Altaria",
         "item": null,
         "level": 48,
-        "ability": null,
+        "ability": "Natural Cure",
         "ball": "Quick Ball",
         "shiny": false,
         "moves": [
@@ -867,7 +872,7 @@ window.TEAMS_DATA = [
         "name": "Gliscor",
         "item": null,
         "level": 48,
-        "ability": null,
+        "ability": "Hyper Cutter",
         "ball": "Quick Ball",
         "shiny": false,
         "moves": [
@@ -882,7 +887,7 @@ window.TEAMS_DATA = [
         "name": "Mantine",
         "item": null,
         "level": 48,
-        "ability": null,
+        "ability": "Swift Swim",
         "ball": "Quick Ball",
         "shiny": false,
         "moves": [
@@ -897,7 +902,7 @@ window.TEAMS_DATA = [
         "name": "Tropius",
         "item": null,
         "level": 49,
-        "ability": null,
+        "ability": "Chlorophyll",
         "ball": "Quick Ball",
         "shiny": false,
         "moves": [
@@ -1026,20 +1031,21 @@ window.TEAMS_DATA = [
     "trainerName": "Taka",
     "trainerSprites": [
       "images/teams/trainers/leader_winona.png?v=9a66e38c87b9"
-    ]
+    ],
+    "badgeSprite": "images/teams/badges/feather.png?v=aabb226430bc"
   },
   {
     "id": "soul-luna",
     "name": "Soul & Luna",
     "gym": "Mossdeep Gym",
     "badge": "Mind Badge",
-    "type": "Psychic",
+    "type": "Fairy & Dark",
     "casual": [
       {
         "name": "Sylveon",
         "item": null,
         "level": 58,
-        "ability": null,
+        "ability": "Cute Charm",
         "ball": "Dream Ball",
         "shiny": false,
         "moves": [
@@ -1048,13 +1054,14 @@ window.TEAMS_DATA = [
           "Wish",
           "Helping Hand"
         ],
+        "trainer": "Soul",
         "sprite": "images/teams/pokemon/sylveon.png?v=15f5ba20f66a"
       },
       {
         "name": "Clefable",
         "item": null,
         "level": 58,
-        "ability": null,
+        "ability": "Cute Charm",
         "ball": "Dream Ball",
         "shiny": false,
         "moves": [
@@ -1063,6 +1070,7 @@ window.TEAMS_DATA = [
           "Healing Wish",
           "Moonlight"
         ],
+        "trainer": "Soul",
         "sprite": "images/teams/pokemon/clefable.png?v=0eb99c6f3288"
       },
       {
@@ -1078,7 +1086,57 @@ window.TEAMS_DATA = [
           "Shadow Ball",
           "Protect"
         ],
+        "trainer": "Soul",
         "sprite": "images/teams/pokemon/gorebyss.png?v=5224442e9231",
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=1ea1d0027ca1"
+      },
+      {
+        "name": "Umbreon",
+        "item": null,
+        "level": 58,
+        "ability": "Synchronize",
+        "ball": "Moon Ball",
+        "shiny": false,
+        "moves": [
+          "Wish",
+          "Protect",
+          "Helping Hand",
+          "Foul Play"
+        ],
+        "trainer": "Luna",
+        "sprite": "images/teams/pokemon/umbreon.png?v=1b1f40ea9588"
+      },
+      {
+        "name": "Absol",
+        "item": null,
+        "level": 58,
+        "ability": "Pressure",
+        "ball": "Moon Ball",
+        "shiny": false,
+        "moves": [
+          "Protect",
+          "Play Rough",
+          "Sucker Punch",
+          "Night Slash"
+        ],
+        "trainer": "Luna",
+        "sprite": "images/teams/pokemon/absol.png?v=8aaa58bf2525"
+      },
+      {
+        "name": "Huntail",
+        "item": "Sitrus Berry",
+        "level": 58,
+        "ability": "Strong Jaw",
+        "ball": "Moon Ball",
+        "shiny": false,
+        "moves": [
+          "Protect",
+          "Crunch",
+          "Poltergeist",
+          "Shadow Sneak"
+        ],
+        "trainer": "Luna",
+        "sprite": "images/teams/pokemon/huntail.png?v=c2e3d20003ec",
         "itemSprite": "images/teams/items/sitrus_berry.png?v=1ea1d0027ca1"
       }
     ],
@@ -1096,6 +1154,7 @@ window.TEAMS_DATA = [
           "Psyshock",
           "Shadow Ball"
         ],
+        "trainer": "Soul",
         "sprite": "images/teams/pokemon/sylveon.png?v=15f5ba20f66a",
         "itemSprite": "images/teams/items/assault_vest.png?v=fc6a6966e146"
       },
@@ -1112,6 +1171,7 @@ window.TEAMS_DATA = [
           "Moonblast",
           "Helping Hand"
         ],
+        "trainer": "Soul",
         "sprite": "images/teams/pokemon/clefable.png?v=0eb99c6f3288",
         "itemSprite": "images/teams/items/ability_shield.png?v=66812b4ee0f3"
       },
@@ -1128,15 +1188,68 @@ window.TEAMS_DATA = [
           "Shadow Ball",
           "Protect"
         ],
+        "trainer": "Soul",
         "sprite": "images/teams/pokemon/gorebyss.png?v=5224442e9231",
         "itemSprite": "images/teams/items/focus_sash.png?v=33608ceb9e98"
+      },
+      {
+        "name": "Umbreon",
+        "item": "Leftovers",
+        "level": 55,
+        "ability": "Synchronize",
+        "ball": "Moon Ball",
+        "shiny": false,
+        "moves": [
+          "Wish",
+          "Protect",
+          "Helping Hand",
+          "Foul Play"
+        ],
+        "trainer": "Luna",
+        "sprite": "images/teams/pokemon/umbreon.png?v=1b1f40ea9588",
+        "itemSprite": "images/teams/items/leftovers.png?v=8e23ed4a6f0b"
+      },
+      {
+        "name": "Absol",
+        "item": "Life Orb",
+        "level": 55,
+        "ability": "Magic Bounce",
+        "ball": "Moon Ball",
+        "shiny": false,
+        "moves": [
+          "Swords Dance",
+          "Sucker Punch",
+          "Knock Off",
+          "Close Combat"
+        ],
+        "trainer": "Luna",
+        "sprite": "images/teams/pokemon/absol.png?v=8aaa58bf2525",
+        "itemSprite": "images/teams/items/life_orb.png?v=58af6ebcb0e0"
+      },
+      {
+        "name": "Huntail",
+        "item": "White Herb",
+        "level": 55,
+        "ability": "Strong Jaw",
+        "ball": "Moon Ball",
+        "shiny": false,
+        "moves": [
+          "Shell Smash",
+          "Crunch",
+          "Poltergeist",
+          "Shadow Sneak"
+        ],
+        "trainer": "Luna",
+        "sprite": "images/teams/pokemon/huntail.png?v=c2e3d20003ec",
+        "itemSprite": "images/teams/items/in_battle_herb.png?v=b6588c9a4dad"
       }
     ],
     "trainerName": "Soul",
     "trainerSprites": [
       "images/teams/trainers/soul.png?v=15d9a793345a",
       "images/teams/trainers/luna.png?v=8542b5c49878"
-    ]
+    ],
+    "badgeSprite": "images/teams/badges/mind.png?v=944b852db115"
   },
   {
     "id": "juan",
@@ -1149,7 +1262,7 @@ window.TEAMS_DATA = [
         "name": "Pelipper",
         "item": null,
         "level": 59,
-        "ability": null,
+        "ability": "Keen Eye",
         "ball": "Dive Ball",
         "shiny": false,
         "moves": [
@@ -1164,7 +1277,7 @@ window.TEAMS_DATA = [
         "name": "Venusaur",
         "item": null,
         "level": 59,
-        "ability": null,
+        "ability": "Torrent",
         "ball": "Dive Ball",
         "shiny": false,
         "moves": [
@@ -1179,7 +1292,7 @@ window.TEAMS_DATA = [
         "name": "Ludicolo",
         "item": null,
         "level": 60,
-        "ability": null,
+        "ability": "Swift Swim",
         "ball": "Dive Ball",
         "shiny": false,
         "moves": [
@@ -1194,7 +1307,7 @@ window.TEAMS_DATA = [
         "name": "Starmie",
         "item": null,
         "level": 61,
-        "ability": null,
+        "ability": "Illuminate",
         "ball": "Dive Ball",
         "shiny": false,
         "moves": [
@@ -1209,7 +1322,7 @@ window.TEAMS_DATA = [
         "name": "Lanturn",
         "item": null,
         "level": 61,
-        "ability": null,
+        "ability": "Volt Absorb",
         "ball": "Dive Ball",
         "shiny": false,
         "moves": [
@@ -1224,7 +1337,7 @@ window.TEAMS_DATA = [
         "name": "Cursola",
         "item": null,
         "level": 62,
-        "ability": null,
+        "ability": "Weak Armor",
         "ball": "Dive Ball",
         "shiny": false,
         "moves": [
@@ -1337,6 +1450,7 @@ window.TEAMS_DATA = [
     "trainerName": "Rio",
     "trainerSprites": [
       "images/teams/trainers/leader_juan.png?v=f6c3d55848f3"
-    ]
+    ],
+    "badgeSprite": "images/teams/badges/rain.png?v=b8770df1979c"
   }
 ];

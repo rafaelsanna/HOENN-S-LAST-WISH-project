@@ -56,6 +56,23 @@
                 '</article>';
         }
 
+        function renderMembers(members) {
+            const grouped = new Map();
+            members.forEach(function (member) {
+                const groupName = member.trainer || '';
+                if (!grouped.has(groupName)) grouped.set(groupName, []);
+                grouped.get(groupName).push(member);
+            });
+            if (grouped.size <= 1) {
+                return '<div class="team-members-grid">' + members.map(renderMember).join('') + '</div>';
+            }
+            return '<div class="team-opponent-groups">' + Array.from(grouped.entries()).map(function (group) {
+                return '<section class="team-opponent-group"><h3>' + escapeHtml(group[0]) +
+                    "'s team</h3><div class=\"team-members-grid\">" + group[1].map(renderMember).join('') +
+                    '</div></section>';
+            }).join('') + '</div>';
+        }
+
         function renderTeam(leader) {
             const members = leader[currentMode] || [];
             const modeLabel = currentMode === 'casual' ? 'Casual' : 'Hard';
@@ -69,11 +86,13 @@
                 '<div class="team-trainer-portrait">' + renderTrainerSprites(leader) + '</div>' +
                 '<div class="team-modal-title"><p class="team-kicker">' + escapeHtml(leader.gym) +
                 '</p><h2 id="team-modal-title">' + escapeHtml(leader.name) + '</h2>' +
-                '<p class="team-badge">' + escapeHtml(leader.badge) + ' · ' + escapeHtml(leader.type) + ' specialist</p></div>' +
+                '<p class="team-badge"><img src="' + escapeHtml(leader.badgeSprite) + '" alt="" class="team-badge-sprite" width="32" height="32">' +
+                escapeHtml(leader.badge) + ' · ' + escapeHtml(leader.type) +
+                (leader.type.indexOf('&') !== -1 ? ' specialists' : ' specialist') + '</p></div>' +
                 '</div>' +
                 '<div class="team-modal-controls"><div class="team-mode-switch" role="group" aria-label="Battle difficulty">' + modeButtons + '</div>' +
                 '<p class="team-mode-label">' + modeLabel + ' team</p></div>' +
-                '<div class="team-members-grid">' + members.map(renderMember).join('') + '</div>';
+                renderMembers(members);
         }
 
         function openTeam(id, card) {
