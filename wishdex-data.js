@@ -7,6 +7,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/01.png?v=b351645e8973",
     "frameSprite": "images/wishdex/01-frame.png?v=2548fc0f78d3",
     "shinySprite": "images/wishdex/01-shiny.png?v=3401171697b2",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Poison"
     ],
@@ -132,6 +135,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/02.png?v=9efd53516b44",
     "frameSprite": "images/wishdex/02-frame.png?v=b9b3fba1ae41",
     "shinySprite": "images/wishdex/02-shiny.png?v=5429c437af4e",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Poison"
     ],
@@ -269,6 +275,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/03.png?v=b113a71a04fe",
     "frameSprite": "images/wishdex/03-frame.png?v=8f3d749f5a46",
     "shinySprite": "images/wishdex/03-shiny.png?v=b0c5346513ea",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Poison",
       "Dragon"
@@ -422,6 +431,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/04.png?v=5f380f506b47",
     "frameSprite": "images/wishdex/04-frame.png?v=6a2e177de21f",
     "shinySprite": "images/wishdex/04-shiny.png?v=bd3d44d68cef",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Grass"
     ],
@@ -522,6 +534,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/05.png?v=5fcad492db3f",
     "frameSprite": "images/wishdex/05-frame.png?v=1f0ebbeb8483",
     "shinySprite": "images/wishdex/05-shiny.png?v=b1a3c467c49c",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Grass"
     ],
@@ -646,6 +661,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/06.png?v=cbc1b768debd",
     "frameSprite": "images/wishdex/06-frame.png?v=84725f19b9b4",
     "shinySprite": "images/wishdex/06-shiny.png?v=555f051f09f5",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Grass",
       "Flying"
@@ -766,6 +784,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/07.png?v=63c2d13565b3",
     "frameSprite": "images/wishdex/07-frame.png?v=0403db1ec84d",
     "shinySprite": "images/wishdex/07-shiny.png?v=a44cf9acb4e0",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Dark",
       "Ground"
@@ -884,6 +905,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/08.png?v=e82f81c3dee1",
     "frameSprite": "images/wishdex/08-frame.png?v=fbd34c0bd38f",
     "shinySprite": "images/wishdex/08-shiny.png?v=987e5d5d55ae",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Dark",
       "Ground"
@@ -1010,6 +1034,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/09.png?v=0624852a3557",
     "frameSprite": "images/wishdex/09-frame.png?v=e8e6620f1907",
     "shinySprite": "images/wishdex/09-shiny.png?v=6c72895b5122",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Dark",
       "Ground"
@@ -1135,6 +1162,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/10.png?v=e77ba93867ad",
     "frameSprite": "images/wishdex/10-frame.png?v=b8c75926b68d",
     "shinySprite": "images/wishdex/10-shiny.png?v=986a569eb033",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Flying",
       "Psychic"
@@ -1217,6 +1247,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/11.png?v=4dc54d5c52a6",
     "frameSprite": "images/wishdex/11-frame.png?v=11d60d179857",
     "shinySprite": "images/wishdex/11-shiny.png?v=f74b7ba7ee34",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Flying",
       "Psychic"
@@ -1335,6 +1368,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/12.png?v=912989b49a00",
     "frameSprite": "images/wishdex/12-frame.png?v=4c20ca88652a",
     "shinySprite": "images/wishdex/12-shiny.png?v=1f72710d67fd",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Flying",
       "Psychic"
@@ -1452,6 +1488,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/13.png?v=1b7024204c3f",
     "frameSprite": "images/wishdex/13-frame.png?v=8af62f10e27e",
     "shinySprite": "images/wishdex/13-shiny.png?v=aa0f143d8806",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Ground",
       "Normal"
@@ -1558,6 +1597,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/14.png?v=7fb1d1038095",
     "frameSprite": "images/wishdex/14-frame.png?v=4c7139686745",
     "shinySprite": "images/wishdex/14-shiny.png?v=004fc54d611f",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Ground",
       "Fighting"
@@ -1675,6 +1717,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/15.png?v=853d4c5bdb7f",
     "frameSprite": "images/wishdex/15-frame.png?v=fdf84d07b983",
     "shinySprite": "images/wishdex/15-shiny.png?v=8d28b3206c45",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Bug",
       "Normal"
@@ -1741,6 +1786,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/16.png?v=1faef9799600",
     "frameSprite": "images/wishdex/16-frame.png?v=8040a7f51b96",
     "shinySprite": "images/wishdex/16-shiny.png?v=28304549a7f4",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Bug",
       "Normal"
@@ -1781,6 +1829,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/17.png?v=c179f3e2473f",
     "frameSprite": "images/wishdex/17-frame.png?v=9a63b6dd6b61",
     "shinySprite": "images/wishdex/17-shiny.png?v=a2696ea53421",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Bug",
       "Normal"
@@ -1821,6 +1872,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/18.png?v=2dc41a77bb82",
     "frameSprite": "images/wishdex/18-frame.png?v=10e6a341283c",
     "shinySprite": "images/wishdex/18-shiny.png?v=0201ce18148e",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Bug",
       "Fairy"
@@ -1962,6 +2016,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/19.png?v=9d114ed576d7",
     "frameSprite": "images/wishdex/19-frame.png?v=88c300f9cca8",
     "shinySprite": "images/wishdex/19-shiny.png?v=e6f071ddd245",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Bug",
       "Psychic"
@@ -2103,6 +2160,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/20.png?v=f6727e082243",
     "frameSprite": "images/wishdex/20-frame.png?v=2d480e0663b2",
     "shinySprite": "images/wishdex/20-shiny.png?v=cf9a64cad3f1",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Grass",
       "Fairy"
@@ -2220,6 +2280,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/21.png?v=ef13e51dd1e0",
     "frameSprite": "images/wishdex/21-frame.png?v=43d121178df5",
     "shinySprite": "images/wishdex/21-shiny.png?v=ad776243ff9e",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Grass",
       "Fairy"
@@ -2349,6 +2412,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/22.png?v=095073374f4d",
     "frameSprite": "images/wishdex/22-frame.png?v=916000baaba2",
     "shinySprite": "images/wishdex/22-shiny.png?v=e730d2aa8375",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Grass",
       "Fairy"
@@ -2470,6 +2536,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/23.png?v=daa27fd8a576",
     "frameSprite": "images/wishdex/23-frame.png?v=a3097af514c4",
     "shinySprite": "images/wishdex/23-shiny.png?v=eec8a579e848",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Poison",
       "Fairy"
@@ -2611,6 +2680,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/24.png?v=cca8e80156a2",
     "frameSprite": "images/wishdex/24-frame.png?v=f410064ff078",
     "shinySprite": "images/wishdex/24-shiny.png?v=80bb6b59d9e2",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Poison",
       "Steel"
@@ -2717,6 +2789,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/25.png?v=b63acf637480",
     "frameSprite": "images/wishdex/25-frame.png?v=ec91ec28a1b8",
     "shinySprite": "images/wishdex/25-shiny.png?v=33c57e269e11",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Poison",
       "Steel"
@@ -2831,6 +2906,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/26.png?v=e6254f66cd1f",
     "frameSprite": "images/wishdex/26-frame.png?v=8dcd9a799489",
     "shinySprite": "images/wishdex/26-shiny.png?v=17f6ae81c05b",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Poison",
       "Steel"
@@ -2940,6 +3018,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/27.png?v=fff4d981128c",
     "frameSprite": "images/wishdex/27-frame.png?v=adeca1f1d107",
     "shinySprite": "images/wishdex/27-shiny.png?v=d63da108a05d",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Fairy"
     ],
@@ -3008,6 +3089,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/28.png?v=8eff646acc9c",
     "frameSprite": "images/wishdex/28-frame.png?v=1c649858f15a",
     "shinySprite": "images/wishdex/28-shiny.png?v=0a41d0b35192",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Fairy",
       "Ice"
@@ -3113,6 +3197,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/29.png?v=eba0123f0aa1",
     "frameSprite": "images/wishdex/29-frame.png?v=83054694caba",
     "shinySprite": "images/wishdex/29-shiny.png?v=215f9362418b",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Fairy",
       "Ice"
@@ -3213,6 +3300,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/30.png?v=17f8cca2297d",
     "frameSprite": "images/wishdex/30-frame.png?v=3047c26caa62",
     "shinySprite": "images/wishdex/30-shiny.png?v=6f47aa9caabc",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Normal",
       "Steel"
@@ -3375,6 +3465,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/31.png?v=20f7a81e5053",
     "frameSprite": "images/wishdex/31-frame.png?v=88d7782a1a38",
     "shinySprite": "images/wishdex/31-shiny.png?v=8911904d70e6",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Normal",
       "Steel"
@@ -3548,6 +3641,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/32.png?v=2bd8e39f027b",
     "frameSprite": "images/wishdex/32-frame.png?v=a1ae2f04757a",
     "shinySprite": "images/wishdex/32-shiny.png?v=ea60a4d20ab0",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Flying",
       "Fairy"
@@ -3658,6 +3754,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/33.png?v=4043612561da",
     "frameSprite": "images/wishdex/33-frame.png?v=62188f027274",
     "shinySprite": "images/wishdex/33-shiny.png?v=bbb9b7fa8b8a",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Flying",
       "Fairy"
@@ -3808,6 +3907,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/34.png?v=7c8a866bccb0",
     "frameSprite": "images/wishdex/34-frame.png?v=bb947790a101",
     "shinySprite": "images/wishdex/34-shiny.png?v=72e77734d91b",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Flying",
       "Fairy"
@@ -3953,6 +4055,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/35.png?v=3ea64d845594",
     "frameSprite": "images/wishdex/35-frame.png?v=0c9d9f126df0",
     "shinySprite": "images/wishdex/35-shiny.png?v=f07d22d0bc72",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Ghost",
       "Fire"
@@ -4019,6 +4124,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/36.png?v=ce80831b335c",
     "frameSprite": "images/wishdex/36-frame.png?v=9138b14d173e",
     "shinySprite": "images/wishdex/36-shiny.png?v=c8b7cf5f0456",
+    "spriteArtists": [
+      "Eric Serbinenko"
+    ],
     "types": [
       "Ghost",
       "Fire"
@@ -4104,6 +4212,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/37.png?v=37d1904996b1",
     "frameSprite": "images/wishdex/37-frame.png?v=b8a2f54354d9",
     "shinySprite": "images/wishdex/37-shiny.png?v=aa64cbbbf128",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Water",
       "Ground"
@@ -4195,6 +4306,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/39.png?v=de5f273b180a",
     "frameSprite": "images/wishdex/39-frame.png?v=b0a354902b3e",
     "shinySprite": "images/wishdex/39-shiny.png?v=e27035ca9f56",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Water",
       "Electric"
@@ -4297,6 +4411,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/40.png?v=569a660b2ca4",
     "frameSprite": "images/wishdex/40-frame.png?v=5a8a83c838a5",
     "shinySprite": "images/wishdex/40-shiny.png?v=f0f41a4281c0",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Water",
       "Electric"
@@ -4407,6 +4524,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/41.png?v=540b9196e27a",
     "frameSprite": "images/wishdex/41-frame.png?v=7c66fb197848",
     "shinySprite": "images/wishdex/41-shiny.png?v=81b586210924",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Electric",
       "Fighting"
@@ -4548,6 +4668,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/42.png?v=6d8ebc9b56a4",
     "frameSprite": "images/wishdex/42-frame.png?v=f19ec7fc3db7",
     "shinySprite": "images/wishdex/42-shiny.png?v=b854c19f420d",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Water",
       "Electric"
@@ -4697,6 +4820,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/43.png?v=25dee15dc7ac",
     "frameSprite": "images/wishdex/43-frame.png?v=6c55650924e8",
     "shinySprite": "images/wishdex/43-shiny.png?v=10c59b670ad5",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Dark"
     ],
@@ -4825,6 +4951,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/44.png?v=5f28dab8dd8b",
     "frameSprite": "images/wishdex/44-frame.png?v=21d395bb5aa2",
     "shinySprite": "images/wishdex/44-shiny.png?v=bc1c9b287cb7",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Rock",
       "Psychic"
@@ -4943,6 +5072,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/45.png?v=a3ed228154d4",
     "frameSprite": "images/wishdex/45-frame.png?v=803b96a21f6c",
     "shinySprite": "images/wishdex/45-shiny.png?v=c340284a60c5",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Steel",
       "Psychic"
@@ -5084,6 +5216,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/46.png?v=dd9b0b3c263a",
     "frameSprite": "images/wishdex/46-frame.png?v=3d322cab9954",
     "shinySprite": "images/wishdex/46-shiny.png?v=4d2f11ebc016",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Fire"
     ],
@@ -5209,6 +5344,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/47.png?v=d8b636cf52e6",
     "frameSprite": "images/wishdex/47-frame.png?v=5dfafc380f93",
     "shinySprite": "images/wishdex/47-shiny.png?v=a6a82214b810",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Fire"
     ],
@@ -5325,6 +5463,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/48.png?v=fe5dcd54e335",
     "frameSprite": "images/wishdex/48-frame.png?v=4a1a5da80894",
     "shinySprite": "images/wishdex/48-shiny.png?v=47598517e61f",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Rock",
       "Dark"
@@ -5439,6 +5580,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/49.png?v=359784e927c1",
     "frameSprite": "images/wishdex/49-frame.png?v=ff7cd2ca2e9b",
     "shinySprite": "images/wishdex/49-shiny.png?v=a29ee695e9c2",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Rock",
       "Dark"
@@ -5556,6 +5700,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/50.png?v=54cfe544f7e1",
     "frameSprite": "images/wishdex/50-frame.png?v=163c047468b1",
     "shinySprite": "images/wishdex/50-shiny.png?v=36177a7caa92",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Fire",
       "Steel"
@@ -5654,6 +5801,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/51.png?v=f017480a4ea7",
     "frameSprite": "images/wishdex/51-frame.png?v=f19d49f41d22",
     "shinySprite": "images/wishdex/51-shiny.png?v=fe2d894aa6af",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Fire",
       "Steel"
@@ -5780,6 +5930,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/52.png?v=b5fa7d4c91e1",
     "frameSprite": "images/wishdex/52-frame.png?v=376767409cdd",
     "shinySprite": "images/wishdex/52-shiny.png?v=4ae7ae2c9d78",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Fire",
       "Steel"
@@ -5921,6 +6074,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/53.png?v=844222fd52cb",
     "frameSprite": "images/wishdex/53-frame.png?v=b6581b06e2bc",
     "shinySprite": "images/wishdex/53-shiny.png?v=f996499440e9",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Poison"
     ],
@@ -6034,6 +6190,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/54.png?v=67cf31a4915c",
     "frameSprite": "images/wishdex/54-frame.png?v=69873233fa3f",
     "shinySprite": "images/wishdex/54-shiny.png?v=cb9b0c564230",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Poison",
       "Rock"
@@ -6151,6 +6310,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/55.png?v=b370bb07c804",
     "frameSprite": "images/wishdex/55-frame.png?v=6f0316902bd5",
     "shinySprite": "images/wishdex/55-shiny.png?v=b82d558f4186",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Water"
     ],
@@ -6268,6 +6430,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/56.png?v=d8f4ab037bf1",
     "frameSprite": "images/wishdex/56-frame.png?v=fc8f34681ee1",
     "shinySprite": "images/wishdex/56-shiny.png?v=35d9859237c9",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Water",
       "Rock"
@@ -6413,6 +6578,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/57.png?v=e67f2ed16c6d",
     "frameSprite": "images/wishdex/57-frame.png?v=c6e5c782d30e",
     "shinySprite": "images/wishdex/57-shiny.png?v=f19f0e54dcea",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Ice",
       "Normal"
@@ -6527,6 +6695,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/58.png?v=68231e4facaa",
     "frameSprite": "images/wishdex/58-frame.png?v=f7402abde2a6",
     "shinySprite": "images/wishdex/58-shiny.png?v=55cc2bd607ed",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Ice",
       "Dark"
@@ -6648,6 +6819,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/59.png?v=fb944e95b57b",
     "frameSprite": "images/wishdex/59-frame.png?v=d20620ef9abe",
     "shinySprite": "images/wishdex/59-shiny.png?v=0a308e2a57b1",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Fire"
     ],
@@ -6773,6 +6947,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/60.png?v=22549e2d4fac",
     "frameSprite": "images/wishdex/60-frame.png?v=efe9c6642ee6",
     "shinySprite": "images/wishdex/60-shiny.png?v=f96b98f8f270",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Fire",
       "Ground"
@@ -6914,6 +7091,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/61.png?v=f924b139dfff",
     "frameSprite": "images/wishdex/61-frame.png?v=70ca65660d3b",
     "shinySprite": "images/wishdex/61-shiny.png?v=27041f9af394",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Ghost"
     ],
@@ -7063,6 +7243,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/62.png?v=61e4b278501a",
     "frameSprite": "images/wishdex/62-frame.png?v=75849c447a6c",
     "shinySprite": "images/wishdex/62-shiny.png?v=2e3429be811a",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Ghost"
     ],
@@ -7223,6 +7406,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/63.png?v=b9d814d35e3f",
     "frameSprite": "images/wishdex/63-frame.png?v=1c0fdda4a709",
     "shinySprite": "images/wishdex/63-shiny.png?v=e7ce7359b178",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Fire",
       "Fairy"
@@ -7361,6 +7547,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/64.png?v=edf0d7a81a25",
     "frameSprite": "images/wishdex/64-frame.png?v=001fabfa4252",
     "shinySprite": "images/wishdex/64-shiny.png?v=913ead347eea",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Fire",
       "Fairy"
@@ -7510,6 +7699,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/65.png?v=208e1ee4fe8b",
     "frameSprite": "images/wishdex/65-frame.png?v=1c0b78a601d8",
     "shinySprite": "images/wishdex/65-shiny.png?v=847eecc7e131",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Fire"
     ],
@@ -7615,6 +7807,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/66.png?v=e0c2c6d2b8e4",
     "frameSprite": "images/wishdex/66-frame.png?v=c416f854c7ce",
     "shinySprite": "images/wishdex/66-shiny.png?v=66729f82d6bb",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Fire",
       "Fighting"
@@ -7744,6 +7939,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/67.png?v=1005fa3f6a52",
     "frameSprite": "images/wishdex/67-frame.png?v=88555d8afa33",
     "shinySprite": "images/wishdex/67-shiny.png?v=95baaacfe5ad",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Normal"
     ],
@@ -7860,6 +8058,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/68.png?v=97324af2bcc6",
     "frameSprite": "images/wishdex/68-frame.png?v=4c81800ed9b3",
     "shinySprite": "images/wishdex/68-shiny.png?v=091c693f2a2f",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Bug",
       "Dark"
@@ -7985,6 +8186,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/69.png?v=d1243ea4e6ee",
     "frameSprite": "images/wishdex/69-frame.png?v=ce794db9c517",
     "shinySprite": "images/wishdex/69-shiny.png?v=2160ebbd059a",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Dragon",
       "Water"
@@ -8145,6 +8349,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/70.png?v=d2b95ff8e1db",
     "frameSprite": "images/wishdex/70-frame.png?v=737dcb145e41",
     "shinySprite": "images/wishdex/70-shiny.png?v=f84952b6678f",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Grass",
       "Water"
@@ -8246,6 +8453,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/71.png?v=4dacad7d6046",
     "frameSprite": "images/wishdex/71-frame.png?v=ee3fab01e6dd",
     "shinySprite": "images/wishdex/71-shiny.png?v=bd3ef3665467",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Poison",
       "Fairy"
@@ -8371,6 +8581,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/72.png?v=342f28bf5943",
     "frameSprite": "images/wishdex/72-frame.png?v=207425e35870",
     "shinySprite": "images/wishdex/72-shiny.png?v=91a306f54ec7",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Ice"
     ],
@@ -8471,6 +8684,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/73.png?v=6f0bf55d8b88",
     "frameSprite": "images/wishdex/73-frame.png?v=8c850e937b5d",
     "shinySprite": "images/wishdex/73-shiny.png?v=55c41e13a3de",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Water",
       "Fairy"
@@ -8628,6 +8844,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/74.png?v=9d01980c3e1a",
     "frameSprite": "images/wishdex/74-frame.png?v=e44ee0ef927f",
     "shinySprite": "images/wishdex/74-shiny.png?v=508b28a21246",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Ghost",
       "Normal"
@@ -8742,6 +8961,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/75.png?v=282569665767",
     "frameSprite": "images/wishdex/75-frame.png?v=bd51d4929d01",
     "shinySprite": "images/wishdex/75-shiny.png?v=2291c3e217ed",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Ghost",
       "Normal"
@@ -8876,6 +9098,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/76.png?v=7a5137da4314",
     "frameSprite": "images/wishdex/76-frame.png?v=30442867092f",
     "shinySprite": "images/wishdex/76-shiny.png?v=981037564ba0",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Ghost",
       "Normal"
@@ -9009,6 +9234,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/77.png?v=f2407987d63f",
     "frameSprite": "images/wishdex/77-frame.png?v=575989344d60",
     "shinySprite": "images/wishdex/77-shiny.png?v=4e8c4a120dbd",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Bug"
     ],
@@ -9074,6 +9302,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/78.png?v=b69691530bb7",
     "frameSprite": "images/wishdex/78-frame.png?v=765212154039",
     "shinySprite": "images/wishdex/78-shiny.png?v=5a5f351b4abf",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Bug",
       "Ground"
@@ -9154,6 +9385,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/79.png?v=b7b1e150ee36",
     "frameSprite": "images/wishdex/79-frame.png?v=b7b1279f38e5",
     "shinySprite": "images/wishdex/79-shiny.png?v=1cf9090962d6",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Bug",
       "Fairy"
@@ -9275,6 +9509,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/80.png?v=8c528ff9716d",
     "frameSprite": "images/wishdex/80-frame.png?v=997f2eb613be",
     "shinySprite": "images/wishdex/80-shiny.png?v=0f7c7e42e682",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Bug",
       "Fighting"
@@ -9424,6 +9661,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/81.png?v=44649354b6f0",
     "frameSprite": "images/wishdex/81-frame.png?v=e9663ea9591e",
     "shinySprite": "images/wishdex/81-shiny.png?v=dc7da6f21e44",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Ice"
     ],
@@ -9521,6 +9761,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/82.png?v=3dabd8f22d9d",
     "frameSprite": "images/wishdex/82-frame.png?v=14096245317e",
     "shinySprite": "images/wishdex/82-shiny.png?v=f772ba2c1c26",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Ice",
       "Dragon"
@@ -9663,6 +9906,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/83.png?v=b4f47324f7b6",
     "frameSprite": "images/wishdex/83-frame.png?v=27b66422e53e",
     "shinySprite": "images/wishdex/83-shiny.png?v=778f07545260",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Ice",
       "Dragon"
@@ -9800,6 +10046,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/84.png?v=9858749f52ab",
     "frameSprite": "images/wishdex/84-frame.png?v=1b42d268f40c",
     "shinySprite": "images/wishdex/84-shiny.png?v=a138b06799a6",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Dragon",
       "Steel"
@@ -9898,6 +10147,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/85.png?v=9d0eb10c9e78",
     "frameSprite": "images/wishdex/85-frame.png?v=db90e5c31868",
     "shinySprite": "images/wishdex/85-shiny.png?v=c9de1a71b4b9",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Dragon",
       "Steel"
@@ -10037,6 +10289,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/87.png?v=d7571681f5b9",
     "frameSprite": "images/wishdex/87-frame.png?v=8873d793a897",
     "shinySprite": "images/wishdex/87-shiny.png?v=cb7f80a741e6",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Rock",
       "Ghost"
@@ -10098,6 +10353,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/88.png?v=c77a1ed3a0c9",
     "frameSprite": "images/wishdex/88-frame.png?v=e65dd6895906",
     "shinySprite": "images/wishdex/88-shiny.png?v=98d20f213e44",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Fairy",
       "Ghost"
@@ -10198,6 +10456,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/89.png?v=ab154e18ad19",
     "frameSprite": "images/wishdex/89-frame.png?v=568ec8e62d3e",
     "shinySprite": "images/wishdex/89-shiny.png?v=59fee824bcbe",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Dark",
       "Ghost"
@@ -10299,6 +10560,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/90.png?v=f8d91e2b0fef",
     "frameSprite": "images/wishdex/90-frame.png?v=f11b6801f304",
     "shinySprite": "images/wishdex/90-shiny.png?v=11bf56c44b23",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Ghost",
       "Rock"
@@ -10408,6 +10672,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/91.png?v=ce4f2fb48fbe",
     "frameSprite": "images/wishdex/91-frame.png?v=1186a6dfe3ff",
     "shinySprite": "images/wishdex/91-shiny.png?v=2756457dfd96",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Water",
       "Dark"
@@ -10565,6 +10832,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/92.png?v=e080eea268f8",
     "frameSprite": "images/wishdex/92-frame.png?v=e20716b5c493",
     "shinySprite": "images/wishdex/92-shiny.png?v=300bea5a4f01",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Steel",
       "Fighting"
@@ -10674,6 +10944,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/93.png?v=26fe9c47fa5a",
     "frameSprite": "images/wishdex/93-frame.png?v=956da5db03f3",
     "shinySprite": "images/wishdex/93-shiny.png?v=8538cd99888f",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Ground",
       "Electric"
@@ -10823,6 +11096,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/94.png?v=57be56c0fd67",
     "frameSprite": "images/wishdex/94-frame.png?v=49d14835086f",
     "shinySprite": "images/wishdex/94-shiny.png?v=4086753c8dd5",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Bug",
       "Flying"
@@ -10956,6 +11232,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/95.png?v=4e677f6d7947",
     "frameSprite": "images/wishdex/95-frame.png?v=f42ab9c894ed",
     "shinySprite": "images/wishdex/95-shiny.png?v=0ab0a1d1d81d",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Normal",
       "Grass"
@@ -11050,6 +11329,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/96.png?v=db9640cb674a",
     "frameSprite": "images/wishdex/96-frame.png?v=c83bbbf4d8b1",
     "shinySprite": "images/wishdex/96-shiny.png?v=aca0c3f47d58",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Psychic",
       "Grass"
@@ -11143,6 +11425,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/97.png?v=51b3edebf85b",
     "frameSprite": "images/wishdex/97-frame.png?v=9688fed4acb8",
     "shinySprite": "images/wishdex/97-shiny.png?v=38e5ca74ea90",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Water"
     ],
@@ -11243,6 +11528,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/98.png?v=fe02b1b52bf7",
     "frameSprite": "images/wishdex/98-frame.png?v=529e86708406",
     "shinySprite": "images/wishdex/98-shiny.png?v=03119a6cb9ab",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Water",
       "Ground"
@@ -11360,6 +11648,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/99.png?v=bf03b9e7e7e1",
     "frameSprite": "images/wishdex/99-frame.png?v=e32a01c0ff48",
     "shinySprite": "images/wishdex/99-shiny.png?v=ab4478623304",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Water",
       "Ground"
@@ -11488,6 +11779,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/100.png?v=a23ca06f33e0",
     "frameSprite": "images/wishdex/100-frame.png?v=f27ecb350f59",
     "shinySprite": "images/wishdex/100-shiny.png?v=046865415460",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Fire"
     ],
@@ -11596,6 +11890,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/101.png?v=02aa57653a4b",
     "frameSprite": "images/wishdex/101-frame.png?v=fcb33e855efb",
     "shinySprite": "images/wishdex/101-shiny.png?v=4ff2c200da66",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Fire"
     ],
@@ -11708,6 +12005,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/102.png?v=1b8ae8ad8f3b",
     "frameSprite": "images/wishdex/102-frame.png?v=fb5666e667b1",
     "shinySprite": "images/wishdex/102-shiny.png?v=7f59ee77d132",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Fire",
       "Dragon"
@@ -11816,6 +12116,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/103.png?v=b010ba697d90",
     "frameSprite": "images/wishdex/103-frame.png?v=7234555b06d2",
     "shinySprite": null,
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Fairy"
     ],
@@ -11896,6 +12199,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/104.png?v=96fe54b531ce",
     "frameSprite": "images/wishdex/104-frame.png?v=80d71ebf000e",
     "shinySprite": null,
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Fairy"
     ],
@@ -11976,6 +12282,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/105.png?v=1e3e24eb5b55",
     "frameSprite": "images/wishdex/105-frame.png?v=5144f61928cc",
     "shinySprite": "images/wishdex/105-shiny.png?v=4b4a4c880a2e",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Fairy",
       "Dragon"
@@ -12096,6 +12405,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/106.png?v=a2fc538903ed",
     "frameSprite": "images/wishdex/106-frame.png?v=708f6b77193f",
     "shinySprite": "images/wishdex/106-shiny.png?v=251c2a710705",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Rock",
       "Steel"
@@ -12186,6 +12498,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/107.png?v=f4f19c3aa64e",
     "frameSprite": "images/wishdex/107-frame.png?v=430cfe176e0d",
     "shinySprite": "images/wishdex/107-shiny.png?v=67eabfad6d0d",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Rock",
       "Steel"
@@ -12284,6 +12599,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/108.png?v=9230b372a2ff",
     "frameSprite": "images/wishdex/108-frame.png?v=3c297cd31f6f",
     "shinySprite": "images/wishdex/108-shiny.png?v=c363c11200d1",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Rock",
       "Steel"
@@ -12429,6 +12747,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/109.png?v=0c29be650721",
     "frameSprite": "images/wishdex/109-frame.png?v=c613f988008c",
     "shinySprite": "images/wishdex/109-shiny.png?v=aa1cba790f2b",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Ice"
     ],
@@ -12534,6 +12855,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/110.png?v=7847b8ce4773",
     "frameSprite": "images/wishdex/110-frame.png?v=e77c4deaf150",
     "shinySprite": "images/wishdex/110-shiny.png?v=f5101ba0f6a2",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Ice"
     ],
@@ -12639,6 +12963,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/111.png?v=fb5e098d4c06",
     "frameSprite": "images/wishdex/111-frame.png?v=f04dfc373c3f",
     "shinySprite": "images/wishdex/111-shiny.png?v=eb664b3ab7fc",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Ice"
     ],
@@ -12747,6 +13074,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/112.png?v=e0c6bda6f770",
     "frameSprite": "images/wishdex/112-frame.png?v=4fe7b59af6de",
     "shinySprite": "images/wishdex/112-shiny.png?v=9969e927f61e",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Psychic",
       "Fairy"
@@ -12837,6 +13167,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/113.png?v=49a40646f1fa",
     "frameSprite": "images/wishdex/113-frame.png?v=4fe7b59af6de",
     "shinySprite": "images/wishdex/113-shiny.png?v=fde8d3ab916e",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Psychic",
       "Fairy"
@@ -12935,6 +13268,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/114.png?v=9d4224a3a714",
     "frameSprite": "images/wishdex/114-frame.png?v=2f8545415518",
     "shinySprite": "images/wishdex/114-shiny.png?v=0f059bad7e84",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Grass"
     ],
@@ -13043,6 +13379,9 @@ window.WISHDEX_DATA = [
     "sprite": "images/wishdex/115.png?v=94d1d4201ce4",
     "frameSprite": "images/wishdex/115-frame.png?v=829d2cbde384",
     "shinySprite": "images/wishdex/115-shiny.png?v=9d00ad48b8fb",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Dragon",
       "Fire"
@@ -13176,9 +13515,12 @@ window.WISHDEX_DATA = [
     "id": 116,
     "name": "Latios",
     "species": "Eon Pokémon",
-    "sprite": "images/wishdex/116.png?v=85483ef5600a",
-    "frameSprite": "images/wishdex/116-frame.png?v=180523058767",
-    "shinySprite": "images/wishdex/116-shiny.png?v=58d5aba4c2d4",
+    "sprite": "images/wishdex/116.png?v=a5dfc69ff479",
+    "frameSprite": "images/wishdex/116-frame.png?v=9d26f01446de",
+    "shinySprite": "images/wishdex/116-shiny.png?v=e439f98bbf31",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
     "types": [
       "Dragon",
       "Fire"

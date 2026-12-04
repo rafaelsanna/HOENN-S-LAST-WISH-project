@@ -578,6 +578,25 @@ nav {
     margin-bottom: 2rem;
 }
 
+.download-info .download-counter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    margin: 1.25rem 0 2rem !important;
+    color: #c7c7c7 !important;
+    font-weight: 600;
+}
+
+.download-counter i {
+    color: var(--pokemon-yellow);
+}
+
+.download-counter strong {
+    color: #ffffff;
+    font-variant-numeric: tabular-nums;
+}
+
 .download-links {
     display: flex;
     flex-wrap: wrap;
@@ -1644,6 +1663,14 @@ body.light-mode .pokemon-card:hover {
     image-rendering: crisp-edges;
 }
 
+.sprite-credit {
+    margin: 0.45rem 0 0;
+    color: #a9a9a9;
+    font-size: 0.78rem;
+    line-height: 1.2;
+    text-align: center;
+}
+
 .pokemon-title h1 {
     font-size: 2.5rem;
     margin-bottom: 0.5rem;
@@ -1804,6 +1831,10 @@ body.light-mode .pokemon-info-card {
 body.light-mode .pokemon-sprite-large {
     background: #f8f9fa;
     border-color: var(--pokemon-purple);
+}
+
+body.light-mode .sprite-credit {
+    color: #596473;
 }
 
 body.light-mode .stat-bar {
