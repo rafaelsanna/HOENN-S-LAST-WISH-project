@@ -2272,6 +2272,11 @@ body.light-mode .modal .pokemon-title h2 {
     justify-content: center;
 }
 
+.team-category-art-compact {
+    grid-template-columns: repeat(3, 64px);
+    justify-content: center;
+}
+
 .team-category-kicker {
     margin-bottom: 0.3rem;
     color: #c486dc;
@@ -2435,6 +2440,12 @@ body.light-mode .modal .pokemon-title h2 {
 .leader-team-card[data-types~="steel"]:focus-visible {
     background: linear-gradient(135deg, rgba(107, 125, 143, 0.58), #303030 72%);
     border-color: #a9c0d3;
+}
+
+.leader-team-card[data-types~="rival"]:hover,
+.leader-team-card[data-types~="rival"]:focus-visible {
+    background: linear-gradient(135deg, rgba(155, 89, 182, 0.58), #303030 72%);
+    border-color: #c486dc;
 }
 
 .leader-team-card[data-types~="fairy"][data-types~="dark"]:hover,

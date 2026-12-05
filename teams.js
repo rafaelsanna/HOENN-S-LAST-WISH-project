@@ -51,6 +51,7 @@
             const moves = member.moves.map(function (move) {
                 return '<li>' + escapeHtml(move) + '</li>';
             }).join('');
+            const moveList = moves || '<li class="team-moves-unlisted">Not listed for this battle</li>';
             const level = member.level === null ? '—' : member.level;
             const types = (member.types || []).map(function (type) {
                 return '<span class="team-member-type type-' + escapeHtml(type.toLowerCase()) + '">' +
@@ -65,7 +66,7 @@
                 '<div><h4>Ability</h4><p>' + escapeHtml(member.ability || '—') + '</p></div>' +
                 '<div><h4>Held item</h4>' + renderHeldItem(member) + '</div>' +
                 '</div>' +
-                '<div class="team-moves"><h4>Moves</h4><ul>' + moves + '</ul></div>' +
+                '<div class="team-moves"><h4>Moves</h4><ul>' + moveList + '</ul></div>' +
                 '</article>';
         }
 
@@ -127,8 +128,8 @@
                 : entry.badge ? '<img src="' + escapeHtml(entry.badgeSprite) +
                 '" alt="" class="team-badge-sprite" width="16" height="16">' + escapeHtml(entry.badge) :
                 '<span>' + escapeHtml(entry.role || 'Battle team') + '</span>';
-            const typeLabel = entry.type ? ' · ' + escapeHtml(entry.type) +
-                (entry.type.indexOf('&') !== -1 ? ' specialists' : ' specialist') : '';
+            const typeLabel = entry.type ? ' · ' + escapeHtml(entry.type) + ' ' +
+                escapeHtml(entry.typeLabel || (entry.type.indexOf('&') !== -1 ? 'specialists' : 'specialist')) : '';
             const battleSummary = options.length === 1
                 ? ' · ' + escapeHtml(options[0].battleType)
                 : ' · ' + escapeHtml(entry.hardSummary || 'Singles / Doubles 50/50');
