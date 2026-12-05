@@ -13080,8 +13080,8 @@ window.WISHDEX_DATA = [
     "name": "Chikorita",
     "species": "Leaf Pokémon",
     "sprite": "images/wishdex/112.png?v=e0c6bda6f770",
-    "frameSprite": "images/wishdex/112-frame.png?v=4fe7b59af6de",
-    "shinySprite": "images/wishdex/112-shiny.png?v=9969e927f61e",
+    "frameSprite": "images/wishdex/112-frame.png?v=eb2b2f2ff424",
+    "shinySprite": "images/wishdex/112-shiny.png?v=a455515856a2",
     "spriteArtists": [
       "Rafael Sanna"
     ],
@@ -13172,9 +13172,9 @@ window.WISHDEX_DATA = [
     "id": 113,
     "name": "Bayleef",
     "species": "Leaf Pokémon",
-    "sprite": "images/wishdex/113.png?v=49a40646f1fa",
-    "frameSprite": "images/wishdex/113-frame.png?v=4fe7b59af6de",
-    "shinySprite": "images/wishdex/113-shiny.png?v=fde8d3ab916e",
+    "sprite": "images/wishdex/113.png?v=c59cb2b20acc",
+    "frameSprite": "images/wishdex/113-frame.png?v=2aa420582f82",
+    "shinySprite": "images/wishdex/113-shiny.png?v=4d7c33624600",
     "spriteArtists": [
       "Rafael Sanna"
     ],
