@@ -941,7 +941,7 @@ window.WISHDEX_DATA = [
       "Overgrow",
       "Speed Boost (Hidden)"
     ],
-    "description": "It learns martial arts that use punches and kicks. Every several years, its old feathers burn off, and new, supple feathers grow back in their place.",
+    "description": "Its wings are lined with sharp, leaf-like blades that slice through the air. It launches itself with explosive force, reaching supersonic speeds in an instant.",
     "evolutions": [],
     "moveset": [
       {
@@ -1775,7 +1775,7 @@ window.WISHDEX_DATA = [
       "Compound Eyes",
       "Intimidate (Hidden)"
     ],
-    "description": "It is a nocturnal Pokémon that flies from fields and mountains to the attraction of streetlights at night. It looses highly toxic powder from its wings.",
+    "description": "Its wings form mystical patterns that resemble glowing eyes. By spreading them, it intimidates foes with an otherworldly sight before striking from the darkness.",
     "evolutions": [],
     "moveset": [
       {
@@ -1919,7 +1919,7 @@ window.WISHDEX_DATA = [
       "Compound Eyes",
       "Dragon's Maw (Hidden)"
     ],
-    "description": "Its colorfully patterned wings are its most prominent feature. It flies through flower-covered fields collecting pollen. It attacks ferociously when angered.",
+    "description": "Called the Dragon Moth, it possesses a beauty rarely seen in nature. Its psychic powers make its wings shimmer, leaving all who see it utterly entranced.",
     "evolutions": [],
     "moveset": [
       {
@@ -2583,7 +2583,7 @@ window.WISHDEX_DATA = [
       "Inner Focus",
       "Infiltrator (Hidden)"
     ],
-    "description": "While living in pitch-black caverns, their eyes gradually grew shut and deprived them of vision. They use ultrasonic waves to detect obstacles.",
+    "description": "These Pokémon live in pitch-black caverns, their metallic bodies shining faintly in the dark. They use ultrasonic waves to navigate, while their steel skin protects them from harm.",
     "evolutions": [
       {
         "target": "Golbat",
@@ -2692,7 +2692,7 @@ window.WISHDEX_DATA = [
       "Inner Focus",
       "Infiltrator (Hidden)"
     ],
-    "description": "Its fangs easily puncture even thick animal hide. It loves to feast on the blood of people and Pokémon. It flits about in darkness and strikes from behind.",
+    "description": "Its steel fangs can pierce even the hardest rock. It hunts through dark caverns, using ultrasonic waves to track prey before striking with a venomous bite.",
     "evolutions": [
       {
         "target": "Crobat",
@@ -2809,7 +2809,7 @@ window.WISHDEX_DATA = [
       "Inner Focus",
       "Infiltrator (Hidden)"
     ],
-    "description": "Over the course of evolution, its hind legs turned into wings. By alternately resting its front and rear wings, it can fly all day without having to stop.",
+    "description": "Its four steel wings let it fly silently through caverns and moonlit skies. It hunts at incredible speed, striking foes with poison-coated steel fangs.",
     "evolutions": [],
     "moveset": [
       {
@@ -2903,7 +2903,7 @@ window.WISHDEX_DATA = [
   {
     "id": 27,
     "name": "Hoppip",
-    "species": "Cottonweed Pokémon",
+    "species": "Accumulator Pokémon",
     "sprite": "images/wishdex/27.png?v=fff4d981128c",
     "frameSprite": "images/wishdex/27-frame.png?v=adeca1f1d107",
     "shinySprite": "images/wishdex/27-shiny.png?v=d63da108a05d",
@@ -2974,7 +2974,7 @@ window.WISHDEX_DATA = [
   {
     "id": 28,
     "name": "Skiploom",
-    "species": "Cottonweed Pokémon",
+    "species": "Snowball Pokémon",
     "sprite": "images/wishdex/28.png?v=8eff646acc9c",
     "frameSprite": "images/wishdex/28-frame.png?v=1c649858f15a",
     "shinySprite": "images/wishdex/28-shiny.png?v=0a41d0b35192",
@@ -3082,7 +3082,7 @@ window.WISHDEX_DATA = [
   {
     "id": 29,
     "name": "Jumpluff",
-    "species": "Cottonweed Pokémon",
+    "species": "Big Snowball Pokémon",
     "sprite": "images/wishdex/29.png?v=eba0123f0aa1",
     "frameSprite": "images/wishdex/29-frame.png?v=83054694caba",
     "shinySprite": "images/wishdex/29-shiny.png?v=215f9362418b",
@@ -3544,7 +3544,7 @@ window.WISHDEX_DATA = [
       "Competitive",
       "Friend Guard (Hidden)"
     ],
-    "description": "Its soft and pliable body is very bouncy. When it sings continuously with all its might, its body steadily turns a deepening pink color.",
+    "description": "Its body is so light that gentle breezes can carry it high above the ground. It drifts among the clouds while singing, filling the sky with its sweet voice.",
     "evolutions": [
       {
         "target": "Jigglypuff",
@@ -3940,7 +3940,7 @@ window.WISHDEX_DATA = [
   {
     "id": 35,
     "name": "Chingling",
-    "species": "Bell Pokémon",
+    "species": "Soul Lantern Pokémon",
     "sprite": "images/wishdex/35.png?v=3ea64d845594",
     "frameSprite": "images/wishdex/35-frame.png?v=0c9d9f126df0",
     "shinySprite": "images/wishdex/35-shiny.png?v=f07d22d0bc72",
@@ -4009,7 +4009,7 @@ window.WISHDEX_DATA = [
   {
     "id": 36,
     "name": "Chimecho",
-    "species": "Wind Chime Pokémon",
+    "species": "Soul Lantern Pokémon",
     "sprite": "images/wishdex/36.png?v=ce80831b335c",
     "frameSprite": "images/wishdex/36-frame.png?v=9138b14d173e",
     "shinySprite": "images/wishdex/36-shiny.png?v=c8b7cf5f0456",
@@ -4097,7 +4097,7 @@ window.WISHDEX_DATA = [
   {
     "id": 37,
     "name": "Wooper",
-    "species": "Water Fish Pokémon",
+    "species": "Mud Fish Pokémon",
     "sprite": "images/wishdex/37.png?v=37d1904996b1",
     "frameSprite": "images/wishdex/37-frame.png?v=b8a2f54354d9",
     "shinySprite": "images/wishdex/37-shiny.png?v=aa64cbbbf128",
@@ -6075,7 +6075,7 @@ window.WISHDEX_DATA = [
   {
     "id": 54,
     "name": "Magcargo",
-    "species": "Lava Pokémon",
+    "species": "Toxic Shell Pokémon",
     "sprite": "images/wishdex/54.png?v=67cf31a4915c",
     "frameSprite": "images/wishdex/54-frame.png?v=69873233fa3f",
     "shinySprite": "images/wishdex/54-shiny.png?v=cb9b0c564230",
@@ -8466,7 +8466,7 @@ window.WISHDEX_DATA = [
   {
     "id": 72,
     "name": "Torkoal",
-    "species": "Coal Pokémon",
+    "species": "Ice Turtle Pokémon",
     "sprite": "images/wishdex/72.png?v=342f28bf5943",
     "frameSprite": "images/wishdex/72-frame.png?v=207425e35870",
     "shinySprite": "images/wishdex/72-shiny.png?v=91a306f54ec7",
@@ -8717,6 +8717,10 @@ window.WISHDEX_DATA = [
       {
         "level": 60,
         "move": "Misty Terrain"
+      },
+      {
+        "level": 70,
+        "move": "Healing Wish"
       }
     ],
     "hp": 70,
@@ -8748,7 +8752,7 @@ window.WISHDEX_DATA = [
       "Bulletproof",
       "Honey Gather (Hidden)"
     ],
-    "description": "It licks its palms that are sweetened by being soaked in honey. A Teddiursa makes its own honey by blending fruits and pollen collected by Beedrill.",
+    "description": "It looks like a harmless stuffed toy, but the spirit inside it awakens at night. Its button-like eyes glow in the darkness, luring victims close before it attacks.",
     "evolutions": [
       {
         "target": "Ursaring",
@@ -8866,7 +8870,7 @@ window.WISHDEX_DATA = [
       "Bulletproof",
       "Mind's Eye (Hidden)"
     ],
-    "description": "In forests, it is said that there are many streams and towering trees where an Ursaring gathers food. It walks through its forest collecting food every day.",
+    "description": "A haunted teddy bear that has grown huge over years of neglect and resentment. It roams abandoned homes at night, its heavy footsteps echoing through the dark.",
     "evolutions": [
       {
         "target": "Ursaluna",
@@ -9004,7 +9008,7 @@ window.WISHDEX_DATA = [
       "Bulletproof",
       "Mind's Eye (Hidden)"
     ],
-    "description": "Swampy terrain gives Ursaluna its burly physique and newfound capacity to manipulate peat at will.",
+    "description": "An ancient spirit dwells within its massive stuffed body, worn from years of neglect. It wanders through swamps at night, guarding the forgotten and the lost.",
     "evolutions": [],
     "moveset": [
       {
@@ -9570,7 +9574,7 @@ window.WISHDEX_DATA = [
       "Hyper Cutter",
       "Snow Cloak (Hidden)"
     ],
-    "description": "Its big jaws crunch through boulders. Because its head is so big, it has a hard time getting back upright if it tips over onto its back.",
+    "description": "It burrows deep beneath the frozen ground to escape the extreme cold. Its powerful jaws carve tunnels through ice and stone, protecting it from the biting wind.",
     "evolutions": [
       {
         "target": "Vibrava",
@@ -9671,7 +9675,7 @@ window.WISHDEX_DATA = [
       "Levitate",
       "Snow Cloak (Hidden)"
     ],
-    "description": "It looses ultrasonic waves by rubbing its wings together. Since a Vibrava's wings are still in the process of growing, it can only fly short distances.",
+    "description": "It rubs its wings together to create a haunting sound that echoes through snow. The vibrations scatter clouds of frost, concealing it as it flies over glaciers.",
     "evolutions": [
       {
         "target": "Flygon",
@@ -9816,7 +9820,7 @@ window.WISHDEX_DATA = [
       "Levitate",
       "Snow Cloak (Hidden)"
     ],
-    "description": "The flapping of its wings sounds like singing. To prevent detection by enemies, it hides itself by flapping up a cloud of desert sand.",
+    "description": "The flapping of its wings sounds like a song carried across frozen valleys. It stirs blizzards to hide itself, leaving only swirling snow in its wake.",
     "evolutions": [],
     "moveset": [
       {
@@ -10182,7 +10186,7 @@ window.WISHDEX_DATA = [
   {
     "id": 87,
     "name": "Clamperl",
-    "species": "Bivalve Pokémon",
+    "species": "Cursed Pearl Pokémon",
     "sprite": "images/wishdex/87.png?v=d7571681f5b9",
     "frameSprite": "images/wishdex/87-frame.png?v=8873d793a897",
     "shinySprite": "images/wishdex/87-shiny.png?v=cb7f80a741e6",
@@ -10246,7 +10250,7 @@ window.WISHDEX_DATA = [
   {
     "id": 88,
     "name": "Gorebyss",
-    "species": "South Sea Pokémon",
+    "species": "Will-O-Wisp Pokémon",
     "sprite": "images/wishdex/88.png?v=c77a1ed3a0c9",
     "frameSprite": "images/wishdex/88-frame.png?v=e65dd6895906",
     "shinySprite": "images/wishdex/88-shiny.png?v=98d20f213e44",
@@ -10349,7 +10353,7 @@ window.WISHDEX_DATA = [
   {
     "id": 89,
     "name": "Huntail",
-    "species": "Deep Sea Pokémon",
+    "species": "Will-O-Wisp Pokémon",
     "sprite": "images/wishdex/89.png?v=ab154e18ad19",
     "frameSprite": "images/wishdex/89-frame.png?v=568ec8e62d3e",
     "shinySprite": "images/wishdex/89-shiny.png?v=59fee824bcbe",
@@ -10855,7 +10859,7 @@ window.WISHDEX_DATA = [
       "Strong Jaw",
       "Earth Eater (Hidden)"
     ],
-    "description": "Seviper and Zangoose are eternal rivals. It counters a Zangoose's dazzling agility with its swordlike tail, which also oozes a horrible poison.",
+    "description": "It digs winding tunnels beneath the ground, using electric pulses to sense vibrations. Even underground, it can detect Zangoose's movements, keeping their ancient rivalry alive.",
     "evolutions": [],
     "moveset": [
       {
@@ -11143,7 +11147,7 @@ window.WISHDEX_DATA = [
       "Frisk",
       "Sap Sipper (Hidden)"
     ],
-    "description": "Stantler's magnificent antlers were once traded at high prices as works of art. As a result, this Pokémon was hunted close to extinction.",
+    "description": "Its antlers have become living branches covered in leaves and tiny flowers. They absorb energy from nearby plants, which it releases in powerful charges.",
     "evolutions": [
       {
         "target": "Wyrdeer",
@@ -11240,7 +11244,7 @@ window.WISHDEX_DATA = [
       "Frisk",
       "Sap Sipper (Hidden)"
     ],
-    "description": "The black orbs shine with an uncanny light when it is erecting invisible barriers. The fur shed from its beard retains heat and is useful for winter clothing.",
+    "description": "Its branch-like antlers continue to grow, becoming enormous and razor-sharp. Psychic stones embedded within them let it channel mental power through the forest.",
     "evolutions": [],
     "moveset": [
       {
@@ -11335,7 +11339,7 @@ window.WISHDEX_DATA = [
       "Toxic Debris",
       "Unburden (Hidden)"
     ],
-    "description": "It makes its nest in a giant tree in the forest. It ferociously guards against anything nearing its territory. It is said to be the protector of the forest's trees.",
+    "description": "It moves with the speed of a hunting lizard, using its tail to inject a paralytic poison. Even larger foes can be brought down by the venom of this swift predator.",
     "evolutions": [
       {
         "target": "Grovyle",
@@ -11463,7 +11467,7 @@ window.WISHDEX_DATA = [
       "Toxic Debris",
       "Unburden (Hidden)"
     ],
-    "description": "Leaves grow out of this Pokémon's body. They help obscure a Grovyle from the eyes of its enemies while it is in a thickly overgrown forest.",
+    "description": "It hunts with blinding speed through dense forests, striking prey with its poisoned tail. The venom quickly paralyzes anything caught by its sudden, reptilian attacks.",
     "evolutions": [
       {
         "target": "Sceptile",
@@ -11604,7 +11608,7 @@ window.WISHDEX_DATA = [
       "Toxic Debris",
       "Unburden (Hidden)"
     ],
-    "description": "In the jungle, its power is without equal. This Pokémon carefully grows trees and plants. It regulates its body temperature by basking in sunlight.",
+    "description": "Poisonous orbs grow along its back, storing venom that no known medicine can cure. It hunts with incredible speed, using its tail to deliver a deadly, paralyzing strike.",
     "evolutions": [],
     "moveset": [
       {
@@ -11742,7 +11746,7 @@ window.WISHDEX_DATA = [
   {
     "id": 100,
     "name": "Mudkip",
-    "species": "Mud Fish Pokémon",
+    "species": "Bone Armor Pokémon",
     "sprite": "images/wishdex/100.png?v=63c2d13565b3",
     "frameSprite": "images/wishdex/100-frame.png?v=0403db1ec84d",
     "shinySprite": "images/wishdex/100-shiny.png?v=a44cf9acb4e0",
@@ -11760,7 +11764,7 @@ window.WISHDEX_DATA = [
       "Battle Armor",
       "Damp (Hidden)"
     ],
-    "description": "On land, it can powerfully lift large boulders by planting its four feet and heaving. It sleeps by burying itself in soil at the water's edge.",
+    "description": "When threatened, it grows sharp bones from its body, forming a natural suit of armor. The bone plates protect this small Pokémon as it battles foes much larger than itself.",
     "evolutions": [
       {
         "target": "Marshtomp",
@@ -11863,7 +11867,7 @@ window.WISHDEX_DATA = [
   {
     "id": 101,
     "name": "Marshtomp",
-    "species": "Mud Fish Pokémon",
+    "species": "Bone Armor Pokémon",
     "sprite": "images/wishdex/101.png?v=e82f81c3dee1",
     "frameSprite": "images/wishdex/101-frame.png?v=fbd34c0bd38f",
     "shinySprite": "images/wishdex/101-shiny.png?v=987e5d5d55ae",
@@ -11881,7 +11885,7 @@ window.WISHDEX_DATA = [
       "Battle Armor",
       "Damp (Hidden)"
     ],
-    "description": "Its toughened hind legs enable it to stand upright. Because it weakens if its skin dries out, it replenishes fluids by playing in mud.",
+    "description": "Its bone armor spreads across its body as it matures, forming sharp plates around its limbs. It uses the spikes to defend itself while ambushing foes from muddy ground.",
     "evolutions": [
       {
         "target": "Swampert",
@@ -11992,7 +11996,7 @@ window.WISHDEX_DATA = [
   {
     "id": 102,
     "name": "Swampert",
-    "species": "Mud Fish Pokémon",
+    "species": "Spiked Armor Pokémon",
     "sprite": "images/wishdex/102.png?v=0624852a3557",
     "frameSprite": "images/wishdex/102-frame.png?v=e8e6620f1907",
     "shinySprite": "images/wishdex/102-shiny.png?v=6c72895b5122",
@@ -12010,7 +12014,7 @@ window.WISHDEX_DATA = [
       "Battle Armor",
       "Bulletproof (Hidden)"
     ],
-    "description": "If it senses the approach of a storm and a tidal wave, it protects its seaside nest by piling up boulders. It swims as fast as a jet ski.",
+    "description": "Its body is covered by a frightening armor of jagged bones and enormous spikes. It charges through earth and water, impaling anything that dares to stand in its way.",
     "evolutions": [],
     "moveset": [
       {
@@ -12120,7 +12124,7 @@ window.WISHDEX_DATA = [
   {
     "id": 103,
     "name": "Charmander",
-    "species": "Lizard Pokémon",
+    "species": "Magic Lizard Pokémon",
     "sprite": "images/wishdex/103.png?v=b010ba697d90",
     "frameSprite": "images/wishdex/103-frame.png?v=7234555b06d2",
     "shinySprite": null,
@@ -12136,7 +12140,7 @@ window.WISHDEX_DATA = [
       "Natural Cure",
       "Serene Grace (Hidden)"
     ],
-    "description": "The flame that burns at the tip of its tail is an indication of its emotions. The flame wavers when Charmander is happy, and blazes when it is enraged.",
+    "description": "This shy magical lizard hides among flowers and stones to avoid conflict. Its fairy energy shimmers across its body, revealing itself only when threatened.",
     "evolutions": [
       {
         "target": "Charmeleon",
@@ -12203,10 +12207,10 @@ window.WISHDEX_DATA = [
   {
     "id": 104,
     "name": "Charmeleon",
-    "species": "Flame Pokémon",
+    "species": "Fey Lizard Pokémon",
     "sprite": "images/wishdex/104.png?v=96fe54b531ce",
     "frameSprite": "images/wishdex/104-frame.png?v=80d71ebf000e",
-    "shinySprite": null,
+    "shinySprite": "images/wishdex/104-shiny.png?v=d78a24ef3fd1",
     "spriteArtists": [
       "Rafael Sanna"
     ],
@@ -12219,7 +12223,7 @@ window.WISHDEX_DATA = [
       "Natural Cure",
       "Serene Grace (Hidden)"
     ],
-    "description": "Without pity, its sharp claws destroy foes. If it encounters a strong enemy, it becomes agitated, and the flame on its tail flares with a bluish white color.",
+    "description": "As it grows, mystical energy gathers around its tail and claws. It leaps with surprising grace, scattering sparks of fairy energy whenever it becomes excited.",
     "evolutions": [
       {
         "target": "Charizard",
@@ -12286,7 +12290,7 @@ window.WISHDEX_DATA = [
   {
     "id": 105,
     "name": "Charizard",
-    "species": "Flame Pokémon",
+    "species": "Fairy Dragon Pokémon",
     "sprite": "images/wishdex/105.png?v=1e3e24eb5b55",
     "frameSprite": "images/wishdex/105-frame.png?v=5144f61928cc",
     "shinySprite": "images/wishdex/105-shiny.png?v=4b4a4c880a2e",
@@ -12303,7 +12307,7 @@ window.WISHDEX_DATA = [
       "Levitate",
       "Serene Grace (Hidden)"
     ],
-    "description": "A Charizard flies about in search of strong opponents. It breathes intense flames that can melt any material. However, it will never torch a weaker foe.",
+    "description": "At its final stage, it becomes a majestic Fairy Dragon with radiant wings. Its vast wings ride currents of mystical power, bending the air as it soars.",
     "evolutions": [],
     "moveset": [
       {
@@ -12409,7 +12413,7 @@ window.WISHDEX_DATA = [
   {
     "id": 106,
     "name": "Squirtle",
-    "species": "Tiny Turtle Pokémon",
+    "species": "Stone Turtle Pokémon",
     "sprite": "images/wishdex/106.png?v=a2fc538903ed",
     "frameSprite": "images/wishdex/106-frame.png?v=708f6b77193f",
     "shinySprite": "images/wishdex/106-shiny.png?v=251c2a710705",
@@ -12427,7 +12431,7 @@ window.WISHDEX_DATA = [
       "Filter",
       "Sturdy (Hidden)"
     ],
-    "description": "Its shell is not just for protection. Its rounded shape and the grooves on its surface minimize resistance in water, enabling Squirtle to swim at high speeds.",
+    "description": "Its shell is formed from dense rock that hardens whenever it senses danger. It curls inside this stone armor to withstand attacks from even the strongest foes.",
     "evolutions": [
       {
         "target": "Wartortle",
@@ -12502,7 +12506,7 @@ window.WISHDEX_DATA = [
   {
     "id": 107,
     "name": "Wartortle",
-    "species": "Turtle Pokémon",
+    "species": "Metal Turtle Pokémon",
     "sprite": "images/wishdex/107.png?v=f4f19c3aa64e",
     "frameSprite": "images/wishdex/107-frame.png?v=430cfe176e0d",
     "shinySprite": "images/wishdex/107-shiny.png?v=67eabfad6d0d",
@@ -12520,7 +12524,7 @@ window.WISHDEX_DATA = [
       "Filter",
       "Sturdy (Hidden)"
     ],
-    "description": "Its large tail is covered with rich, thick fur that deepens in color with age. The scratches on its shell are evidence of this Pokémon's toughness in battle.",
+    "description": "Metal begins to grow over its rocky shell, forming a second layer of armor. It can withstand powerful blows while its new metal plates grow stronger with age.",
     "evolutions": [
       {
         "target": "Blastoise",
@@ -12603,7 +12607,7 @@ window.WISHDEX_DATA = [
   {
     "id": 108,
     "name": "Blastoise",
-    "species": "Shellfish Pokémon",
+    "species": "Cannon Shell Pokémon",
     "sprite": "images/wishdex/108.png?v=9230b372a2ff",
     "frameSprite": "images/wishdex/108-frame.png?v=3c297cd31f6f",
     "shinySprite": "images/wishdex/108-shiny.png?v=c363c11200d1",
@@ -12621,7 +12625,7 @@ window.WISHDEX_DATA = [
       "Filter",
       "Mega Launcher (Hidden)"
     ],
-    "description": "The waterspouts that protrude from its shell are highly accurate. Their bullets of water can precisely nail tin cans from a distance of over 160 feet.",
+    "description": "Its rocky shell is reinforced by heavy metal armor that protects every vital point. The cannons mounted on its back fire with enough force to shatter stone.",
     "evolutions": [],
     "moveset": [
       {
@@ -13078,7 +13082,7 @@ window.WISHDEX_DATA = [
   {
     "id": 112,
     "name": "Chikorita",
-    "species": "Leaf Pokémon",
+    "species": "Mystic Gem Pokémon",
     "sprite": "images/wishdex/112.png?v=e0c6bda6f770",
     "frameSprite": "images/wishdex/112-frame.png?v=eb2b2f2ff424",
     "shinySprite": "images/wishdex/112-shiny.png?v=a455515856a2",
@@ -13096,7 +13100,7 @@ window.WISHDEX_DATA = [
       "Trace",
       "Psychic Surge (Hidden)"
     ],
-    "description": "It waves its leaf around to keep foes at bay. However, a sweet fragrance also wafts from the leaf, creating a friendly atmosphere that becalms the battlers.",
+    "description": "Powerful psychic gems adorn its body, providing the mystical energy for its magic. It can soothe allies with a gentle aura or confuse foes with a sparkling pulse.",
     "evolutions": [
       {
         "target": "Bayleef",
@@ -13171,7 +13175,7 @@ window.WISHDEX_DATA = [
   {
     "id": 113,
     "name": "Bayleef",
-    "species": "Leaf Pokémon",
+    "species": "Psychic Gem Pokémon",
     "sprite": "images/wishdex/113.png?v=c59cb2b20acc",
     "frameSprite": "images/wishdex/113-frame.png?v=2aa420582f82",
     "shinySprite": "images/wishdex/113-shiny.png?v=4d7c33624600",
@@ -13189,7 +13193,7 @@ window.WISHDEX_DATA = [
       "Trace",
       "Psychic Surge (Hidden)"
     ],
-    "description": "A Bayleef's neck is ringed by curled-up leaves. Inside each leaf is a small tree shoot. The fragrance of this shoot makes people peppy.",
+    "description": "Psychic gems adorn its collar and glow with mystical power. Their energy lets it weave powerful fairy spells that protect allies and bewilder its foes.",
     "evolutions": [
       {
         "target": "Meganium",
@@ -13272,7 +13276,7 @@ window.WISHDEX_DATA = [
   {
     "id": 114,
     "name": "Meganium",
-    "species": "Herb Pokémon",
+    "species": "Magic Garden Pokémon",
     "sprite": "images/wishdex/114.png?v=9d4224a3a714",
     "frameSprite": "images/wishdex/114-frame.png?v=2f8545415518",
     "shinySprite": "images/wishdex/114-shiny.png?v=0f059bad7e84",
@@ -13280,7 +13284,8 @@ window.WISHDEX_DATA = [
       "Rafael Sanna"
     ],
     "types": [
-      "Grass"
+      "Psychic",
+      "Fairy"
     ],
     "height": "1.8 m",
     "weight": "100.5 kg",
@@ -13289,7 +13294,7 @@ window.WISHDEX_DATA = [
       "Trace",
       "Psychic Surge (Hidden)"
     ],
-    "description": "The fragrance of a Meganium's flower soothes and calms emotions. In battle, it gives off more of its becalming scent to blunt the foe's fighting spirit.",
+    "description": "Powerful psychic gems grow across its body, releasing mystical energy wherever it walks. Forests touched by its aura transform into enchanted gardens filled with new life.",
     "evolutions": [],
     "moveset": [
       {
@@ -13383,7 +13388,7 @@ window.WISHDEX_DATA = [
   {
     "id": 115,
     "name": "Latias",
-    "species": "Eon Pokémon",
+    "species": "Flame Eon Pokémon",
     "sprite": "images/wishdex/115.png?v=94d1d4201ce4",
     "frameSprite": "images/wishdex/115-frame.png?v=829d2cbde384",
     "shinySprite": "images/wishdex/115-shiny.png?v=9d00ad48b8fb",
@@ -13401,7 +13406,7 @@ window.WISHDEX_DATA = [
       "Levitate",
       "Solar Power (Hidden)"
     ],
-    "description": "They make a small herd of only several members. They rarely make contact with people or other Pokémon. They disappear if they sense enemies.",
+    "description": "The flame in its tail burns with powerful draconic energy. It shares a deep bond with its brother, Latios, and unleashes this fire to protect him from any threat.",
     "evolutions": [],
     "moveset": [
       {
@@ -13523,7 +13528,7 @@ window.WISHDEX_DATA = [
   {
     "id": 116,
     "name": "Latios",
-    "species": "Eon Pokémon",
+    "species": "Flame Eon Pokémon",
     "sprite": "images/wishdex/116.png?v=a5dfc69ff479",
     "frameSprite": "images/wishdex/116-frame.png?v=9d26f01446de",
     "shinySprite": "images/wishdex/116-shiny.png?v=e439f98bbf31",
@@ -13541,7 +13546,7 @@ window.WISHDEX_DATA = [
       "Levitate",
       "Solar Power (Hidden)"
     ],
-    "description": "Even in hiding, it can detect the locations of others and sense their emotions since it has telepathy. Its intelligence allows it to understand human languages.",
+    "description": "The flame in its tail burns with powerful draconic energy. It shares a deep bond with its sister, Latias, and uses its speed and fire to protect her from danger.",
     "evolutions": [],
     "moveset": [
       {
