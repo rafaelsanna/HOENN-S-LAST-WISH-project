@@ -349,19 +349,19 @@ nav {
 }
 
 .teams-button {
-    background: #2eaa67;
+    background: #e53935;
 }
 
 .teams-button:hover {
-    background: #238c53;
+    background: #b71c1c;
 }
 
 .credits-button {
-    background: #d07a32;
+    background: #2eaa67;
 }
 
 .credits-button:hover {
-    background: #ad5c1f;
+    background: #238c53;
 }
 
 .discord-button i, .youtube-button i, .wishdex-button i, .teams-button i, .credits-button i {
@@ -376,14 +376,14 @@ nav {
     border: 2px solid currentColor;
     border-radius: 50%;
     background:
-        radial-gradient(circle, #2eaa67 0 2px, currentColor 2px 4px, transparent 4px),
+        radial-gradient(circle, #e53935 0 2px, currentColor 2px 4px, transparent 4px),
         linear-gradient(currentColor, currentColor) center / 100% 3px no-repeat;
     box-sizing: border-box;
 }
 
 .teams-button:hover .pokeball-icon {
     background:
-        radial-gradient(circle, #238c53 0 2px, currentColor 2px 4px, transparent 4px),
+        radial-gradient(circle, #b71c1c 0 2px, currentColor 2px 4px, transparent 4px),
         linear-gradient(currentColor, currentColor) center / 100% 3px no-repeat;
 }
 
