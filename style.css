@@ -1303,15 +1303,15 @@ body.light-mode .download-btn.hackdex-download {
     }
     
     .button-row {
-        display: flex;
-        flex-direction: column;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 0.8rem;
-        width: 100%;
+        width: min(100%, 420px);
         align-items: center;
     }
     
 .cta-button, .discord-button, .youtube-button, .wishdex-button, .teams-button, .credits-button {
-        width: 260px;
+        width: 100%;
         padding: 14px 20px;
         font-size: 1rem;
         height: auto;
@@ -3393,6 +3393,29 @@ header nav {
     margin-right: 8px;
 }
 
+/* Keep every hero action consistent when it is interactive. */
+.cta-button:hover,
+.discord-button:hover,
+.youtube-button:hover,
+.wishdex-button:hover,
+.teams-button:hover,
+.credits-button:hover,
+.sheets-button:hover,
+.support-button:hover,
+.cta-button:focus-visible,
+.discord-button:focus-visible,
+.youtube-button:focus-visible,
+.wishdex-button:focus-visible,
+.teams-button:focus-visible,
+.credits-button:focus-visible,
+.sheets-button:focus-visible,
+.support-button:focus-visible {
+    transform: translateY(-2px);
+    filter: brightness(1.08);
+    outline: 2px solid rgba(255, 255, 255, 0.8);
+    outline-offset: 2px;
+}
+
 /* ----- Slideshow stability / small fade ----- */
 .simple-slideshow {
     overflow: hidden;
@@ -3499,7 +3522,7 @@ header nav {
         color: #2c3e50;
     }
 
-    /* Hero buttons stay in a compact, consistent stack on mobile. */
+    /* Hero buttons stay in a compact, consistent grid on mobile. */
     .hero-with-banner {
         height: 520px !important;
         min-height: 520px;
@@ -3511,9 +3534,9 @@ header nav {
     }
 
     .button-row {
-        display: flex;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         width: 100%;
-        flex-direction: column;
         align-items: center;
         gap: 0.6rem;
     }
@@ -3526,7 +3549,7 @@ header nav {
     .credits-button,
     .sheets-button,
     .support-button {
-        width: min(220px, calc(100vw - 56px)) !important;
+        width: 100% !important;
         min-height: 43px;
         height: auto !important;
         margin: 0 auto;
@@ -3577,7 +3600,7 @@ header nav {
     .credits-button,
     .sheets-button,
     .support-button {
-        width: min(210px, calc(100vw - 48px)) !important;
+        width: 100% !important;
         min-height: 41px;
         padding: 9px 11px !important;
         font-size: 0.83rem !important;
