@@ -3530,7 +3530,7 @@ header nav {
 
     .banner-logo-link {
         display: block;
-        top: 27%;
+        top: 30%;
     }
 
     .banner-logo {
@@ -3539,7 +3539,7 @@ header nav {
     }
 
     .hero-content-overlay {
-        top: 64% !important;
+        top: 67% !important;
         padding: 0 12px;
     }
 
@@ -3599,11 +3599,11 @@ header nav {
     }
 
     .hero-content-overlay {
-        top: 63% !important;
+        top: 66% !important;
     }
 
     .banner-logo-link {
-        top: 27%;
+        top: 30%;
     }
 
     .banner-logo {
