@@ -300,7 +300,7 @@ nav {
     margin: 0 auto;
 }
 
-.cta-button, .discord-button, .youtube-button {
+.cta-button, .discord-button, .youtube-button, .wishdex-button, .teams-button {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -338,7 +338,23 @@ nav {
     background: #CC0000;
 }
 
-.discord-button i, .youtube-button i {
+.wishdex-button {
+    background: #9b59b6;
+}
+
+.wishdex-button:hover {
+    background: #7d3c98;
+}
+
+.teams-button {
+    background: #2eaa67;
+}
+
+.teams-button:hover {
+    background: #238c53;
+}
+
+.discord-button i, .youtube-button i, .wishdex-button i, .teams-button i {
     margin-right: 8px;
 }
 
@@ -1147,7 +1163,7 @@ body.light-mode .download-btn.hackdex-download {
         gap: 1rem;
     }
     
-    .cta-button, .discord-button, .youtube-button {
+.cta-button, .discord-button, .youtube-button, .wishdex-button, .teams-button {
         padding: 10px 20px;
         font-size: 0.9rem;
         height: 45px;
@@ -1264,7 +1280,7 @@ body.light-mode .download-btn.hackdex-download {
         align-items: center;
     }
     
-    .cta-button, .discord-button, .youtube-button {
+.cta-button, .discord-button, .youtube-button, .wishdex-button, .teams-button {
         width: 260px;
         padding: 14px 20px;
         font-size: 1rem;
@@ -3316,6 +3332,8 @@ header nav {
 .cta-button,
 .discord-button,
 .youtube-button,
+.wishdex-button,
+.teams-button,
 .sheets-button,
 .support-button {
     min-height: 50px;
@@ -3471,6 +3489,8 @@ header nav {
     .cta-button,
     .discord-button,
     .youtube-button,
+    .wishdex-button,
+    .teams-button,
     .sheets-button,
     .support-button {
         width: min(220px, calc(100vw - 56px)) !important;
@@ -3486,6 +3506,8 @@ header nav {
     .cta-button i,
     .discord-button i,
     .youtube-button i,
+    .wishdex-button i,
+    .teams-button i,
     .sheets-button i,
     .support-button i {
         margin-right: 7px;
@@ -3516,6 +3538,8 @@ header nav {
     .cta-button,
     .discord-button,
     .youtube-button,
+    .wishdex-button,
+    .teams-button,
     .sheets-button,
     .support-button {
         width: min(210px, calc(100vw - 48px)) !important;
