@@ -1283,6 +1283,7 @@ window.TEAMS_DATA = [
           "Hydro Pump",
           "Ice Beam"
         ],
+        "displayName": "Dragonami",
         "types": [
           "Dragon",
           "Water"
@@ -1370,6 +1371,7 @@ window.TEAMS_DATA = [
               "Fire Blast",
               "Flash Cannon"
             ],
+            "displayName": "Dragonami",
             "types": [
               "Dragon",
               "Water"
@@ -1496,6 +1498,7 @@ window.TEAMS_DATA = [
               "Rock Slide",
               "Liquidation"
             ],
+            "displayName": "Dragonami",
             "types": [
               "Dragon",
               "Water"

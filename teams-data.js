@@ -2225,6 +2225,7 @@ window.TEAMS_DATA = [
             "Protect"
           ],
           "trainer": "Acacia",
+          "displayName": "Indeedee",
           "types": [
             "Psychic",
             "Normal"
@@ -2403,6 +2404,7 @@ window.TEAMS_DATA = [
           "Air Slash",
           "Roost"
         ],
+        "displayName": "Vesperain",
         "types": [
           "Bug",
           "Flying"
@@ -2525,6 +2527,7 @@ window.TEAMS_DATA = [
           "Air Slash",
           "Quiver Dance"
         ],
+        "displayName": "Vesperain",
         "types": [
           "Bug",
           "Flying"
@@ -2650,6 +2653,7 @@ window.TEAMS_DATA = [
             "Earth Power",
             "Protect"
           ],
+          "displayName": "Vesperain",
           "types": [
             "Bug",
             "Flying"
@@ -2772,6 +2776,7 @@ window.TEAMS_DATA = [
             "Earth Power",
             "Protect"
           ],
+          "displayName": "Vesperain",
           "types": [
             "Bug",
             "Flying"
