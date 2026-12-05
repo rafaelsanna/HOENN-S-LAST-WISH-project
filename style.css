@@ -2203,6 +2203,7 @@ body.light-mode .modal .pokemon-title h2 {
 .team-category-art img {
     image-rendering: pixelated;
     object-fit: contain;
+    transition: filter 0.2s ease, transform 0.2s ease;
 }
 
 .team-category-sprite-link {
@@ -2217,6 +2218,7 @@ body.light-mode .modal .pokemon-title h2 {
 .team-category-sprite-link:hover img,
 .team-category-sprite-link:focus-visible img {
     transform: translateY(-3px);
+    filter: drop-shadow(0 0 2px #ffffff) drop-shadow(0 0 6px rgba(255, 255, 255, 0.9));
 }
 
 .team-category-art-elite {

@@ -118,6 +118,26 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     /* =====================================================
+       TEAM CATEGORY CARD NAVIGATION
+       ===================================================== */
+    document.querySelectorAll('.team-category-card[data-category-href]').forEach(function (card) {
+        function openCategory() {
+            window.location.href = card.dataset.categoryHref;
+        }
+
+        card.addEventListener('click', function (event) {
+            if (event.target.closest('a')) return;
+            openCategory();
+        });
+
+        card.addEventListener('keydown', function (event) {
+            if (event.key !== 'Enter' && event.key !== ' ') return;
+            event.preventDefault();
+            openCategory();
+        });
+    });
+
+    /* =====================================================
        SCREENSHOT SLIDESHOW
        =====================================================
 
