@@ -3528,6 +3528,16 @@ header nav {
         min-height: 520px;
     }
 
+    .banner-logo-link {
+        display: block;
+        top: 27%;
+    }
+
+    .banner-logo {
+        max-width: 240px;
+        max-height: 140px;
+    }
+
     .hero-content-overlay {
         top: 64% !important;
         padding: 0 12px;
@@ -3590,6 +3600,15 @@ header nav {
 
     .hero-content-overlay {
         top: 63% !important;
+    }
+
+    .banner-logo-link {
+        top: 27%;
+    }
+
+    .banner-logo {
+        max-width: 220px;
+        max-height: 125px;
     }
 
     .cta-button,
