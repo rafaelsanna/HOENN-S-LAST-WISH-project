@@ -8,7 +8,7 @@ window.TEAMS_DATA = [
     "location": "Ever Grande City · Elite Four",
     "hardSummary": "Singles / Doubles 50/50",
     "hardNote": "Hard battles use a 50/50 roll between Singles and Doubles. Both possible teams are shown because the format cannot be predicted before the battle. Species Clause and Item Clause are enforced, so there are no duplicate species or held items.",
-    "tipsDescription": "Good options to bring include Salamence with Intimidate to soften physical pressure, and Breloom with Mach Punch and Rock Tomb for priority and coverage. Tsubaki's Hard team is built around repeated setup, with Swords Dance throughout the roster, Ninjask combining Speed Boost with Baton Pass, and several Pokémon carrying Focus Sash. Deny setup early and prepare for Shedinja's Wonder Guard, Kleavor's Sharpness and Weavile's priority.",
+    "tipsDescription": "Good options to bring include Salamence with Intimidate to soften physical pressure, and Breloom with Mach Punch and Rock Tomb for priority and coverage. Tsubaki's Hard team is built around repeated setup: Ninjask uses Protect, Substitute, Speed Boost and Swords Dance, then tries to pass its boosts to a sweeper with Baton Pass. Delcatty, Kleavor and Gallade can all stack Swords Dance, while Kleavor's Sharpness boosts its Stone Axe and Gallade's X-Scissor. In Singles, remove Ninjask before it can pass boosts; in Doubles, pressure both Pokémon immediately. Stealth Rock or other chip is valuable for breaking Focus Sashes, and you also need a reliable answer to Shedinja's Wonder Guard and Weavile's priority.",
     "tips": [
       {
         "name": "Salamence",
@@ -428,7 +428,7 @@ window.TEAMS_DATA = [
     "location": "Ever Grande City · Elite Four",
     "hardSummary": "Singles / Doubles 50/50",
     "hardNote": "Hard battles use a 50/50 roll between Singles and Doubles. Both possible teams are shown because the format cannot be predicted before the battle. Species Clause and Item Clause are enforced, so there are no duplicate species or held items.",
-    "tipsDescription": "Skarmory, Salamence with Levitate, Delcatty with Sharpness, Aggron, Crobat and Probopass are options worth considering for this battle, while Scizor offers useful Steel pressure. Stark's Hard variants build around Snow Warning and weather control, with Jumpluff using Huge Power and Belly Drum, Cloyster threatening Shell Smash, and Froslass combining hazards, status and Perish Song. Prepare for setup and snow-boosted Ice attacks.",
+    "tipsDescription": "Skarmory, Salamence with Levitate, Delcatty with Sharpness, Aggron, Crobat and Probopass are options worth considering for this battle, while Scizor offers useful Steel pressure. Stark's Hard variants build around Snow Warning and weather control: Torkoal sets snow with Icy Rock and can create Aurora Veil, Jumpluff can use Huge Power and Belly Drum, and Cloyster can turn White Herb and Shell Smash into a sweep. Froslass adds Spikes, Will-O-Wisp, Destiny Bond and Perish Song, while Lapras and Mamoswine punish teams that give the snow turns to build momentum. Bring ways to stop setup, break defensive screens and control the weather before the Ice attackers become too fast or too bulky to handle.",
     "tips": [
       {
         "name": "Salamence",
@@ -914,7 +914,7 @@ window.TEAMS_DATA = [
     "location": "Ever Grande City · Elite Four",
     "hardSummary": "Singles / Doubles 50/50",
     "hardNote": "Hard battles use a 50/50 roll between Singles and Doubles. Both possible teams are shown because the format cannot be predicted before the battle. Species Clause and Item Clause are enforced, so there are no duplicate species or held items.",
-    "tipsDescription": "For your team, Huntail's Dark/Ghost typing and Gorebyss's Fairy/Ghost typing offer useful Ghost-type pressure, while Snorlax and Ursaluna provide useful bulk. Zangoose can deliberately activate Toxic Boost with Toxic Orb, becoming immune to Phoebe's Will-O-Wisp; its Normal typing also makes it immune to Ghost moves, and Shadow Claw hits her Ghost Pokémon super effectively. Howlyena, Tyranitar and Weavile can add more offensive pressure, but all of these choices still need to respect Phoebe's status, disruption and setup tools, especially Destiny Bond and Trick Room.",
+    "tipsDescription": "For your team, Huntail's Dark/Ghost typing and Gorebyss's Fairy/Ghost typing offer useful Ghost-type pressure, while Snorlax and Ursaluna provide useful bulk. In Doubles, Persian's Fake Out can give Chimecho the free turn it needs to set Trick Room, so stopping that opening is often more important than attacking randomly. Chimecho and Persian also carry status and disruption, including Will-O-Wisp, Taunt and Knock Off, while Gorebyss can use Shell Smash. Zangoose can deliberately activate Toxic Boost with Toxic Orb, becoming immune to Phoebe's Will-O-Wisp; its Normal typing also makes it immune to Ghost moves, and Shadow Claw hits her Ghost Pokémon super effectively. Howlyena, Tyranitar and Weavile can add more offensive pressure, but prepare for Annihilape's Defiant, Relicanth's Storm Drain and Ursaluna's Guts before committing to Intimidate or status-based plans.",
     "tips": [
       {
         "name": "Huntail",
@@ -1412,7 +1412,7 @@ window.TEAMS_DATA = [
     "location": "Ever Grande City · Elite Four",
     "hardSummary": "Singles / Doubles 50/50",
     "hardNote": "Hard battles use a 50/50 roll between Singles and Doubles. Both possible teams are shown because the format cannot be predicted before the battle. Species Clause and Item Clause are enforced, so there are no duplicate species or held items.",
-    "tipsDescription": "Mawile, Jumpluff, Charizard, Altaria, Salamence, Torkoal and Flygon are options to consider for Daemon's battle. His Hard variants combine Dragon pressure with unusual coverage and speed control: Kingdra can use Focus Energy or Icy Wind, Dragonite threatens Dragon Dance, and the team covers common answers with wide special and physical moves. Prepare for both setup and spread damage instead of relying on one Dragon counter.",
+    "tipsDescription": "Mawile, Jumpluff, Charizard, Altaria, Salamence, Torkoal and Flygon are options to consider for Daemon's battle. His Hard variants combine Dragon pressure with unusual coverage and speed control. Kingdra can use Focus Energy with Sniper and Scope Lens in Singles, or Icy Wind and Muddy Water in Doubles; Charizard can lead Tailwind or spread Heat Wave, while Dragonite can use Dragon Dance or trigger Weakness Policy. Pawmot can also set up, and Flygon's Levitate makes Ground-based answers less reliable. In Doubles, respect the combination of Tailwind, Icy Wind and spread attacks, and in Singles do not give Dragonite or Kingdra the free turn they need to snowball.",
     "tips": [
       {
         "name": "Mawile",
@@ -1904,7 +1904,7 @@ window.TEAMS_DATA = [
     "location": "Ever Grande City · Champion",
     "hardSummary": "Multiple Hard variants",
     "hardNote": "Champion Hard has multiple prepared battle variants. Each available format and team is listed below.",
-    "tipsDescription": "Stella has three difficult Hard variants. Ho Tailwind is a Singles team built around Crobat's Tailwind and several setup threats, Balance Hazzards uses Forretress, Magnezone with Magnet Pull and layered hazards, and Trick Room Doubles uses Probopass, Wide Guard and bulky Steel partners. Study all three possibilities, prepare hazard control and answers for both Tailwind and Trick Room. Dugtrio with Arena Trap is one of the best early options to bring, while Sharpedo, Swampert, Steelix and Gliscor add further pressure.",
+    "tipsDescription": "Stella has three difficult Hard variants, so the right preparation depends on which plan you meet. Ho Tailwind is a Singles team where Crobat sets Tailwind, Scizor and Skarmory can use Swords Dance, Mawile has Huge Power, Metagross can activate Weakness Policy, and Salamence can use Dragon Dance. Balance Hazzards uses Forretress to place Spikes and Toxic Spikes, Magnezone can trap Steel Pokémon with Magnet Pull, Shiftry carries broad special coverage, and Steelix can become stronger with Curse. Trick Room Doubles uses Probopass to set Trick Room and Wide Guard, then lets Mawile, Aggron, Steelix and Metagross exploit the slower speed order while Salamence applies spread damage. Study all three possibilities, prepare hazard control and answers for both Tailwind and Trick Room. Dugtrio with Arena Trap is one of the best early options to bring, while Sharpedo, Swampert, Steelix and Gliscor add further pressure.",
     "tips": [
       {
         "name": "Dugtrio",
