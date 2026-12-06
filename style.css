@@ -2215,6 +2215,14 @@ body.light-mode .modal .pokemon-title h2 {
     gap: 1.5rem;
 }
 
+/* Keep the hub progression readable: League first, villain teams next, then optional battles. */
+.team-category-card[data-category-href="gym-leaders.html"] { order: 1; }
+.team-category-card[data-category-href="elite-four.html"] { order: 2; }
+.team-category-card[data-category-href="magma.html"] { order: 3; }
+.team-category-card[data-category-href="aqua.html"] { order: 4; }
+.team-category-card[data-category-href="rivals.html"] { order: 5; }
+.team-category-card[data-category-href="special-battles.html"] { order: 6; }
+
 .team-category-card {
     display: flex;
     flex-direction: column;
