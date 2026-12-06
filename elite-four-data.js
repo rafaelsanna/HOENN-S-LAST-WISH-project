@@ -530,6 +530,25 @@ window.TEAMS_DATA = [
     ],
     "casual": [
       {
+        "name": "Torkoal",
+        "item": "Icy Rock",
+        "level": 66,
+        "ability": "Snow Warning",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Blizzard",
+          "Freeze-Dry",
+          "Haze",
+          "Earth Power"
+        ],
+        "types": [
+          "Ice"
+        ],
+        "sprite": "images/teams/pokemon/torkoal.png?v=1bec1d583656",
+        "itemSprite": "images/teams/items/icy_rock.png?v=a212244ac803"
+      },
+      {
         "name": "Cacturne",
         "item": "Chople Berry",
         "level": 66,
@@ -537,7 +556,7 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Spikes",
+          "Spiky Shield",
           "Drain Punch",
           "Sucker Punch",
           "Avalanche"
@@ -627,25 +646,6 @@ window.TEAMS_DATA = [
         ],
         "sprite": "images/teams/pokemon/typhlosion.png?v=1c0397e65207",
         "itemSprite": "images/teams/items/heavy_duty_boots.png?v=71428d95f93f"
-      },
-      {
-        "name": "Torkoal",
-        "item": "Icy Rock",
-        "level": 66,
-        "ability": "Snow Warning",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Blizzard",
-          "Freeze-Dry",
-          "Haze",
-          "Earth Power"
-        ],
-        "types": [
-          "Ice"
-        ],
-        "sprite": "images/teams/pokemon/torkoal.png?v=1bec1d583656",
-        "itemSprite": "images/teams/items/icy_rock.png?v=a212244ac803"
       }
     ],
     "casualBattleType": "Singles",
@@ -715,22 +715,22 @@ window.TEAMS_DATA = [
           },
           {
             "name": "Typhlosion",
-            "item": "Throat Spray",
+            "item": "Life Orb",
             "level": 70,
-            "ability": "Refrigerate",
+            "ability": "Slush Rush",
             "ball": null,
             "shiny": false,
             "moves": [
-              "Boomburst",
+              "Focus Blast",
               "Blizzard",
               "Shadow Ball",
-              "Earthquake"
+              "Freeze-Dry"
             ],
             "types": [
               "Ice"
             ],
             "sprite": "images/teams/pokemon/typhlosion.png?v=1c0397e65207",
-            "itemSprite": "images/teams/items/throat_spray.png?v=3db22dfa8c5c"
+            "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
           },
           {
             "name": "Froslass",
@@ -847,8 +847,8 @@ window.TEAMS_DATA = [
             "moves": [
               "Boomburst",
               "Protect",
-              "Blizzard",
-              "Haze"
+              "Freeze-Dry",
+              "Focus Blast"
             ],
             "types": [
               "Ice"
