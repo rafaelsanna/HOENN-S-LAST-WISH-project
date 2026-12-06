@@ -2485,6 +2485,12 @@ body.light-mode .modal .pokemon-title h2 {
     font-size: 0.84rem;
 }
 
+.leader-team-reward {
+    margin-top: 0.35rem;
+    color: #d3a7e2 !important;
+    font-size: 0.84rem !important;
+}
+
 .leader-team-badge,
 .team-badge-sprite {
     width: 16px;
