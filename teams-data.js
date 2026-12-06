@@ -653,7 +653,7 @@ window.TEAMS_DATA = [
       },
       {
         "name": "Masquerain",
-        "note": null,
+        "note": "Better with Intimidate",
         "ability": "Intimidate",
         "item": null,
         "level": null,
@@ -734,6 +734,19 @@ window.TEAMS_DATA = [
           "Fairy"
         ],
         "sprite": "images/teams/pokemon/vileplume.png?v=4d61d71ac209"
+      },
+      {
+        "name": "Sylveon",
+        "note": null,
+        "ability": "Cute Charm",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/sylveon.png?v=15f5ba20f66a"
       }
     ],
     "casualBattleType": "Singles",
