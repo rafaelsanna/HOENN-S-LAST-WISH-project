@@ -1904,11 +1904,11 @@ window.TEAMS_DATA = [
     "location": "Ever Grande City · Champion",
     "hardSummary": "Multiple Hard variants",
     "hardNote": "Champion Hard has multiple prepared battle variants. Each available format and team is listed below.",
-    "tipsDescription": "Stella has three difficult Hard variants, so the right preparation depends on which plan you meet. HO (Hyper Offensive) Tailwind is a Singles team where Crobat sets Tailwind, Scizor and Skarmory can use Swords Dance, Mawile has Huge Power, Metagross can activate Weakness Policy, and Salamence can use Dragon Dance. Balance Hazzards uses Forretress to place Spikes and Toxic Spikes, Magnezone can trap Steel Pokémon with Magnet Pull, Shiftry carries broad special coverage, and Steelix can become stronger with Curse. Trick Room Doubles uses Probopass to set Trick Room and Wide Guard, then lets Mawile, Aggron, Steelix and Metagross exploit the slower speed order while Salamence applies spread damage. Study all three possibilities, prepare hazard control and answers for both Tailwind and Trick Room. Dugtrio with Arena Trap is one of the best early options to bring, while Sharpedo, Swampert, Steelix and Gliscor add further pressure. Salamence was designed to feel like a final boss, combining a pseudo-legendary stat profile with Dragon/Steel typing, so it demands specific preparation.",
+    "tipsDescription": "Stella has three difficult Hard variants, so the right preparation depends on which plan you meet. HO (Hyper Offensive) Tailwind is a Singles team where Crobat sets Tailwind, Scizor and Skarmory can use Swords Dance, Mawile has Huge Power, Metagross can activate Weakness Policy, and Salamence can use Dragon Dance. Balance Hazzards uses Forretress to place Spikes and Toxic Spikes, Magnezone can trap Steel Pokémon with Magnet Pull, Shiftry carries broad special coverage, and Steelix can become stronger with Curse. Trick Room Doubles uses Probopass to set Trick Room and Wide Guard, then lets Mawile, Aggron, Steelix and Metagross exploit the slower speed order while Salamence applies spread damage. Study all three possibilities, prepare hazard control and answers for both Tailwind and Trick Room. Salamence was designed to feel like a final boss, combining a pseudo-legendary stat profile with Dragon/Steel typing, so it demands specific preparation. Against Salamence specifically, Granbull's Intimidate and Close Combat can deal heavy damage, while Skarmory resists both of its STAB types and can punish it with High Jump Kick. Dugtrio is the best revenge killer if Salamence does not have Levitate, because Arena Trap can keep it from escaping. Chimecho can help against physical versions with Will-O-Wisp, and Sableye can do the same with Prankster. Sharpedo, Swampert, Steelix and Gliscor add further pressure as well.",
     "tips": [
       {
         "name": "Dugtrio",
-        "note": "Arena Trap, one of the best options",
+        "note": "Arena Trap, the best revenge killer if Salamence lacks Levitate",
         "ability": "Sand Veil",
         "item": null,
         "level": null,
@@ -1935,7 +1935,7 @@ window.TEAMS_DATA = [
       },
       {
         "name": "Chimecho",
-        "note": null,
+        "note": "Will-O-Wisp against physical versions",
         "ability": "Levitate",
         "item": null,
         "level": null,
@@ -1949,7 +1949,7 @@ window.TEAMS_DATA = [
       },
       {
         "name": "Granbull",
-        "note": null,
+        "note": "Intimidate and Close Combat",
         "ability": "Intimidate",
         "item": null,
         "level": null,
@@ -1977,7 +1977,7 @@ window.TEAMS_DATA = [
       },
       {
         "name": "Skarmory",
-        "note": null,
+        "note": "Resists both STAB types and can use High Jump Kick",
         "ability": "Keen Eye",
         "item": null,
         "level": null,
@@ -2058,6 +2058,20 @@ window.TEAMS_DATA = [
           "Flying"
         ],
         "sprite": "images/teams/pokemon/gliscor.png?v=437b6a5fd6ca"
+      },
+      {
+        "name": "Sableye",
+        "note": "Prankster and Will-O-Wisp",
+        "ability": "Keen Eye",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Dark",
+          "Ghost"
+        ],
+        "sprite": "images/teams/pokemon/sableye.png?v=0be168134c92"
       }
     ],
     "casual": [
