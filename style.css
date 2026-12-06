@@ -2583,8 +2583,18 @@ body.light-mode .modal .pokemon-title h2 {
     font-size: 2.25rem;
 }
 
-.tips-modal-header p:last-child {
+.tips-modal-header p:last-child,
+.tips-modal-description {
     color: #bcbcbc;
+}
+
+.tips-modal-description {
+    margin: 0.45rem 0 0;
+    line-height: 1.55;
+}
+
+.tips-modal-leader-note {
+    color: #dedede;
 }
 
 .leader-tips-grid {

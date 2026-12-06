@@ -128,6 +128,7 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       }
     ],
+    "tipsDescription": "Terra is a Rock specialist. Casual is a straightforward introduction, but Hard demands a plan for hazards and setup: Lileep can use Storm Drain and Recover, Gligar adds Spikes and coverage outside the Rock theme, and Nosepass can snowball with Calm Mind. Do not give Nosepass free turns, or Stealth Rock and Spikes will make the battle much harder.",
     "tips": [
       {
         "name": "Furret",
@@ -636,6 +637,7 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/coba_berry.png?v=1ae89c7a1cb0"
       }
     ],
+    "tipsDescription": "Renton is a Fighting specialist who relies almost entirely on physical attackers, so Intimidate is especially valuable. Casual is forgiving, but Hard adds Poliwhirl's elemental punches, Breloom's Technician-boosted attacks and Mach Punch, and Furret's wide coverage. Simply bringing Flying Pokémon is not enough: every member has super-effective coverage against Flying, including Rock Tomb, Ice Punch and other punishments for obvious switches.",
     "tips": [
       {
         "name": "Dustox",
@@ -1239,6 +1241,7 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/damp_rock.png?v=90e0d62a7543"
       }
     ],
+    "tipsDescription": "Den's Electric team is manageable in Casual, but Hard is built around momentum and disruption. Electrode can set hazards and threaten Explosion, while Politoed's Drizzle changes the battlefield and Magnezone can use Magnet Rise to deny Ground moves. Plan around Volt Switch, abilities such as Volt Absorb and Lightning Rod, and avoid relying on a single Ground strategy.",
     "tips": [
       {
         "name": "Furret",
@@ -1772,6 +1775,7 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"
       }
     ],
+    "tipsDescription": "Amaterasu's Casual team gives you room to breathe, but Hard turns the fight into a sun matchup. Ninetales sets Drought, Houndoom can benefit from Solar Power, and Smeargle may boost with Quiver Dance or Victory Dance before passing those boosts. Prepare dependable Water, Rock or Ground answers and stop setup before the sun-powered team gets rolling.",
     "tips": [
       {
         "name": "Pelipper",
@@ -2347,6 +2351,7 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
       }
     ],
+    "tipsDescription": "Calendula fights in Doubles, so positioning and protecting the right partner matter more than simply trading super-effective hits. Casual is more forgiving; Hard combines Fake Out, Trick Room, recovery and bulky win conditions such as Ursaluna and Snorlax. Have a plan for Trick Room and avoid letting the team freely cycle Protect, recovery and spread pressure.",
     "tips": [
       {
         "name": "Skarmory",
@@ -2957,6 +2962,7 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/heavy_duty_boots.png?v=71428d95f93f"
       }
     ],
+    "tipsDescription": "Taka's Casual Flying team is readable, but Hard adds several ways to punish passive play. Altaria and Gyarados can set up Dragon Dance, Gliscor can become difficult to wear down with Poison Heal, and Arboliva can boost with Quiver Dance. Keep pressure on setup targets and bring answers for Ground, Dragon, Water and Grass coverage rather than relying on one counter.",
     "tips": [
       {
         "name": "Politoed",
@@ -3540,6 +3546,7 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/white_herb.png?v=5ec8cdd9006d"
       }
     ],
+    "tipsDescription": "Soul & Luna battle in Doubles with a Fairy-and-Dark team. Casual is the gentler version, while Hard rewards careful targeting: Clefable can redirect attacks with Follow Me, Gorebyss and Huntail can use Shell Smash, and Absol brings Magic Bounce and strong priority. Protect the right Pokémon, deny setup and remember that both sides of the team can support each other every turn.",
     "tips": [
       {
         "name": "Bellossom",
@@ -4145,6 +4152,7 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"
       }
     ],
+    "tipsDescription": "Rio's Casual team is a flexible Water lineup, but Hard leans heavily into rain. Swift Swim users become much faster, Lanturn can turn Electric attacks into momentum with Volt Switch, and Armaldo brings dangerous Stone Edge pressure. Control the weather, prepare for Thunder and Water coverage, and do not assume a Grass or Electric answer will be safe by itself.",
     "tips": [
       {
         "name": "Politoed",

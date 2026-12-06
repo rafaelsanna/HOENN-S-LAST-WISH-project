@@ -56,8 +56,11 @@
                     '<h3>' + escapeHtml(tipEntry.displayName || tipEntry.name) + '</h3>' + note + '</article>';
             }).join('');
             return '<div class="tips-modal-header"><p class="team-kicker">Battle preparation</p>' +
-                '<h2 id="tips-modal-title">' + escapeHtml(entry.name) + ' Tips</h2>' +
-                '<p>Pokémon to watch for in this Gym battle.</p></div>' +
+                '<h2 id="tips-modal-title">How to prepare for ' + escapeHtml(entry.name) + '</h2>' +
+                '<p class="tips-modal-description">These are the Pokémon and battle details most worth preparing for—not a list of the leader\'s entire team.</p>' +
+                '<p class="tips-modal-description">Casual teams are more forgiving; Hard teams expect preparation and a clear strategy.</p>' +
+                (entry.tipsDescription ? '<p class="tips-modal-description tips-modal-leader-note">' + escapeHtml(entry.tipsDescription) + '</p>' : '') +
+                '</div>' +
                 '<div class="leader-tips-grid">' + tips + '</div>';
         }
 
