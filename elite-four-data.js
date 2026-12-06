@@ -914,7 +914,7 @@ window.TEAMS_DATA = [
     "location": "Ever Grande City · Elite Four",
     "hardSummary": "Singles / Doubles 50/50",
     "hardNote": "Hard battles use a 50/50 roll between Singles and Doubles. Both possible teams are shown because the format cannot be predicted before the battle. Species Clause and Item Clause are enforced, so there are no duplicate species or held items.",
-    "tipsDescription": "For your team, Huntail and Gorebyss offer strong Water pressure, while Snorlax and Ursaluna provide useful bulk. Zangoose with Toxic Orb and Toxic Boost is a powerful physical option, and Howlyena, Tyranitar and Weavile can add more offensive pressure. These choices still need to respect Phoebe's status, disruption and setup tools, especially Will-O-Wisp, Destiny Bond and Trick Room.",
+    "tipsDescription": "For your team, Huntail's Dark/Ghost typing and Gorebyss's Fairy/Ghost typing offer useful Ghost-type pressure, while Snorlax and Ursaluna provide useful bulk. Zangoose with Toxic Orb and Toxic Boost is a powerful physical option, and Howlyena, Tyranitar and Weavile can add more offensive pressure. These choices still need to respect Phoebe's status, disruption and setup tools, especially Will-O-Wisp, Destiny Bond and Trick Room.",
     "tips": [
       {
         "name": "Huntail",
