@@ -2962,7 +2962,7 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/heavy_duty_boots.png?v=71428d95f93f"
       }
     ],
-    "tipsDescription": "Taka's Casual Flying team is readable, but Hard adds several ways to punish passive play. Altaria and Gyarados can set up Dragon Dance, Gliscor can become difficult to wear down with Poison Heal, and Vesperain can boost with Quiver Dance. Keep pressure on setup targets and bring answers for Ground, Dragon, Water and Grass coverage rather than relying on one counter.",
+    "tipsDescription": "Taka's Casual Flying team is readable, but Hard adds several ways to punish passive play. Altaria and Gyarados can set up Dragon Dance, Gliscor can become difficult to wear down with Poison Heal, and Vesperain can boost with Quiver Dance. In Hard, Taka also brings Berries to reduce some Pokémon's weaknesses, while Vesperain carries Heavy-Duty Boots to ignore Stealth Rock, which would otherwise take half of its HP. Keep pressure on setup targets and bring answers for Ground, Dragon, Water and Grass coverage rather than relying on one counter.",
     "tips": [
       {
         "name": "Politoed",
