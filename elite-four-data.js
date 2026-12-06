@@ -610,12 +610,12 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/spell_tag.png?v=4a42d48d2ce9"
       },
       {
-        "name": "Lapras",
+        "name": "Typhlosion",
         "item": "Heavy-Duty Boots",
         "level": 66,
-        "ability": "Water Absorb",
+        "ability": "Slush Rush",
         "ball": null,
-        "shiny": true,
+        "shiny": false,
         "moves": [
           "Freeze-Dry",
           "Ice Beam",
@@ -623,10 +623,9 @@ window.TEAMS_DATA = [
           "Earthquake"
         ],
         "types": [
-          "Water",
           "Ice"
         ],
-        "sprite": "images/teams/pokemon/lapras.png?v=e79f1c4c3fe6",
+        "sprite": "images/teams/pokemon/typhlosion.png?v=1c0397e65207",
         "itemSprite": "images/teams/items/heavy_duty_boots.png?v=71428d95f93f"
       },
       {
@@ -715,10 +714,10 @@ window.TEAMS_DATA = [
             "itemSprite": "images/teams/items/white_herb.png?v=5ec8cdd9006d"
           },
           {
-            "name": "Lapras",
+            "name": "Typhlosion",
             "item": "Heavy-Duty Boots",
             "level": 70,
-            "ability": "Water Absorb",
+            "ability": "Slush Rush",
             "ball": null,
             "shiny": false,
             "moves": [
@@ -728,10 +727,9 @@ window.TEAMS_DATA = [
               "Icicle Crash"
             ],
             "types": [
-              "Water",
               "Ice"
             ],
-            "sprite": "images/teams/pokemon/lapras.png?v=e79f1c4c3fe6",
+            "sprite": "images/teams/pokemon/typhlosion.png?v=1c0397e65207",
             "itemSprite": "images/teams/items/heavy_duty_boots.png?v=71428d95f93f"
           },
           {
@@ -840,10 +838,10 @@ window.TEAMS_DATA = [
             "itemSprite": "images/teams/items/white_herb.png?v=5ec8cdd9006d"
           },
           {
-            "name": "Lapras",
+            "name": "Typhlosion",
             "item": "Safety Goggles",
             "level": 70,
-            "ability": "Water Absorb",
+            "ability": "Slush Rush",
             "ball": null,
             "shiny": false,
             "moves": [
@@ -853,10 +851,9 @@ window.TEAMS_DATA = [
               "Freeze-Dry"
             ],
             "types": [
-              "Water",
               "Ice"
             ],
-            "sprite": "images/teams/pokemon/lapras.png?v=e79f1c4c3fe6",
+            "sprite": "images/teams/pokemon/typhlosion.png?v=1c0397e65207",
             "itemSprite": "images/teams/items/safety_goggles.png?v=0940f86670f3"
           },
           {
