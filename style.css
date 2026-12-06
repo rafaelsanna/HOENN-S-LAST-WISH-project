@@ -2643,6 +2643,50 @@ body.light-mode .modal .pokemon-title h2 {
     padding: 1.25rem 0.5rem;
 }
 
+.team-selection-controls {
+    display: grid;
+    gap: 0.9rem;
+    padding: 1rem 0.5rem 0;
+    border-bottom: 1px solid #464646;
+}
+
+.team-selection-block {
+    display: grid;
+    gap: 0.45rem;
+}
+
+.team-selection-label {
+    color: #aaa;
+    font-family: 'Tiny5', 'Oxanium', cursive;
+    font-size: 1rem;
+}
+
+.team-selection-switch {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+}
+
+.team-selection-button {
+    padding: 0.42rem 0.7rem;
+    border: 1px solid #634675;
+    border-radius: 999px;
+    background: #242424;
+    color: #d0b4da;
+    cursor: pointer;
+    font: inherit;
+    font-size: 0.88rem;
+}
+
+.team-selection-button:hover,
+.team-selection-button:focus-visible,
+.team-selection-button.active {
+    border-color: var(--pokemon-purple);
+    background: var(--pokemon-purple);
+    color: #ffffff;
+    outline: none;
+}
+
 .team-modal-control-actions {
     display: flex;
     align-items: center;
@@ -2893,6 +2937,11 @@ body.light-mode .team-mode-switch {
     background: #eef1f4;
 }
 
+body.light-mode .team-selection-button {
+    background: #eef1f4;
+    color: #596473;
+}
+
 body.light-mode .team-held-item,
 body.light-mode .team-moves ul {
     color: #2c3e50;
@@ -2947,6 +2996,11 @@ body.light-mode .close-team-modal {
     .team-modal-controls {
         align-items: flex-start;
         flex-direction: column;
+    }
+
+    .team-selection-controls {
+        padding-left: 0;
+        padding-right: 0;
     }
 
     .team-modal-control-actions {

@@ -20,6 +20,7 @@ window.TEAMS_DATA = [
           "Volt Switch",
           "Icy Wind"
         ],
+        "trainer": "Mar",
         "types": [
           "Water",
           "Electric"
@@ -40,6 +41,7 @@ window.TEAMS_DATA = [
           "Earth Power",
           "Power Gem"
         ],
+        "trainer": "Mar",
         "types": [
           "Rock",
           "Water"
@@ -60,6 +62,7 @@ window.TEAMS_DATA = [
           "Liquidation",
           "Dragon Claw"
         ],
+        "trainer": "Mar",
         "displayName": "Dragonami",
         "types": [
           "Dragon",
@@ -81,6 +84,7 @@ window.TEAMS_DATA = [
           "Liquidation",
           "Aqua Jet"
         ],
+        "trainer": "Mar",
         "types": [
           "Rock",
           "Water"
@@ -101,6 +105,7 @@ window.TEAMS_DATA = [
           "Rock Slide",
           "Liquidation"
         ],
+        "trainer": "Mar",
         "types": [
           "Rock",
           "Bug"
@@ -121,6 +126,7 @@ window.TEAMS_DATA = [
           "Muddy Water",
           "Icy Wind"
         ],
+        "trainer": "Mar",
         "types": [
           "Water"
         ],
@@ -143,6 +149,7 @@ window.TEAMS_DATA = [
           "Volt Switch",
           "Icy Wind"
         ],
+        "trainer": "Mar",
         "types": [
           "Water",
           "Electric"
@@ -163,6 +170,7 @@ window.TEAMS_DATA = [
           "Earth Power",
           "Power Gem"
         ],
+        "trainer": "Mar",
         "types": [
           "Rock",
           "Water"
@@ -183,6 +191,7 @@ window.TEAMS_DATA = [
           "Liquidation",
           "Dragon Claw"
         ],
+        "trainer": "Mar",
         "displayName": "Dragonami",
         "types": [
           "Dragon",
@@ -204,6 +213,7 @@ window.TEAMS_DATA = [
           "Liquidation",
           "Aqua Jet"
         ],
+        "trainer": "Mar",
         "types": [
           "Rock",
           "Water"
@@ -224,6 +234,7 @@ window.TEAMS_DATA = [
           "Rock Slide",
           "Liquidation"
         ],
+        "trainer": "Mar",
         "types": [
           "Rock",
           "Bug"
@@ -244,6 +255,7 @@ window.TEAMS_DATA = [
           "Muddy Water",
           "Icy Wind"
         ],
+        "trainer": "Mar",
         "types": [
           "Water"
         ],
@@ -276,6 +288,7 @@ window.TEAMS_DATA = [
           "Spite",
           "Clear Smog"
         ],
+        "trainer": "Tsubaki",
         "types": [
           "Poison"
         ],
@@ -294,6 +307,7 @@ window.TEAMS_DATA = [
           "Sing",
           "Cut"
         ],
+        "trainer": "Tsubaki",
         "types": [
           "Normal",
           "Steel"
@@ -316,6 +330,7 @@ window.TEAMS_DATA = [
           "Spite",
           "Clear Smog"
         ],
+        "trainer": "Tsubaki",
         "types": [
           "Poison"
         ],
@@ -334,6 +349,7 @@ window.TEAMS_DATA = [
           "Water Pulse",
           "Aerial Ace"
         ],
+        "trainer": "Tsubaki",
         "types": [
           "Dark",
           "Ice"
@@ -354,6 +370,7 @@ window.TEAMS_DATA = [
           "Double Team",
           "Thief"
         ],
+        "trainer": "Tsubaki",
         "types": [
           "Bug",
           "Flying"
@@ -373,6 +390,7 @@ window.TEAMS_DATA = [
           "Sing",
           "Cut"
         ],
+        "trainer": "Tsubaki",
         "types": [
           "Normal",
           "Steel"

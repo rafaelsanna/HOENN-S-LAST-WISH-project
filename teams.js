@@ -18,6 +18,8 @@
         let currentLeader = null;
         let currentMode = 'casual';
         let currentEncounter = 'regular';
+        let currentProgression = null;
+        let currentStarter = null;
         let previousFocus = null;
         let previousOverflow = '';
         let spoilerPreviousFocus = null;
@@ -87,12 +89,31 @@
             }).join('') + '</div>';
         }
 
+        function activeProgression(entry) {
+            if (!Array.isArray(entry.progressions) || !entry.progressions.length) return null;
+            return entry.progressions.find(function (stage) {
+                return stage.id === currentProgression;
+            }) || entry.progressions[0];
+        }
+
         function modeOptions(entry, mode) {
-            const value = entry[mode] || [];
-            if (value.length && value[0].members) return value;
+            const progression = activeProgression(entry);
+            const value = (progression ? progression[mode] : entry[mode]) || [];
+            if (!Array.isArray(value) && value.members) return [value];
+            if (value.length && value[0].members) {
+                if (entry.starterOptions && currentStarter) {
+                    const selected = value.find(function (option) {
+                        return option.label === currentStarter;
+                    });
+                    return selected ? [selected] : value.slice(0, 1);
+                }
+                return value;
+            }
             return [{
                 label: mode === 'casual' ? 'Casual team' : 'Hard team',
-                battleType: entry[mode + 'BattleType'] || 'Singles',
+                battleType: progression
+                    ? (value.battleType || 'Singles')
+                    : (entry[mode + 'BattleType'] || 'Singles'),
                 members: value
             }];
         }
@@ -116,6 +137,7 @@
         function renderTeam(entry) {
             const encounter = currentEncounter === 'rematch' && entry.rematch ? entry.rematch : entry;
             const options = modeOptions(encounter, currentMode);
+            const progression = activeProgression(encounter);
             const modeLabel = currentMode === 'casual' ? 'Casual' : 'Hard';
             const modeButtons = ['casual', 'hard'].map(function (mode) {
                 const label = mode === 'casual' ? 'Casual' : 'Hard';
@@ -138,13 +160,33 @@
                     ? '<button type="button" class="team-encounter-button" data-team-encounter="regular">Regular Team</button>'
                     : '<button type="button" class="team-encounter-button team-rematch-button" data-team-encounter="rematch">Rematch · Spoiler</button>')
                 : '';
+            const progressionButtons = Array.isArray(entry.progressions) && entry.progressions.length
+                ? '<div class="team-selection-block"><span class="team-selection-label">Battle stage</span><div class="team-selection-switch" role="group" aria-label="Battle stage">' +
+                    entry.progressions.map(function (stage) {
+                        const selected = progression && stage.id === progression.id;
+                        return '<button type="button" class="team-selection-button' + (selected ? ' active' : '') +
+                            '" data-team-progression="' + escapeHtml(stage.id) + '" aria-pressed="' + selected + '">' +
+                            escapeHtml(stage.label) + '</button>';
+                    }).join('') + '</div></div>' : '';
+            const starterButtons = Array.isArray(entry.starterOptions) && entry.starterOptions.length
+                ? '<div class="team-selection-block"><span class="team-selection-label">Starter path</span><div class="team-selection-switch" role="group" aria-label="Starter path">' +
+                    entry.starterOptions.map(function (starter) {
+                        const selected = starter === currentStarter;
+                        return '<button type="button" class="team-selection-button' + (selected ? ' active' : '') +
+                            '" data-team-starter="' + escapeHtml(starter) + '" aria-pressed="' + selected + '">' +
+                            escapeHtml(starter) + '</button>';
+                    }).join('') + '</div></div>' : '';
+            const selectionControls = progressionButtons || starterButtons
+                ? '<div class="team-selection-controls">' + progressionButtons + starterButtons + '</div>' : '';
+            const activeStageLabel = progression ? ' · ' + escapeHtml(progression.label) : '';
             return '<div class="team-modal-header">' +
                 '<div class="team-trainer-portrait">' + renderTrainerSprites(encounter) + '</div>' +
                 '<div class="team-modal-title"><p class="team-kicker">' + escapeHtml(entry.gym || entry.location || '') +
                 (currentEncounter === 'rematch' ? ' · Special Rematch' : '') +
                 '</p><h2 id="team-modal-title">' + escapeHtml(entry.name) + '</h2>' +
-                '<p class="team-badge">' + badge + typeLabel + battleSummary + '</p></div>' +
+                '<p class="team-badge">' + badge + typeLabel + battleSummary + activeStageLabel + '</p></div>' +
                 '</div>' +
+                selectionControls +
                 '<div class="team-modal-controls"><div class="team-mode-switch" role="group" aria-label="Battle difficulty">' + modeButtons + '</div>' +
                 '<div class="team-modal-control-actions"><p class="team-mode-label">' + modeLabel + (options.length === 1 ? ' · ' + escapeHtml(options[0].battleType) : ' · ' + escapeHtml(entry.hardSummary || '50/50 Singles / Doubles')) + '</p>' + encounterButton + '</div></div>' +
                 renderModeOptions(encounter, options, currentMode);
@@ -207,6 +249,8 @@
             currentLeader = entry;
             currentMode = 'casual';
             currentEncounter = encounter;
+            currentProgression = entry.progressions && entry.progressions.length ? entry.progressions[0].id : null;
+            currentStarter = entry.starterOptions && entry.starterOptions.length ? entry.starterOptions[0] : null;
             modalBody.innerHTML = renderTeam(entry);
             modal.style.display = 'flex';
             modal.setAttribute('aria-hidden', 'false');
@@ -250,6 +294,8 @@
         modalBody.addEventListener('click', function (event) {
             const modeButton = event.target.closest('[data-team-mode]');
             const encounterButton = event.target.closest('[data-team-encounter]');
+            const progressionButton = event.target.closest('[data-team-progression]');
+            const starterButton = event.target.closest('[data-team-starter]');
             if (encounterButton && currentLeader) {
                 const encounter = encounterButton.dataset.teamEncounter;
                 if (encounter === 'rematch') {
@@ -260,6 +306,20 @@
                     modal.querySelector('.modal-content').scrollTop = 0;
                     modalBody.querySelector('[data-team-encounter="regular"]').focus();
                 }
+                return;
+            }
+            if (progressionButton && currentLeader) {
+                currentProgression = progressionButton.dataset.teamProgression;
+                modalBody.innerHTML = renderTeam(currentLeader);
+                modal.querySelector('.modal-content').scrollTop = 0;
+                modalBody.querySelector('[data-team-progression="' + currentProgression + '"]').focus();
+                return;
+            }
+            if (starterButton && currentLeader) {
+                currentStarter = starterButton.dataset.teamStarter;
+                modalBody.innerHTML = renderTeam(currentLeader);
+                modal.querySelector('.modal-content').scrollTop = 0;
+                modalBody.querySelector('[data-team-starter="' + currentStarter + '"]').focus();
                 return;
             }
             if (!modeButton || !currentLeader) return;
