@@ -1904,8 +1904,77 @@ window.TEAMS_DATA = [
     "location": "Ever Grande City · Champion",
     "hardSummary": "Multiple Hard variants",
     "hardNote": "Champion Hard has multiple prepared battle variants. Each available format and team is listed below.",
-    "tipsDescription": "Casual is more approachable, but Champion Hard uses highly optimized AI and offers several prepared variants. The exact battle is not fully predictable, so prepare for different Singles and Doubles plans rather than one fixed answer. Watch Skarmory and Shiftry for defensive and disruptive pressure, Magnezone with Magnet Pull, and Crobat with Levitate.",
+    "tipsDescription": "Casual is more approachable, but Champion Hard uses highly optimized AI and offers several prepared variants. The exact battle is not fully predictable, so prepare for different Singles and Doubles plans rather than one fixed answer. Watch Dugtrio's Arena Trap, which makes it one of the best early options, along with Skarmory, Shiftry, Magnezone with Magnet Pull, Crobat with Levitate, and the additional pressure from Sharpedo, Swampert, Steelix and Gliscor.",
     "tips": [
+      {
+        "name": "Dugtrio",
+        "note": "Arena Trap, one of the best options",
+        "ability": "Sand Veil",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Ground"
+        ],
+        "sprite": "images/teams/pokemon/dugtrio.png?v=af553c2265c3"
+      },
+      {
+        "name": "Sharpedo",
+        "note": null,
+        "ability": "Flame Body",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Fire",
+          "Ground"
+        ],
+        "sprite": "images/teams/pokemon/sharpedo.png?v=41df7b5c1be2"
+      },
+      {
+        "name": "Chimecho",
+        "note": null,
+        "ability": "Levitate",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Ghost",
+          "Fire"
+        ],
+        "sprite": "images/teams/pokemon/chimecho.png?v=a0f9dbbc0294"
+      },
+      {
+        "name": "Granbull",
+        "note": null,
+        "ability": "Intimidate",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Fire",
+          "Fighting"
+        ],
+        "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e"
+      },
+      {
+        "name": "Swampert",
+        "note": null,
+        "ability": "Rough Skin",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Dark",
+          "Ground"
+        ],
+        "sprite": "images/teams/pokemon/swampert.png?v=3dc5f0593463"
+      },
       {
         "name": "Skarmory",
         "note": null,
@@ -1961,6 +2030,34 @@ window.TEAMS_DATA = [
           "Steel"
         ],
         "sprite": "images/teams/pokemon/crobat.png?v=c6935688fa2f"
+      },
+      {
+        "name": "Steelix",
+        "note": null,
+        "ability": "Rock Head",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Steel",
+          "Ground"
+        ],
+        "sprite": "images/teams/pokemon/steelix.png?v=ceb6300e2125"
+      },
+      {
+        "name": "Gliscor",
+        "note": null,
+        "ability": "Hyper Cutter",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Ground",
+          "Flying"
+        ],
+        "sprite": "images/teams/pokemon/gliscor.png?v=437b6a5fd6ca"
       }
     ],
     "casual": [
