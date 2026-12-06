@@ -8,6 +8,37 @@ window.TEAMS_DATA = [
     "location": "Ever Grande City · Elite Four",
     "hardSummary": "Singles / Doubles 50/50",
     "hardNote": "Hard battles use a 50/50 roll between Singles and Doubles. Both possible teams are shown because the format cannot be predicted before the battle. Species Clause and Item Clause are enforced, so there are no duplicate species or held items.",
+    "tipsDescription": "Casual is the more forgiving version, although it still is not a free win. Hard uses highly optimized AI and you cannot prepare for it with complete certainty because every battle has a 50/50 chance of being Singles or Doubles. Prepare for both formats, and expect Species Clause and Item Clause to prevent duplicate species and held items.",
+    "tips": [
+      {
+        "name": "Salamence",
+        "note": "Intimidate",
+        "ability": "Intimidate",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Dragon",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/salamence.png?v=8380ef2739e8"
+      },
+      {
+        "name": "Breloom",
+        "note": "Mach Punch and Rock Tomb",
+        "ability": "Effect Spore",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Grass",
+          "Fighting"
+        ],
+        "sprite": "images/teams/pokemon/breloom.png?v=ed5abf785c5b"
+      }
+    ],
     "casual": [
       {
         "name": "Shedinja",
@@ -390,392 +421,6 @@ window.TEAMS_DATA = [
     ]
   },
   {
-    "id": "phoebe",
-    "name": "Phoebe",
-    "role": "Elite Four",
-    "type": "Ghost",
-    "location": "Ever Grande City · Elite Four",
-    "hardSummary": "Singles / Doubles 50/50",
-    "hardNote": "Hard battles use a 50/50 roll between Singles and Doubles. Both possible teams are shown because the format cannot be predicted before the battle. Species Clause and Item Clause are enforced, so there are no duplicate species or held items.",
-    "casual": [
-      {
-        "name": "Chimecho",
-        "item": "Mental Herb",
-        "level": 67,
-        "ability": "Levitate",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Hex",
-          "Fire Blast",
-          "Memento",
-          "Will-O-Wisp"
-        ],
-        "types": [
-          "Ghost",
-          "Fire"
-        ],
-        "sprite": "images/teams/pokemon/chimecho.png?v=a0f9dbbc0294",
-        "itemSprite": "images/teams/items/mental_herb.png?v=5ec8cdd9006d"
-      },
-      {
-        "name": "Persian",
-        "item": "Spell Tag",
-        "level": 67,
-        "ability": "Limber",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Shadow Claw",
-          "Will-O-Wisp",
-          "Shadow Sneak",
-          "Knock Off"
-        ],
-        "types": [
-          "Ghost"
-        ],
-        "sprite": "images/teams/pokemon/persian.png?v=8f85181ea837",
-        "itemSprite": "images/teams/items/spell_tag.png?v=4a42d48d2ce9"
-      },
-      {
-        "name": "Gorebyss",
-        "item": "Fairy Feather",
-        "level": 67,
-        "ability": "Cursed Body",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Shadow Ball",
-          "Dazzling Gleam",
-          "Hex",
-          "Will-O-Wisp"
-        ],
-        "types": [
-          "Fairy",
-          "Ghost"
-        ],
-        "sprite": "images/teams/pokemon/gorebyss.png?v=5224442e9231",
-        "itemSprite": "images/teams/items/fairy_feather.png?v=ac31231c4253"
-      },
-      {
-        "name": "Annihilape",
-        "item": "Sitrus Berry",
-        "level": 67,
-        "ability": "Defiant",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Rage Fist",
-          "Fire Punch",
-          "U-turn",
-          "Drain Punch"
-        ],
-        "types": [
-          "Fighting",
-          "Ghost"
-        ],
-        "sprite": "images/teams/pokemon/annihilape.png?v=7d2f12e522f9",
-        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
-      },
-      {
-        "name": "Relicanth",
-        "item": "Leftovers",
-        "level": 67,
-        "ability": "Swift Swim",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Will-O-Wisp",
-          "Hex",
-          "Power Gem",
-          "Shadow Ball"
-        ],
-        "types": [
-          "Ghost",
-          "Rock"
-        ],
-        "sprite": "images/teams/pokemon/relicanth.png?v=4c7fd562cfd7",
-        "itemSprite": "images/teams/items/leftovers.png?v=e6f6ab9c500d"
-      },
-      {
-        "name": "Ursaluna",
-        "item": "Flame Orb",
-        "level": 67,
-        "ability": "Guts",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Crunch",
-          "Return",
-          "Poltergeist",
-          "Earthquake"
-        ],
-        "types": [
-          "Ghost",
-          "Normal"
-        ],
-        "sprite": "images/teams/pokemon/ursaluna.png?v=0279a2d65ec8",
-        "itemSprite": "images/teams/items/flame_orb.png?v=ca8e42db782e"
-      }
-    ],
-    "casualBattleType": "Doubles",
-    "hard": [
-      {
-        "label": "Hard Singles",
-        "battleType": "Singles",
-        "members": [
-          {
-            "name": "Chimecho",
-            "item": "Focus Sash",
-            "level": 70,
-            "ability": "Levitate",
-            "ball": null,
-            "shiny": false,
-            "moves": [
-              "Flamethrower",
-              "Shadow Ball",
-              "Destiny Bond",
-              "Will-O-Wisp"
-            ],
-            "types": [
-              "Ghost",
-              "Fire"
-            ],
-            "sprite": "images/teams/pokemon/chimecho.png?v=a0f9dbbc0294",
-            "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
-          },
-          {
-            "name": "Persian",
-            "item": "Focus Sash",
-            "level": 70,
-            "ability": "Limber",
-            "ball": null,
-            "shiny": false,
-            "moves": [
-              "Taunt",
-              "Will-O-Wisp",
-              "Poltergeist",
-              "Knock Off"
-            ],
-            "types": [
-              "Ghost"
-            ],
-            "sprite": "images/teams/pokemon/persian.png?v=8f85181ea837",
-            "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
-          },
-          {
-            "name": "Gorebyss",
-            "item": "White Herb",
-            "level": 70,
-            "ability": "Cursed Body",
-            "ball": null,
-            "shiny": false,
-            "moves": [
-              "Shadow Ball",
-              "Moonblast",
-              "Shell Smash",
-              "Hex"
-            ],
-            "types": [
-              "Fairy",
-              "Ghost"
-            ],
-            "sprite": "images/teams/pokemon/gorebyss.png?v=5224442e9231",
-            "itemSprite": "images/teams/items/white_herb.png?v=5ec8cdd9006d"
-          },
-          {
-            "name": "Annihilape",
-            "item": "Leftovers",
-            "level": 70,
-            "ability": "Defiant",
-            "ball": null,
-            "shiny": false,
-            "moves": [
-              "Rage Fist",
-              "Bulk Up",
-              "Drain Punch",
-              "Substitute"
-            ],
-            "types": [
-              "Fighting",
-              "Ghost"
-            ],
-            "sprite": "images/teams/pokemon/annihilape.png?v=7d2f12e522f9",
-            "itemSprite": "images/teams/items/leftovers.png?v=e6f6ab9c500d"
-          },
-          {
-            "name": "Relicanth",
-            "item": "Life Orb",
-            "level": 70,
-            "ability": "Storm Drain",
-            "ball": null,
-            "shiny": false,
-            "moves": [
-              "Will-O-Wisp",
-              "Power Gem",
-              "Hex",
-              "Destiny Bond"
-            ],
-            "types": [
-              "Ghost",
-              "Rock"
-            ],
-            "sprite": "images/teams/pokemon/relicanth.png?v=4c7fd562cfd7",
-            "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
-          },
-          {
-            "name": "Ursaluna",
-            "item": "Flame Orb",
-            "level": 70,
-            "ability": "Guts",
-            "ball": null,
-            "shiny": false,
-            "moves": [
-              "Protect",
-              "Facade",
-              "Poltergeist",
-              "Close Combat"
-            ],
-            "types": [
-              "Ghost",
-              "Normal"
-            ],
-            "sprite": "images/teams/pokemon/ursaluna.png?v=0279a2d65ec8",
-            "itemSprite": "images/teams/items/flame_orb.png?v=ca8e42db782e"
-          }
-        ]
-      },
-      {
-        "label": "Hard Doubles",
-        "battleType": "Doubles",
-        "members": [
-          {
-            "name": "Chimecho",
-            "item": "Focus Sash",
-            "level": 70,
-            "ability": "Levitate",
-            "ball": null,
-            "shiny": false,
-            "moves": [
-              "Trick Room",
-              "Protect",
-              "Destiny Bond",
-              "Will-O-Wisp"
-            ],
-            "types": [
-              "Ghost",
-              "Fire"
-            ],
-            "sprite": "images/teams/pokemon/chimecho.png?v=a0f9dbbc0294",
-            "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
-          },
-          {
-            "name": "Persian",
-            "item": "Focus Sash",
-            "level": 70,
-            "ability": "Limber",
-            "ball": null,
-            "shiny": false,
-            "moves": [
-              "Protect",
-              "Will-O-Wisp",
-              "Fake Out",
-              "Knock Off"
-            ],
-            "types": [
-              "Ghost"
-            ],
-            "sprite": "images/teams/pokemon/persian.png?v=8f85181ea837",
-            "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
-          },
-          {
-            "name": "Gorebyss",
-            "item": "Life Orb",
-            "level": 70,
-            "ability": "Cursed Body",
-            "ball": null,
-            "shiny": false,
-            "moves": [
-              "Shadow Ball",
-              "Dazzling Gleam",
-              "Hex",
-              "Will-O-Wisp"
-            ],
-            "types": [
-              "Fairy",
-              "Ghost"
-            ],
-            "sprite": "images/teams/pokemon/gorebyss.png?v=5224442e9231",
-            "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
-          },
-          {
-            "name": "Annihilape",
-            "item": "Assault Vest",
-            "level": 70,
-            "ability": "Defiant",
-            "ball": null,
-            "shiny": false,
-            "moves": [
-              "Rage Fist",
-              "Fire Punch",
-              "U-turn",
-              "Drain Punch"
-            ],
-            "types": [
-              "Fighting",
-              "Ghost"
-            ],
-            "sprite": "images/teams/pokemon/annihilape.png?v=7d2f12e522f9",
-            "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
-          },
-          {
-            "name": "Relicanth",
-            "item": "Life Orb",
-            "level": 70,
-            "ability": "Storm Drain",
-            "ball": null,
-            "shiny": false,
-            "moves": [
-              "Will-O-Wisp",
-              "Power Gem",
-              "Hex",
-              "Protect"
-            ],
-            "types": [
-              "Ghost",
-              "Rock"
-            ],
-            "sprite": "images/teams/pokemon/relicanth.png?v=4c7fd562cfd7",
-            "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
-          },
-          {
-            "name": "Ursaluna",
-            "item": "Flame Orb",
-            "level": 70,
-            "ability": "Guts",
-            "ball": null,
-            "shiny": false,
-            "moves": [
-              "Protect",
-              "Facade",
-              "Poltergeist",
-              "Close Combat"
-            ],
-            "types": [
-              "Ghost",
-              "Normal"
-            ],
-            "sprite": "images/teams/pokemon/ursaluna.png?v=0279a2d65ec8",
-            "itemSprite": "images/teams/items/flame_orb.png?v=ca8e42db782e"
-          }
-        ]
-      }
-    ],
-    "trainerSprites": [
-      "images/teams/trainers/elite_four_phoebe.png?v=a4387fef5c74"
-    ]
-  },
-  {
     "id": "stark",
     "name": "Stark",
     "role": "Elite Four",
@@ -783,6 +428,106 @@ window.TEAMS_DATA = [
     "location": "Ever Grande City · Elite Four",
     "hardSummary": "Singles / Doubles 50/50",
     "hardNote": "Hard battles use a 50/50 roll between Singles and Doubles. Both possible teams are shown because the format cannot be predicted before the battle. Species Clause and Item Clause are enforced, so there are no duplicate species or held items.",
+    "tipsDescription": "Casual is more manageable, but Hard uses highly optimized AI and can arrive as Singles or Doubles with a 50/50 roll. You cannot cover every possibility perfectly, so prepare flexible answers for both formats. Salamence can bring Levitate, Delcatty can use Sharpness, and the wider roster mixes Steel, Flying and bulky options to punish teams that rely on one type of attack.",
+    "tips": [
+      {
+        "name": "Salamence",
+        "note": "Levitate",
+        "ability": "Intimidate",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Dragon",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/salamence.png?v=8380ef2739e8"
+      },
+      {
+        "name": "Skarmory",
+        "note": null,
+        "ability": "Keen Eye",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Steel",
+          "Fighting"
+        ],
+        "sprite": "images/teams/pokemon/skarmory.png?v=de16ac2e2e39"
+      },
+      {
+        "name": "Delcatty",
+        "note": "Sharpness",
+        "ability": "Sharpness",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Normal",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/delcatty.png?v=9abc26935dc4"
+      },
+      {
+        "name": "Aggron",
+        "note": null,
+        "ability": "Sturdy",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/aggron.png?v=e7eb143fc345"
+      },
+      {
+        "name": "Crobat",
+        "note": null,
+        "ability": "Levitate",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Poison",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/crobat.png?v=c6935688fa2f"
+      },
+      {
+        "name": "Probopass",
+        "note": null,
+        "ability": "Sturdy",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Steel",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/probopass.png?v=9f1183074f9b"
+      },
+      {
+        "name": "Scizor",
+        "note": null,
+        "ability": "Swarm",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Bug",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/scizor.png?v=c7bd853cdc7f"
+      }
+    ],
     "casual": [
       {
         "name": "Cacturne",
@@ -1162,6 +907,504 @@ window.TEAMS_DATA = [
     ]
   },
   {
+    "id": "phoebe",
+    "name": "Phoebe",
+    "role": "Elite Four",
+    "type": "Ghost",
+    "location": "Ever Grande City · Elite Four",
+    "hardSummary": "Singles / Doubles 50/50",
+    "hardNote": "Hard battles use a 50/50 roll between Singles and Doubles. Both possible teams are shown because the format cannot be predicted before the battle. Species Clause and Item Clause are enforced, so there are no duplicate species or held items.",
+    "tipsDescription": "Casual gives you more room to adapt, while Hard uses highly optimized AI and can switch between Singles and Doubles without warning. Build a plan that works in both formats instead of relying on one narrow counter. Toxic Orb and Toxic Boost make Zangoose a major threat, while setup and power from Pokémon such as Tyranitar, Weavile and Ursaluna can quickly overwhelm an unprepared team.",
+    "tips": [
+      {
+        "name": "Huntail",
+        "note": null,
+        "ability": "Intimidate",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Dark",
+          "Ghost"
+        ],
+        "sprite": "images/teams/pokemon/huntail.png?v=c2e3d20003ec"
+      },
+      {
+        "name": "Gorebyss",
+        "note": null,
+        "ability": "Cursed Body",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Fairy",
+          "Ghost"
+        ],
+        "sprite": "images/teams/pokemon/gorebyss.png?v=5224442e9231"
+      },
+      {
+        "name": "Snorlax",
+        "note": null,
+        "ability": "Immunity",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Normal"
+        ],
+        "sprite": "images/teams/pokemon/snorlax.png?v=eac4d154c130"
+      },
+      {
+        "name": "Zangoose",
+        "note": "Toxic Orb + Toxic Boost",
+        "ability": "Immunity",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Normal"
+        ],
+        "sprite": "images/teams/pokemon/zangoose.png?v=ff9d91c4a31e"
+      },
+      {
+        "name": "Howlyena",
+        "note": null,
+        "ability": "Intimidate",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Dark"
+        ],
+        "sprite": "images/teams/pokemon/howlyena.png?v=f28b7558a68c"
+      },
+      {
+        "name": "Tyranitar",
+        "note": null,
+        "ability": "Sand Stream",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Rock",
+          "Dark"
+        ],
+        "sprite": "images/teams/pokemon/tyranitar.png?v=3231eb2a7d36"
+      },
+      {
+        "name": "Weavile",
+        "note": null,
+        "ability": "Pressure",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Dark",
+          "Ice"
+        ],
+        "sprite": "images/teams/pokemon/weavile.png?v=2f5f21e0f129"
+      },
+      {
+        "name": "Ursaluna",
+        "note": null,
+        "ability": "Guts",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Ghost",
+          "Normal"
+        ],
+        "sprite": "images/teams/pokemon/ursaluna.png?v=0279a2d65ec8"
+      }
+    ],
+    "casual": [
+      {
+        "name": "Chimecho",
+        "item": "Mental Herb",
+        "level": 67,
+        "ability": "Levitate",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Hex",
+          "Fire Blast",
+          "Memento",
+          "Will-O-Wisp"
+        ],
+        "types": [
+          "Ghost",
+          "Fire"
+        ],
+        "sprite": "images/teams/pokemon/chimecho.png?v=a0f9dbbc0294",
+        "itemSprite": "images/teams/items/mental_herb.png?v=5ec8cdd9006d"
+      },
+      {
+        "name": "Persian",
+        "item": "Spell Tag",
+        "level": 67,
+        "ability": "Limber",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Shadow Claw",
+          "Will-O-Wisp",
+          "Shadow Sneak",
+          "Knock Off"
+        ],
+        "types": [
+          "Ghost"
+        ],
+        "sprite": "images/teams/pokemon/persian.png?v=8f85181ea837",
+        "itemSprite": "images/teams/items/spell_tag.png?v=4a42d48d2ce9"
+      },
+      {
+        "name": "Gorebyss",
+        "item": "Fairy Feather",
+        "level": 67,
+        "ability": "Cursed Body",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Shadow Ball",
+          "Dazzling Gleam",
+          "Hex",
+          "Will-O-Wisp"
+        ],
+        "types": [
+          "Fairy",
+          "Ghost"
+        ],
+        "sprite": "images/teams/pokemon/gorebyss.png?v=5224442e9231",
+        "itemSprite": "images/teams/items/fairy_feather.png?v=ac31231c4253"
+      },
+      {
+        "name": "Annihilape",
+        "item": "Sitrus Berry",
+        "level": 67,
+        "ability": "Defiant",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Rage Fist",
+          "Fire Punch",
+          "U-turn",
+          "Drain Punch"
+        ],
+        "types": [
+          "Fighting",
+          "Ghost"
+        ],
+        "sprite": "images/teams/pokemon/annihilape.png?v=7d2f12e522f9",
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+      },
+      {
+        "name": "Relicanth",
+        "item": "Leftovers",
+        "level": 67,
+        "ability": "Swift Swim",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Will-O-Wisp",
+          "Hex",
+          "Power Gem",
+          "Shadow Ball"
+        ],
+        "types": [
+          "Ghost",
+          "Rock"
+        ],
+        "sprite": "images/teams/pokemon/relicanth.png?v=4c7fd562cfd7",
+        "itemSprite": "images/teams/items/leftovers.png?v=e6f6ab9c500d"
+      },
+      {
+        "name": "Ursaluna",
+        "item": "Flame Orb",
+        "level": 67,
+        "ability": "Guts",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Crunch",
+          "Return",
+          "Poltergeist",
+          "Earthquake"
+        ],
+        "types": [
+          "Ghost",
+          "Normal"
+        ],
+        "sprite": "images/teams/pokemon/ursaluna.png?v=0279a2d65ec8",
+        "itemSprite": "images/teams/items/flame_orb.png?v=ca8e42db782e"
+      }
+    ],
+    "casualBattleType": "Doubles",
+    "hard": [
+      {
+        "label": "Hard Singles",
+        "battleType": "Singles",
+        "members": [
+          {
+            "name": "Chimecho",
+            "item": "Focus Sash",
+            "level": 70,
+            "ability": "Levitate",
+            "ball": null,
+            "shiny": false,
+            "moves": [
+              "Flamethrower",
+              "Shadow Ball",
+              "Destiny Bond",
+              "Will-O-Wisp"
+            ],
+            "types": [
+              "Ghost",
+              "Fire"
+            ],
+            "sprite": "images/teams/pokemon/chimecho.png?v=a0f9dbbc0294",
+            "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
+          },
+          {
+            "name": "Persian",
+            "item": "Focus Sash",
+            "level": 70,
+            "ability": "Limber",
+            "ball": null,
+            "shiny": false,
+            "moves": [
+              "Taunt",
+              "Will-O-Wisp",
+              "Poltergeist",
+              "Knock Off"
+            ],
+            "types": [
+              "Ghost"
+            ],
+            "sprite": "images/teams/pokemon/persian.png?v=8f85181ea837",
+            "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
+          },
+          {
+            "name": "Gorebyss",
+            "item": "White Herb",
+            "level": 70,
+            "ability": "Cursed Body",
+            "ball": null,
+            "shiny": false,
+            "moves": [
+              "Shadow Ball",
+              "Moonblast",
+              "Shell Smash",
+              "Hex"
+            ],
+            "types": [
+              "Fairy",
+              "Ghost"
+            ],
+            "sprite": "images/teams/pokemon/gorebyss.png?v=5224442e9231",
+            "itemSprite": "images/teams/items/white_herb.png?v=5ec8cdd9006d"
+          },
+          {
+            "name": "Annihilape",
+            "item": "Leftovers",
+            "level": 70,
+            "ability": "Defiant",
+            "ball": null,
+            "shiny": false,
+            "moves": [
+              "Rage Fist",
+              "Bulk Up",
+              "Drain Punch",
+              "Substitute"
+            ],
+            "types": [
+              "Fighting",
+              "Ghost"
+            ],
+            "sprite": "images/teams/pokemon/annihilape.png?v=7d2f12e522f9",
+            "itemSprite": "images/teams/items/leftovers.png?v=e6f6ab9c500d"
+          },
+          {
+            "name": "Relicanth",
+            "item": "Life Orb",
+            "level": 70,
+            "ability": "Storm Drain",
+            "ball": null,
+            "shiny": false,
+            "moves": [
+              "Will-O-Wisp",
+              "Power Gem",
+              "Hex",
+              "Destiny Bond"
+            ],
+            "types": [
+              "Ghost",
+              "Rock"
+            ],
+            "sprite": "images/teams/pokemon/relicanth.png?v=4c7fd562cfd7",
+            "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+          },
+          {
+            "name": "Ursaluna",
+            "item": "Flame Orb",
+            "level": 70,
+            "ability": "Guts",
+            "ball": null,
+            "shiny": false,
+            "moves": [
+              "Protect",
+              "Facade",
+              "Poltergeist",
+              "Close Combat"
+            ],
+            "types": [
+              "Ghost",
+              "Normal"
+            ],
+            "sprite": "images/teams/pokemon/ursaluna.png?v=0279a2d65ec8",
+            "itemSprite": "images/teams/items/flame_orb.png?v=ca8e42db782e"
+          }
+        ]
+      },
+      {
+        "label": "Hard Doubles",
+        "battleType": "Doubles",
+        "members": [
+          {
+            "name": "Chimecho",
+            "item": "Focus Sash",
+            "level": 70,
+            "ability": "Levitate",
+            "ball": null,
+            "shiny": false,
+            "moves": [
+              "Trick Room",
+              "Protect",
+              "Destiny Bond",
+              "Will-O-Wisp"
+            ],
+            "types": [
+              "Ghost",
+              "Fire"
+            ],
+            "sprite": "images/teams/pokemon/chimecho.png?v=a0f9dbbc0294",
+            "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
+          },
+          {
+            "name": "Persian",
+            "item": "Focus Sash",
+            "level": 70,
+            "ability": "Limber",
+            "ball": null,
+            "shiny": false,
+            "moves": [
+              "Protect",
+              "Will-O-Wisp",
+              "Fake Out",
+              "Knock Off"
+            ],
+            "types": [
+              "Ghost"
+            ],
+            "sprite": "images/teams/pokemon/persian.png?v=8f85181ea837",
+            "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
+          },
+          {
+            "name": "Gorebyss",
+            "item": "Life Orb",
+            "level": 70,
+            "ability": "Cursed Body",
+            "ball": null,
+            "shiny": false,
+            "moves": [
+              "Shadow Ball",
+              "Dazzling Gleam",
+              "Hex",
+              "Will-O-Wisp"
+            ],
+            "types": [
+              "Fairy",
+              "Ghost"
+            ],
+            "sprite": "images/teams/pokemon/gorebyss.png?v=5224442e9231",
+            "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+          },
+          {
+            "name": "Annihilape",
+            "item": "Assault Vest",
+            "level": 70,
+            "ability": "Defiant",
+            "ball": null,
+            "shiny": false,
+            "moves": [
+              "Rage Fist",
+              "Fire Punch",
+              "U-turn",
+              "Drain Punch"
+            ],
+            "types": [
+              "Fighting",
+              "Ghost"
+            ],
+            "sprite": "images/teams/pokemon/annihilape.png?v=7d2f12e522f9",
+            "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
+          },
+          {
+            "name": "Relicanth",
+            "item": "Life Orb",
+            "level": 70,
+            "ability": "Storm Drain",
+            "ball": null,
+            "shiny": false,
+            "moves": [
+              "Will-O-Wisp",
+              "Power Gem",
+              "Hex",
+              "Protect"
+            ],
+            "types": [
+              "Ghost",
+              "Rock"
+            ],
+            "sprite": "images/teams/pokemon/relicanth.png?v=4c7fd562cfd7",
+            "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+          },
+          {
+            "name": "Ursaluna",
+            "item": "Flame Orb",
+            "level": 70,
+            "ability": "Guts",
+            "ball": null,
+            "shiny": false,
+            "moves": [
+              "Protect",
+              "Facade",
+              "Poltergeist",
+              "Close Combat"
+            ],
+            "types": [
+              "Ghost",
+              "Normal"
+            ],
+            "sprite": "images/teams/pokemon/ursaluna.png?v=0279a2d65ec8",
+            "itemSprite": "images/teams/items/flame_orb.png?v=ca8e42db782e"
+          }
+        ]
+      }
+    ],
+    "trainerSprites": [
+      "images/teams/trainers/elite_four_phoebe.png?v=a4387fef5c74"
+    ]
+  },
+  {
     "id": "daemon",
     "name": "Daemon",
     "role": "Elite Four",
@@ -1169,6 +1412,106 @@ window.TEAMS_DATA = [
     "location": "Ever Grande City · Elite Four",
     "hardSummary": "Singles / Doubles 50/50",
     "hardNote": "Hard battles use a 50/50 roll between Singles and Doubles. Both possible teams are shown because the format cannot be predicted before the battle. Species Clause and Item Clause are enforced, so there are no duplicate species or held items.",
+    "tipsDescription": "Daemon's Casual battle is less demanding, but Hard expects competitive preparation against highly optimized AI and either Singles or Doubles. The team combines Dragon pressure with unusual coverage: Jumpluff can disrupt, Charizard and Torkoal can reshape the field, and Mawile, Salamence and Flygon punish careless switches. Bring answers for both speed control and spread pressure.",
+    "tips": [
+      {
+        "name": "Mawile",
+        "note": null,
+        "ability": "Huge Power",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Steel",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/mawile.png?v=02f8d31a8920"
+      },
+      {
+        "name": "Jumpluff",
+        "note": null,
+        "ability": "Huge Power",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Fairy",
+          "Ice"
+        ],
+        "sprite": "images/teams/pokemon/jumpluff.png?v=5c4253681c03"
+      },
+      {
+        "name": "Charizard",
+        "note": null,
+        "ability": "Levitate",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Fairy",
+          "Dragon"
+        ],
+        "sprite": "images/teams/pokemon/charizard.png?v=a5b3dcac2265"
+      },
+      {
+        "name": "Altaria",
+        "note": null,
+        "ability": "Natural Cure",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Dragon",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/altaria.png?v=f4b9c2e7b883"
+      },
+      {
+        "name": "Salamence",
+        "note": null,
+        "ability": "Intimidate",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Dragon",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/salamence.png?v=8380ef2739e8"
+      },
+      {
+        "name": "Torkoal",
+        "note": null,
+        "ability": "White Smoke",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Ice"
+        ],
+        "sprite": "images/teams/pokemon/torkoal.png?v=1bec1d583656"
+      },
+      {
+        "name": "Flygon",
+        "note": null,
+        "ability": "Slush Rush",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Ice",
+          "Dragon"
+        ],
+        "sprite": "images/teams/pokemon/flygon.png?v=9b9db986d654"
+      }
+    ],
     "casual": [
       {
         "name": "Kingdra",
@@ -1381,7 +1724,7 @@ window.TEAMS_DATA = [
           },
           {
             "name": "Flygon",
-            "item": "Choice Scarf",
+            "item": "Choice Band",
             "level": 70,
             "ability": "Levitate",
             "ball": null,
@@ -1397,7 +1740,7 @@ window.TEAMS_DATA = [
               "Dragon"
             ],
             "sprite": "images/teams/pokemon/flygon.png?v=9b9db986d654",
-            "itemSprite": "images/teams/items/choice_scarf.png?v=1cdb01b0acad"
+            "itemSprite": "images/teams/items/choice_band.png?v=0faa83331d10"
           },
           {
             "name": "Sceptile",
@@ -1561,6 +1904,65 @@ window.TEAMS_DATA = [
     "location": "Ever Grande City · Champion",
     "hardSummary": "Multiple Hard variants",
     "hardNote": "Champion Hard has multiple prepared battle variants. Each available format and team is listed below.",
+    "tipsDescription": "Casual is more approachable, but Champion Hard uses highly optimized AI and offers several prepared variants. The exact battle is not fully predictable, so prepare for different Singles and Doubles plans rather than one fixed answer. Watch Skarmory and Shiftry for defensive and disruptive pressure, Magnezone with Magnet Pull, and Crobat with Levitate.",
+    "tips": [
+      {
+        "name": "Skarmory",
+        "note": null,
+        "ability": "Keen Eye",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Steel",
+          "Fighting"
+        ],
+        "sprite": "images/teams/pokemon/skarmory.png?v=de16ac2e2e39"
+      },
+      {
+        "name": "Shiftry",
+        "note": null,
+        "ability": "Aftermath",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Fire",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/shiftry.png?v=624e32ad2475"
+      },
+      {
+        "name": "Magnezone",
+        "note": "Magnet Pull",
+        "ability": "Magnet Pull",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/magnezone.png?v=83c20450ff45"
+      },
+      {
+        "name": "Crobat",
+        "note": "Levitate",
+        "ability": "Levitate",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Poison",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/crobat.png?v=c6935688fa2f"
+      }
+    ],
     "casual": [
       {
         "name": "Probopass",

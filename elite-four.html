@@ -6,7 +6,7 @@
     <title>Elite Four Teams - Pokémon: Hoenn's Last Wish</title>
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
     <link rel="icon" type="image/png" href="images/favicon.png">
-    <link rel="stylesheet" href="style.css?v=teams-labels-1">
+    <link rel="stylesheet" href="style.css?v=teams-navigation-1">
     <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;700&family=Tiny5&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
@@ -61,17 +61,6 @@
                     </div>
                     <span class="leader-team-card-cta">Open battle teams · Casual / Hard</span>
                 </button>
-                <button type="button" class="leader-team-card" data-leader-id="phoebe" data-types="ghost" aria-label="View Phoebe's team">
-                    <div class="leader-team-header">
-                        <img src="images/teams/trainers/elite_four_phoebe.png?v=a4387fef5c74" alt="Phoebe" class="leader-team-sprite" width="64" height="64">
-                        <div>
-                            <h2>Phoebe</h2>
-                            <p>Ever Grande City · Elite Four</p>
-                            <span class="leader-team-badge-label">Elite Four · Ghost specialist</span>
-                        </div>
-                    </div>
-                    <span class="leader-team-card-cta">Open battle teams · Casual / Hard</span>
-                </button>
                 <button type="button" class="leader-team-card" data-leader-id="stark" data-types="ice" aria-label="View Stark's team">
                     <div class="leader-team-header">
                         <img src="images/teams/trainers/elite_four_glacia.png?v=4bca38d87e12" alt="Stark" class="leader-team-sprite" width="64" height="64">
@@ -79,6 +68,17 @@
                             <h2>Stark</h2>
                             <p>Ever Grande City · Elite Four</p>
                             <span class="leader-team-badge-label">Elite Four · Ice specialist</span>
+                        </div>
+                    </div>
+                    <span class="leader-team-card-cta">Open battle teams · Casual / Hard</span>
+                </button>
+                <button type="button" class="leader-team-card" data-leader-id="phoebe" data-types="ghost" aria-label="View Phoebe's team">
+                    <div class="leader-team-header">
+                        <img src="images/teams/trainers/elite_four_phoebe.png?v=a4387fef5c74" alt="Phoebe" class="leader-team-sprite" width="64" height="64">
+                        <div>
+                            <h2>Phoebe</h2>
+                            <p>Ever Grande City · Elite Four</p>
+                            <span class="leader-team-badge-label">Elite Four · Ghost specialist</span>
                         </div>
                     </div>
                     <span class="leader-team-card-cta">Open battle teams · Casual / Hard</span>
@@ -119,6 +119,13 @@
         </div>
     </div>
 
+    <div id="tips-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="tips-modal-title">
+        <div class="modal-content tips-modal-content">
+            <button type="button" class="close-tips-modal" aria-label="Close tips">&times;</button>
+            <div id="tips-modal-body"></div>
+        </div>
+    </div>
+
     <div id="spoiler-modal" class="modal spoiler-modal" role="alertdialog" aria-modal="true" aria-hidden="true" aria-labelledby="spoiler-modal-title">
         <div class="modal-content spoiler-modal-content">
             <p class="spoiler-label">SPOILER</p>
@@ -143,7 +150,7 @@
     </footer>
 
     <script src="script.js"></script>
-    <script src="elite-four-data.js?v=2a8bea26fbdc"></script>
+    <script src="elite-four-data.js?v=77258d380bee"></script>
     <script src="teams.js?v=teams-navigation-1"></script>
 </body>
 </html>
