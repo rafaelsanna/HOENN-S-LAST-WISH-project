@@ -4166,7 +4166,7 @@ window.TEAMS_DATA = [
             "members": [
               {
                 "name": "Wyrdeer",
-                "item": "Choice Scarf",
+                "item": "Clear Amulet",
                 "level": 55,
                 "ability": "Intimidate",
                 "ball": null,
@@ -4183,7 +4183,7 @@ window.TEAMS_DATA = [
                   "Grass"
                 ],
                 "sprite": "images/teams/pokemon/wyrdeer.png?v=42f535f0ad80",
-                "itemSprite": "images/teams/items/choice_scarf.png?v=1cdb01b0acad"
+                "itemSprite": "images/teams/items/clear_amulet.png?v=e3aac958daa1"
               },
               {
                 "name": "Ninetales",
@@ -4270,7 +4270,7 @@ window.TEAMS_DATA = [
               },
               {
                 "name": "Wyrdeer",
-                "item": "Choice Scarf",
+                "item": "Clear Amulet",
                 "level": 55,
                 "ability": "Intimidate",
                 "ball": null,
@@ -4287,7 +4287,7 @@ window.TEAMS_DATA = [
                   "Grass"
                 ],
                 "sprite": "images/teams/pokemon/wyrdeer.png?v=42f535f0ad80",
-                "itemSprite": "images/teams/items/choice_scarf.png?v=1cdb01b0acad"
+                "itemSprite": "images/teams/items/clear_amulet.png?v=e3aac958daa1"
               },
               {
                 "name": "Ninetales",
@@ -4380,7 +4380,7 @@ window.TEAMS_DATA = [
             "members": [
               {
                 "name": "Wyrdeer",
-                "item": "Choice Scarf",
+                "item": "Clear Amulet",
                 "level": 55,
                 "ability": "Intimidate",
                 "ball": null,
@@ -4397,7 +4397,7 @@ window.TEAMS_DATA = [
                   "Grass"
                 ],
                 "sprite": "images/teams/pokemon/wyrdeer.png?v=42f535f0ad80",
-                "itemSprite": "images/teams/items/choice_scarf.png?v=1cdb01b0acad"
+                "itemSprite": "images/teams/items/clear_amulet.png?v=e3aac958daa1"
               },
               {
                 "name": "Politoed",
@@ -4484,7 +4484,7 @@ window.TEAMS_DATA = [
               },
               {
                 "name": "Wyrdeer",
-                "item": "Choice Scarf",
+                "item": "Clear Amulet",
                 "level": 55,
                 "ability": "Intimidate",
                 "ball": null,
@@ -4501,7 +4501,7 @@ window.TEAMS_DATA = [
                   "Grass"
                 ],
                 "sprite": "images/teams/pokemon/wyrdeer.png?v=42f535f0ad80",
-                "itemSprite": "images/teams/items/choice_scarf.png?v=1cdb01b0acad"
+                "itemSprite": "images/teams/items/clear_amulet.png?v=e3aac958daa1"
               },
               {
                 "name": "Politoed",
@@ -4701,7 +4701,7 @@ window.TEAMS_DATA = [
                 "name": "Blaziken",
                 "item": null,
                 "level": 63,
-                "ability": "Overgrow",
+                "ability": "Speed Boost",
                 "ball": null,
                 "shiny": false,
                 "moves": [
@@ -4820,7 +4820,7 @@ window.TEAMS_DATA = [
                 "name": "Blaziken",
                 "item": null,
                 "level": 63,
-                "ability": "Overgrow",
+                "ability": "Speed Boost",
                 "ball": null,
                 "shiny": false,
                 "moves": [
@@ -5186,24 +5186,24 @@ window.TEAMS_DATA = [
                 "sprite": "images/teams/pokemon/obstagoon.png?v=f0c3cc08a129"
               },
               {
-                "name": "Sceptile",
+                "name": "Blaziken",
                 "item": null,
                 "level": 63,
-                "ability": "Poison Point",
+                "ability": "Speed Boost",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Toxic",
-                  "Sludge Wave",
-                  "Gunk Shot",
-                  "Scale Shot"
+                  "Tailwind",
+                  "Hurricane",
+                  "Leaf Storm",
+                  "Brave Bird"
                 ],
                 "trainer": "Zenno",
                 "types": [
-                  "Poison",
-                  "Dragon"
+                  "Grass",
+                  "Flying"
                 ],
-                "sprite": "images/teams/pokemon/sceptile.png?v=12d01a5151df"
+                "sprite": "images/teams/pokemon/blaziken.png?v=890b495675c6"
               },
               {
                 "name": "Wyrdeer",
@@ -5305,24 +5305,24 @@ window.TEAMS_DATA = [
                 "sprite": "images/teams/pokemon/obstagoon.png?v=f0c3cc08a129"
               },
               {
-                "name": "Sceptile",
+                "name": "Blaziken",
                 "item": null,
                 "level": 63,
-                "ability": "Poison Point",
+                "ability": "Speed Boost",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Toxic",
-                  "Sludge Wave",
-                  "Gunk Shot",
-                  "Scale Shot"
+                  "Tailwind",
+                  "Hurricane",
+                  "Leaf Storm",
+                  "Brave Bird"
                 ],
                 "trainer": "Zinnia",
                 "types": [
-                  "Poison",
-                  "Dragon"
+                  "Grass",
+                  "Flying"
                 ],
-                "sprite": "images/teams/pokemon/sceptile.png?v=12d01a5151df"
+                "sprite": "images/teams/pokemon/blaziken.png?v=890b495675c6"
               }
             ]
           }
@@ -5590,7 +5590,7 @@ window.TEAMS_DATA = [
             "members": [
               {
                 "name": "Wyrdeer",
-                "item": "Choice Scarf",
+                "item": "Clear Amulet",
                 "level": 72,
                 "ability": "Intimidate",
                 "ball": null,
@@ -5607,7 +5607,7 @@ window.TEAMS_DATA = [
                   "Grass"
                 ],
                 "sprite": "images/teams/pokemon/wyrdeer.png?v=42f535f0ad80",
-                "itemSprite": "images/teams/items/choice_scarf.png?v=1cdb01b0acad"
+                "itemSprite": "images/teams/items/clear_amulet.png?v=e3aac958daa1"
               },
               {
                 "name": "Ninetales",
@@ -5715,7 +5715,7 @@ window.TEAMS_DATA = [
               },
               {
                 "name": "Wyrdeer",
-                "item": "Choice Scarf",
+                "item": "Clear Amulet",
                 "level": 72,
                 "ability": "Intimidate",
                 "ball": null,
@@ -5732,7 +5732,7 @@ window.TEAMS_DATA = [
                   "Grass"
                 ],
                 "sprite": "images/teams/pokemon/wyrdeer.png?v=42f535f0ad80",
-                "itemSprite": "images/teams/items/choice_scarf.png?v=1cdb01b0acad"
+                "itemSprite": "images/teams/items/clear_amulet.png?v=e3aac958daa1"
               },
               {
                 "name": "Ninetales",
@@ -5846,7 +5846,7 @@ window.TEAMS_DATA = [
             "members": [
               {
                 "name": "Wyrdeer",
-                "item": "Choice Scarf",
+                "item": "Clear Amulet",
                 "level": 72,
                 "ability": "Intimidate",
                 "ball": null,
@@ -5863,7 +5863,7 @@ window.TEAMS_DATA = [
                   "Grass"
                 ],
                 "sprite": "images/teams/pokemon/wyrdeer.png?v=42f535f0ad80",
-                "itemSprite": "images/teams/items/choice_scarf.png?v=1cdb01b0acad"
+                "itemSprite": "images/teams/items/clear_amulet.png?v=e3aac958daa1"
               },
               {
                 "name": "Politoed",
@@ -5949,29 +5949,29 @@ window.TEAMS_DATA = [
                 "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
               },
               {
-                "name": "Sceptile",
+                "name": "Blaziken",
                 "item": "Yache Berry",
                 "level": 72,
-                "ability": "Unburden",
+                "ability": "Speed Boost",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Leaf Storm",
-                  "Dragon Pulse",
-                  "Sludge Bomb",
-                  "Focus Blast"
+                  "Swords Dance",
+                  "Leaf Blade",
+                  "Brave Bird",
+                  "Close Combat"
                 ],
                 "trainer": "Zenno",
                 "types": [
-                  "Poison",
-                  "Dragon"
+                  "Grass",
+                  "Flying"
                 ],
-                "sprite": "images/teams/pokemon/sceptile.png?v=12d01a5151df",
+                "sprite": "images/teams/pokemon/blaziken.png?v=890b495675c6",
                 "itemSprite": "images/teams/items/yache_berry.png?v=c466d46072b1"
               },
               {
                 "name": "Wyrdeer",
-                "item": "Choice Scarf",
+                "item": "Clear Amulet",
                 "level": 72,
                 "ability": "Intimidate",
                 "ball": null,
@@ -5988,7 +5988,7 @@ window.TEAMS_DATA = [
                   "Grass"
                 ],
                 "sprite": "images/teams/pokemon/wyrdeer.png?v=42f535f0ad80",
-                "itemSprite": "images/teams/items/choice_scarf.png?v=1cdb01b0acad"
+                "itemSprite": "images/teams/items/clear_amulet.png?v=e3aac958daa1"
               },
               {
                 "name": "Politoed",
@@ -6074,24 +6074,24 @@ window.TEAMS_DATA = [
                 "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
               },
               {
-                "name": "Sceptile",
+                "name": "Blaziken",
                 "item": "Yache Berry",
                 "level": 72,
-                "ability": "Unburden",
+                "ability": "Speed Boost",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Leaf Storm",
-                  "Dragon Pulse",
-                  "Sludge Bomb",
-                  "Focus Blast"
+                  "Swords Dance",
+                  "Leaf Blade",
+                  "Brave Bird",
+                  "Close Combat"
                 ],
                 "trainer": "Zinnia",
                 "types": [
-                  "Poison",
-                  "Dragon"
+                  "Grass",
+                  "Flying"
                 ],
-                "sprite": "images/teams/pokemon/sceptile.png?v=12d01a5151df",
+                "sprite": "images/teams/pokemon/blaziken.png?v=890b495675c6",
                 "itemSprite": "images/teams/items/yache_berry.png?v=c466d46072b1"
               }
             ]
@@ -8327,7 +8327,7 @@ window.TEAMS_DATA = [
         "name": "Blaziken",
         "item": null,
         "level": 63,
-        "ability": "Overgrow",
+        "ability": "Speed Boost",
         "ball": null,
         "shiny": false,
         "moves": [
@@ -8446,7 +8446,7 @@ window.TEAMS_DATA = [
         "name": "Blaziken",
         "item": null,
         "level": 63,
-        "ability": "Overgrow",
+        "ability": "Speed Boost",
         "ball": null,
         "shiny": false,
         "moves": [
@@ -8800,24 +8800,24 @@ window.TEAMS_DATA = [
         "sprite": "images/teams/pokemon/obstagoon.png?v=f0c3cc08a129"
       },
       {
-        "name": "Sceptile",
+        "name": "Blaziken",
         "item": null,
         "level": 63,
-        "ability": "Poison Point",
+        "ability": "Speed Boost",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Toxic",
-          "Sludge Wave",
-          "Gunk Shot",
-          "Scale Shot"
+          "Tailwind",
+          "Hurricane",
+          "Leaf Storm",
+          "Brave Bird"
         ],
         "trainer": "Zenno",
         "types": [
-          "Poison",
-          "Dragon"
+          "Grass",
+          "Flying"
         ],
-        "sprite": "images/teams/pokemon/sceptile.png?v=12d01a5151df"
+        "sprite": "images/teams/pokemon/blaziken.png?v=890b495675c6"
       },
       {
         "name": "Wyrdeer",
@@ -8919,24 +8919,24 @@ window.TEAMS_DATA = [
         "sprite": "images/teams/pokemon/obstagoon.png?v=f0c3cc08a129"
       },
       {
-        "name": "Sceptile",
+        "name": "Blaziken",
         "item": null,
         "level": 63,
-        "ability": "Poison Point",
+        "ability": "Speed Boost",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Toxic",
-          "Sludge Wave",
-          "Gunk Shot",
-          "Scale Shot"
+          "Tailwind",
+          "Hurricane",
+          "Leaf Storm",
+          "Brave Bird"
         ],
         "trainer": "Zinnia",
         "types": [
-          "Poison",
-          "Dragon"
+          "Grass",
+          "Flying"
         ],
-        "sprite": "images/teams/pokemon/sceptile.png?v=12d01a5151df"
+        "sprite": "images/teams/pokemon/blaziken.png?v=890b495675c6"
       }
     ],
     "hard": [
@@ -10758,7 +10758,7 @@ window.TEAMS_DATA = [
       },
       {
         "name": "Wyrdeer",
-        "item": "Choice Scarf",
+        "item": "Clear Amulet",
         "level": 55,
         "ability": "Intimidate",
         "ball": null,
@@ -10775,7 +10775,7 @@ window.TEAMS_DATA = [
           "Grass"
         ],
         "sprite": "images/teams/pokemon/wyrdeer.png?v=42f535f0ad80",
-        "itemSprite": "images/teams/items/choice_scarf.png?v=1cdb01b0acad"
+        "itemSprite": "images/teams/items/clear_amulet.png?v=e3aac958daa1"
       },
       {
         "name": "Ninetales",
@@ -10862,7 +10862,7 @@ window.TEAMS_DATA = [
       },
       {
         "name": "Wyrdeer",
-        "item": "Choice Scarf",
+        "item": "Clear Amulet",
         "level": 55,
         "ability": "Intimidate",
         "ball": null,
@@ -10879,7 +10879,7 @@ window.TEAMS_DATA = [
           "Grass"
         ],
         "sprite": "images/teams/pokemon/wyrdeer.png?v=42f535f0ad80",
-        "itemSprite": "images/teams/items/choice_scarf.png?v=1cdb01b0acad"
+        "itemSprite": "images/teams/items/clear_amulet.png?v=e3aac958daa1"
       },
       {
         "name": "Ninetales",
@@ -10966,7 +10966,7 @@ window.TEAMS_DATA = [
       },
       {
         "name": "Wyrdeer",
-        "item": "Choice Scarf",
+        "item": "Clear Amulet",
         "level": 55,
         "ability": "Intimidate",
         "ball": null,
@@ -10983,7 +10983,7 @@ window.TEAMS_DATA = [
           "Grass"
         ],
         "sprite": "images/teams/pokemon/wyrdeer.png?v=42f535f0ad80",
-        "itemSprite": "images/teams/items/choice_scarf.png?v=1cdb01b0acad"
+        "itemSprite": "images/teams/items/clear_amulet.png?v=e3aac958daa1"
       },
       {
         "name": "Politoed",
@@ -11070,7 +11070,7 @@ window.TEAMS_DATA = [
       },
       {
         "name": "Wyrdeer",
-        "item": "Choice Scarf",
+        "item": "Clear Amulet",
         "level": 55,
         "ability": "Intimidate",
         "ball": null,
@@ -11087,7 +11087,7 @@ window.TEAMS_DATA = [
           "Grass"
         ],
         "sprite": "images/teams/pokemon/wyrdeer.png?v=42f535f0ad80",
-        "itemSprite": "images/teams/items/choice_scarf.png?v=1cdb01b0acad"
+        "itemSprite": "images/teams/items/clear_amulet.png?v=e3aac958daa1"
       },
       {
         "name": "Politoed",
@@ -11424,7 +11424,7 @@ window.TEAMS_DATA = [
       },
       {
         "name": "Wyrdeer",
-        "item": "Choice Scarf",
+        "item": "Clear Amulet",
         "level": 72,
         "ability": "Intimidate",
         "ball": null,
@@ -11441,7 +11441,7 @@ window.TEAMS_DATA = [
           "Grass"
         ],
         "sprite": "images/teams/pokemon/wyrdeer.png?v=42f535f0ad80",
-        "itemSprite": "images/teams/items/choice_scarf.png?v=1cdb01b0acad"
+        "itemSprite": "images/teams/items/clear_amulet.png?v=e3aac958daa1"
       },
       {
         "name": "Ninetales",
@@ -11549,7 +11549,7 @@ window.TEAMS_DATA = [
       },
       {
         "name": "Wyrdeer",
-        "item": "Choice Scarf",
+        "item": "Clear Amulet",
         "level": 72,
         "ability": "Intimidate",
         "ball": null,
@@ -11566,7 +11566,7 @@ window.TEAMS_DATA = [
           "Grass"
         ],
         "sprite": "images/teams/pokemon/wyrdeer.png?v=42f535f0ad80",
-        "itemSprite": "images/teams/items/choice_scarf.png?v=1cdb01b0acad"
+        "itemSprite": "images/teams/items/clear_amulet.png?v=e3aac958daa1"
       },
       {
         "name": "Ninetales",
@@ -11674,7 +11674,7 @@ window.TEAMS_DATA = [
       },
       {
         "name": "Wyrdeer",
-        "item": "Choice Scarf",
+        "item": "Clear Amulet",
         "level": 72,
         "ability": "Intimidate",
         "ball": null,
@@ -11691,7 +11691,7 @@ window.TEAMS_DATA = [
           "Grass"
         ],
         "sprite": "images/teams/pokemon/wyrdeer.png?v=42f535f0ad80",
-        "itemSprite": "images/teams/items/choice_scarf.png?v=1cdb01b0acad"
+        "itemSprite": "images/teams/items/clear_amulet.png?v=e3aac958daa1"
       },
       {
         "name": "Politoed",
@@ -11777,29 +11777,29 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       },
       {
-        "name": "Sceptile",
+        "name": "Blaziken",
         "item": "Yache Berry",
         "level": 72,
-        "ability": "Unburden",
+        "ability": "Speed Boost",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Leaf Storm",
-          "Dragon Pulse",
-          "Sludge Bomb",
-          "Focus Blast"
+          "Swords Dance",
+          "Leaf Blade",
+          "Brave Bird",
+          "Close Combat"
         ],
         "trainer": "Zenno",
         "types": [
-          "Poison",
-          "Dragon"
+          "Grass",
+          "Flying"
         ],
-        "sprite": "images/teams/pokemon/sceptile.png?v=12d01a5151df",
+        "sprite": "images/teams/pokemon/blaziken.png?v=890b495675c6",
         "itemSprite": "images/teams/items/yache_berry.png?v=c466d46072b1"
       },
       {
         "name": "Wyrdeer",
-        "item": "Choice Scarf",
+        "item": "Clear Amulet",
         "level": 72,
         "ability": "Intimidate",
         "ball": null,
@@ -11816,7 +11816,7 @@ window.TEAMS_DATA = [
           "Grass"
         ],
         "sprite": "images/teams/pokemon/wyrdeer.png?v=42f535f0ad80",
-        "itemSprite": "images/teams/items/choice_scarf.png?v=1cdb01b0acad"
+        "itemSprite": "images/teams/items/clear_amulet.png?v=e3aac958daa1"
       },
       {
         "name": "Politoed",
@@ -11902,24 +11902,24 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       },
       {
-        "name": "Sceptile",
+        "name": "Blaziken",
         "item": "Yache Berry",
         "level": 72,
-        "ability": "Unburden",
+        "ability": "Speed Boost",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Leaf Storm",
-          "Dragon Pulse",
-          "Sludge Bomb",
-          "Focus Blast"
+          "Swords Dance",
+          "Leaf Blade",
+          "Brave Bird",
+          "Close Combat"
         ],
         "trainer": "Zinnia",
         "types": [
-          "Poison",
-          "Dragon"
+          "Grass",
+          "Flying"
         ],
-        "sprite": "images/teams/pokemon/sceptile.png?v=12d01a5151df",
+        "sprite": "images/teams/pokemon/blaziken.png?v=890b495675c6",
         "itemSprite": "images/teams/items/yache_berry.png?v=c466d46072b1"
       }
     ],
