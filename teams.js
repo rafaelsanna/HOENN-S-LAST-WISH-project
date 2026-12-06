@@ -82,10 +82,14 @@
                     '" alt="' + escapeHtml(tipEntry.name) + '" class="leader-tip-sprite" width="96" height="96">' +
                     '<h3>' + escapeHtml(tipEntry.displayName || tipEntry.name) + '</h3>' + note + '</article>';
             }).join('');
+            const leagueGuidance = entry.role === 'Elite Four' || entry.role === 'Champion'
+                ? '<p class="tips-modal-description">For the League, Hard battles are not fully predictable: each Elite Four battle has a 50/50 chance of being Singles or Doubles, while the Champion has three prepared Hard variants.</p>'
+                : '';
             return '<div class="tips-modal-header"><p class="team-kicker">Battle preparation</p>' +
                 '<h2 id="tips-modal-title">How to prepare for ' + escapeHtml(entry.name) + '</h2>' +
                 '<p class="tips-modal-description">Viable Pokémon options for this battle. These are individual suggestions, not a complete team to copy, but flexible choices to consider alongside your own team.</p>' +
                 '<p class="tips-modal-description">Casual teams are more forgiving; Hard teams expect preparation and a clear strategy.</p>' +
+                leagueGuidance +
                 (entry.tipsDescription ? '<p class="tips-modal-description tips-modal-leader-note">' + escapeHtml(entry.tipsDescription) + '</p>' : '') +
                 '</div>' +
                 '<div class="leader-tips-grid">' + tips + '</div>';

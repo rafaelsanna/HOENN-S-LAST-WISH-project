@@ -8,7 +8,7 @@ window.TEAMS_DATA = [
     "location": "Ever Grande City · Elite Four",
     "hardSummary": "Singles / Doubles 50/50",
     "hardNote": "Hard battles use a 50/50 roll between Singles and Doubles. Both possible teams are shown because the format cannot be predicted before the battle. Species Clause and Item Clause are enforced, so there are no duplicate species or held items.",
-    "tipsDescription": "Casual is the more forgiving version, although it still is not a free win. Hard uses highly optimized AI and you cannot prepare for it with complete certainty because every battle has a 50/50 chance of being Singles or Doubles. Prepare for both formats, and expect Species Clause and Item Clause to prevent duplicate species and held items.",
+    "tipsDescription": "Tsubaki's Hard team is built around repeated setup. Swords Dance appears throughout the roster, Ninjask can combine Speed Boost with Baton Pass, and several Pokémon carry Focus Sash. Deny setup early and prepare reliable answers for Shedinja's Wonder Guard, Kleavor's Sharpness and Weavile's priority.",
     "tips": [
       {
         "name": "Salamence",
@@ -428,7 +428,7 @@ window.TEAMS_DATA = [
     "location": "Ever Grande City · Elite Four",
     "hardSummary": "Singles / Doubles 50/50",
     "hardNote": "Hard battles use a 50/50 roll between Singles and Doubles. Both possible teams are shown because the format cannot be predicted before the battle. Species Clause and Item Clause are enforced, so there are no duplicate species or held items.",
-    "tipsDescription": "Casual is more manageable, but Hard uses highly optimized AI and can arrive as Singles or Doubles with a 50/50 roll. You cannot cover every possibility perfectly, so prepare flexible answers for both formats. Salamence can bring Levitate, Delcatty can use Sharpness, and the wider roster mixes Steel, Flying and bulky options to punish teams that rely on one type of attack.",
+    "tipsDescription": "Stark's Hard variants build around Snow Warning and weather control. Jumpluff can use Huge Power with Belly Drum, Cloyster threatens Shell Smash, and Froslass can combine hazards, status and Perish Song. Bring answers for setup and snow boosted Ice attacks, and do not let the weather team dictate the pace of the battle.",
     "tips": [
       {
         "name": "Salamence",
@@ -914,7 +914,7 @@ window.TEAMS_DATA = [
     "location": "Ever Grande City · Elite Four",
     "hardSummary": "Singles / Doubles 50/50",
     "hardNote": "Hard battles use a 50/50 roll between Singles and Doubles. Both possible teams are shown because the format cannot be predicted before the battle. Species Clause and Item Clause are enforced, so there are no duplicate species or held items.",
-    "tipsDescription": "Casual gives you more room to adapt, while Hard uses highly optimized AI and can switch between Singles and Doubles without warning. Build a plan that works in both formats instead of relying on one narrow counter. Toxic Orb and Toxic Boost make Zangoose a major threat, while setup and power from Pokémon such as Tyranitar, Weavile and Ursaluna can quickly overwhelm an unprepared team.",
+    "tipsDescription": "Phoebe's Hard team mixes status, disruption and setup. Will-O-Wisp, Destiny Bond and Trick Room can punish careless turns, while Gorebyss can use Shell Smash and Ursaluna becomes much stronger with Guts and Flame Orb. Bring ways to handle status and speed control, and avoid giving the team a safe turn to set up.",
     "tips": [
       {
         "name": "Huntail",
@@ -1412,7 +1412,7 @@ window.TEAMS_DATA = [
     "location": "Ever Grande City · Elite Four",
     "hardSummary": "Singles / Doubles 50/50",
     "hardNote": "Hard battles use a 50/50 roll between Singles and Doubles. Both possible teams are shown because the format cannot be predicted before the battle. Species Clause and Item Clause are enforced, so there are no duplicate species or held items.",
-    "tipsDescription": "Daemon's Casual battle is less demanding, but Hard expects competitive preparation against highly optimized AI and either Singles or Doubles. The team combines Dragon pressure with unusual coverage: Jumpluff can disrupt, Charizard and Torkoal can reshape the field, and Mawile, Salamence and Flygon punish careless switches. Bring answers for both speed control and spread pressure.",
+    "tipsDescription": "Daemon's Hard variants combine Dragon pressure with unusual coverage and speed control. Kingdra can set up Focus Energy or use Icy Wind, Dragonite threatens Dragon Dance, and Charizard, Pawmot, Flygon and Sceptile cover common answers with wide special and physical moves. Prepare for both setup and spread damage instead of relying on one Dragon counter.",
     "tips": [
       {
         "name": "Mawile",
@@ -1904,7 +1904,7 @@ window.TEAMS_DATA = [
     "location": "Ever Grande City · Champion",
     "hardSummary": "Multiple Hard variants",
     "hardNote": "Champion Hard has multiple prepared battle variants. Each available format and team is listed below.",
-    "tipsDescription": "Casual is more approachable, but Champion Hard uses highly optimized AI and offers several prepared variants. The exact battle is not fully predictable, so prepare for different Singles and Doubles plans rather than one fixed answer. Watch Dugtrio's Arena Trap, which makes it one of the best early options, along with Skarmory, Shiftry, Magnezone with Magnet Pull, Crobat with Levitate, and the additional pressure from Sharpedo, Swampert, Steelix and Gliscor.",
+    "tipsDescription": "Stella has three difficult Hard variants. Ho Tailwind is a Singles team built around Crobat's Tailwind and several setup threats, Balance Hazzards uses Forretress, Magnezone with Magnet Pull and layered hazards, and Trick Room Doubles uses Probopass, Wide Guard and bulky Steel partners. Study all three possibilities, prepare hazard control and answers for both Tailwind and Trick Room. Dugtrio's Arena Trap is one of the best early options, while Sharpedo, Swampert, Steelix and Gliscor add further pressure.",
     "tips": [
       {
         "name": "Dugtrio",
