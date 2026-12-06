@@ -18,6 +18,26 @@
         const entriesById = new Map(entries.map(function (entry) {
             return [entry.id, entry];
         }));
+        const teamCards = Array.from(document.querySelectorAll(
+            '.leader-team-card-main[data-leader-id], .leader-team-card[data-leader-id]'
+        ));
+        const teamEntryIds = teamCards.map(function (card) {
+            return card.dataset.leaderId;
+        }).filter(function (id) {
+            return entriesById.has(id);
+        });
+        let previousTeamButton = null;
+        let nextTeamButton = null;
+        if (teamEntryIds.length > 1) {
+            const teamNavigation = document.createElement('div');
+            teamNavigation.className = 'modal-navigation team-modal-navigation';
+            teamNavigation.setAttribute('aria-label', 'Trainer team navigation');
+            teamNavigation.innerHTML = '<button type="button" class="modal-nav-button modal-nav-previous" aria-label="Previous trainer team"><span aria-hidden="true"></span></button>' +
+                '<button type="button" class="modal-nav-button modal-nav-next" aria-label="Next trainer team"><span aria-hidden="true"></span></button>';
+            modal.appendChild(teamNavigation);
+            previousTeamButton = teamNavigation.querySelector('.modal-nav-previous');
+            nextTeamButton = teamNavigation.querySelector('.modal-nav-next');
+        }
         let currentLeader = null;
         let currentMode = 'casual';
         let currentEncounter = 'regular';
@@ -37,6 +57,13 @@
             return String(value ?? '').replace(/[&<>"']/g, function (character) {
                 return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[character];
             });
+        }
+
+        function updateTeamNavigation() {
+            if (!previousTeamButton || !nextTeamButton || !currentLeader) return;
+            const index = teamEntryIds.indexOf(currentLeader.id);
+            previousTeamButton.disabled = index <= 0;
+            nextTeamButton.disabled = index === -1 || index >= teamEntryIds.length - 1;
         }
 
         function renderTrainerSprites(leader) {
@@ -283,8 +310,21 @@
             modal.setAttribute('aria-hidden', 'false');
             document.body.style.overflow = 'hidden';
             isOpen = true;
+            updateTeamNavigation();
             modal.querySelector('.modal-content').scrollTop = 0;
             closeButton.focus();
+        }
+
+        function navigateTeam(direction) {
+            if (!isOpen || tipsOpen || !currentLeader) return;
+            const index = teamEntryIds.indexOf(currentLeader.id);
+            const nextIndex = index + direction;
+            if (index === -1 || nextIndex < 0 || nextIndex >= teamEntryIds.length) return;
+            const nextId = teamEntryIds[nextIndex];
+            const nextCard = teamCards.find(function (card) {
+                return card.dataset.leaderId === nextId;
+            });
+            openTeam(nextId, nextCard, 'regular', false);
         }
 
         function closeModal() {
@@ -320,11 +360,16 @@
             if (tipsPreviousFocus) tipsPreviousFocus.focus();
         }
 
-        document.querySelectorAll('.leader-team-card-main[data-leader-id]').forEach(function (card) {
+        teamCards.forEach(function (card) {
             card.addEventListener('click', function () {
                 openTeam(card.dataset.leaderId, card, 'regular', false);
             });
         });
+
+        if (previousTeamButton && nextTeamButton) {
+            previousTeamButton.addEventListener('click', function () { navigateTeam(-1); });
+            nextTeamButton.addEventListener('click', function () { navigateTeam(1); });
+        }
 
         if (spoilerNo && spoilerYes) {
             spoilerNo.addEventListener('click', function () { finishSpoilerDecision(false); });
@@ -336,7 +381,7 @@
 
         const hashId = decodeURIComponent(window.location.hash.replace(/^#/, ''));
         if (hashId && entriesById.has(hashId)) {
-            const hashCard = Array.from(document.querySelectorAll('.leader-team-card-main[data-leader-id]'))
+            const hashCard = teamCards
                 .find(function (card) { return card.dataset.leaderId === hashId; });
             openTeam(hashId, hashCard, 'regular', false);
         }
@@ -406,6 +451,12 @@
                 event.preventDefault();
                 if (tipsOpen) closeTips();
                 else closeModal();
+            } else if (isOpen && !tipsOpen && event.key === 'ArrowLeft') {
+                event.preventDefault();
+                navigateTeam(-1);
+            } else if (isOpen && !tipsOpen && event.key === 'ArrowRight') {
+                event.preventDefault();
+                navigateTeam(1);
             } else if (event.key === 'Tab') {
                 const activeModal = tipsOpen ? tipsModal : modal;
                 const focusable = Array.from(activeModal.querySelectorAll('button, [href], [tabindex="0"]'))

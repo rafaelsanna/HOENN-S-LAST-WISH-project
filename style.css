@@ -1998,6 +1998,10 @@ body.light-mode .pokemon-details {
     z-index: 2010;
 }
 
+.team-modal-navigation {
+    width: min(1116px, calc(94vw + 116px));
+}
+
 .modal-nav-button {
     width: 42px;
     height: 42px;
