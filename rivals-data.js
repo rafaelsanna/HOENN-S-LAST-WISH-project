@@ -29,7 +29,10 @@ window.TEAMS_DATA = [
                 "ability": "Overgrow",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Scratch",
+                  "Growl"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Grass"
@@ -43,7 +46,10 @@ window.TEAMS_DATA = [
                 "ability": "Overgrow",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Scratch",
+                  "Growl"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Grass"
@@ -63,7 +69,10 @@ window.TEAMS_DATA = [
                 "ability": "Torrent",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Tackle",
+                  "Growl"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Water"
@@ -77,7 +86,10 @@ window.TEAMS_DATA = [
                 "ability": "Torrent",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Tackle",
+                  "Growl"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Water"
@@ -97,7 +109,10 @@ window.TEAMS_DATA = [
                 "ability": "Blaze",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Scratch",
+                  "Leer"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Fire"
@@ -111,7 +126,10 @@ window.TEAMS_DATA = [
                 "ability": "Blaze",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Scratch",
+                  "Leer"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Fire"
@@ -133,7 +151,11 @@ window.TEAMS_DATA = [
                 "ability": "Overgrow",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Scratch",
+                  "Growl",
+                  "Leafage"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Grass"
@@ -147,7 +169,11 @@ window.TEAMS_DATA = [
                 "ability": "Overgrow",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Scratch",
+                  "Growl",
+                  "Leafage"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Grass"
@@ -167,7 +193,11 @@ window.TEAMS_DATA = [
                 "ability": "Torrent",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Tackle",
+                  "Growl",
+                  "Water Gun"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Water"
@@ -181,7 +211,11 @@ window.TEAMS_DATA = [
                 "ability": "Torrent",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Tackle",
+                  "Growl",
+                  "Water Gun"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Water"
@@ -201,7 +235,11 @@ window.TEAMS_DATA = [
                 "ability": "Blaze",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Scratch",
+                  "Leer",
+                  "Ember"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Fire"
@@ -215,7 +253,11 @@ window.TEAMS_DATA = [
                 "ability": "Blaze",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Scratch",
+                  "Leer",
+                  "Ember"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Fire"
@@ -241,7 +283,12 @@ window.TEAMS_DATA = [
                 "ability": "Flash Fire",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Quick Attack",
+                  "Flame Charge",
+                  "Spite",
+                  "Incinerate"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Fire",
@@ -256,7 +303,12 @@ window.TEAMS_DATA = [
                 "ability": "Keen Eye",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Water Gun",
+                  "Quick Attack",
+                  "Supersonic",
+                  "Wing Attack"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Water",
@@ -271,7 +323,12 @@ window.TEAMS_DATA = [
                 "ability": "Overgrow",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Detect",
+                  "Sand Attack",
+                  "Leaf Tornado",
+                  "Aerial Ace"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Grass"
@@ -285,7 +342,12 @@ window.TEAMS_DATA = [
                 "ability": "Flash Fire",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Quick Attack",
+                  "Flame Charge",
+                  "Spite",
+                  "Incinerate"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Fire",
@@ -300,7 +362,12 @@ window.TEAMS_DATA = [
                 "ability": "Keen Eye",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Water Gun",
+                  "Quick Attack",
+                  "Supersonic",
+                  "Wing Attack"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Water",
@@ -315,7 +382,12 @@ window.TEAMS_DATA = [
                 "ability": "Overgrow",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Detect",
+                  "Sand Attack",
+                  "Leaf Tornado",
+                  "Aerial Ace"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Grass"
@@ -335,7 +407,12 @@ window.TEAMS_DATA = [
                 "ability": "Flash Fire",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Quick Attack",
+                  "Flame Charge",
+                  "Spite",
+                  "Incinerate"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Fire",
@@ -350,7 +427,12 @@ window.TEAMS_DATA = [
                 "ability": "Chlorophyll",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Fairy Wind",
+                  "Sweet Scent",
+                  "Mega Drain",
+                  "Poison Powder"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Grass",
@@ -365,7 +447,12 @@ window.TEAMS_DATA = [
                 "ability": "Torrent",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Mud Shot",
+                  "Mud Sport",
+                  "Spikes",
+                  "Bubble Beam"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Water",
@@ -380,7 +467,12 @@ window.TEAMS_DATA = [
                 "ability": "Flash Fire",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Quick Attack",
+                  "Flame Charge",
+                  "Spite",
+                  "Incinerate"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Fire",
@@ -395,7 +487,12 @@ window.TEAMS_DATA = [
                 "ability": "Chlorophyll",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Fairy Wind",
+                  "Sweet Scent",
+                  "Mega Drain",
+                  "Poison Powder"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Grass",
@@ -410,7 +507,12 @@ window.TEAMS_DATA = [
                 "ability": "Torrent",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Mud Shot",
+                  "Mud Sport",
+                  "Spikes",
+                  "Bubble Beam"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Water",
@@ -431,7 +533,12 @@ window.TEAMS_DATA = [
                 "ability": "Chlorophyll",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Fairy Wind",
+                  "Sweet Scent",
+                  "Mega Drain",
+                  "Poison Powder"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Grass",
@@ -446,7 +553,12 @@ window.TEAMS_DATA = [
                 "ability": "Keen Eye",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Water Gun",
+                  "Quick Attack",
+                  "Supersonic",
+                  "Wing Attack"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Water",
@@ -461,7 +573,12 @@ window.TEAMS_DATA = [
                 "ability": "Blaze",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Twister",
+                  "Bite",
+                  "Scary Face",
+                  "Fire Fang"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Fire"
@@ -475,7 +592,12 @@ window.TEAMS_DATA = [
                 "ability": "Chlorophyll",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Fairy Wind",
+                  "Sweet Scent",
+                  "Mega Drain",
+                  "Poison Powder"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Grass",
@@ -490,7 +612,12 @@ window.TEAMS_DATA = [
                 "ability": "Keen Eye",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Water Gun",
+                  "Quick Attack",
+                  "Supersonic",
+                  "Wing Attack"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Water",
@@ -505,7 +632,12 @@ window.TEAMS_DATA = [
                 "ability": "Blaze",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Twister",
+                  "Bite",
+                  "Scary Face",
+                  "Fire Fang"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Fire"
@@ -925,7 +1057,12 @@ window.TEAMS_DATA = [
                 "ability": "Flash Fire",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Incinerate",
+                  "Confuse Ray",
+                  "Will-O-Wisp",
+                  "Extrasensory"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Fire",
@@ -940,7 +1077,12 @@ window.TEAMS_DATA = [
                 "ability": "Volt Absorb",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Bubble Beam",
+                  "Spark",
+                  "Rain Dance",
+                  "Body Slam"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Water",
@@ -955,7 +1097,12 @@ window.TEAMS_DATA = [
                 "ability": "Shed Skin",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Protect",
+                  "Rest",
+                  "Endure",
+                  "Iron Defense"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Bug",
@@ -970,7 +1117,12 @@ window.TEAMS_DATA = [
                 "ability": "Overgrow",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Slash",
+                  "Trop Kick",
+                  "Acrobatics",
+                  "Bounce"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Grass"
@@ -984,7 +1136,12 @@ window.TEAMS_DATA = [
                 "ability": "Flash Fire",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Incinerate",
+                  "Confuse Ray",
+                  "Will-O-Wisp",
+                  "Extrasensory"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Fire",
@@ -999,7 +1156,12 @@ window.TEAMS_DATA = [
                 "ability": "Volt Absorb",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Bubble Beam",
+                  "Spark",
+                  "Rain Dance",
+                  "Body Slam"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Water",
@@ -1014,7 +1176,12 @@ window.TEAMS_DATA = [
                 "ability": "Shed Skin",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Protect",
+                  "Rest",
+                  "Endure",
+                  "Iron Defense"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Bug",
@@ -1029,7 +1196,12 @@ window.TEAMS_DATA = [
                 "ability": "Overgrow",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Slash",
+                  "Trop Kick",
+                  "Acrobatics",
+                  "Bounce"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Grass"
@@ -1049,7 +1221,12 @@ window.TEAMS_DATA = [
                 "ability": "Flash Fire",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Incinerate",
+                  "Confuse Ray",
+                  "Will-O-Wisp",
+                  "Extrasensory"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Fire",
@@ -1064,7 +1241,12 @@ window.TEAMS_DATA = [
                 "ability": "Chlorophyll",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Poison Powder",
+                  "Stun Spore",
+                  "Sleep Powder",
+                  "Draining Kiss"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Grass",
@@ -1079,7 +1261,12 @@ window.TEAMS_DATA = [
                 "ability": "Shed Skin",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Protect",
+                  "Rest",
+                  "Endure",
+                  "Iron Defense"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Bug",
@@ -1094,7 +1281,12 @@ window.TEAMS_DATA = [
                 "ability": "Torrent",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Ancient Power",
+                  "Take Down",
+                  "Crunch",
+                  "Aqua Ring"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Water",
@@ -1109,7 +1301,12 @@ window.TEAMS_DATA = [
                 "ability": "Flash Fire",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Incinerate",
+                  "Confuse Ray",
+                  "Will-O-Wisp",
+                  "Extrasensory"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Fire",
@@ -1124,7 +1321,12 @@ window.TEAMS_DATA = [
                 "ability": "Chlorophyll",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Poison Powder",
+                  "Stun Spore",
+                  "Sleep Powder",
+                  "Draining Kiss"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Grass",
@@ -1139,7 +1341,12 @@ window.TEAMS_DATA = [
                 "ability": "Shed Skin",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Protect",
+                  "Rest",
+                  "Endure",
+                  "Iron Defense"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Bug",
@@ -1154,7 +1361,12 @@ window.TEAMS_DATA = [
                 "ability": "Torrent",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Ancient Power",
+                  "Take Down",
+                  "Crunch",
+                  "Aqua Ring"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Water",
@@ -1175,7 +1387,12 @@ window.TEAMS_DATA = [
                 "ability": "Volt Absorb",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Thunder Wave",
+                  "Bubble Beam",
+                  "Spark",
+                  "Rain Dance"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Water",
@@ -1190,7 +1407,12 @@ window.TEAMS_DATA = [
                 "ability": "Chlorophyll",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Poison Powder",
+                  "Stun Spore",
+                  "Sleep Powder",
+                  "Draining Kiss"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Grass",
@@ -1205,7 +1427,12 @@ window.TEAMS_DATA = [
                 "ability": "Shed Skin",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Protect",
+                  "Rest",
+                  "Endure",
+                  "Iron Defense"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Bug",
@@ -1220,7 +1447,12 @@ window.TEAMS_DATA = [
                 "ability": "Blaze",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Fire Fang",
+                  "Fire Spin",
+                  "Crunch",
+                  "Dragon Tail"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Fire"
@@ -1234,7 +1466,12 @@ window.TEAMS_DATA = [
                 "ability": "Volt Absorb",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Thunder Wave",
+                  "Bubble Beam",
+                  "Spark",
+                  "Rain Dance"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Water",
@@ -1249,7 +1486,12 @@ window.TEAMS_DATA = [
                 "ability": "Chlorophyll",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Poison Powder",
+                  "Stun Spore",
+                  "Sleep Powder",
+                  "Draining Kiss"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Grass",
@@ -1264,7 +1506,12 @@ window.TEAMS_DATA = [
                 "ability": "Shed Skin",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Protect",
+                  "Rest",
+                  "Endure",
+                  "Iron Defense"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Bug",
@@ -1279,7 +1526,12 @@ window.TEAMS_DATA = [
                 "ability": "Blaze",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Fire Fang",
+                  "Fire Spin",
+                  "Crunch",
+                  "Dragon Tail"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Fire"
@@ -1825,7 +2077,12 @@ window.TEAMS_DATA = [
                 "ability": "Shield Dust",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Tailwind",
+                  "Dazzling Gleam",
+                  "Defog",
+                  "Bug Buzz"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Bug",
@@ -1840,7 +2097,12 @@ window.TEAMS_DATA = [
                 "ability": "Volt Absorb",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Earth Power",
+                  "Wild Charge",
+                  "Hydro Pump",
+                  "Perish Song"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Water",
@@ -1855,7 +2117,12 @@ window.TEAMS_DATA = [
                 "ability": "Flash Fire",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Imprison",
+                  "Fire Spin",
+                  "Stored Power",
+                  "Safeguard"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Fire",
@@ -1870,7 +2137,12 @@ window.TEAMS_DATA = [
                 "ability": "Reckless",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Take Down",
+                  "Scary Face",
+                  "Counter",
+                  "Cross Chop"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Normal"
@@ -1884,7 +2156,12 @@ window.TEAMS_DATA = [
                 "ability": "Overgrow",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Focus Energy",
+                  "Energy Ball",
+                  "Air Slash",
+                  "Tailwind"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Grass",
@@ -1899,7 +2176,12 @@ window.TEAMS_DATA = [
                 "ability": "Shield Dust",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Tailwind",
+                  "Dazzling Gleam",
+                  "Defog",
+                  "Bug Buzz"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Bug",
@@ -1914,7 +2196,12 @@ window.TEAMS_DATA = [
                 "ability": "Volt Absorb",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Earth Power",
+                  "Wild Charge",
+                  "Hydro Pump",
+                  "Perish Song"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Water",
@@ -1929,7 +2216,12 @@ window.TEAMS_DATA = [
                 "ability": "Flash Fire",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Imprison",
+                  "Fire Spin",
+                  "Stored Power",
+                  "Safeguard"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Fire",
@@ -1944,7 +2236,12 @@ window.TEAMS_DATA = [
                 "ability": "Reckless",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Take Down",
+                  "Scary Face",
+                  "Counter",
+                  "Cross Chop"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Normal"
@@ -1958,7 +2255,12 @@ window.TEAMS_DATA = [
                 "ability": "Overgrow",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Focus Energy",
+                  "Energy Ball",
+                  "Air Slash",
+                  "Tailwind"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Grass",
@@ -1979,7 +2281,12 @@ window.TEAMS_DATA = [
                 "ability": "Shield Dust",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Tailwind",
+                  "Dazzling Gleam",
+                  "Defog",
+                  "Bug Buzz"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Bug",
@@ -1994,7 +2301,12 @@ window.TEAMS_DATA = [
                 "ability": "Flash Fire",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Imprison",
+                  "Fire Spin",
+                  "Stored Power",
+                  "Safeguard"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Fire",
@@ -2009,7 +2321,12 @@ window.TEAMS_DATA = [
                 "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Bulk Up",
+                  "Role Play",
+                  "Zen Headbutt",
+                  "Horn Leech"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Psychic",
@@ -2024,7 +2341,12 @@ window.TEAMS_DATA = [
                 "ability": null,
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Fire Fang",
+                  "Ice Fang",
+                  "Thunder Fang",
+                  "Take Down"
+                ],
                 "trainer": "Zenno",
                 "displayName": "Howlyena",
                 "types": [
@@ -2039,7 +2361,12 @@ window.TEAMS_DATA = [
                 "ability": "Torrent",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Dragon Tail",
+                  "Rain Dance",
+                  "Roar",
+                  "Earthquake"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Water",
@@ -2054,7 +2381,12 @@ window.TEAMS_DATA = [
                 "ability": "Shield Dust",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Tailwind",
+                  "Dazzling Gleam",
+                  "Defog",
+                  "Bug Buzz"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Bug",
@@ -2069,7 +2401,12 @@ window.TEAMS_DATA = [
                 "ability": "Flash Fire",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Imprison",
+                  "Fire Spin",
+                  "Stored Power",
+                  "Safeguard"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Fire",
@@ -2084,7 +2421,12 @@ window.TEAMS_DATA = [
                 "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Bulk Up",
+                  "Role Play",
+                  "Zen Headbutt",
+                  "Horn Leech"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Psychic",
@@ -2099,7 +2441,12 @@ window.TEAMS_DATA = [
                 "ability": null,
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Fire Fang",
+                  "Ice Fang",
+                  "Thunder Fang",
+                  "Take Down"
+                ],
                 "trainer": "Zinnia",
                 "displayName": "Howlyena",
                 "types": [
@@ -2114,7 +2461,12 @@ window.TEAMS_DATA = [
                 "ability": "Torrent",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Dragon Tail",
+                  "Rain Dance",
+                  "Roar",
+                  "Earthquake"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Water",
@@ -2135,7 +2487,12 @@ window.TEAMS_DATA = [
                 "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Confuse Ray",
+                  "Bulk Up",
+                  "Role Play",
+                  "Zen Headbutt"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Psychic",
@@ -2150,7 +2507,12 @@ window.TEAMS_DATA = [
                 "ability": "Volt Absorb",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Earth Power",
+                  "Wild Charge",
+                  "Hydro Pump",
+                  "Perish Song"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Water",
@@ -2165,7 +2527,12 @@ window.TEAMS_DATA = [
                 "ability": "Reckless",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Take Down",
+                  "Scary Face",
+                  "Counter",
+                  "Cross Chop"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Normal"
@@ -2179,7 +2546,12 @@ window.TEAMS_DATA = [
                 "ability": null,
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Fire Fang",
+                  "Ice Fang",
+                  "Thunder Fang",
+                  "Take Down"
+                ],
                 "trainer": "Zenno",
                 "displayName": "Howlyena",
                 "types": [
@@ -2194,7 +2566,12 @@ window.TEAMS_DATA = [
                 "ability": "Blaze",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Lava Plume",
+                  "Dragon Breath",
+                  "Flamethrower",
+                  "Dragon Pulse"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Fire",
@@ -2209,7 +2586,12 @@ window.TEAMS_DATA = [
                 "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Confuse Ray",
+                  "Bulk Up",
+                  "Role Play",
+                  "Zen Headbutt"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Psychic",
@@ -2224,7 +2606,12 @@ window.TEAMS_DATA = [
                 "ability": "Volt Absorb",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Earth Power",
+                  "Wild Charge",
+                  "Hydro Pump",
+                  "Perish Song"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Water",
@@ -2239,7 +2626,12 @@ window.TEAMS_DATA = [
                 "ability": "Reckless",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Take Down",
+                  "Scary Face",
+                  "Counter",
+                  "Cross Chop"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Normal"
@@ -2253,7 +2645,12 @@ window.TEAMS_DATA = [
                 "ability": null,
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Fire Fang",
+                  "Ice Fang",
+                  "Thunder Fang",
+                  "Take Down"
+                ],
                 "trainer": "Zinnia",
                 "displayName": "Howlyena",
                 "types": [
@@ -2268,7 +2665,12 @@ window.TEAMS_DATA = [
                 "ability": "Blaze",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Lava Plume",
+                  "Dragon Breath",
+                  "Flamethrower",
+                  "Dragon Pulse"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Fire",
@@ -2941,7 +3343,12 @@ window.TEAMS_DATA = [
                 "ability": "Volt Absorb",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Hydro Pump",
+                  "Perish Song",
+                  "Belly Drum",
+                  "Thunderbolt"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Water",
@@ -2956,7 +3363,12 @@ window.TEAMS_DATA = [
                 "ability": "Flash Fire",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Stored Power",
+                  "Safeguard",
+                  "Moonblast",
+                  "Inferno"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Fire",
@@ -2971,7 +3383,12 @@ window.TEAMS_DATA = [
                 "ability": "Shield Dust",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Dazzling Gleam",
+                  "Defog",
+                  "Bug Buzz",
+                  "Moonblast"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Bug",
@@ -2986,7 +3403,12 @@ window.TEAMS_DATA = [
                 "ability": "Reckless",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Scary Face",
+                  "Counter",
+                  "Cross Chop",
+                  "Taunt"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Normal"
@@ -3000,7 +3422,12 @@ window.TEAMS_DATA = [
                 "ability": "Overgrow",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Energy Ball",
+                  "Air Slash",
+                  "Tailwind",
+                  "Hurricane"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Grass",
@@ -3015,7 +3442,12 @@ window.TEAMS_DATA = [
                 "ability": "Volt Absorb",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Hydro Pump",
+                  "Perish Song",
+                  "Belly Drum",
+                  "Thunderbolt"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Water",
@@ -3030,7 +3462,12 @@ window.TEAMS_DATA = [
                 "ability": "Flash Fire",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Stored Power",
+                  "Safeguard",
+                  "Moonblast",
+                  "Inferno"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Fire",
@@ -3045,7 +3482,12 @@ window.TEAMS_DATA = [
                 "ability": "Shield Dust",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Dazzling Gleam",
+                  "Defog",
+                  "Bug Buzz",
+                  "Moonblast"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Bug",
@@ -3060,7 +3502,12 @@ window.TEAMS_DATA = [
                 "ability": "Reckless",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Scary Face",
+                  "Counter",
+                  "Cross Chop",
+                  "Taunt"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Normal"
@@ -3074,7 +3521,12 @@ window.TEAMS_DATA = [
                 "ability": "Overgrow",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Energy Ball",
+                  "Air Slash",
+                  "Tailwind",
+                  "Hurricane"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Grass",
@@ -3095,7 +3547,12 @@ window.TEAMS_DATA = [
                 "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Role Play",
+                  "Zen Headbutt",
+                  "Horn Leech",
+                  "Imprison"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Psychic",
@@ -3110,7 +3567,12 @@ window.TEAMS_DATA = [
                 "ability": "Flash Fire",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Stored Power",
+                  "Safeguard",
+                  "Moonblast",
+                  "Inferno"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Fire",
@@ -3125,7 +3587,12 @@ window.TEAMS_DATA = [
                 "ability": "Shield Dust",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Dazzling Gleam",
+                  "Defog",
+                  "Bug Buzz",
+                  "Moonblast"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Bug",
@@ -3140,7 +3607,12 @@ window.TEAMS_DATA = [
                 "ability": "Reckless",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Scary Face",
+                  "Counter",
+                  "Cross Chop",
+                  "Taunt"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Normal"
@@ -3154,7 +3626,12 @@ window.TEAMS_DATA = [
                 "ability": "Torrent",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Dragon Tail",
+                  "Rain Dance",
+                  "Roar",
+                  "Earthquake"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Water",
@@ -3169,7 +3646,12 @@ window.TEAMS_DATA = [
                 "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Role Play",
+                  "Zen Headbutt",
+                  "Horn Leech",
+                  "Imprison"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Psychic",
@@ -3184,7 +3666,12 @@ window.TEAMS_DATA = [
                 "ability": "Flash Fire",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Stored Power",
+                  "Safeguard",
+                  "Moonblast",
+                  "Inferno"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Fire",
@@ -3199,7 +3686,12 @@ window.TEAMS_DATA = [
                 "ability": "Shield Dust",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Dazzling Gleam",
+                  "Defog",
+                  "Bug Buzz",
+                  "Moonblast"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Bug",
@@ -3214,7 +3706,12 @@ window.TEAMS_DATA = [
                 "ability": "Reckless",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Scary Face",
+                  "Counter",
+                  "Cross Chop",
+                  "Taunt"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Normal"
@@ -3228,7 +3725,12 @@ window.TEAMS_DATA = [
                 "ability": "Torrent",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Dragon Tail",
+                  "Rain Dance",
+                  "Roar",
+                  "Earthquake"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Water",
@@ -3249,7 +3751,12 @@ window.TEAMS_DATA = [
                 "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Role Play",
+                  "Zen Headbutt",
+                  "Horn Leech",
+                  "Imprison"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Psychic",
@@ -3264,7 +3771,12 @@ window.TEAMS_DATA = [
                 "ability": "Volt Absorb",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Hydro Pump",
+                  "Perish Song",
+                  "Belly Drum",
+                  "Thunderbolt"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Water",
@@ -3279,7 +3791,12 @@ window.TEAMS_DATA = [
                 "ability": "Shield Dust",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Dazzling Gleam",
+                  "Defog",
+                  "Bug Buzz",
+                  "Moonblast"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Bug",
@@ -3294,7 +3811,12 @@ window.TEAMS_DATA = [
                 "ability": "Reckless",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Scary Face",
+                  "Counter",
+                  "Cross Chop",
+                  "Taunt"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Normal"
@@ -3308,7 +3830,12 @@ window.TEAMS_DATA = [
                 "ability": "Blaze",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Lava Plume",
+                  "Dragon Breath",
+                  "Flamethrower",
+                  "Dragon Pulse"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Fire",
@@ -3323,7 +3850,12 @@ window.TEAMS_DATA = [
                 "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Role Play",
+                  "Zen Headbutt",
+                  "Horn Leech",
+                  "Imprison"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Psychic",
@@ -3338,7 +3870,12 @@ window.TEAMS_DATA = [
                 "ability": "Volt Absorb",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Hydro Pump",
+                  "Perish Song",
+                  "Belly Drum",
+                  "Thunderbolt"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Water",
@@ -3353,7 +3890,12 @@ window.TEAMS_DATA = [
                 "ability": "Shield Dust",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Dazzling Gleam",
+                  "Defog",
+                  "Bug Buzz",
+                  "Moonblast"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Bug",
@@ -3368,7 +3910,12 @@ window.TEAMS_DATA = [
                 "ability": "Reckless",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Scary Face",
+                  "Counter",
+                  "Cross Chop",
+                  "Taunt"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Normal"
@@ -3382,7 +3929,12 @@ window.TEAMS_DATA = [
                 "ability": "Blaze",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Lava Plume",
+                  "Dragon Breath",
+                  "Flamethrower",
+                  "Dragon Pulse"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Fire",
@@ -4053,7 +4605,12 @@ window.TEAMS_DATA = [
                 "ability": null,
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Thunder Fang",
+                  "Take Down",
+                  "Sucker Punch",
+                  "Play Rough"
+                ],
                 "trainer": "Zenno",
                 "displayName": "Howlyena",
                 "types": [
@@ -4068,7 +4625,12 @@ window.TEAMS_DATA = [
                 "ability": "Flash Fire",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Moonblast",
+                  "Inferno",
+                  "Calm Mind",
+                  "Fire Blast"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Fire",
@@ -4083,7 +4645,12 @@ window.TEAMS_DATA = [
                 "ability": "Volt Absorb",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Belly Drum",
+                  "Thunderbolt",
+                  "Double-Edge",
+                  "Thunder"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Water",
@@ -4098,7 +4665,12 @@ window.TEAMS_DATA = [
                 "ability": "Shield Dust",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Bug Buzz",
+                  "Moonblast",
+                  "Roost",
+                  "Rage Powder"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Bug",
@@ -4113,7 +4685,12 @@ window.TEAMS_DATA = [
                 "ability": "Reckless",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Counter",
+                  "Cross Chop",
+                  "Taunt",
+                  "Double-Edge"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Normal"
@@ -4127,7 +4704,12 @@ window.TEAMS_DATA = [
                 "ability": "Overgrow",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Tailwind",
+                  "Hurricane",
+                  "Leaf Storm",
+                  "Brave Bird"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Grass",
@@ -4142,7 +4724,12 @@ window.TEAMS_DATA = [
                 "ability": null,
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Thunder Fang",
+                  "Take Down",
+                  "Sucker Punch",
+                  "Play Rough"
+                ],
                 "trainer": "Zinnia",
                 "displayName": "Howlyena",
                 "types": [
@@ -4157,7 +4744,12 @@ window.TEAMS_DATA = [
                 "ability": "Flash Fire",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Moonblast",
+                  "Inferno",
+                  "Calm Mind",
+                  "Fire Blast"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Fire",
@@ -4172,7 +4764,12 @@ window.TEAMS_DATA = [
                 "ability": "Volt Absorb",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Belly Drum",
+                  "Thunderbolt",
+                  "Double-Edge",
+                  "Thunder"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Water",
@@ -4187,7 +4784,12 @@ window.TEAMS_DATA = [
                 "ability": "Shield Dust",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Bug Buzz",
+                  "Moonblast",
+                  "Roost",
+                  "Rage Powder"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Bug",
@@ -4202,7 +4804,12 @@ window.TEAMS_DATA = [
                 "ability": "Reckless",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Counter",
+                  "Cross Chop",
+                  "Taunt",
+                  "Double-Edge"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Normal"
@@ -4216,7 +4823,12 @@ window.TEAMS_DATA = [
                 "ability": "Overgrow",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Tailwind",
+                  "Hurricane",
+                  "Leaf Storm",
+                  "Brave Bird"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Grass",
@@ -4237,7 +4849,12 @@ window.TEAMS_DATA = [
                 "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Zen Headbutt",
+                  "Horn Leech",
+                  "Imprison",
+                  "Double-Edge"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Psychic",
@@ -4252,7 +4869,12 @@ window.TEAMS_DATA = [
                 "ability": "Flash Fire",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Moonblast",
+                  "Inferno",
+                  "Calm Mind",
+                  "Fire Blast"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Fire",
@@ -4267,7 +4889,12 @@ window.TEAMS_DATA = [
                 "ability": "Shield Dust",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Bug Buzz",
+                  "Moonblast",
+                  "Roost",
+                  "Rage Powder"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Bug",
@@ -4282,7 +4909,12 @@ window.TEAMS_DATA = [
                 "ability": null,
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Thunder Fang",
+                  "Take Down",
+                  "Sucker Punch",
+                  "Play Rough"
+                ],
                 "trainer": "Zenno",
                 "displayName": "Howlyena",
                 "types": [
@@ -4297,7 +4929,12 @@ window.TEAMS_DATA = [
                 "ability": "Reckless",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Counter",
+                  "Cross Chop",
+                  "Taunt",
+                  "Double-Edge"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Normal"
@@ -4311,7 +4948,12 @@ window.TEAMS_DATA = [
                 "ability": "Torrent",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Earthquake",
+                  "Hydro Pump",
+                  "Headlong Rush",
+                  "Fissure"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Water",
@@ -4326,7 +4968,12 @@ window.TEAMS_DATA = [
                 "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Zen Headbutt",
+                  "Horn Leech",
+                  "Imprison",
+                  "Double-Edge"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Psychic",
@@ -4341,7 +4988,12 @@ window.TEAMS_DATA = [
                 "ability": "Flash Fire",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Moonblast",
+                  "Inferno",
+                  "Calm Mind",
+                  "Fire Blast"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Fire",
@@ -4356,7 +5008,12 @@ window.TEAMS_DATA = [
                 "ability": "Shield Dust",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Bug Buzz",
+                  "Moonblast",
+                  "Roost",
+                  "Rage Powder"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Bug",
@@ -4371,7 +5028,12 @@ window.TEAMS_DATA = [
                 "ability": null,
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Thunder Fang",
+                  "Take Down",
+                  "Sucker Punch",
+                  "Play Rough"
+                ],
                 "trainer": "Zinnia",
                 "displayName": "Howlyena",
                 "types": [
@@ -4386,7 +5048,12 @@ window.TEAMS_DATA = [
                 "ability": "Reckless",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Counter",
+                  "Cross Chop",
+                  "Taunt",
+                  "Double-Edge"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Normal"
@@ -4400,7 +5067,12 @@ window.TEAMS_DATA = [
                 "ability": "Torrent",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Earthquake",
+                  "Hydro Pump",
+                  "Headlong Rush",
+                  "Fissure"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Water",
@@ -4421,7 +5093,12 @@ window.TEAMS_DATA = [
                 "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Zen Headbutt",
+                  "Horn Leech",
+                  "Imprison",
+                  "Double-Edge"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Psychic",
@@ -4436,7 +5113,12 @@ window.TEAMS_DATA = [
                 "ability": "Volt Absorb",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Belly Drum",
+                  "Thunderbolt",
+                  "Double-Edge",
+                  "Thunder"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Water",
@@ -4451,7 +5133,12 @@ window.TEAMS_DATA = [
                 "ability": "Shield Dust",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Bug Buzz",
+                  "Moonblast",
+                  "Roost",
+                  "Rage Powder"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Bug",
@@ -4466,7 +5153,12 @@ window.TEAMS_DATA = [
                 "ability": null,
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Thunder Fang",
+                  "Take Down",
+                  "Sucker Punch",
+                  "Play Rough"
+                ],
                 "trainer": "Zenno",
                 "displayName": "Howlyena",
                 "types": [
@@ -4481,7 +5173,12 @@ window.TEAMS_DATA = [
                 "ability": "Reckless",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Counter",
+                  "Cross Chop",
+                  "Taunt",
+                  "Double-Edge"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Normal"
@@ -4495,7 +5192,12 @@ window.TEAMS_DATA = [
                 "ability": "Poison Point",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Toxic",
+                  "Sludge Wave",
+                  "Gunk Shot",
+                  "Scale Shot"
+                ],
                 "trainer": "Zenno",
                 "types": [
                   "Poison",
@@ -4510,7 +5212,12 @@ window.TEAMS_DATA = [
                 "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Zen Headbutt",
+                  "Horn Leech",
+                  "Imprison",
+                  "Double-Edge"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Psychic",
@@ -4525,7 +5232,12 @@ window.TEAMS_DATA = [
                 "ability": "Volt Absorb",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Belly Drum",
+                  "Thunderbolt",
+                  "Double-Edge",
+                  "Thunder"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Water",
@@ -4540,7 +5252,12 @@ window.TEAMS_DATA = [
                 "ability": "Shield Dust",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Bug Buzz",
+                  "Moonblast",
+                  "Roost",
+                  "Rage Powder"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Bug",
@@ -4555,7 +5272,12 @@ window.TEAMS_DATA = [
                 "ability": null,
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Thunder Fang",
+                  "Take Down",
+                  "Sucker Punch",
+                  "Play Rough"
+                ],
                 "trainer": "Zinnia",
                 "displayName": "Howlyena",
                 "types": [
@@ -4570,7 +5292,12 @@ window.TEAMS_DATA = [
                 "ability": "Reckless",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Counter",
+                  "Cross Chop",
+                  "Taunt",
+                  "Double-Edge"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Normal"
@@ -4584,7 +5311,12 @@ window.TEAMS_DATA = [
                 "ability": "Poison Point",
                 "ball": null,
                 "shiny": false,
-                "moves": [],
+                "moves": [
+                  "Toxic",
+                  "Sludge Wave",
+                  "Gunk Shot",
+                  "Scale Shot"
+                ],
                 "trainer": "Zinnia",
                 "types": [
                   "Poison",
@@ -5375,7 +6107,10 @@ window.TEAMS_DATA = [
         "ability": "Overgrow",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Scratch",
+          "Growl"
+        ],
         "trainer": "Zenno",
         "types": [
           "Grass"
@@ -5389,7 +6124,10 @@ window.TEAMS_DATA = [
         "ability": "Overgrow",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Scratch",
+          "Growl"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Grass"
@@ -5403,7 +6141,10 @@ window.TEAMS_DATA = [
         "ability": "Torrent",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Tackle",
+          "Growl"
+        ],
         "trainer": "Zenno",
         "types": [
           "Water"
@@ -5417,7 +6158,10 @@ window.TEAMS_DATA = [
         "ability": "Torrent",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Tackle",
+          "Growl"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Water"
@@ -5431,7 +6175,10 @@ window.TEAMS_DATA = [
         "ability": "Blaze",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Scratch",
+          "Leer"
+        ],
         "trainer": "Zenno",
         "types": [
           "Fire"
@@ -5445,7 +6192,10 @@ window.TEAMS_DATA = [
         "ability": "Blaze",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Scratch",
+          "Leer"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Fire"
@@ -5459,7 +6209,12 @@ window.TEAMS_DATA = [
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Quick Attack",
+          "Flame Charge",
+          "Spite",
+          "Incinerate"
+        ],
         "trainer": "Zenno",
         "types": [
           "Fire",
@@ -5474,7 +6229,12 @@ window.TEAMS_DATA = [
         "ability": "Keen Eye",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Water Gun",
+          "Quick Attack",
+          "Supersonic",
+          "Wing Attack"
+        ],
         "trainer": "Zenno",
         "types": [
           "Water",
@@ -5489,7 +6249,12 @@ window.TEAMS_DATA = [
         "ability": "Overgrow",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Detect",
+          "Sand Attack",
+          "Leaf Tornado",
+          "Aerial Ace"
+        ],
         "trainer": "Zenno",
         "types": [
           "Grass"
@@ -5503,7 +6268,12 @@ window.TEAMS_DATA = [
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Quick Attack",
+          "Flame Charge",
+          "Spite",
+          "Incinerate"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Fire",
@@ -5518,7 +6288,12 @@ window.TEAMS_DATA = [
         "ability": "Keen Eye",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Water Gun",
+          "Quick Attack",
+          "Supersonic",
+          "Wing Attack"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Water",
@@ -5533,7 +6308,12 @@ window.TEAMS_DATA = [
         "ability": "Overgrow",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Detect",
+          "Sand Attack",
+          "Leaf Tornado",
+          "Aerial Ace"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Grass"
@@ -5547,7 +6327,12 @@ window.TEAMS_DATA = [
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Quick Attack",
+          "Flame Charge",
+          "Spite",
+          "Incinerate"
+        ],
         "trainer": "Zenno",
         "types": [
           "Fire",
@@ -5562,7 +6347,12 @@ window.TEAMS_DATA = [
         "ability": "Chlorophyll",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Fairy Wind",
+          "Sweet Scent",
+          "Mega Drain",
+          "Poison Powder"
+        ],
         "trainer": "Zenno",
         "types": [
           "Grass",
@@ -5577,7 +6367,12 @@ window.TEAMS_DATA = [
         "ability": "Torrent",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Mud Shot",
+          "Mud Sport",
+          "Spikes",
+          "Bubble Beam"
+        ],
         "trainer": "Zenno",
         "types": [
           "Water",
@@ -5592,7 +6387,12 @@ window.TEAMS_DATA = [
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Quick Attack",
+          "Flame Charge",
+          "Spite",
+          "Incinerate"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Fire",
@@ -5607,7 +6407,12 @@ window.TEAMS_DATA = [
         "ability": "Chlorophyll",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Fairy Wind",
+          "Sweet Scent",
+          "Mega Drain",
+          "Poison Powder"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Grass",
@@ -5622,7 +6427,12 @@ window.TEAMS_DATA = [
         "ability": "Torrent",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Mud Shot",
+          "Mud Sport",
+          "Spikes",
+          "Bubble Beam"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Water",
@@ -5637,7 +6447,12 @@ window.TEAMS_DATA = [
         "ability": "Chlorophyll",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Fairy Wind",
+          "Sweet Scent",
+          "Mega Drain",
+          "Poison Powder"
+        ],
         "trainer": "Zenno",
         "types": [
           "Grass",
@@ -5652,7 +6467,12 @@ window.TEAMS_DATA = [
         "ability": "Keen Eye",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Water Gun",
+          "Quick Attack",
+          "Supersonic",
+          "Wing Attack"
+        ],
         "trainer": "Zenno",
         "types": [
           "Water",
@@ -5667,7 +6487,12 @@ window.TEAMS_DATA = [
         "ability": "Blaze",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Twister",
+          "Bite",
+          "Scary Face",
+          "Fire Fang"
+        ],
         "trainer": "Zenno",
         "types": [
           "Fire"
@@ -5681,7 +6506,12 @@ window.TEAMS_DATA = [
         "ability": "Chlorophyll",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Fairy Wind",
+          "Sweet Scent",
+          "Mega Drain",
+          "Poison Powder"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Grass",
@@ -5696,7 +6526,12 @@ window.TEAMS_DATA = [
         "ability": "Keen Eye",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Water Gun",
+          "Quick Attack",
+          "Supersonic",
+          "Wing Attack"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Water",
@@ -5711,7 +6546,12 @@ window.TEAMS_DATA = [
         "ability": "Blaze",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Twister",
+          "Bite",
+          "Scary Face",
+          "Fire Fang"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Fire"
@@ -5725,7 +6565,12 @@ window.TEAMS_DATA = [
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Incinerate",
+          "Confuse Ray",
+          "Will-O-Wisp",
+          "Extrasensory"
+        ],
         "trainer": "Zenno",
         "types": [
           "Fire",
@@ -5740,7 +6585,12 @@ window.TEAMS_DATA = [
         "ability": "Volt Absorb",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Bubble Beam",
+          "Spark",
+          "Rain Dance",
+          "Body Slam"
+        ],
         "trainer": "Zenno",
         "types": [
           "Water",
@@ -5755,7 +6605,12 @@ window.TEAMS_DATA = [
         "ability": "Shed Skin",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Protect",
+          "Rest",
+          "Endure",
+          "Iron Defense"
+        ],
         "trainer": "Zenno",
         "types": [
           "Bug",
@@ -5770,7 +6625,12 @@ window.TEAMS_DATA = [
         "ability": "Overgrow",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Slash",
+          "Trop Kick",
+          "Acrobatics",
+          "Bounce"
+        ],
         "trainer": "Zenno",
         "types": [
           "Grass"
@@ -5784,7 +6644,12 @@ window.TEAMS_DATA = [
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Incinerate",
+          "Confuse Ray",
+          "Will-O-Wisp",
+          "Extrasensory"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Fire",
@@ -5799,7 +6664,12 @@ window.TEAMS_DATA = [
         "ability": "Volt Absorb",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Bubble Beam",
+          "Spark",
+          "Rain Dance",
+          "Body Slam"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Water",
@@ -5814,7 +6684,12 @@ window.TEAMS_DATA = [
         "ability": "Shed Skin",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Protect",
+          "Rest",
+          "Endure",
+          "Iron Defense"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Bug",
@@ -5829,7 +6704,12 @@ window.TEAMS_DATA = [
         "ability": "Overgrow",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Slash",
+          "Trop Kick",
+          "Acrobatics",
+          "Bounce"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Grass"
@@ -5843,7 +6723,12 @@ window.TEAMS_DATA = [
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Incinerate",
+          "Confuse Ray",
+          "Will-O-Wisp",
+          "Extrasensory"
+        ],
         "trainer": "Zenno",
         "types": [
           "Fire",
@@ -5858,7 +6743,12 @@ window.TEAMS_DATA = [
         "ability": "Chlorophyll",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Poison Powder",
+          "Stun Spore",
+          "Sleep Powder",
+          "Draining Kiss"
+        ],
         "trainer": "Zenno",
         "types": [
           "Grass",
@@ -5873,7 +6763,12 @@ window.TEAMS_DATA = [
         "ability": "Shed Skin",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Protect",
+          "Rest",
+          "Endure",
+          "Iron Defense"
+        ],
         "trainer": "Zenno",
         "types": [
           "Bug",
@@ -5888,7 +6783,12 @@ window.TEAMS_DATA = [
         "ability": "Torrent",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Ancient Power",
+          "Take Down",
+          "Crunch",
+          "Aqua Ring"
+        ],
         "trainer": "Zenno",
         "types": [
           "Water",
@@ -5903,7 +6803,12 @@ window.TEAMS_DATA = [
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Incinerate",
+          "Confuse Ray",
+          "Will-O-Wisp",
+          "Extrasensory"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Fire",
@@ -5918,7 +6823,12 @@ window.TEAMS_DATA = [
         "ability": "Chlorophyll",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Poison Powder",
+          "Stun Spore",
+          "Sleep Powder",
+          "Draining Kiss"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Grass",
@@ -5933,7 +6843,12 @@ window.TEAMS_DATA = [
         "ability": "Shed Skin",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Protect",
+          "Rest",
+          "Endure",
+          "Iron Defense"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Bug",
@@ -5948,7 +6863,12 @@ window.TEAMS_DATA = [
         "ability": "Torrent",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Ancient Power",
+          "Take Down",
+          "Crunch",
+          "Aqua Ring"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Water",
@@ -5963,7 +6883,12 @@ window.TEAMS_DATA = [
         "ability": "Volt Absorb",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Thunder Wave",
+          "Bubble Beam",
+          "Spark",
+          "Rain Dance"
+        ],
         "trainer": "Zenno",
         "types": [
           "Water",
@@ -5978,7 +6903,12 @@ window.TEAMS_DATA = [
         "ability": "Chlorophyll",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Poison Powder",
+          "Stun Spore",
+          "Sleep Powder",
+          "Draining Kiss"
+        ],
         "trainer": "Zenno",
         "types": [
           "Grass",
@@ -5993,7 +6923,12 @@ window.TEAMS_DATA = [
         "ability": "Shed Skin",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Protect",
+          "Rest",
+          "Endure",
+          "Iron Defense"
+        ],
         "trainer": "Zenno",
         "types": [
           "Bug",
@@ -6008,7 +6943,12 @@ window.TEAMS_DATA = [
         "ability": "Blaze",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Fire Fang",
+          "Fire Spin",
+          "Crunch",
+          "Dragon Tail"
+        ],
         "trainer": "Zenno",
         "types": [
           "Fire"
@@ -6022,7 +6962,12 @@ window.TEAMS_DATA = [
         "ability": "Volt Absorb",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Thunder Wave",
+          "Bubble Beam",
+          "Spark",
+          "Rain Dance"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Water",
@@ -6037,7 +6982,12 @@ window.TEAMS_DATA = [
         "ability": "Chlorophyll",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Poison Powder",
+          "Stun Spore",
+          "Sleep Powder",
+          "Draining Kiss"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Grass",
@@ -6052,7 +7002,12 @@ window.TEAMS_DATA = [
         "ability": "Shed Skin",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Protect",
+          "Rest",
+          "Endure",
+          "Iron Defense"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Bug",
@@ -6067,7 +7022,12 @@ window.TEAMS_DATA = [
         "ability": "Blaze",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Fire Fang",
+          "Fire Spin",
+          "Crunch",
+          "Dragon Tail"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Fire"
@@ -6081,7 +7041,12 @@ window.TEAMS_DATA = [
         "ability": "Shield Dust",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Tailwind",
+          "Dazzling Gleam",
+          "Defog",
+          "Bug Buzz"
+        ],
         "trainer": "Zenno",
         "types": [
           "Bug",
@@ -6096,7 +7061,12 @@ window.TEAMS_DATA = [
         "ability": "Volt Absorb",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Earth Power",
+          "Wild Charge",
+          "Hydro Pump",
+          "Perish Song"
+        ],
         "trainer": "Zenno",
         "types": [
           "Water",
@@ -6111,7 +7081,12 @@ window.TEAMS_DATA = [
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Imprison",
+          "Fire Spin",
+          "Stored Power",
+          "Safeguard"
+        ],
         "trainer": "Zenno",
         "types": [
           "Fire",
@@ -6126,7 +7101,12 @@ window.TEAMS_DATA = [
         "ability": "Reckless",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Take Down",
+          "Scary Face",
+          "Counter",
+          "Cross Chop"
+        ],
         "trainer": "Zenno",
         "types": [
           "Normal"
@@ -6140,7 +7120,12 @@ window.TEAMS_DATA = [
         "ability": "Overgrow",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Focus Energy",
+          "Energy Ball",
+          "Air Slash",
+          "Tailwind"
+        ],
         "trainer": "Zenno",
         "types": [
           "Grass",
@@ -6155,7 +7140,12 @@ window.TEAMS_DATA = [
         "ability": "Shield Dust",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Tailwind",
+          "Dazzling Gleam",
+          "Defog",
+          "Bug Buzz"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Bug",
@@ -6170,7 +7160,12 @@ window.TEAMS_DATA = [
         "ability": "Volt Absorb",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Earth Power",
+          "Wild Charge",
+          "Hydro Pump",
+          "Perish Song"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Water",
@@ -6185,7 +7180,12 @@ window.TEAMS_DATA = [
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Imprison",
+          "Fire Spin",
+          "Stored Power",
+          "Safeguard"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Fire",
@@ -6200,7 +7200,12 @@ window.TEAMS_DATA = [
         "ability": "Reckless",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Take Down",
+          "Scary Face",
+          "Counter",
+          "Cross Chop"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Normal"
@@ -6214,7 +7219,12 @@ window.TEAMS_DATA = [
         "ability": "Overgrow",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Focus Energy",
+          "Energy Ball",
+          "Air Slash",
+          "Tailwind"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Grass",
@@ -6229,7 +7239,12 @@ window.TEAMS_DATA = [
         "ability": "Shield Dust",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Tailwind",
+          "Dazzling Gleam",
+          "Defog",
+          "Bug Buzz"
+        ],
         "trainer": "Zenno",
         "types": [
           "Bug",
@@ -6244,7 +7259,12 @@ window.TEAMS_DATA = [
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Imprison",
+          "Fire Spin",
+          "Stored Power",
+          "Safeguard"
+        ],
         "trainer": "Zenno",
         "types": [
           "Fire",
@@ -6259,7 +7279,12 @@ window.TEAMS_DATA = [
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Bulk Up",
+          "Role Play",
+          "Zen Headbutt",
+          "Horn Leech"
+        ],
         "trainer": "Zenno",
         "types": [
           "Psychic",
@@ -6274,7 +7299,12 @@ window.TEAMS_DATA = [
         "ability": null,
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Fire Fang",
+          "Ice Fang",
+          "Thunder Fang",
+          "Take Down"
+        ],
         "trainer": "Zenno",
         "displayName": "Howlyena",
         "types": [
@@ -6289,7 +7319,12 @@ window.TEAMS_DATA = [
         "ability": "Torrent",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Dragon Tail",
+          "Rain Dance",
+          "Roar",
+          "Earthquake"
+        ],
         "trainer": "Zenno",
         "types": [
           "Water",
@@ -6304,7 +7339,12 @@ window.TEAMS_DATA = [
         "ability": "Shield Dust",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Tailwind",
+          "Dazzling Gleam",
+          "Defog",
+          "Bug Buzz"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Bug",
@@ -6319,7 +7359,12 @@ window.TEAMS_DATA = [
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Imprison",
+          "Fire Spin",
+          "Stored Power",
+          "Safeguard"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Fire",
@@ -6334,7 +7379,12 @@ window.TEAMS_DATA = [
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Bulk Up",
+          "Role Play",
+          "Zen Headbutt",
+          "Horn Leech"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Psychic",
@@ -6349,7 +7399,12 @@ window.TEAMS_DATA = [
         "ability": null,
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Fire Fang",
+          "Ice Fang",
+          "Thunder Fang",
+          "Take Down"
+        ],
         "trainer": "Zinnia",
         "displayName": "Howlyena",
         "types": [
@@ -6364,7 +7419,12 @@ window.TEAMS_DATA = [
         "ability": "Torrent",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Dragon Tail",
+          "Rain Dance",
+          "Roar",
+          "Earthquake"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Water",
@@ -6379,7 +7439,12 @@ window.TEAMS_DATA = [
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Confuse Ray",
+          "Bulk Up",
+          "Role Play",
+          "Zen Headbutt"
+        ],
         "trainer": "Zenno",
         "types": [
           "Psychic",
@@ -6394,7 +7459,12 @@ window.TEAMS_DATA = [
         "ability": "Volt Absorb",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Earth Power",
+          "Wild Charge",
+          "Hydro Pump",
+          "Perish Song"
+        ],
         "trainer": "Zenno",
         "types": [
           "Water",
@@ -6409,7 +7479,12 @@ window.TEAMS_DATA = [
         "ability": "Reckless",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Take Down",
+          "Scary Face",
+          "Counter",
+          "Cross Chop"
+        ],
         "trainer": "Zenno",
         "types": [
           "Normal"
@@ -6423,7 +7498,12 @@ window.TEAMS_DATA = [
         "ability": null,
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Fire Fang",
+          "Ice Fang",
+          "Thunder Fang",
+          "Take Down"
+        ],
         "trainer": "Zenno",
         "displayName": "Howlyena",
         "types": [
@@ -6438,7 +7518,12 @@ window.TEAMS_DATA = [
         "ability": "Blaze",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Lava Plume",
+          "Dragon Breath",
+          "Flamethrower",
+          "Dragon Pulse"
+        ],
         "trainer": "Zenno",
         "types": [
           "Fire",
@@ -6453,7 +7538,12 @@ window.TEAMS_DATA = [
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Confuse Ray",
+          "Bulk Up",
+          "Role Play",
+          "Zen Headbutt"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Psychic",
@@ -6468,7 +7558,12 @@ window.TEAMS_DATA = [
         "ability": "Volt Absorb",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Earth Power",
+          "Wild Charge",
+          "Hydro Pump",
+          "Perish Song"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Water",
@@ -6483,7 +7578,12 @@ window.TEAMS_DATA = [
         "ability": "Reckless",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Take Down",
+          "Scary Face",
+          "Counter",
+          "Cross Chop"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Normal"
@@ -6497,7 +7597,12 @@ window.TEAMS_DATA = [
         "ability": null,
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Fire Fang",
+          "Ice Fang",
+          "Thunder Fang",
+          "Take Down"
+        ],
         "trainer": "Zinnia",
         "displayName": "Howlyena",
         "types": [
@@ -6512,7 +7617,12 @@ window.TEAMS_DATA = [
         "ability": "Blaze",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Lava Plume",
+          "Dragon Breath",
+          "Flamethrower",
+          "Dragon Pulse"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Fire",
@@ -6527,7 +7637,12 @@ window.TEAMS_DATA = [
         "ability": "Volt Absorb",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Hydro Pump",
+          "Perish Song",
+          "Belly Drum",
+          "Thunderbolt"
+        ],
         "trainer": "Zenno",
         "types": [
           "Water",
@@ -6542,7 +7657,12 @@ window.TEAMS_DATA = [
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Stored Power",
+          "Safeguard",
+          "Moonblast",
+          "Inferno"
+        ],
         "trainer": "Zenno",
         "types": [
           "Fire",
@@ -6557,7 +7677,12 @@ window.TEAMS_DATA = [
         "ability": "Shield Dust",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Dazzling Gleam",
+          "Defog",
+          "Bug Buzz",
+          "Moonblast"
+        ],
         "trainer": "Zenno",
         "types": [
           "Bug",
@@ -6572,7 +7697,12 @@ window.TEAMS_DATA = [
         "ability": "Reckless",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Scary Face",
+          "Counter",
+          "Cross Chop",
+          "Taunt"
+        ],
         "trainer": "Zenno",
         "types": [
           "Normal"
@@ -6586,7 +7716,12 @@ window.TEAMS_DATA = [
         "ability": "Overgrow",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Energy Ball",
+          "Air Slash",
+          "Tailwind",
+          "Hurricane"
+        ],
         "trainer": "Zenno",
         "types": [
           "Grass",
@@ -6601,7 +7736,12 @@ window.TEAMS_DATA = [
         "ability": "Volt Absorb",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Hydro Pump",
+          "Perish Song",
+          "Belly Drum",
+          "Thunderbolt"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Water",
@@ -6616,7 +7756,12 @@ window.TEAMS_DATA = [
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Stored Power",
+          "Safeguard",
+          "Moonblast",
+          "Inferno"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Fire",
@@ -6631,7 +7776,12 @@ window.TEAMS_DATA = [
         "ability": "Shield Dust",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Dazzling Gleam",
+          "Defog",
+          "Bug Buzz",
+          "Moonblast"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Bug",
@@ -6646,7 +7796,12 @@ window.TEAMS_DATA = [
         "ability": "Reckless",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Scary Face",
+          "Counter",
+          "Cross Chop",
+          "Taunt"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Normal"
@@ -6660,7 +7815,12 @@ window.TEAMS_DATA = [
         "ability": "Overgrow",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Energy Ball",
+          "Air Slash",
+          "Tailwind",
+          "Hurricane"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Grass",
@@ -6675,7 +7835,12 @@ window.TEAMS_DATA = [
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Role Play",
+          "Zen Headbutt",
+          "Horn Leech",
+          "Imprison"
+        ],
         "trainer": "Zenno",
         "types": [
           "Psychic",
@@ -6690,7 +7855,12 @@ window.TEAMS_DATA = [
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Stored Power",
+          "Safeguard",
+          "Moonblast",
+          "Inferno"
+        ],
         "trainer": "Zenno",
         "types": [
           "Fire",
@@ -6705,7 +7875,12 @@ window.TEAMS_DATA = [
         "ability": "Shield Dust",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Dazzling Gleam",
+          "Defog",
+          "Bug Buzz",
+          "Moonblast"
+        ],
         "trainer": "Zenno",
         "types": [
           "Bug",
@@ -6720,7 +7895,12 @@ window.TEAMS_DATA = [
         "ability": "Reckless",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Scary Face",
+          "Counter",
+          "Cross Chop",
+          "Taunt"
+        ],
         "trainer": "Zenno",
         "types": [
           "Normal"
@@ -6734,7 +7914,12 @@ window.TEAMS_DATA = [
         "ability": "Torrent",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Dragon Tail",
+          "Rain Dance",
+          "Roar",
+          "Earthquake"
+        ],
         "trainer": "Zenno",
         "types": [
           "Water",
@@ -6749,7 +7934,12 @@ window.TEAMS_DATA = [
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Role Play",
+          "Zen Headbutt",
+          "Horn Leech",
+          "Imprison"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Psychic",
@@ -6764,7 +7954,12 @@ window.TEAMS_DATA = [
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Stored Power",
+          "Safeguard",
+          "Moonblast",
+          "Inferno"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Fire",
@@ -6779,7 +7974,12 @@ window.TEAMS_DATA = [
         "ability": "Shield Dust",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Dazzling Gleam",
+          "Defog",
+          "Bug Buzz",
+          "Moonblast"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Bug",
@@ -6794,7 +7994,12 @@ window.TEAMS_DATA = [
         "ability": "Reckless",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Scary Face",
+          "Counter",
+          "Cross Chop",
+          "Taunt"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Normal"
@@ -6808,7 +8013,12 @@ window.TEAMS_DATA = [
         "ability": "Torrent",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Dragon Tail",
+          "Rain Dance",
+          "Roar",
+          "Earthquake"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Water",
@@ -6823,7 +8033,12 @@ window.TEAMS_DATA = [
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Role Play",
+          "Zen Headbutt",
+          "Horn Leech",
+          "Imprison"
+        ],
         "trainer": "Zenno",
         "types": [
           "Psychic",
@@ -6838,7 +8053,12 @@ window.TEAMS_DATA = [
         "ability": "Volt Absorb",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Hydro Pump",
+          "Perish Song",
+          "Belly Drum",
+          "Thunderbolt"
+        ],
         "trainer": "Zenno",
         "types": [
           "Water",
@@ -6853,7 +8073,12 @@ window.TEAMS_DATA = [
         "ability": "Shield Dust",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Dazzling Gleam",
+          "Defog",
+          "Bug Buzz",
+          "Moonblast"
+        ],
         "trainer": "Zenno",
         "types": [
           "Bug",
@@ -6868,7 +8093,12 @@ window.TEAMS_DATA = [
         "ability": "Reckless",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Scary Face",
+          "Counter",
+          "Cross Chop",
+          "Taunt"
+        ],
         "trainer": "Zenno",
         "types": [
           "Normal"
@@ -6882,7 +8112,12 @@ window.TEAMS_DATA = [
         "ability": "Blaze",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Lava Plume",
+          "Dragon Breath",
+          "Flamethrower",
+          "Dragon Pulse"
+        ],
         "trainer": "Zenno",
         "types": [
           "Fire",
@@ -6897,7 +8132,12 @@ window.TEAMS_DATA = [
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Role Play",
+          "Zen Headbutt",
+          "Horn Leech",
+          "Imprison"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Psychic",
@@ -6912,7 +8152,12 @@ window.TEAMS_DATA = [
         "ability": "Volt Absorb",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Hydro Pump",
+          "Perish Song",
+          "Belly Drum",
+          "Thunderbolt"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Water",
@@ -6927,7 +8172,12 @@ window.TEAMS_DATA = [
         "ability": "Shield Dust",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Dazzling Gleam",
+          "Defog",
+          "Bug Buzz",
+          "Moonblast"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Bug",
@@ -6942,7 +8192,12 @@ window.TEAMS_DATA = [
         "ability": "Reckless",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Scary Face",
+          "Counter",
+          "Cross Chop",
+          "Taunt"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Normal"
@@ -6956,7 +8211,12 @@ window.TEAMS_DATA = [
         "ability": "Blaze",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Lava Plume",
+          "Dragon Breath",
+          "Flamethrower",
+          "Dragon Pulse"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Fire",
@@ -6971,7 +8231,12 @@ window.TEAMS_DATA = [
         "ability": null,
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Thunder Fang",
+          "Take Down",
+          "Sucker Punch",
+          "Play Rough"
+        ],
         "trainer": "Zenno",
         "displayName": "Howlyena",
         "types": [
@@ -6986,7 +8251,12 @@ window.TEAMS_DATA = [
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Moonblast",
+          "Inferno",
+          "Calm Mind",
+          "Fire Blast"
+        ],
         "trainer": "Zenno",
         "types": [
           "Fire",
@@ -7001,7 +8271,12 @@ window.TEAMS_DATA = [
         "ability": "Volt Absorb",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Belly Drum",
+          "Thunderbolt",
+          "Double-Edge",
+          "Thunder"
+        ],
         "trainer": "Zenno",
         "types": [
           "Water",
@@ -7016,7 +8291,12 @@ window.TEAMS_DATA = [
         "ability": "Shield Dust",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Bug Buzz",
+          "Moonblast",
+          "Roost",
+          "Rage Powder"
+        ],
         "trainer": "Zenno",
         "types": [
           "Bug",
@@ -7031,7 +8311,12 @@ window.TEAMS_DATA = [
         "ability": "Reckless",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Counter",
+          "Cross Chop",
+          "Taunt",
+          "Double-Edge"
+        ],
         "trainer": "Zenno",
         "types": [
           "Normal"
@@ -7045,7 +8330,12 @@ window.TEAMS_DATA = [
         "ability": "Overgrow",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Tailwind",
+          "Hurricane",
+          "Leaf Storm",
+          "Brave Bird"
+        ],
         "trainer": "Zenno",
         "types": [
           "Grass",
@@ -7060,7 +8350,12 @@ window.TEAMS_DATA = [
         "ability": null,
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Thunder Fang",
+          "Take Down",
+          "Sucker Punch",
+          "Play Rough"
+        ],
         "trainer": "Zinnia",
         "displayName": "Howlyena",
         "types": [
@@ -7075,7 +8370,12 @@ window.TEAMS_DATA = [
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Moonblast",
+          "Inferno",
+          "Calm Mind",
+          "Fire Blast"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Fire",
@@ -7090,7 +8390,12 @@ window.TEAMS_DATA = [
         "ability": "Volt Absorb",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Belly Drum",
+          "Thunderbolt",
+          "Double-Edge",
+          "Thunder"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Water",
@@ -7105,7 +8410,12 @@ window.TEAMS_DATA = [
         "ability": "Shield Dust",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Bug Buzz",
+          "Moonblast",
+          "Roost",
+          "Rage Powder"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Bug",
@@ -7120,7 +8430,12 @@ window.TEAMS_DATA = [
         "ability": "Reckless",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Counter",
+          "Cross Chop",
+          "Taunt",
+          "Double-Edge"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Normal"
@@ -7134,7 +8449,12 @@ window.TEAMS_DATA = [
         "ability": "Overgrow",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Tailwind",
+          "Hurricane",
+          "Leaf Storm",
+          "Brave Bird"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Grass",
@@ -7149,7 +8469,12 @@ window.TEAMS_DATA = [
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Zen Headbutt",
+          "Horn Leech",
+          "Imprison",
+          "Double-Edge"
+        ],
         "trainer": "Zenno",
         "types": [
           "Psychic",
@@ -7164,7 +8489,12 @@ window.TEAMS_DATA = [
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Moonblast",
+          "Inferno",
+          "Calm Mind",
+          "Fire Blast"
+        ],
         "trainer": "Zenno",
         "types": [
           "Fire",
@@ -7179,7 +8509,12 @@ window.TEAMS_DATA = [
         "ability": "Shield Dust",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Bug Buzz",
+          "Moonblast",
+          "Roost",
+          "Rage Powder"
+        ],
         "trainer": "Zenno",
         "types": [
           "Bug",
@@ -7194,7 +8529,12 @@ window.TEAMS_DATA = [
         "ability": null,
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Thunder Fang",
+          "Take Down",
+          "Sucker Punch",
+          "Play Rough"
+        ],
         "trainer": "Zenno",
         "displayName": "Howlyena",
         "types": [
@@ -7209,7 +8549,12 @@ window.TEAMS_DATA = [
         "ability": "Reckless",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Counter",
+          "Cross Chop",
+          "Taunt",
+          "Double-Edge"
+        ],
         "trainer": "Zenno",
         "types": [
           "Normal"
@@ -7223,7 +8568,12 @@ window.TEAMS_DATA = [
         "ability": "Torrent",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Earthquake",
+          "Hydro Pump",
+          "Headlong Rush",
+          "Fissure"
+        ],
         "trainer": "Zenno",
         "types": [
           "Water",
@@ -7238,7 +8588,12 @@ window.TEAMS_DATA = [
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Zen Headbutt",
+          "Horn Leech",
+          "Imprison",
+          "Double-Edge"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Psychic",
@@ -7253,7 +8608,12 @@ window.TEAMS_DATA = [
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Moonblast",
+          "Inferno",
+          "Calm Mind",
+          "Fire Blast"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Fire",
@@ -7268,7 +8628,12 @@ window.TEAMS_DATA = [
         "ability": "Shield Dust",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Bug Buzz",
+          "Moonblast",
+          "Roost",
+          "Rage Powder"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Bug",
@@ -7283,7 +8648,12 @@ window.TEAMS_DATA = [
         "ability": null,
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Thunder Fang",
+          "Take Down",
+          "Sucker Punch",
+          "Play Rough"
+        ],
         "trainer": "Zinnia",
         "displayName": "Howlyena",
         "types": [
@@ -7298,7 +8668,12 @@ window.TEAMS_DATA = [
         "ability": "Reckless",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Counter",
+          "Cross Chop",
+          "Taunt",
+          "Double-Edge"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Normal"
@@ -7312,7 +8687,12 @@ window.TEAMS_DATA = [
         "ability": "Torrent",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Earthquake",
+          "Hydro Pump",
+          "Headlong Rush",
+          "Fissure"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Water",
@@ -7327,7 +8707,12 @@ window.TEAMS_DATA = [
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Zen Headbutt",
+          "Horn Leech",
+          "Imprison",
+          "Double-Edge"
+        ],
         "trainer": "Zenno",
         "types": [
           "Psychic",
@@ -7342,7 +8727,12 @@ window.TEAMS_DATA = [
         "ability": "Volt Absorb",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Belly Drum",
+          "Thunderbolt",
+          "Double-Edge",
+          "Thunder"
+        ],
         "trainer": "Zenno",
         "types": [
           "Water",
@@ -7357,7 +8747,12 @@ window.TEAMS_DATA = [
         "ability": "Shield Dust",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Bug Buzz",
+          "Moonblast",
+          "Roost",
+          "Rage Powder"
+        ],
         "trainer": "Zenno",
         "types": [
           "Bug",
@@ -7372,7 +8767,12 @@ window.TEAMS_DATA = [
         "ability": null,
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Thunder Fang",
+          "Take Down",
+          "Sucker Punch",
+          "Play Rough"
+        ],
         "trainer": "Zenno",
         "displayName": "Howlyena",
         "types": [
@@ -7387,7 +8787,12 @@ window.TEAMS_DATA = [
         "ability": "Reckless",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Counter",
+          "Cross Chop",
+          "Taunt",
+          "Double-Edge"
+        ],
         "trainer": "Zenno",
         "types": [
           "Normal"
@@ -7401,7 +8806,12 @@ window.TEAMS_DATA = [
         "ability": "Poison Point",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Toxic",
+          "Sludge Wave",
+          "Gunk Shot",
+          "Scale Shot"
+        ],
         "trainer": "Zenno",
         "types": [
           "Poison",
@@ -7416,7 +8826,12 @@ window.TEAMS_DATA = [
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Zen Headbutt",
+          "Horn Leech",
+          "Imprison",
+          "Double-Edge"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Psychic",
@@ -7431,7 +8846,12 @@ window.TEAMS_DATA = [
         "ability": "Volt Absorb",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Belly Drum",
+          "Thunderbolt",
+          "Double-Edge",
+          "Thunder"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Water",
@@ -7446,7 +8866,12 @@ window.TEAMS_DATA = [
         "ability": "Shield Dust",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Bug Buzz",
+          "Moonblast",
+          "Roost",
+          "Rage Powder"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Bug",
@@ -7461,7 +8886,12 @@ window.TEAMS_DATA = [
         "ability": null,
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Thunder Fang",
+          "Take Down",
+          "Sucker Punch",
+          "Play Rough"
+        ],
         "trainer": "Zinnia",
         "displayName": "Howlyena",
         "types": [
@@ -7476,7 +8906,12 @@ window.TEAMS_DATA = [
         "ability": "Reckless",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Counter",
+          "Cross Chop",
+          "Taunt",
+          "Double-Edge"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Normal"
@@ -7490,7 +8925,12 @@ window.TEAMS_DATA = [
         "ability": "Poison Point",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Toxic",
+          "Sludge Wave",
+          "Gunk Shot",
+          "Scale Shot"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Poison",
@@ -7507,7 +8947,11 @@ window.TEAMS_DATA = [
         "ability": "Overgrow",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Scratch",
+          "Growl",
+          "Leafage"
+        ],
         "trainer": "Zenno",
         "types": [
           "Grass"
@@ -7521,7 +8965,11 @@ window.TEAMS_DATA = [
         "ability": "Overgrow",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Scratch",
+          "Growl",
+          "Leafage"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Grass"
@@ -7535,7 +8983,11 @@ window.TEAMS_DATA = [
         "ability": "Torrent",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Tackle",
+          "Growl",
+          "Water Gun"
+        ],
         "trainer": "Zenno",
         "types": [
           "Water"
@@ -7549,7 +9001,11 @@ window.TEAMS_DATA = [
         "ability": "Torrent",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Tackle",
+          "Growl",
+          "Water Gun"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Water"
@@ -7563,7 +9019,11 @@ window.TEAMS_DATA = [
         "ability": "Blaze",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Scratch",
+          "Leer",
+          "Ember"
+        ],
         "trainer": "Zenno",
         "types": [
           "Fire"
@@ -7577,7 +9037,11 @@ window.TEAMS_DATA = [
         "ability": "Blaze",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Scratch",
+          "Leer",
+          "Ember"
+        ],
         "trainer": "Zinnia",
         "types": [
           "Fire"
@@ -10486,7 +11950,11 @@ window.TEAMS_DATA = [
               "ability": "Keen Eye",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Gust",
+                "Sand Attack",
+                "Disarming Voice"
+              ],
               "trainer": "Luka",
               "types": [
                 "Flying",
@@ -10501,7 +11969,12 @@ window.TEAMS_DATA = [
               "ability": "Run Away",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Growl",
+                "Helping Hand",
+                "Covet",
+                "Sand Attack"
+              ],
               "trainer": "Luka",
               "types": [
                 "Normal"
@@ -10520,7 +11993,11 @@ window.TEAMS_DATA = [
               "ability": "Keen Eye",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Gust",
+                "Sand Attack",
+                "Disarming Voice"
+              ],
               "trainer": "Luka",
               "types": [
                 "Flying",
@@ -10535,7 +12012,12 @@ window.TEAMS_DATA = [
               "ability": "Run Away",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Growl",
+                "Helping Hand",
+                "Covet",
+                "Sand Attack"
+              ],
               "trainer": "Luka",
               "types": [
                 "Normal"
@@ -12093,7 +13575,11 @@ window.TEAMS_DATA = [
         "ability": "Keen Eye",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Gust",
+          "Sand Attack",
+          "Disarming Voice"
+        ],
         "trainer": "Luka",
         "types": [
           "Flying",
@@ -12108,7 +13594,12 @@ window.TEAMS_DATA = [
         "ability": "Run Away",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Growl",
+          "Helping Hand",
+          "Covet",
+          "Sand Attack"
+        ],
         "trainer": "Luka",
         "types": [
           "Normal"
@@ -12830,7 +14321,11 @@ window.TEAMS_DATA = [
         "ability": "Keen Eye",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Gust",
+          "Sand Attack",
+          "Disarming Voice"
+        ],
         "trainer": "Luka",
         "types": [
           "Flying",
@@ -12845,7 +14340,12 @@ window.TEAMS_DATA = [
         "ability": "Run Away",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Growl",
+          "Helping Hand",
+          "Covet",
+          "Sand Attack"
+        ],
         "trainer": "Luka",
         "types": [
           "Normal"

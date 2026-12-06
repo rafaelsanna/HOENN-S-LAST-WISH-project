@@ -19,7 +19,12 @@ window.TEAMS_DATA = [
               "ability": "Intimidate",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Helping Hand",
+                "Agility",
+                "Fire Fang",
+                "Retaliate"
+              ],
               "trainer": "Trevor",
               "types": [
                 "Fire"
@@ -33,7 +38,12 @@ window.TEAMS_DATA = [
               "ability": "Poison Point",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Fury Attack",
+                "Toxic Spikes",
+                "Poison Fang",
+                "Double Kick"
+              ],
               "trainer": "Trevor",
               "types": [
                 "Poison"
@@ -194,7 +204,12 @@ window.TEAMS_DATA = [
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Helping Hand",
+          "Agility",
+          "Fire Fang",
+          "Retaliate"
+        ],
         "trainer": "Trevor",
         "types": [
           "Fire"
@@ -208,7 +223,12 @@ window.TEAMS_DATA = [
         "ability": "Poison Point",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Fury Attack",
+          "Toxic Spikes",
+          "Poison Fang",
+          "Double Kick"
+        ],
         "trainer": "Trevor",
         "types": [
           "Poison"
@@ -365,7 +385,12 @@ window.TEAMS_DATA = [
               "ability": "Flash Fire",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Confuse Ray",
+                "Will-O-Wisp",
+                "Extrasensory",
+                "Moonlight"
+              ],
               "trainer": "Asuka",
               "types": [
                 "Fire",
@@ -380,7 +405,12 @@ window.TEAMS_DATA = [
               "ability": "Poison Point",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Fury Swipes",
+                "Toxic Spikes",
+                "Poison Fang",
+                "Double Kick"
+              ],
               "trainer": "Asuka",
               "types": [
                 "Poison"
@@ -544,7 +574,12 @@ window.TEAMS_DATA = [
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Confuse Ray",
+          "Will-O-Wisp",
+          "Extrasensory",
+          "Moonlight"
+        ],
         "trainer": "Asuka",
         "types": [
           "Fire",
@@ -559,7 +594,12 @@ window.TEAMS_DATA = [
         "ability": "Poison Point",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Fury Swipes",
+          "Toxic Spikes",
+          "Poison Fang",
+          "Double Kick"
+        ],
         "trainer": "Asuka",
         "types": [
           "Poison"
@@ -1423,7 +1463,12 @@ window.TEAMS_DATA = [
               "ability": "Poison Point",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Acid Armor",
+                "Snarl",
+                "Rock Slide",
+                "Venoshock"
+              ],
               "trainer": "Magnus",
               "types": [
                 "Poison"
@@ -1437,7 +1482,12 @@ window.TEAMS_DATA = [
               "ability": "Intimidate",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Scary Face",
+                "Hone Claws",
+                "Poison Fang",
+                "Crunch"
+              ],
               "trainer": "Magnus",
               "types": [
                 "Dark"
@@ -1451,7 +1501,12 @@ window.TEAMS_DATA = [
               "ability": "Shed Skin",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Screech",
+                "Smack Down",
+                "Crunch",
+                "Earthquake"
+              ],
               "trainer": "Magnus",
               "types": [
                 "Rock",
@@ -1466,7 +1521,12 @@ window.TEAMS_DATA = [
               "ability": "Run Away",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Flame Charge",
+                "Agility",
+                "Flame Wheel",
+                "Stomp"
+              ],
               "trainer": "Magnus",
               "types": [
                 "Fire"
@@ -1480,7 +1540,12 @@ window.TEAMS_DATA = [
               "ability": "Sturdy",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Assurance",
+                "Knock Off",
+                "Slam",
+                "Stomping Tantrum"
+              ],
               "trainer": "Magnus",
               "types": [
                 "Ground"
@@ -1494,7 +1559,12 @@ window.TEAMS_DATA = [
               "ability": "Flame Body",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Flame Wheel",
+                "Swagger",
+                "Bulldoze",
+                "Crunch"
+              ],
               "trainer": "Magnus",
               "types": [
                 "Fire",
@@ -1647,7 +1717,12 @@ window.TEAMS_DATA = [
               "ability": "Intimidate",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Ice Fang",
+                "Thunder Fang",
+                "Take Down",
+                "Sucker Punch"
+              ],
               "trainer": "Magnus",
               "types": [
                 "Dark"
@@ -1661,7 +1736,12 @@ window.TEAMS_DATA = [
               "ability": "Levitate",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Iron Head",
+                "Venoshock",
+                "Iron Tail",
+                "Confuse Ray"
+              ],
               "trainer": "Magnus",
               "types": [
                 "Poison",
@@ -1676,7 +1756,12 @@ window.TEAMS_DATA = [
               "ability": "Flame Body",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Jaw Lock",
+                "Heat Wave",
+                "Earth Power",
+                "Earthquake"
+              ],
               "trainer": "Magnus",
               "types": [
                 "Fire",
@@ -1829,7 +1914,12 @@ window.TEAMS_DATA = [
               "ability": null,
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Thunder Fang",
+                "Take Down",
+                "Sucker Punch",
+                "Play Rough"
+              ],
               "trainer": "Magnus",
               "displayName": "Howlyena",
               "types": [
@@ -1844,7 +1934,12 @@ window.TEAMS_DATA = [
               "ability": "Rough Skin",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Endeavor",
+                "Spiky Shield",
+                "Knock Off",
+                "Earth Power"
+              ],
               "trainer": "Magnus",
               "types": [
                 "Dark",
@@ -1859,7 +1954,12 @@ window.TEAMS_DATA = [
               "ability": "Solid Rock",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Smack Down",
+                "Stone Edge",
+                "Fissure",
+                "Rain Dance"
+              ],
               "trainer": "Magnus",
               "types": [
                 "Water",
@@ -1874,7 +1974,12 @@ window.TEAMS_DATA = [
               "ability": "Intimidate",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Thrash",
+                "Dragon Dance",
+                "Hyper Beam",
+                "Acrobatics"
+              ],
               "trainer": "Inae",
               "types": [
                 "Water",
@@ -1889,7 +1994,12 @@ window.TEAMS_DATA = [
               "ability": "Levitate",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Bite",
+                "Haze",
+                "Venoshock",
+                "Confuse Ray"
+              ],
               "trainer": "Inae",
               "types": [
                 "Poison",
@@ -1904,7 +2014,12 @@ window.TEAMS_DATA = [
               "ability": "Solid Rock",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Smack Down",
+                "Stone Edge",
+                "Fissure",
+                "Rain Dance"
+              ],
               "trainer": "Inae",
               "types": [
                 "Water",
@@ -2059,7 +2174,12 @@ window.TEAMS_DATA = [
               "ability": "Sand Stream",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Thrash",
+                "Sandstorm",
+                "Hyper Beam",
+                "Giga Impact"
+              ],
               "trainer": "Magnus",
               "types": [
                 "Rock",
@@ -2074,7 +2194,12 @@ window.TEAMS_DATA = [
               "ability": "Poison Point",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Body Slam",
+                "Recover",
+                "Sludge Wave",
+                "Earth Power"
+              ],
               "trainer": "Magnus",
               "types": [
                 "Poison"
@@ -2088,7 +2213,12 @@ window.TEAMS_DATA = [
               "ability": "Blaze",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Flamethrower",
+                "Dragon Pulse",
+                "Inferno",
+                "Fire Blast"
+              ],
               "trainer": "Magnus",
               "types": [
                 "Fire",
@@ -2103,7 +2233,12 @@ window.TEAMS_DATA = [
               "ability": "Oblivious",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Future Sight",
+                "Rain Dance",
+                "Heal Pulse",
+                "Hydro Pump"
+              ],
               "trainer": "Inae",
               "types": [
                 "Water",
@@ -2118,7 +2253,12 @@ window.TEAMS_DATA = [
               "ability": "Swift Swim",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Brine",
+                "Protect",
+                "Rock Blast",
+                "Surf"
+              ],
               "trainer": "Inae",
               "types": [
                 "Rock",
@@ -2133,7 +2273,12 @@ window.TEAMS_DATA = [
               "ability": "Rock Head",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Iron Tail",
+                "Stone Edge",
+                "Double-Edge",
+                "Magnet Rise"
+              ],
               "trainer": "Inae",
               "types": [
                 "Steel",
@@ -2284,7 +2429,12 @@ window.TEAMS_DATA = [
         "ability": "Poison Point",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Acid Armor",
+          "Snarl",
+          "Rock Slide",
+          "Venoshock"
+        ],
         "trainer": "Magnus",
         "types": [
           "Poison"
@@ -2298,7 +2448,12 @@ window.TEAMS_DATA = [
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Scary Face",
+          "Hone Claws",
+          "Poison Fang",
+          "Crunch"
+        ],
         "trainer": "Magnus",
         "types": [
           "Dark"
@@ -2312,7 +2467,12 @@ window.TEAMS_DATA = [
         "ability": "Shed Skin",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Screech",
+          "Smack Down",
+          "Crunch",
+          "Earthquake"
+        ],
         "trainer": "Magnus",
         "types": [
           "Rock",
@@ -2327,7 +2487,12 @@ window.TEAMS_DATA = [
         "ability": "Run Away",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Flame Charge",
+          "Agility",
+          "Flame Wheel",
+          "Stomp"
+        ],
         "trainer": "Magnus",
         "types": [
           "Fire"
@@ -2341,7 +2506,12 @@ window.TEAMS_DATA = [
         "ability": "Sturdy",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Assurance",
+          "Knock Off",
+          "Slam",
+          "Stomping Tantrum"
+        ],
         "trainer": "Magnus",
         "types": [
           "Ground"
@@ -2355,7 +2525,12 @@ window.TEAMS_DATA = [
         "ability": "Flame Body",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Flame Wheel",
+          "Swagger",
+          "Bulldoze",
+          "Crunch"
+        ],
         "trainer": "Magnus",
         "types": [
           "Fire",
@@ -2371,7 +2546,12 @@ window.TEAMS_DATA = [
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Ice Fang",
+          "Thunder Fang",
+          "Take Down",
+          "Sucker Punch"
+        ],
         "trainer": "Magnus",
         "types": [
           "Dark"
@@ -2385,7 +2565,12 @@ window.TEAMS_DATA = [
         "ability": "Levitate",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Iron Head",
+          "Venoshock",
+          "Iron Tail",
+          "Confuse Ray"
+        ],
         "trainer": "Magnus",
         "types": [
           "Poison",
@@ -2400,7 +2585,12 @@ window.TEAMS_DATA = [
         "ability": "Flame Body",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Jaw Lock",
+          "Heat Wave",
+          "Earth Power",
+          "Earthquake"
+        ],
         "trainer": "Magnus",
         "types": [
           "Fire",
@@ -2415,7 +2605,12 @@ window.TEAMS_DATA = [
         "ability": null,
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Thunder Fang",
+          "Take Down",
+          "Sucker Punch",
+          "Play Rough"
+        ],
         "trainer": "Magnus",
         "displayName": "Howlyena",
         "types": [
@@ -2430,7 +2625,12 @@ window.TEAMS_DATA = [
         "ability": "Rough Skin",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Endeavor",
+          "Spiky Shield",
+          "Knock Off",
+          "Earth Power"
+        ],
         "trainer": "Magnus",
         "types": [
           "Dark",
@@ -2445,7 +2645,12 @@ window.TEAMS_DATA = [
         "ability": "Solid Rock",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Smack Down",
+          "Stone Edge",
+          "Fissure",
+          "Rain Dance"
+        ],
         "trainer": "Magnus",
         "types": [
           "Water",
@@ -2460,7 +2665,12 @@ window.TEAMS_DATA = [
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Thrash",
+          "Dragon Dance",
+          "Hyper Beam",
+          "Acrobatics"
+        ],
         "trainer": "Inae",
         "types": [
           "Water",
@@ -2475,7 +2685,12 @@ window.TEAMS_DATA = [
         "ability": "Levitate",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Bite",
+          "Haze",
+          "Venoshock",
+          "Confuse Ray"
+        ],
         "trainer": "Inae",
         "types": [
           "Poison",
@@ -2490,7 +2705,12 @@ window.TEAMS_DATA = [
         "ability": "Solid Rock",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Smack Down",
+          "Stone Edge",
+          "Fissure",
+          "Rain Dance"
+        ],
         "trainer": "Inae",
         "types": [
           "Water",
@@ -2505,7 +2725,12 @@ window.TEAMS_DATA = [
         "ability": "Sand Stream",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Thrash",
+          "Sandstorm",
+          "Hyper Beam",
+          "Giga Impact"
+        ],
         "trainer": "Magnus",
         "types": [
           "Rock",
@@ -2520,7 +2745,12 @@ window.TEAMS_DATA = [
         "ability": "Poison Point",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Body Slam",
+          "Recover",
+          "Sludge Wave",
+          "Earth Power"
+        ],
         "trainer": "Magnus",
         "types": [
           "Poison"
@@ -2534,7 +2764,12 @@ window.TEAMS_DATA = [
         "ability": "Blaze",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Flamethrower",
+          "Dragon Pulse",
+          "Inferno",
+          "Fire Blast"
+        ],
         "trainer": "Magnus",
         "types": [
           "Fire",
@@ -2549,7 +2784,12 @@ window.TEAMS_DATA = [
         "ability": "Oblivious",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Future Sight",
+          "Rain Dance",
+          "Heal Pulse",
+          "Hydro Pump"
+        ],
         "trainer": "Inae",
         "types": [
           "Water",
@@ -2564,7 +2804,12 @@ window.TEAMS_DATA = [
         "ability": "Swift Swim",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Brine",
+          "Protect",
+          "Rock Blast",
+          "Surf"
+        ],
         "trainer": "Inae",
         "types": [
           "Rock",
@@ -2579,7 +2824,12 @@ window.TEAMS_DATA = [
         "ability": "Rock Head",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Iron Tail",
+          "Stone Edge",
+          "Double-Edge",
+          "Magnet Rise"
+        ],
         "trainer": "Inae",
         "types": [
           "Steel",

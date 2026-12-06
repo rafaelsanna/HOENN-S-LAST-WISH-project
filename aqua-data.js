@@ -113,7 +113,12 @@ window.TEAMS_DATA = [
               "ability": "Flame Body",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Low Kick",
+                "Flamethrower",
+                "Sunny Day",
+                "Fire Blast"
+              ],
               "trainer": "Alejandro",
               "types": [
                 "Fire"
@@ -127,7 +132,12 @@ window.TEAMS_DATA = [
               "ability": "Hyper Cutter",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Guillotine",
+                "Superpower",
+                "Megahorn",
+                "Horn Drill"
+              ],
               "trainer": "Alejandro",
               "types": [
                 "Bug",
@@ -142,7 +152,12 @@ window.TEAMS_DATA = [
               "ability": "Intimidate",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Payback",
+                "Crunch",
+                "Superpower",
+                "Flare Blitz"
+              ],
               "trainer": "Alejandro",
               "types": [
                 "Fire",
@@ -266,7 +281,12 @@ window.TEAMS_DATA = [
         "ability": "Flame Body",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Low Kick",
+          "Flamethrower",
+          "Sunny Day",
+          "Fire Blast"
+        ],
         "trainer": "Alejandro",
         "types": [
           "Fire"
@@ -280,7 +300,12 @@ window.TEAMS_DATA = [
         "ability": "Hyper Cutter",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Guillotine",
+          "Superpower",
+          "Megahorn",
+          "Horn Drill"
+        ],
         "trainer": "Alejandro",
         "types": [
           "Bug",
@@ -295,7 +320,12 @@ window.TEAMS_DATA = [
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Payback",
+          "Crunch",
+          "Superpower",
+          "Flare Blitz"
+        ],
         "trainer": "Alejandro",
         "types": [
           "Fire",
@@ -431,7 +461,12 @@ window.TEAMS_DATA = [
               "ability": "Keen Eye",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Spit Up",
+                "Swallow",
+                "Fling",
+                "Mist"
+              ],
               "trainer": "Lazuli",
               "types": [
                 "Water",
@@ -447,7 +482,12 @@ window.TEAMS_DATA = [
               "ability": "Suction Cups",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Lock-On",
+                "Bullet Seed",
+                "Ice Beam",
+                "Hydro Pump"
+              ],
               "trainer": "Lazuli",
               "types": [
                 "Water"
@@ -461,7 +501,12 @@ window.TEAMS_DATA = [
               "ability": "Thick Fat",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Brine",
+                "Aurora Beam",
+                "Encore",
+                "Body Slam"
+              ],
               "trainer": "Lazuli",
               "types": [
                 "Ice",
@@ -477,7 +522,12 @@ window.TEAMS_DATA = [
               "ability": "Hyper Cutter",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Night Slash",
+                "Razor Shell",
+                "Swords Dance",
+                "Crunch"
+              ],
               "trainer": "Lazuli",
               "types": [
                 "Water",
@@ -589,7 +639,12 @@ window.TEAMS_DATA = [
               "ability": "Keen Eye",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Fling",
+                "Mist",
+                "Roost",
+                "Hurricane"
+              ],
               "trainer": "Lazuli",
               "types": [
                 "Water",
@@ -605,7 +660,12 @@ window.TEAMS_DATA = [
               "ability": "Suction Cups",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Ice Beam",
+                "Hydro Pump",
+                "Soak",
+                "Hyper Beam"
+              ],
               "trainer": "Lazuli",
               "types": [
                 "Water"
@@ -619,7 +679,12 @@ window.TEAMS_DATA = [
               "ability": "Thick Fat",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Encore",
+                "Body Slam",
+                "Surf",
+                "Blizzard"
+              ],
               "trainer": "Lazuli",
               "types": [
                 "Ice",
@@ -635,7 +700,12 @@ window.TEAMS_DATA = [
               "ability": "Hyper Cutter",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Swords Dance",
+                "Crunch",
+                "Crabhammer",
+                "Endeavor"
+              ],
               "trainer": "Lazuli",
               "types": [
                 "Water",
@@ -650,7 +720,12 @@ window.TEAMS_DATA = [
               "ability": "Levitate",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Dream Eater",
+                "Shadow Ball",
+                "Perish Song",
+                "Destiny Bond"
+              ],
               "trainer": "Lazuli",
               "types": [
                 "Ghost"
@@ -778,7 +853,12 @@ window.TEAMS_DATA = [
         "ability": "Keen Eye",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Spit Up",
+          "Swallow",
+          "Fling",
+          "Mist"
+        ],
         "trainer": "Lazuli",
         "types": [
           "Water",
@@ -794,7 +874,12 @@ window.TEAMS_DATA = [
         "ability": "Suction Cups",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Lock-On",
+          "Bullet Seed",
+          "Ice Beam",
+          "Hydro Pump"
+        ],
         "trainer": "Lazuli",
         "types": [
           "Water"
@@ -808,7 +893,12 @@ window.TEAMS_DATA = [
         "ability": "Thick Fat",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Brine",
+          "Aurora Beam",
+          "Encore",
+          "Body Slam"
+        ],
         "trainer": "Lazuli",
         "types": [
           "Ice",
@@ -824,7 +914,12 @@ window.TEAMS_DATA = [
         "ability": "Hyper Cutter",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Night Slash",
+          "Razor Shell",
+          "Swords Dance",
+          "Crunch"
+        ],
         "trainer": "Lazuli",
         "types": [
           "Water",
@@ -839,7 +934,12 @@ window.TEAMS_DATA = [
         "ability": "Keen Eye",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Fling",
+          "Mist",
+          "Roost",
+          "Hurricane"
+        ],
         "trainer": "Lazuli",
         "types": [
           "Water",
@@ -855,7 +955,12 @@ window.TEAMS_DATA = [
         "ability": "Suction Cups",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Ice Beam",
+          "Hydro Pump",
+          "Soak",
+          "Hyper Beam"
+        ],
         "trainer": "Lazuli",
         "types": [
           "Water"
@@ -869,7 +974,12 @@ window.TEAMS_DATA = [
         "ability": "Thick Fat",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Encore",
+          "Body Slam",
+          "Surf",
+          "Blizzard"
+        ],
         "trainer": "Lazuli",
         "types": [
           "Ice",
@@ -885,7 +995,12 @@ window.TEAMS_DATA = [
         "ability": "Hyper Cutter",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Swords Dance",
+          "Crunch",
+          "Crabhammer",
+          "Endeavor"
+        ],
         "trainer": "Lazuli",
         "types": [
           "Water",
@@ -900,7 +1015,12 @@ window.TEAMS_DATA = [
         "ability": "Levitate",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Dream Eater",
+          "Shadow Ball",
+          "Perish Song",
+          "Destiny Bond"
+        ],
         "trainer": "Lazuli",
         "types": [
           "Ghost"
@@ -1121,7 +1241,12 @@ window.TEAMS_DATA = [
               "ability": "Intimidate",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Hydro Pump",
+                "Hurricane",
+                "Thrash",
+                "Dragon Dance"
+              ],
               "trainer": "Rob",
               "types": [
                 "Water",
@@ -1137,7 +1262,12 @@ window.TEAMS_DATA = [
               "ability": "Shell Armor",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Razor Shell",
+                "Iron Defense",
+                "Ice Beam",
+                "Shell Smash"
+              ],
               "trainer": "Rob",
               "types": [
                 "Water",
@@ -1153,7 +1283,12 @@ window.TEAMS_DATA = [
               "ability": "Oblivious",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Psych Up",
+                "Psyshock",
+                "Future Sight",
+                "Rain Dance"
+              ],
               "trainer": "Rob",
               "types": [
                 "Water",
@@ -1169,7 +1304,12 @@ window.TEAMS_DATA = [
               "ability": "Water Veil",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Body Slam",
+                "Rest",
+                "Amnesia",
+                "Hydro Pump"
+              ],
               "trainer": "Rob",
               "types": [
                 "Water"
@@ -1189,7 +1329,12 @@ window.TEAMS_DATA = [
               "ability": "Intimidate",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Hydro Pump",
+                "Hurricane",
+                "Thrash",
+                "Dragon Dance"
+              ],
               "trainer": "Rob",
               "types": [
                 "Water",
@@ -1205,7 +1350,12 @@ window.TEAMS_DATA = [
               "ability": "Shell Armor",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Razor Shell",
+                "Iron Defense",
+                "Ice Beam",
+                "Shell Smash"
+              ],
               "trainer": "Rob",
               "types": [
                 "Water",
@@ -1221,7 +1371,12 @@ window.TEAMS_DATA = [
               "ability": "Oblivious",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Psych Up",
+                "Psyshock",
+                "Future Sight",
+                "Rain Dance"
+              ],
               "trainer": "Rob",
               "types": [
                 "Water",
@@ -1237,7 +1392,12 @@ window.TEAMS_DATA = [
               "ability": "Water Veil",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Body Slam",
+                "Rest",
+                "Amnesia",
+                "Hydro Pump"
+              ],
               "trainer": "Rob",
               "types": [
                 "Water"
@@ -1258,7 +1418,12 @@ window.TEAMS_DATA = [
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Hydro Pump",
+          "Hurricane",
+          "Thrash",
+          "Dragon Dance"
+        ],
         "trainer": "Rob",
         "types": [
           "Water",
@@ -1274,7 +1439,12 @@ window.TEAMS_DATA = [
         "ability": "Shell Armor",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Razor Shell",
+          "Iron Defense",
+          "Ice Beam",
+          "Shell Smash"
+        ],
         "trainer": "Rob",
         "types": [
           "Water",
@@ -1290,7 +1460,12 @@ window.TEAMS_DATA = [
         "ability": "Oblivious",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Psych Up",
+          "Psyshock",
+          "Future Sight",
+          "Rain Dance"
+        ],
         "trainer": "Rob",
         "types": [
           "Water",
@@ -1306,7 +1481,12 @@ window.TEAMS_DATA = [
         "ability": "Water Veil",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Body Slam",
+          "Rest",
+          "Amnesia",
+          "Hydro Pump"
+        ],
         "trainer": "Rob",
         "types": [
           "Water"
@@ -1323,7 +1503,12 @@ window.TEAMS_DATA = [
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Hydro Pump",
+          "Hurricane",
+          "Thrash",
+          "Dragon Dance"
+        ],
         "trainer": "Rob",
         "types": [
           "Water",
@@ -1339,7 +1524,12 @@ window.TEAMS_DATA = [
         "ability": "Shell Armor",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Razor Shell",
+          "Iron Defense",
+          "Ice Beam",
+          "Shell Smash"
+        ],
         "trainer": "Rob",
         "types": [
           "Water",
@@ -1355,7 +1545,12 @@ window.TEAMS_DATA = [
         "ability": "Oblivious",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Psych Up",
+          "Psyshock",
+          "Future Sight",
+          "Rain Dance"
+        ],
         "trainer": "Rob",
         "types": [
           "Water",
@@ -1371,7 +1566,12 @@ window.TEAMS_DATA = [
         "ability": "Water Veil",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Body Slam",
+          "Rest",
+          "Amnesia",
+          "Hydro Pump"
+        ],
         "trainer": "Rob",
         "types": [
           "Water"
@@ -1405,7 +1605,12 @@ window.TEAMS_DATA = [
               "ability": "Water Absorb",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Confuse Ray",
+                "Water Pulse",
+                "Brine",
+                "Body Slam"
+              ],
               "trainer": "Inae",
               "types": [
                 "Water",
@@ -1420,7 +1625,12 @@ window.TEAMS_DATA = [
               "ability": "Drizzle",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Spit Up",
+                "Swallow",
+                "Fling",
+                "Mist"
+              ],
               "trainer": "Inae",
               "types": [
                 "Water",
@@ -1435,7 +1645,12 @@ window.TEAMS_DATA = [
               "ability": "Oblivious",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Nasty Plot",
+                "Slack Off",
+                "Psychic",
+                "Psych Up"
+              ],
               "trainer": "Inae",
               "types": [
                 "Water",
@@ -1450,7 +1665,12 @@ window.TEAMS_DATA = [
               "ability": "Swift Swim",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Headbutt",
+                "Air Slash",
+                "Aqua Ring",
+                "Bounce"
+              ],
               "trainer": "Inae",
               "types": [
                 "Water",
@@ -1465,7 +1685,12 @@ window.TEAMS_DATA = [
               "ability": "Solid Rock",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Liquidation",
+                "Flip Turn",
+                "Earthquake",
+                "Rain Dance"
+              ],
               "trainer": "Inae",
               "types": [
                 "Water",
@@ -1886,7 +2111,12 @@ window.TEAMS_DATA = [
               "ability": null,
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Thunder Fang",
+                "Take Down",
+                "Sucker Punch",
+                "Play Rough"
+              ],
               "trainer": "Inae",
               "displayName": "Howlyena",
               "types": [
@@ -1901,7 +2131,12 @@ window.TEAMS_DATA = [
               "ability": "Rough Skin",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Endeavor",
+                "Spiky Shield",
+                "Knock Off",
+                "Earth Power"
+              ],
               "trainer": "Inae",
               "types": [
                 "Dark",
@@ -1916,7 +2151,12 @@ window.TEAMS_DATA = [
               "ability": "Flame Body",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Heat Wave",
+                "Earth Power",
+                "Earthquake",
+                "Raging Fury"
+              ],
               "trainer": "Inae",
               "types": [
                 "Fire",
@@ -1956,7 +2196,12 @@ window.TEAMS_DATA = [
               "ability": "Water Absorb",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Freeze-Dry",
+                "Hydro Pump",
+                "Perish Song",
+                "Blizzard"
+              ],
               "trainer": "Inae",
               "types": [
                 "Water",
@@ -1971,7 +2216,12 @@ window.TEAMS_DATA = [
               "ability": "Oblivious",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Psyshock",
+                "Future Sight",
+                "Heal Pulse",
+                "Hydro Pump"
+              ],
               "trainer": "Inae",
               "types": [
                 "Water",
@@ -1995,7 +2245,12 @@ window.TEAMS_DATA = [
               "ability": "Intimidate",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Thrash",
+                "Dragon Dance",
+                "Hyper Beam",
+                "Acrobatics"
+              ],
               "trainer": "Inae",
               "types": [
                 "Water",
@@ -2010,7 +2265,12 @@ window.TEAMS_DATA = [
               "ability": "Levitate",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Bite",
+                "Haze",
+                "Venoshock",
+                "Confuse Ray"
+              ],
               "trainer": "Inae",
               "types": [
                 "Poison",
@@ -2025,7 +2285,12 @@ window.TEAMS_DATA = [
               "ability": "Solid Rock",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Smack Down",
+                "Stone Edge",
+                "Fissure",
+                "Rain Dance"
+              ],
               "trainer": "Inae",
               "types": [
                 "Water",
@@ -2040,7 +2305,12 @@ window.TEAMS_DATA = [
               "ability": null,
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Thunder Fang",
+                "Take Down",
+                "Sucker Punch",
+                "Play Rough"
+              ],
               "trainer": "Magnus",
               "displayName": "Howlyena",
               "types": [
@@ -2055,7 +2325,12 @@ window.TEAMS_DATA = [
               "ability": "Rough Skin",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Endeavor",
+                "Spiky Shield",
+                "Knock Off",
+                "Earth Power"
+              ],
               "trainer": "Magnus",
               "types": [
                 "Dark",
@@ -2070,7 +2345,12 @@ window.TEAMS_DATA = [
               "ability": "Solid Rock",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Smack Down",
+                "Stone Edge",
+                "Fissure",
+                "Rain Dance"
+              ],
               "trainer": "Magnus",
               "types": [
                 "Water",
@@ -2225,7 +2505,12 @@ window.TEAMS_DATA = [
               "ability": "Oblivious",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Future Sight",
+                "Rain Dance",
+                "Heal Pulse",
+                "Hydro Pump"
+              ],
               "trainer": "Inae",
               "types": [
                 "Water",
@@ -2240,7 +2525,12 @@ window.TEAMS_DATA = [
               "ability": "Swift Swim",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Brine",
+                "Protect",
+                "Rock Blast",
+                "Surf"
+              ],
               "trainer": "Inae",
               "types": [
                 "Rock",
@@ -2255,7 +2545,12 @@ window.TEAMS_DATA = [
               "ability": "Rock Head",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Iron Tail",
+                "Stone Edge",
+                "Double-Edge",
+                "Magnet Rise"
+              ],
               "trainer": "Inae",
               "types": [
                 "Steel",
@@ -2270,7 +2565,12 @@ window.TEAMS_DATA = [
               "ability": "Sand Stream",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Thrash",
+                "Sandstorm",
+                "Hyper Beam",
+                "Giga Impact"
+              ],
               "trainer": "Magnus",
               "types": [
                 "Rock",
@@ -2285,7 +2585,12 @@ window.TEAMS_DATA = [
               "ability": "Poison Point",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Body Slam",
+                "Recover",
+                "Sludge Wave",
+                "Earth Power"
+              ],
               "trainer": "Magnus",
               "types": [
                 "Poison"
@@ -2299,7 +2604,12 @@ window.TEAMS_DATA = [
               "ability": "Blaze",
               "ball": null,
               "shiny": false,
-              "moves": [],
+              "moves": [
+                "Flamethrower",
+                "Dragon Pulse",
+                "Inferno",
+                "Fire Blast"
+              ],
               "trainer": "Magnus",
               "types": [
                 "Fire",
@@ -2450,7 +2760,12 @@ window.TEAMS_DATA = [
         "ability": "Water Absorb",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Confuse Ray",
+          "Water Pulse",
+          "Brine",
+          "Body Slam"
+        ],
         "trainer": "Inae",
         "types": [
           "Water",
@@ -2465,7 +2780,12 @@ window.TEAMS_DATA = [
         "ability": "Drizzle",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Spit Up",
+          "Swallow",
+          "Fling",
+          "Mist"
+        ],
         "trainer": "Inae",
         "types": [
           "Water",
@@ -2480,7 +2800,12 @@ window.TEAMS_DATA = [
         "ability": "Oblivious",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Nasty Plot",
+          "Slack Off",
+          "Psychic",
+          "Psych Up"
+        ],
         "trainer": "Inae",
         "types": [
           "Water",
@@ -2495,7 +2820,12 @@ window.TEAMS_DATA = [
         "ability": "Swift Swim",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Headbutt",
+          "Air Slash",
+          "Aqua Ring",
+          "Bounce"
+        ],
         "trainer": "Inae",
         "types": [
           "Water",
@@ -2510,7 +2840,12 @@ window.TEAMS_DATA = [
         "ability": "Solid Rock",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Liquidation",
+          "Flip Turn",
+          "Earthquake",
+          "Rain Dance"
+        ],
         "trainer": "Inae",
         "types": [
           "Water",
@@ -2651,7 +2986,12 @@ window.TEAMS_DATA = [
         "ability": null,
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Thunder Fang",
+          "Take Down",
+          "Sucker Punch",
+          "Play Rough"
+        ],
         "trainer": "Inae",
         "displayName": "Howlyena",
         "types": [
@@ -2666,7 +3006,12 @@ window.TEAMS_DATA = [
         "ability": "Rough Skin",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Endeavor",
+          "Spiky Shield",
+          "Knock Off",
+          "Earth Power"
+        ],
         "trainer": "Inae",
         "types": [
           "Dark",
@@ -2681,7 +3026,12 @@ window.TEAMS_DATA = [
         "ability": "Flame Body",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Heat Wave",
+          "Earth Power",
+          "Earthquake",
+          "Raging Fury"
+        ],
         "trainer": "Inae",
         "types": [
           "Fire",
@@ -2696,7 +3046,12 @@ window.TEAMS_DATA = [
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Thrash",
+          "Dragon Dance",
+          "Hyper Beam",
+          "Acrobatics"
+        ],
         "trainer": "Inae",
         "types": [
           "Water",
@@ -2711,7 +3066,12 @@ window.TEAMS_DATA = [
         "ability": "Levitate",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Bite",
+          "Haze",
+          "Venoshock",
+          "Confuse Ray"
+        ],
         "trainer": "Inae",
         "types": [
           "Poison",
@@ -2726,7 +3086,12 @@ window.TEAMS_DATA = [
         "ability": "Solid Rock",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Smack Down",
+          "Stone Edge",
+          "Fissure",
+          "Rain Dance"
+        ],
         "trainer": "Inae",
         "types": [
           "Water",
@@ -2741,7 +3106,12 @@ window.TEAMS_DATA = [
         "ability": null,
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Thunder Fang",
+          "Take Down",
+          "Sucker Punch",
+          "Play Rough"
+        ],
         "trainer": "Magnus",
         "displayName": "Howlyena",
         "types": [
@@ -2756,7 +3126,12 @@ window.TEAMS_DATA = [
         "ability": "Rough Skin",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Endeavor",
+          "Spiky Shield",
+          "Knock Off",
+          "Earth Power"
+        ],
         "trainer": "Magnus",
         "types": [
           "Dark",
@@ -2771,7 +3146,12 @@ window.TEAMS_DATA = [
         "ability": "Solid Rock",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Smack Down",
+          "Stone Edge",
+          "Fissure",
+          "Rain Dance"
+        ],
         "trainer": "Magnus",
         "types": [
           "Water",
@@ -2786,7 +3166,12 @@ window.TEAMS_DATA = [
         "ability": "Oblivious",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Future Sight",
+          "Rain Dance",
+          "Heal Pulse",
+          "Hydro Pump"
+        ],
         "trainer": "Inae",
         "types": [
           "Water",
@@ -2801,7 +3186,12 @@ window.TEAMS_DATA = [
         "ability": "Swift Swim",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Brine",
+          "Protect",
+          "Rock Blast",
+          "Surf"
+        ],
         "trainer": "Inae",
         "types": [
           "Rock",
@@ -2816,7 +3206,12 @@ window.TEAMS_DATA = [
         "ability": "Rock Head",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Iron Tail",
+          "Stone Edge",
+          "Double-Edge",
+          "Magnet Rise"
+        ],
         "trainer": "Inae",
         "types": [
           "Steel",
@@ -2831,7 +3226,12 @@ window.TEAMS_DATA = [
         "ability": "Sand Stream",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Thrash",
+          "Sandstorm",
+          "Hyper Beam",
+          "Giga Impact"
+        ],
         "trainer": "Magnus",
         "types": [
           "Rock",
@@ -2846,7 +3246,12 @@ window.TEAMS_DATA = [
         "ability": "Poison Point",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Body Slam",
+          "Recover",
+          "Sludge Wave",
+          "Earth Power"
+        ],
         "trainer": "Magnus",
         "types": [
           "Poison"
@@ -2860,7 +3265,12 @@ window.TEAMS_DATA = [
         "ability": "Blaze",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Flamethrower",
+          "Dragon Pulse",
+          "Inferno",
+          "Fire Blast"
+        ],
         "trainer": "Magnus",
         "types": [
           "Fire",
@@ -3149,7 +3559,12 @@ window.TEAMS_DATA = [
         "ability": "Water Absorb",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Freeze-Dry",
+          "Hydro Pump",
+          "Perish Song",
+          "Blizzard"
+        ],
         "trainer": "Inae",
         "types": [
           "Water",
@@ -3164,7 +3579,12 @@ window.TEAMS_DATA = [
         "ability": "Oblivious",
         "ball": null,
         "shiny": false,
-        "moves": [],
+        "moves": [
+          "Psyshock",
+          "Future Sight",
+          "Heal Pulse",
+          "Hydro Pump"
+        ],
         "trainer": "Inae",
         "types": [
           "Water",
