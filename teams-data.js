@@ -3550,7 +3550,7 @@ window.TEAMS_DATA = [
     "tips": [
       {
         "name": "Bellossom",
-        "note": "Super efetivos contra fada e dark ao mesmo tempo",
+        "note": "Super effective against Fairy and Dark at the same time",
         "ability": "Chlorophyll",
         "item": null,
         "level": null,
@@ -3564,7 +3564,7 @@ window.TEAMS_DATA = [
       },
       {
         "name": "Mawile",
-        "note": "Super efetivos contra fada e dark ao mesmo tempo",
+        "note": "Super effective against Fairy and Dark at the same time",
         "ability": "Huge Power",
         "item": null,
         "level": null,
@@ -3578,7 +3578,7 @@ window.TEAMS_DATA = [
       },
       {
         "name": "Scizor",
-        "note": "Super efetivos contra fada e dark ao mesmo tempo",
+        "note": "Super effective against Fairy and Dark at the same time",
         "ability": "Swarm",
         "item": null,
         "level": null,
