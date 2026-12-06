@@ -1775,7 +1775,7 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"
       }
     ],
-    "tipsDescription": "Amaterasu's Casual team gives you room to breathe, but Hard turns the fight into a sun matchup. Ninetales sets Drought, Houndoom can benefit from Solar Power, and Smeargle may boost with Quiver Dance or Victory Dance before passing those boosts. Prepare dependable Water, Rock or Ground answers and stop setup before the sun-powered team gets rolling.",
+    "tipsDescription": "Amaterasu's Casual team gives you room to breathe, but Hard turns the fight into a sun matchup. Ninetales sets Drought, Houndoom can benefit from Solar Power, and Smeargle may boost with Quiver Dance or Victory Dance before passing those boosts. Be especially careful of the Torch Song and Throat Spray combo: one hit can give Ninetales +3 Special Attack. Prepare dependable Water, Rock or Ground answers and stop setup before the sun-powered team gets rolling.",
     "tips": [
       {
         "name": "Pelipper",
