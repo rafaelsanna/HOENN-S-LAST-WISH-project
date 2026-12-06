@@ -619,7 +619,7 @@ window.TEAMS_DATA = [
         "moves": [
           "Freeze-Dry",
           "Ice Beam",
-          "Surf",
+          "Shadow Ball",
           "Earthquake"
         ],
         "types": [
@@ -715,22 +715,22 @@ window.TEAMS_DATA = [
           },
           {
             "name": "Typhlosion",
-            "item": "Heavy-Duty Boots",
+            "item": "Throat Spray",
             "level": 70,
-            "ability": "Slush Rush",
+            "ability": "Refrigerate",
             "ball": null,
             "shiny": false,
             "moves": [
-              "Dragon Dance",
-              "Liquidation",
-              "Earthquake",
-              "Icicle Crash"
+              "Boomburst",
+              "Blizzard",
+              "Shadow Ball",
+              "Earthquake"
             ],
             "types": [
               "Ice"
             ],
             "sprite": "images/teams/pokemon/typhlosion.png?v=1c0397e65207",
-            "itemSprite": "images/teams/items/heavy_duty_boots.png?v=71428d95f93f"
+            "itemSprite": "images/teams/items/throat_spray.png?v=3db22dfa8c5c"
           },
           {
             "name": "Froslass",
@@ -839,22 +839,22 @@ window.TEAMS_DATA = [
           },
           {
             "name": "Typhlosion",
-            "item": "Safety Goggles",
+            "item": "Throat Spray",
             "level": 70,
-            "ability": "Slush Rush",
+            "ability": "Refrigerate",
             "ball": null,
             "shiny": false,
             "moves": [
-              "Perish Song",
+              "Boomburst",
               "Protect",
               "Blizzard",
-              "Freeze-Dry"
+              "Haze"
             ],
             "types": [
               "Ice"
             ],
             "sprite": "images/teams/pokemon/typhlosion.png?v=1c0397e65207",
-            "itemSprite": "images/teams/items/safety_goggles.png?v=0940f86670f3"
+            "itemSprite": "images/teams/items/throat_spray.png?v=3db22dfa8c5c"
           },
           {
             "name": "Froslass",
