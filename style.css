@@ -2515,6 +2515,25 @@ body.light-mode .modal .pokemon-title h2 {
     font-size: 1rem;
 }
 
+.leader-team-tips-button {
+    margin-top: 0.8rem;
+    padding: 0.45rem 0.8rem;
+    border: 1px solid #8f52ad;
+    border-radius: 999px;
+    background: rgba(132, 76, 158, 0.12);
+    color: #d3a7e2;
+    cursor: pointer;
+    font-family: 'Tiny5', 'Oxanium', cursive;
+    font-size: 0.95rem;
+}
+
+.leader-team-tips-button:hover,
+.leader-team-tips-button:focus-visible {
+    background: var(--pokemon-purple);
+    color: #ffffff;
+    outline: none;
+}
+
 .team-modal-content {
     width: min(1000px, 94vw);
     max-width: 1000px;
@@ -2541,6 +2560,89 @@ body.light-mode .modal .pokemon-title h2 {
 .close-team-modal:focus-visible {
     color: var(--pokemon-purple);
     outline: none;
+}
+
+.tips-modal-content {
+    width: min(960px, 94vw);
+    max-width: 960px;
+    padding: 1.5rem;
+}
+
+.close-tips-modal {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    z-index: 10;
+    min-width: 44px;
+    min-height: 44px;
+    border: 0;
+    background: transparent;
+    color: #aaa;
+    cursor: pointer;
+    font-size: 28px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.close-tips-modal:hover,
+.close-tips-modal:focus-visible {
+    color: var(--pokemon-purple);
+    outline: none;
+}
+
+.tips-modal-header {
+    padding: 0.35rem 3rem 1.25rem 0.5rem;
+    border-bottom: 1px solid #464646;
+}
+
+.tips-modal-header h2 {
+    margin: 0.25rem 0 0.45rem;
+    color: #ffffff;
+    font-family: 'Tiny5', 'Oxanium', cursive;
+    font-size: 2.25rem;
+}
+
+.tips-modal-header p:last-child {
+    color: #bcbcbc;
+}
+
+.leader-tips-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+    padding-top: 1.25rem;
+}
+
+.leader-tip-card {
+    min-height: 170px;
+    padding: 0.8rem;
+    border: 1px solid #4b4b4b;
+    border-radius: 12px;
+    background: #363636;
+    text-align: center;
+}
+
+.leader-tip-sprite {
+    display: block;
+    width: 96px;
+    height: 96px;
+    margin: 0 auto 0.35rem;
+    image-rendering: pixelated;
+    object-fit: contain;
+}
+
+.leader-tip-card h3 {
+    margin-bottom: 0.2rem;
+    color: #ffffff;
+    font-family: 'Tiny5', 'Oxanium', cursive;
+    font-size: 1.15rem;
+}
+
+.leader-tip-note {
+    min-height: 1.15rem;
+    color: #c486dc;
+    font-size: 0.82rem;
+    font-style: italic;
 }
 
 .spoiler-modal-content {
@@ -2991,6 +3093,22 @@ body.light-mode .close-team-modal {
 
     .team-modal-content {
         padding: 1rem;
+    }
+
+    .tips-modal-content {
+        padding: 1rem;
+    }
+
+    .leader-tips-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .tips-modal-header {
+        padding-left: 0;
+    }
+
+    .tips-modal-header h2 {
+        font-size: 1.8rem;
     }
 
     .team-modal-header {

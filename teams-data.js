@@ -128,6 +128,89 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       }
     ],
+    "tips": [
+      {
+        "name": "Furret",
+        "note": "Evolves Lv. 15",
+        "ability": "Inner Focus",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Ground",
+          "Fighting"
+        ],
+        "sprite": "images/teams/pokemon/furret.png?v=6de50110ecd3"
+      },
+      {
+        "name": "Makuhita",
+        "note": null,
+        "ability": "Thick Fat",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Fighting"
+        ],
+        "sprite": "images/teams/pokemon/makuhita.png?v=34b1b2365188"
+      },
+      {
+        "name": "Zubat",
+        "note": "With Levitate only",
+        "ability": "Levitate",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Poison",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/zubat.png?v=f49b05c8338d"
+      },
+      {
+        "name": "Pinsir",
+        "note": null,
+        "ability": "Hyper Cutter",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Bug",
+          "Dark"
+        ],
+        "sprite": "images/teams/pokemon/pinsir.png?v=946e6882912b"
+      },
+      {
+        "name": "Leafeon",
+        "note": null,
+        "ability": "Leaf Guard",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Grass"
+        ],
+        "sprite": "images/teams/pokemon/leafeon.png?v=f4f5d38de73f"
+      },
+      {
+        "name": "Shroomish",
+        "note": null,
+        "ability": "Effect Spore",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Grass"
+        ],
+        "sprite": "images/teams/pokemon/shroomish.png?v=a3654f2dec12"
+      }
+    ],
     "casualBattleType": "Singles",
     "hardBattleType": "Singles",
     "rematch": {
@@ -551,6 +634,106 @@ window.TEAMS_DATA = [
         ],
         "sprite": "images/teams/pokemon/heracross.png?v=5c39cc16522e",
         "itemSprite": "images/teams/items/coba_berry.png?v=1ae89c7a1cb0"
+      }
+    ],
+    "tips": [
+      {
+        "name": "Dustox",
+        "note": null,
+        "ability": "Shield Dust",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Bug",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/dustox.png?v=942c644b0d47"
+      },
+      {
+        "name": "Masquerain",
+        "note": null,
+        "ability": "Intimidate",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Bug",
+          "Flying"
+        ],
+        "sprite": "images/teams/pokemon/masquerain.png?v=af8e5f763d4a"
+      },
+      {
+        "name": "Beautifly",
+        "note": null,
+        "ability": "Telepathy",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Bug",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/beautifly.png?v=6f29791cc182"
+      },
+      {
+        "name": "Scyther",
+        "note": null,
+        "ability": "Sharpness",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Bug",
+          "Flying"
+        ],
+        "sprite": "images/teams/pokemon/scyther.png?v=363075462057"
+      },
+      {
+        "name": "Pidgeotto",
+        "note": null,
+        "ability": "Magic Bounce",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Flying",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/pidgeotto.png?v=d32de6d4c37f"
+      },
+      {
+        "name": "Bellossom",
+        "note": null,
+        "ability": "Chlorophyll",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Poison",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/bellossom.png?v=7901ebf5f37b"
+      },
+      {
+        "name": "Vileplume",
+        "note": null,
+        "ability": "Chlorophyll",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Grass",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/vileplume.png?v=4d61d71ac209"
       }
     ],
     "casualBattleType": "Singles",
@@ -1043,6 +1226,63 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/damp_rock.png?v=90e0d62a7543"
       }
     ],
+    "tips": [
+      {
+        "name": "Furret",
+        "note": null,
+        "ability": "Inner Focus",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Ground",
+          "Fighting"
+        ],
+        "sprite": "images/teams/pokemon/furret.png?v=6de50110ecd3"
+      },
+      {
+        "name": "Dugtrio",
+        "note": null,
+        "ability": "Sand Veil",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Ground"
+        ],
+        "sprite": "images/teams/pokemon/dugtrio.png?v=af553c2265c3"
+      },
+      {
+        "name": "Nidoqueen",
+        "note": null,
+        "ability": "Poison Point",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Poison",
+          "Ground"
+        ],
+        "sprite": "images/teams/pokemon/nidoqueen.png?v=a736b4fd66a0"
+      },
+      {
+        "name": "Nidoking",
+        "note": null,
+        "ability": "Poison Point",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Poison",
+          "Ground"
+        ],
+        "sprite": "images/teams/pokemon/nidoking.png?v=b20ae08cfc43"
+      }
+    ],
     "casualBattleType": "Singles",
     "hardBattleType": "Singles",
     "rematch": {
@@ -1517,6 +1757,77 @@ window.TEAMS_DATA = [
         ],
         "sprite": "images/teams/pokemon/houndoom.png?v=85eed183d086",
         "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"
+      }
+    ],
+    "tips": [
+      {
+        "name": "Pelipper",
+        "note": "With Drizzle",
+        "ability": "Keen Eye",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Water",
+          "Flying"
+        ],
+        "sprite": "images/teams/pokemon/pelipper.png?v=5dbe81448c2e"
+      },
+      {
+        "name": "Politoed",
+        "note": "With Drizzle",
+        "ability": "Volt Absorb",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Water",
+          "Electric"
+        ],
+        "sprite": "images/teams/pokemon/politoed.png?v=3ce8c9baaf3e"
+      },
+      {
+        "name": "Tentacruel",
+        "note": null,
+        "ability": "Clear Body",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Water",
+          "Poison"
+        ],
+        "sprite": "images/teams/pokemon/tentacruel.png?v=dfe9a4a6ca9f"
+      },
+      {
+        "name": "Slowbro",
+        "note": null,
+        "ability": "Oblivious",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Water",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/slowbro.png?v=109761e649fa"
+      },
+      {
+        "name": "Vaporeon",
+        "note": null,
+        "ability": "Water Absorb",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Water"
+        ],
+        "sprite": "images/teams/pokemon/vaporeon.png?v=8d2b69866c93"
       }
     ],
     "casualBattleType": "Singles",
@@ -2021,6 +2332,105 @@ window.TEAMS_DATA = [
         ],
         "sprite": "images/teams/pokemon/obstagoon.png?v=f0c3cc08a129",
         "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+      }
+    ],
+    "tips": [
+      {
+        "name": "Skarmory",
+        "note": null,
+        "ability": "Keen Eye",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Steel",
+          "Fighting"
+        ],
+        "sprite": "images/teams/pokemon/skarmory.png?v=de16ac2e2e39"
+      },
+      {
+        "name": "Poliwrath",
+        "note": null,
+        "ability": "Volt Absorb",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Electric",
+          "Fighting"
+        ],
+        "sprite": "images/teams/pokemon/poliwrath.png?v=e944013ea4bd"
+      },
+      {
+        "name": "Granbull",
+        "note": null,
+        "ability": "Intimidate",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Fire",
+          "Fighting"
+        ],
+        "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e"
+      },
+      {
+        "name": "Crobat",
+        "note": "With Levitate only",
+        "ability": "Levitate",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Poison",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/crobat.png?v=c6935688fa2f"
+      },
+      {
+        "name": "Hariyama",
+        "note": null,
+        "ability": "Thick Fat",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Fighting"
+        ],
+        "sprite": "images/teams/pokemon/hariyama.png?v=76c8c6fa2692"
+      },
+      {
+        "name": "Annihilape",
+        "note": null,
+        "ability": "Vital Spirit",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Fighting",
+          "Ghost"
+        ],
+        "sprite": "images/teams/pokemon/annihilape.png?v=7d2f12e522f9"
+      },
+      {
+        "name": "Heracross",
+        "note": null,
+        "ability": "Swarm",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Bug",
+          "Fighting"
+        ],
+        "sprite": "images/teams/pokemon/heracross.png?v=5c39cc16522e"
       }
     ],
     "casualBattleType": "Doubles",
@@ -2534,6 +2944,78 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/heavy_duty_boots.png?v=71428d95f93f"
       }
     ],
+    "tips": [
+      {
+        "name": "Politoed",
+        "note": null,
+        "ability": "Volt Absorb",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Water",
+          "Electric"
+        ],
+        "sprite": "images/teams/pokemon/politoed.png?v=3ce8c9baaf3e"
+      },
+      {
+        "name": "Poliwrath",
+        "note": null,
+        "ability": "Volt Absorb",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Electric",
+          "Fighting"
+        ],
+        "sprite": "images/teams/pokemon/poliwrath.png?v=e944013ea4bd"
+      },
+      {
+        "name": "Magcargo",
+        "note": null,
+        "ability": "Poison Point",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Poison",
+          "Rock"
+        ],
+        "sprite": "images/teams/pokemon/magcargo.png?v=fb947cbe79f4"
+      },
+      {
+        "name": "Electrode",
+        "note": null,
+        "ability": "Sturdy",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Rock",
+          "Dark"
+        ],
+        "sprite": "images/teams/pokemon/electrode.png?v=788a81b0d2f9"
+      },
+      {
+        "name": "Magnezone",
+        "note": null,
+        "ability": "Magnet Pull",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/magnezone.png?v=83c20450ff45"
+      }
+    ],
     "casualBattleType": "Singles",
     "hardBattleType": "Singles",
     "rematch": {
@@ -3045,6 +3527,104 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/white_herb.png?v=5ec8cdd9006d"
       }
     ],
+    "tips": [
+      {
+        "name": "Bellossom",
+        "note": null,
+        "ability": "Chlorophyll",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Poison",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/bellossom.png?v=7901ebf5f37b"
+      },
+      {
+        "name": "Mawile",
+        "note": null,
+        "ability": "Huge Power",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Steel",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/mawile.png?v=02f8d31a8920"
+      },
+      {
+        "name": "Scizor",
+        "note": null,
+        "ability": "Swarm",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Bug",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/scizor.png?v=c7bd853cdc7f"
+      },
+      {
+        "name": "Crobat",
+        "note": null,
+        "ability": "Levitate",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Poison",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/crobat.png?v=c6935688fa2f"
+      },
+      {
+        "name": "Shiftry",
+        "note": null,
+        "ability": "Aftermath",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Fire",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/shiftry.png?v=624e32ad2475"
+      },
+      {
+        "name": "Weezing",
+        "note": null,
+        "ability": "Levitate",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Poison"
+        ],
+        "sprite": "images/teams/pokemon/weezing.png?v=4a4e1afe564d"
+      },
+      {
+        "name": "Aggron",
+        "note": null,
+        "ability": "Sturdy",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/aggron.png?v=e7eb143fc345"
+      }
+    ],
     "casualBattleType": "Doubles",
     "hardBattleType": "Doubles",
     "rematch": {
@@ -3550,6 +4130,133 @@ window.TEAMS_DATA = [
         ],
         "sprite": "images/teams/pokemon/lanturn.png?v=d225a4cadab1",
         "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"
+      }
+    ],
+    "tips": [
+      {
+        "name": "Politoed",
+        "note": null,
+        "ability": "Volt Absorb",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Water",
+          "Electric"
+        ],
+        "sprite": "images/teams/pokemon/politoed.png?v=3ce8c9baaf3e"
+      },
+      {
+        "name": "Poliwrath",
+        "note": null,
+        "ability": "Volt Absorb",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Electric",
+          "Fighting"
+        ],
+        "sprite": "images/teams/pokemon/poliwrath.png?v=e944013ea4bd"
+      },
+      {
+        "name": "Wyrdeer",
+        "note": null,
+        "ability": "Intimidate",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Psychic",
+          "Grass"
+        ],
+        "sprite": "images/teams/pokemon/wyrdeer.png?v=42f535f0ad80"
+      },
+      {
+        "name": "Jolteon",
+        "note": null,
+        "ability": "Volt Absorb",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Electric"
+        ],
+        "sprite": "images/teams/pokemon/jolteon.png?v=1a3779dfa387"
+      },
+      {
+        "name": "Lanturn",
+        "note": null,
+        "ability": "Volt Absorb",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Water",
+          "Electric"
+        ],
+        "sprite": "images/teams/pokemon/lanturn.png?v=d225a4cadab1"
+      },
+      {
+        "name": "Vileplume",
+        "note": null,
+        "ability": "Chlorophyll",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Grass",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/vileplume.png?v=4d61d71ac209"
+      },
+      {
+        "name": "Cradily",
+        "note": "Storm Drain",
+        "ability": "Suction Cups",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Rock",
+          "Grass"
+        ],
+        "sprite": "images/teams/pokemon/cradily.png?v=d8791983a34f"
+      },
+      {
+        "name": "Relicanth",
+        "note": "Storm Drain",
+        "ability": "Cursed Body",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Ghost",
+          "Rock"
+        ],
+        "sprite": "images/teams/pokemon/relicanth.png?v=4c7fd562cfd7"
+      },
+      {
+        "name": "Ratybara",
+        "note": null,
+        "ability": "Thick Fat",
+        "item": null,
+        "level": null,
+        "moves": [],
+        "shiny": false,
+        "types": [
+          "Grass",
+          "Water"
+        ],
+        "sprite": "images/teams/pokemon/ratybara.png?v=a5f75f075ff7"
       }
     ],
     "casualBattleType": "Singles",

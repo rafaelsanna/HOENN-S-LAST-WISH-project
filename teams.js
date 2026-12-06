@@ -9,6 +9,9 @@
         const spoilerModal = document.getElementById('spoiler-modal');
         const spoilerNo = document.getElementById('spoiler-no');
         const spoilerYes = document.getElementById('spoiler-yes');
+        const tipsModal = document.getElementById('tips-modal');
+        const tipsBody = document.getElementById('tips-modal-body');
+        const closeTipsButton = document.querySelector('.close-tips-modal');
         if (!modal || !modalBody || !closeButton || !Array.isArray(window.TEAMS_DATA)) return;
 
         const entries = window.TEAMS_DATA;
@@ -25,6 +28,9 @@
         let spoilerPreviousFocus = null;
         let spoilerPreviousOverflow = '';
         let isOpen = false;
+        let tipsOpen = false;
+        let tipsPreviousFocus = null;
+        let tipsPreviousOverflow = '';
         let spoilerDecision = null;
 
         function escapeHtml(value) {
@@ -38,6 +44,21 @@
                 return '<img src="' + escapeHtml(sprite) + '" alt="' + escapeHtml(leader.name) +
                     ' trainer sprite ' + (index + 1) + '" class="team-trainer-sprite" width="64" height="64">';
             }).join('');
+        }
+
+        function renderTips(entry) {
+            const tips = (entry.tips || []).map(function (tipEntry) {
+                const note = tipEntry.note
+                    ? '<p class="leader-tip-note">(' + escapeHtml(tipEntry.note) + ')</p>'
+                    : '';
+                return '<article class="leader-tip-card"><img src="' + escapeHtml(tipEntry.sprite) +
+                    '" alt="' + escapeHtml(tipEntry.name) + '" class="leader-tip-sprite" width="96" height="96">' +
+                    '<h3>' + escapeHtml(tipEntry.displayName || tipEntry.name) + '</h3>' + note + '</article>';
+            }).join('');
+            return '<div class="tips-modal-header"><p class="team-kicker">Battle preparation</p>' +
+                '<h2 id="tips-modal-title">' + escapeHtml(entry.name) + ' Tips</h2>' +
+                '<p>Pokémon to watch for in this Gym battle.</p></div>' +
+                '<div class="leader-tips-grid">' + tips + '</div>';
         }
 
         function renderHeldItem(member) {
@@ -270,9 +291,38 @@
             if (previousFocus) previousFocus.focus();
         }
 
+        function openTips(id, button) {
+            const entry = entriesById.get(String(id));
+            if (!tipsModal || !tipsBody || !entry || !entry.tips) return;
+            tipsPreviousFocus = button || document.activeElement;
+            tipsPreviousOverflow = document.body.style.overflow;
+            tipsBody.innerHTML = renderTips(entry);
+            tipsModal.style.display = 'flex';
+            tipsModal.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden';
+            tipsOpen = true;
+            closeTipsButton.focus();
+        }
+
+        function closeTips() {
+            if (!tipsOpen || !tipsModal || !tipsBody) return;
+            tipsModal.style.display = 'none';
+            tipsModal.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = tipsPreviousOverflow;
+            tipsBody.innerHTML = '';
+            tipsOpen = false;
+            if (tipsPreviousFocus) tipsPreviousFocus.focus();
+        }
+
         document.querySelectorAll('.leader-team-card-main[data-leader-id]').forEach(function (card) {
             card.addEventListener('click', function () {
                 openTeam(card.dataset.leaderId, card, 'regular', false);
+            });
+        });
+
+        document.querySelectorAll('.leader-team-tips-button[data-leader-id]').forEach(function (button) {
+            button.addEventListener('click', function () {
+                openTips(button.dataset.leaderId, button);
             });
         });
 
@@ -332,6 +382,12 @@
         modal.addEventListener('click', function (event) {
             if (event.target === modal) closeModal();
         });
+        if (closeTipsButton && tipsModal) {
+            closeTipsButton.addEventListener('click', closeTips);
+            tipsModal.addEventListener('click', function (event) {
+                if (event.target === tipsModal) closeTips();
+            });
+        }
         document.addEventListener('keydown', function (event) {
             if (spoilerDecision) {
                 if (event.key === 'Escape') {
@@ -340,12 +396,14 @@
                 }
                 return;
             }
-            if (!isOpen) return;
+            if (!isOpen && !tipsOpen) return;
             if (event.key === 'Escape') {
                 event.preventDefault();
-                closeModal();
+                if (tipsOpen) closeTips();
+                else closeModal();
             } else if (event.key === 'Tab') {
-                const focusable = Array.from(modal.querySelectorAll('button, [href], [tabindex="0"]'))
+                const activeModal = tipsOpen ? tipsModal : modal;
+                const focusable = Array.from(activeModal.querySelectorAll('button, [href], [tabindex="0"]'))
                     .filter(function (element) { return !element.disabled; });
                 const first = focusable[0];
                 const last = focusable[focusable.length - 1];
