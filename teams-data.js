@@ -681,7 +681,7 @@ window.TEAMS_DATA = [
       },
       {
         "name": "Scyther",
-        "note": null,
+        "note": "Cuidado com ataques de pedra",
         "ability": "Sharpness",
         "item": null,
         "level": null,
