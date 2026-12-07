@@ -319,21 +319,31 @@ document.addEventListener('DOMContentLoaded', function () {
             }
         }
 
-        fetch(counterUrl + '?readOnly=true', {
-            cache: 'no-store',
-            credentials: 'omit'
-        })
-            .then(function (response) {
-                if (!response.ok) throw new Error('Counter request failed.');
-                return response.json();
+        function refreshDownloadCount() {
+            return fetch(counterUrl + '?readOnly=true', {
+                cache: 'no-store',
+                credentials: 'omit'
             })
-            .then(function (data) {
-                displayDownloadCount(data.value);
-            })
-            .catch(function () {
-                downloadCount.textContent = hackdexDownloads.toLocaleString('en-US') + '+';
-                downloadCount.title = 'The site counter could not be loaded; HackDex downloads are included.';
-            });
+                .then(function (response) {
+                    if (!response.ok) throw new Error('Counter request failed.');
+                    return response.json();
+                })
+                .then(function (data) {
+                    displayDownloadCount(data.value);
+                })
+                .catch(function () {
+                    if (downloadCount.textContent === 'Loading…') {
+                        downloadCount.textContent = hackdexDownloads.toLocaleString('en-US') + '+';
+                        downloadCount.title = 'The site counter could not be loaded; HackDex downloads are included.';
+                    }
+                });
+        }
+
+        refreshDownloadCount();
+        window.setInterval(refreshDownloadCount, 30000);
+        document.addEventListener('visibilitychange', function () {
+            if (!document.hidden) refreshDownloadCount();
+        });
 
         function trackDownload() {
             fetch(counterUrl, {
