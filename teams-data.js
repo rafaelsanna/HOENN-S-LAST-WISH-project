@@ -480,7 +480,7 @@ window.TEAMS_DATA = [
     "casual": [
       {
         "name": "Mankey",
-        "item": null,
+        "item": "Eviolite",
         "level": 22,
         "ability": "Vital Spirit",
         "ball": "Heavy Ball",
@@ -494,7 +494,8 @@ window.TEAMS_DATA = [
         "types": [
           "Fighting"
         ],
-        "sprite": "images/teams/pokemon/mankey.png?v=0b77351eb863"
+        "sprite": "images/teams/pokemon/mankey.png?v=0b77351eb863",
+        "itemSprite": "images/teams/items/eviolite.png?v=000a3192429c"
       },
       {
         "name": "Breloom",
@@ -1102,7 +1103,7 @@ window.TEAMS_DATA = [
       },
       {
         "name": "Politoed",
-        "item": "Sitrus Berry",
+        "item": "Magnet",
         "level": 34,
         "ability": "Volt Absorb",
         "ball": "Fast Ball",
@@ -1118,7 +1119,7 @@ window.TEAMS_DATA = [
           "Electric"
         ],
         "sprite": "images/teams/pokemon/politoed.png?v=3ce8c9baaf3e",
-        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+        "itemSprite": "images/teams/items/magnet.png?v=988631502149"
       }
     ],
     "hard": [
@@ -1144,7 +1145,7 @@ window.TEAMS_DATA = [
       },
       {
         "name": "Volbeat",
-        "item": "Sitrus Berry",
+        "item": "Electric Seed",
         "level": 34,
         "ability": "Volt Absorb",
         "ball": "Fast Ball",
@@ -1160,7 +1161,7 @@ window.TEAMS_DATA = [
           "Electric"
         ],
         "sprite": "images/teams/pokemon/volbeat.png?v=3935f75e8b6e",
-        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+        "itemSprite": "images/teams/items/electric_seed.png?v=6716c1033412"
       },
       {
         "name": "Electabuzz",
@@ -1222,9 +1223,9 @@ window.TEAMS_DATA = [
       },
       {
         "name": "Politoed",
-        "item": "Damp Rock",
+        "item": "Terrain Extender",
         "level": 34,
-        "ability": "Drizzle",
+        "ability": "Electric Surge",
         "ball": "Fast Ball",
         "shiny": false,
         "moves": [
@@ -1238,7 +1239,7 @@ window.TEAMS_DATA = [
           "Electric"
         ],
         "sprite": "images/teams/pokemon/politoed.png?v=3ce8c9baaf3e",
-        "itemSprite": "images/teams/items/damp_rock.png?v=90e0d62a7543"
+        "itemSprite": "images/teams/items/terrain_extender.png?v=0997b24e42eb"
       }
     ],
     "tipsDescription": "Den's Electric team is manageable in Casual, but Hard is built around momentum and disruption. Electrode can set hazards and threaten Explosion, while Politoed's Drizzle changes the battlefield and Magnezone can use Magnet Rise to deny Ground moves. Plan around Volt Switch, abilities such as Volt Absorb and Lightning Rod, and avoid relying on a single Ground strategy.",
@@ -1581,24 +1582,6 @@ window.TEAMS_DATA = [
         "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e"
       },
       {
-        "name": "Arcanine",
-        "item": null,
-        "level": 40,
-        "ability": "Intimidate",
-        "ball": "Love Ball",
-        "shiny": false,
-        "moves": [
-          "Extreme Speed",
-          "Fiery Dance",
-          "Morning Sun",
-          "Wild Charge"
-        ],
-        "types": [
-          "Fire"
-        ],
-        "sprite": "images/teams/pokemon/arcanine.png?v=e4dd7e74ffd9"
-      },
-      {
         "name": "Flareon",
         "item": null,
         "level": 40,
@@ -1620,7 +1603,7 @@ window.TEAMS_DATA = [
         "name": "Houndoom",
         "item": null,
         "level": 40,
-        "ability": "Unnerve",
+        "ability": "Flash Fire",
         "ball": "Love Ball",
         "shiny": false,
         "moves": [
@@ -1636,10 +1619,29 @@ window.TEAMS_DATA = [
         "sprite": "images/teams/pokemon/houndoom.png?v=85eed183d086"
       },
       {
-        "name": "Ninetales",
+        "name": "Arcanine",
         "item": "Sitrus Berry",
+        "level": 41,
+        "ability": "Intimidate",
+        "ball": "Love Ball",
+        "shiny": false,
+        "moves": [
+          "Extreme Speed",
+          "Fiery Dance",
+          "Morning Sun",
+          "Wild Charge"
+        ],
+        "types": [
+          "Fire"
+        ],
+        "sprite": "images/teams/pokemon/arcanine.png?v=e4dd7e74ffd9",
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+      },
+      {
+        "name": "Ninetales",
+        "item": "White Herb",
         "level": 42,
-        "ability": "Flash Fire",
+        "ability": "Drought",
         "ball": "Love Ball",
         "shiny": false,
         "moves": [
@@ -1653,7 +1655,7 @@ window.TEAMS_DATA = [
           "Fairy"
         ],
         "sprite": "images/teams/pokemon/ninetales.png?v=e4864bd761a6",
-        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+        "itemSprite": "images/teams/items/white_herb.png?v=5ec8cdd9006d"
       }
     ],
     "hard": [
@@ -2141,7 +2143,7 @@ window.TEAMS_DATA = [
       },
       {
         "name": "Ambipom",
-        "item": null,
+        "item": "Focus Band",
         "level": 43,
         "ability": "Technician",
         "ball": "Heal Ball",
@@ -2155,11 +2157,12 @@ window.TEAMS_DATA = [
         "types": [
           "Normal"
         ],
-        "sprite": "images/teams/pokemon/ambipom.png?v=bc544e1033e8"
+        "sprite": "images/teams/pokemon/ambipom.png?v=bc544e1033e8",
+        "itemSprite": "images/teams/items/focus_band.png?v=3b94d3889605"
       },
       {
         "name": "Porygon2",
-        "item": null,
+        "item": "Eviolite",
         "level": 44,
         "ability": "Trace",
         "ball": "Heal Ball",
@@ -2173,7 +2176,8 @@ window.TEAMS_DATA = [
         "types": [
           "Normal"
         ],
-        "sprite": "images/teams/pokemon/porygon2.png?v=f6bf4964d745"
+        "sprite": "images/teams/pokemon/porygon2.png?v=f6bf4964d745",
+        "itemSprite": "images/teams/items/eviolite.png?v=000a3192429c"
       },
       {
         "name": "Chansey",
@@ -2215,7 +2219,7 @@ window.TEAMS_DATA = [
       },
       {
         "name": "Obstagoon",
-        "item": "Sitrus Berry",
+        "item": "Silk Scarf",
         "level": 45,
         "ability": "Quick Feet",
         "ball": "Heal Ball",
@@ -2230,7 +2234,7 @@ window.TEAMS_DATA = [
           "Normal"
         ],
         "sprite": "images/teams/pokemon/obstagoon.png?v=f0c3cc08a129",
-        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+        "itemSprite": "images/teams/items/silk_scarf.png?v=83f9468e32cc"
       }
     ],
     "hard": [
@@ -3305,7 +3309,7 @@ window.TEAMS_DATA = [
     "casual": [
       {
         "name": "Sylveon",
-        "item": null,
+        "item": "Wise Glasses",
         "level": 58,
         "ability": "Cute Charm",
         "ball": "Dream Ball",
@@ -3320,11 +3324,12 @@ window.TEAMS_DATA = [
         "types": [
           "Fairy"
         ],
-        "sprite": "images/teams/pokemon/sylveon.png?v=15f5ba20f66a"
+        "sprite": "images/teams/pokemon/sylveon.png?v=15f5ba20f66a",
+        "itemSprite": "images/teams/items/wise_glasses.png?v=f17a4d76ed69"
       },
       {
         "name": "Clefable",
-        "item": null,
+        "item": "Chesto Berry",
         "level": 58,
         "ability": "Cute Charm",
         "ball": "Dream Ball",
@@ -3339,11 +3344,12 @@ window.TEAMS_DATA = [
         "types": [
           "Fairy"
         ],
-        "sprite": "images/teams/pokemon/clefable.png?v=0eb99c6f3288"
+        "sprite": "images/teams/pokemon/clefable.png?v=0eb99c6f3288",
+        "itemSprite": "images/teams/items/chesto_berry.png?v=25e40105ac2e"
       },
       {
         "name": "Gorebyss",
-        "item": "Sitrus Berry",
+        "item": "Fairy Feather",
         "level": 58,
         "ability": "Cursed Body",
         "ball": "Dream Ball",
@@ -3360,11 +3366,11 @@ window.TEAMS_DATA = [
           "Ghost"
         ],
         "sprite": "images/teams/pokemon/gorebyss.png?v=5224442e9231",
-        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+        "itemSprite": "images/teams/items/fairy_feather.png?v=ac31231c4253"
       },
       {
         "name": "Umbreon",
-        "item": null,
+        "item": "Sitrus Berry",
         "level": 58,
         "ability": "Synchronize",
         "ball": "Moon Ball",
@@ -3379,11 +3385,12 @@ window.TEAMS_DATA = [
         "types": [
           "Dark"
         ],
-        "sprite": "images/teams/pokemon/umbreon.png?v=1b1f40ea9588"
+        "sprite": "images/teams/pokemon/umbreon.png?v=1b1f40ea9588",
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       },
       {
         "name": "Absol",
-        "item": null,
+        "item": "White Herb",
         "level": 58,
         "ability": "Pressure",
         "ball": "Moon Ball",
@@ -3398,11 +3405,12 @@ window.TEAMS_DATA = [
         "types": [
           "Dark"
         ],
-        "sprite": "images/teams/pokemon/absol.png?v=8aaa58bf2525"
+        "sprite": "images/teams/pokemon/absol.png?v=8aaa58bf2525",
+        "itemSprite": "images/teams/items/white_herb.png?v=5ec8cdd9006d"
       },
       {
         "name": "Huntail",
-        "item": "Sitrus Berry",
+        "item": "Black Glasses",
         "level": 58,
         "ability": "Strong Jaw",
         "ball": "Moon Ball",
@@ -3419,7 +3427,7 @@ window.TEAMS_DATA = [
           "Ghost"
         ],
         "sprite": "images/teams/pokemon/huntail.png?v=c2e3d20003ec",
-        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+        "itemSprite": "images/teams/items/black_glasses.png?v=4fd1b6c6c697"
       }
     ],
     "hard": [
@@ -3917,9 +3925,9 @@ window.TEAMS_DATA = [
     "casual": [
       {
         "name": "Pelipper",
-        "item": null,
+        "item": "Damp Rock",
         "level": 59,
-        "ability": "Keen Eye",
+        "ability": "Drizzle",
         "ball": "Dive Ball",
         "shiny": false,
         "moves": [
@@ -3932,13 +3940,14 @@ window.TEAMS_DATA = [
           "Water",
           "Flying"
         ],
-        "sprite": "images/teams/pokemon/pelipper.png?v=5dbe81448c2e"
+        "sprite": "images/teams/pokemon/pelipper.png?v=5dbe81448c2e",
+        "itemSprite": "images/teams/items/damp_rock.png?v=90e0d62a7543"
       },
       {
         "name": "Venusaur",
-        "item": null,
+        "item": "Sitrus Berry",
         "level": 59,
-        "ability": "Torrent",
+        "ability": "Swift Swim",
         "ball": "Dive Ball",
         "shiny": false,
         "moves": [
@@ -3951,11 +3960,12 @@ window.TEAMS_DATA = [
           "Water",
           "Ground"
         ],
-        "sprite": "images/teams/pokemon/venusaur.png?v=4f88cee3ac79"
+        "sprite": "images/teams/pokemon/venusaur.png?v=4f88cee3ac79",
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       },
       {
         "name": "Ludicolo",
-        "item": null,
+        "item": "Focus Band",
         "level": 60,
         "ability": "Swift Swim",
         "ball": "Dive Ball",
@@ -3970,11 +3980,12 @@ window.TEAMS_DATA = [
           "Water",
           "Grass"
         ],
-        "sprite": "images/teams/pokemon/ludicolo.png?v=05ad5220bb57"
+        "sprite": "images/teams/pokemon/ludicolo.png?v=05ad5220bb57",
+        "itemSprite": "images/teams/items/focus_band.png?v=3b94d3889605"
       },
       {
         "name": "Starmie",
-        "item": null,
+        "item": "Wise Glasses",
         "level": 61,
         "ability": "Illuminate",
         "ball": "Dive Ball",
@@ -3989,11 +4000,12 @@ window.TEAMS_DATA = [
           "Water",
           "Psychic"
         ],
-        "sprite": "images/teams/pokemon/starmie.png?v=8bb49517d60f"
+        "sprite": "images/teams/pokemon/starmie.png?v=8bb49517d60f",
+        "itemSprite": "images/teams/items/wise_glasses.png?v=f17a4d76ed69"
       },
       {
         "name": "Lanturn",
-        "item": null,
+        "item": "Lum Berry",
         "level": 61,
         "ability": "Volt Absorb",
         "ball": "Dive Ball",
@@ -4008,13 +4020,14 @@ window.TEAMS_DATA = [
           "Water",
           "Electric"
         ],
-        "sprite": "images/teams/pokemon/lanturn.png?v=d225a4cadab1"
+        "sprite": "images/teams/pokemon/lanturn.png?v=d225a4cadab1",
+        "itemSprite": "images/teams/items/lum_berry.png?v=2aa76ed0d398"
       },
       {
         "name": "Cursola",
-        "item": null,
+        "item": "Mystic Water",
         "level": 62,
-        "ability": "Weak Armor",
+        "ability": "Liquid Voice",
         "ball": "Dive Ball",
         "shiny": false,
         "moves": [
@@ -4027,7 +4040,8 @@ window.TEAMS_DATA = [
           "Water",
           "Fairy"
         ],
-        "sprite": "images/teams/pokemon/cursola.png?v=00c7644a0cb3"
+        "sprite": "images/teams/pokemon/cursola.png?v=00c7644a0cb3",
+        "itemSprite": "images/teams/items/mystic_water.png?v=fc112e6c7f00"
       }
     ],
     "hard": [
@@ -4035,7 +4049,7 @@ window.TEAMS_DATA = [
         "name": "Pelipper",
         "item": "Damp Rock",
         "level": 60,
-        "ability": "Rain Dish",
+        "ability": "Drizzle",
         "ball": "Dive Ball",
         "shiny": false,
         "moves": [

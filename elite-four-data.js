@@ -1041,7 +1041,7 @@ window.TEAMS_DATA = [
           "Ghost",
           "Fire"
         ],
-        "sprite": "images/teams/pokemon/chimecho.png?v=a0f9dbbc0294",
+        "sprite": "images/teams/pokemon/chimecho.png?v=62662740f0df",
         "itemSprite": "images/teams/items/mental_herb.png?v=5ec8cdd9006d"
       },
       {
@@ -1167,7 +1167,7 @@ window.TEAMS_DATA = [
               "Ghost",
               "Fire"
             ],
-            "sprite": "images/teams/pokemon/chimecho.png?v=a0f9dbbc0294",
+            "sprite": "images/teams/pokemon/chimecho.png?v=62662740f0df",
             "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
           },
           {
@@ -1292,7 +1292,7 @@ window.TEAMS_DATA = [
               "Ghost",
               "Fire"
             ],
-            "sprite": "images/teams/pokemon/chimecho.png?v=a0f9dbbc0294",
+            "sprite": "images/teams/pokemon/chimecho.png?v=62662740f0df",
             "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
           },
           {
@@ -1451,7 +1451,7 @@ window.TEAMS_DATA = [
           "Fairy",
           "Dragon"
         ],
-        "sprite": "images/teams/pokemon/charizard.png?v=a5b3dcac2265"
+        "sprite": "images/teams/pokemon/charizard.png?v=7ebddcb936ae"
       },
       {
         "name": "Altaria",
@@ -1567,7 +1567,7 @@ window.TEAMS_DATA = [
           "Fairy",
           "Dragon"
         ],
-        "sprite": "images/teams/pokemon/charizard.png?v=a5b3dcac2265",
+        "sprite": "images/teams/pokemon/charizard.png?v=7ebddcb936ae",
         "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       },
       {
@@ -1675,7 +1675,7 @@ window.TEAMS_DATA = [
               "Fairy",
               "Dragon"
             ],
-            "sprite": "images/teams/pokemon/charizard.png?v=a5b3dcac2265",
+            "sprite": "images/teams/pokemon/charizard.png?v=7ebddcb936ae",
             "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
           },
           {
@@ -1782,7 +1782,7 @@ window.TEAMS_DATA = [
               "Fairy",
               "Dragon"
             ],
-            "sprite": "images/teams/pokemon/charizard.png?v=a5b3dcac2265",
+            "sprite": "images/teams/pokemon/charizard.png?v=7ebddcb936ae",
             "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
           },
           {
@@ -1942,7 +1942,7 @@ window.TEAMS_DATA = [
           "Ghost",
           "Fire"
         ],
-        "sprite": "images/teams/pokemon/chimecho.png?v=a0f9dbbc0294"
+        "sprite": "images/teams/pokemon/chimecho.png?v=62662740f0df"
       },
       {
         "name": "Granbull",
