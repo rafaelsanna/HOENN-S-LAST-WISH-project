@@ -627,9 +627,12 @@ nav {
     align-items: center;
     justify-content: center;
     gap: 0.55rem;
-    margin: 1.25rem 0 2rem !important;
+    margin: 1.5rem 0 0.35rem !important;
     color: #c7c7c7 !important;
+    font-family: 'Tiny5', 'Oxanium', cursive;
+    font-size: clamp(1.35rem, 2.5vw, 1.85rem);
     font-weight: 600;
+    letter-spacing: 0.03em;
 }
 
 .download-counter i {
@@ -639,6 +642,13 @@ nav {
 .download-counter strong {
     color: #ffffff;
     font-variant-numeric: tabular-nums;
+}
+
+.download-counter-note {
+    margin: 0 0 2rem !important;
+    color: #a9a9a9 !important;
+    font-size: 0.9rem;
+    text-align: center;
 }
 
 .download-links {
