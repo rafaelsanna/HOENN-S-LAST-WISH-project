@@ -605,6 +605,14 @@ nav {
     color: #e0e0e0 !important;
 }
 
+#applypatch {
+    padding-bottom: 2rem;
+}
+
+#download {
+    padding-top: 2rem;
+}
+
 .download h2 {
     text-align: center;
     margin-bottom: 3rem;
@@ -627,7 +635,7 @@ nav {
     align-items: center;
     justify-content: center;
     gap: 0.55rem;
-    margin: 1.5rem 0 0.35rem !important;
+    margin: 0 0 0.35rem !important;
     color: #c7c7c7 !important;
     font-family: 'Tiny5', 'Oxanium', cursive;
     font-size: clamp(1.35rem, 2.5vw, 1.85rem);
