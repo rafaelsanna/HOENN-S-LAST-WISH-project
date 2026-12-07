@@ -548,6 +548,16 @@ nav {
     font-size: 2.2rem;
 }
 
+.qol-teaser h2 a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.qol-teaser h2 a:hover {
+    color: #c486dc;
+}
+
 .qol-teaser p {
     max-width: 760px;
     margin: 0 auto 1.5rem;
