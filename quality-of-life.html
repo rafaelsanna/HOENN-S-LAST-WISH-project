@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quality of Life - Pokémon: Hoenn's Last Wish</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="style.css?v=qol-1">
+    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;700&family=Tiny5&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo-link" aria-label="Pokémon: Hoenn's Last Wish - Home">
+                <img src="images/logo.png" alt="Pokémon: Hoenn's Last Wish" class="logo-img">
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-controls="nav-links" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="nav-menu" id="nav-links">
+                <ul class="nav-links nav-links-left">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#screenshots">Screenshots</a></li>
+                    <li><a href="credits.html">Credits</a></li>
+                </ul>
+                <a href="index.html" class="header-animated" aria-label="Back to Home">
+                    <img src="images/jirachi-celebi00.png" alt="Jirachi &amp; Celebi" class="animated-header-img"
+                         data-normal="images/jirachi-celebi00.png" data-hover="images/jirachi-celebi01.png">
+                </a>
+                <ul class="nav-links nav-links-right">
+                    <li><a href="index.html#applypatch">Download</a></li>
+                    <li><a href="wishdex.html">WishDex</a></li>
+                    <li><a href="teams.html">Trainer Teams</a></li>
+                    <li><a href="https://docs.google.com/spreadsheets/d/1m-Odz6r7YLsyuA7sznMbcbzC6AvCG2SNT5GG7vP1MRg/edit?gid=1605379588#gid=1605379588" target="_blank" rel="noopener noreferrer">Documentation</a></li>
+                    <li><a href="quality-of-life.html" class="active">Quality of Life</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="qol-page">
+        <section class="qol-header">
+            <a href="index.html" class="wishdex-logo-link">
+                <img src="images/logo.png" alt="Hoenn's Last Wish" class="wishdex-logo">
+            </a>
+            <h1>Quality of Life</h1>
+            <p>Hoenn's Last Wish Quality of Life, full list</p>
+            <p class="qol-patch-note">Last patch: <strong>0.4.7</strong></p>
+            <p class="qol-docs">Full docs: <a href="https://docs.google.com/spreadsheets/d/1m-Odz6r7YLsyuA7sznMbcbzC6AvCG2SNT5GG7vP1MRg/edit?gid=1605379588#gid=1605379588" target="_blank" rel="noopener noreferrer">HERE</a></p>
+        </section>
+
+        <div class="qol-content">
+            <section class="qol-section">
+                <h2>Core Improvements</h2>
+                <ul class="qol-list">
+                    <li>Pokémon Emerald Expansion v1.13.3</li>
+                    <li>Physical / Special split</li>
+                    <li>Relearnable moves in the party menu: open the Moves screen and press <span class="qol-control" aria-label="Start"><kbd>START</kbd></span></li>
+                    <li>HM moves are forgettable and have been buffed</li>
+                    <li>HM moves can be used as long as a Pokémon can learn them, without teaching the move first</li>
+                    <li>Moves have been rebalanced, with higher accuracy where needed</li>
+                    <li>Balanced stats and learnsets</li>
+                    <li>EVs are disabled and set to 0, so there is no EV grinding</li>
+                    <li>Trade evolutions can be completed with the Linking Cable</li>
+                    <li>New moves and abilities from Generations 1–9</li>
+                    <li>IVs can be raised with former EV items such as Protein and Calcium, up to 31</li>
+                    <li>Rare Candies greatly increase happiness and give one level</li>
+                    <li>Exp. All works like in newer generations and can be turned off</li>
+                    <li>Headbutting trees can drop items and encounter Pokémon</li>
+                    <li>Evolution stones are sold in Slateport</li>
+                    <li>All Nature Mints are sold in Oldale Town</li>
+                    <li>Improved AI from Expansion v1.13.3</li>
+                </ul>
+            </section>
+
+            <section class="qol-section">
+                <h2>World, Interface and Collection</h2>
+                <ul class="qol-list">
+                    <li>Follower Pokémon</li>
+                    <li>Throw a Poké Ball with <span class="qol-control"><kbd>R</kbd></span></li>
+                    <li>Day / night system</li>
+                    <li>Faster egg hatching</li>
+                    <li>Buffed shiny Pokémon and a Shiny Charm obtainable through the prologue</li>
+                    <li>Optional prologue skip for faster replaying and resets</li>
+                    <li>Updated graphics, including Gen 4-style Pokémon sprites with two-frame animations</li>
+                    <li>FR/LG-style overworld trainer sprites</li>
+                    <li>Custom dark UI for text screens, menus and battles</li>
+                    <li>PokéNav is disabled</li>
+                    <li>DexNav works like the ORAS DexNav</li>
+                    <li>Open the bag in the overworld with <span class="qol-control"><kbd>A</kbd><span>+</span><kbd>START</kbd></span></li>
+                    <li>Open the Options menu in the overworld with <span class="qol-control"><kbd>R</kbd><span>+</span><kbd>START</kbd></span></li>
+                    <li>Open the party menu with <span class="qol-control"><kbd>L</kbd><span>+</span><kbd>START</kbd></span></li>
+                    <li>Register two additional bag items with <span class="qol-control"><kbd>R</kbd></span> and <span class="qol-control"><kbd>L</kbd></span></li>
+                    <li>Access the PC from the party menu with <span class="qol-control"><kbd>R</kbd></span></li>
+                    <li>More bag item slots</li>
+                    <li>View IVs in the summary stats screen with <span class="qol-control"><kbd>SELECT</kbd></span></li>
+                    <li>Open the Pokédex from the party summary with <span class="qol-control"><kbd>A</kbd></span></li>
+                    <li>Auto-run with <span class="qol-control"><kbd>L</kbd><span>+</span><kbd>B</kbd></span></li>
+                </ul>
+            </section>
+
+            <section class="qol-section">
+                <h2>Movement and Battle Options</h2>
+                <ul class="qol-list">
+                    <li>Change a Pokémon's Poké Ball using any Poké Ball from the bag; the item is consumed</li>
+                    <li>Run inside houses and buildings</li>
+                    <li>Repels can automatically be used again when they run out</li>
+                    <li>Switch between the Mach and Acro Bikes with <span class="qol-control"><kbd>L</kbd></span> or <span class="qol-control"><kbd>L</kbd><span>+</span><kbd>A</kbd></span></li>
+                    <li>Open the custom difficulty menu with <span class="qol-control"><kbd>R</kbd></span> in the Options menu</li>
+                    <li>Casual and Hard difficulties, with Vanilla and Competitive variants</li>
+                    <li>Battle items can be turned on or off</li>
+                    <li>Infinite Candy can be turned on or off and reaches the level cap</li>
+                    <li>The level cap can be turned on or off</li>
+                    <li>Nuzlocke mode includes Off, Normal and Hard settings</li>
+                    <li>Auto-fishing mode can be enabled from the difficulty menu</li>
+                </ul>
+            </section>
+
+            <section class="qol-section">
+                <h2>Wish Menu and Link Features</h2>
+                <ul class="qol-list">
+                    <li>The debug menu, called the Wish Menu, can be enabled from the difficulty menu</li>
+                    <li>Pokémon obtained through the Wish Menu are permanently marked as “wished”</li>
+                    <li>Pokémon can be traded between games while keeping their “wished” tags</li>
+                    <li>Players can challenge one another to battles like trading, emulating link cables</li>
+                </ul>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <a href="https://www.behance.net/rafaelsanna" target="_blank" rel="noopener noreferrer" class="footer-logo-link">
+                <img src="images/rs-logo.png" alt="RS - Rafael Sanna Graphics" class="footer-logo">
+            </a>
+            <p>Pokémon: Hoenn's Last Wish - A Pokémon ROM Hack</p>
+            <p>This is a non-profit fan project. Pokémon is © Nintendo/Creatures Inc./GAME FREAK Inc.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

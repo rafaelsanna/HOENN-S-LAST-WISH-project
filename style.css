@@ -3969,6 +3969,121 @@ header nav {
     background: rgba(155, 89, 182, 0.1);
 }
 
+/* ----- Quality of Life page ----- */
+.qol-page {
+    min-height: 100vh;
+    padding-bottom: 5rem;
+    background: linear-gradient(180deg, rgba(42, 30, 55, 0.8), rgba(36, 36, 36, 0) 420px);
+}
+
+.qol-header {
+    padding: 140px 1rem 2.5rem;
+    text-align: center;
+}
+
+.qol-header .wishdex-logo-link {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+}
+
+.qol-header h1 {
+    margin-bottom: 0.75rem;
+    font-size: clamp(2rem, 5vw, 3.4rem);
+}
+
+.qol-header p {
+    color: #c8c8c8;
+    font-size: 1.05rem;
+}
+
+.qol-header .qol-patch-note {
+    margin-top: 0.55rem;
+    color: #d3a7e2;
+    font-family: 'Tiny5', 'Oxanium', cursive;
+    font-size: 1rem;
+}
+
+.qol-docs {
+    margin-top: 0.85rem;
+}
+
+.qol-docs a {
+    color: #c486dc;
+    font-family: 'Tiny5', 'Oxanium', cursive;
+    text-decoration: none;
+}
+
+.qol-docs a:hover {
+    color: #ffffff;
+}
+
+.qol-content {
+    width: min(1120px, calc(100% - 2rem));
+    margin: 0 auto;
+    padding: 2rem clamp(1rem, 3vw, 3rem);
+    border: 2px solid #444;
+    border-radius: 16px;
+    background: #303030;
+}
+
+.qol-section + .qol-section {
+    margin-top: 2.5rem;
+    padding-top: 2rem;
+    border-top: 1px solid #4a4a4a;
+}
+
+.qol-section h2 {
+    margin-bottom: 1rem;
+    color: #ffffff;
+    font-size: 1.8rem;
+}
+
+.qol-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.6rem 2rem;
+    margin: 0;
+    padding-left: 1.25rem;
+    color: #d0d0d0;
+    line-height: 1.5;
+}
+
+.qol-list li::marker {
+    color: #c486dc;
+}
+
+.qol-control {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.2rem;
+    margin: 0 0.12rem;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+.qol-control kbd {
+    display: inline-flex;
+    min-width: 1.65rem;
+    min-height: 1.45rem;
+    align-items: center;
+    justify-content: center;
+    padding: 0.12rem 0.35rem;
+    border: 1px solid #c486dc;
+    border-bottom-width: 3px;
+    border-radius: 5px;
+    background: #242424;
+    color: #ffffff;
+    font-family: 'Tiny5', 'Oxanium', cursive;
+    font-size: 0.8rem;
+    line-height: 1;
+    box-shadow: 0 2px 0 rgba(0, 0, 0, 0.35);
+}
+
+.qol-control > span {
+    color: #c486dc;
+    font-family: 'Tiny5', 'Oxanium', cursive;
+}
+
 @media (max-width: 768px) {
     .credits-header {
         padding-top: 105px;
@@ -3981,6 +4096,19 @@ header nav {
 
     .credits-team-list,
     .credits-long-list {
+        grid-template-columns: 1fr;
+    }
+
+    .qol-header {
+        padding-top: 105px;
+    }
+
+    .qol-content {
+        width: calc(100% - 1.5rem);
+        padding: 1.25rem;
+    }
+
+    .qol-list {
         grid-template-columns: 1fr;
     }
 }
