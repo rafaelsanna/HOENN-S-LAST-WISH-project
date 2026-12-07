@@ -3874,6 +3874,23 @@ header nav {
     line-height: 1.55;
 }
 
+.credits-video {
+    width: min(100% - 2rem, 960px);
+    margin: 0 auto 2.5rem;
+    text-align: center;
+}
+
+.credits-video-player {
+    display: block;
+    width: 100%;
+    max-width: 720px;
+    height: auto;
+    margin: 0 auto;
+    border: 3px solid var(--pokemon-purple);
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
 .credits-content {
     width: min(1120px, calc(100% - 2rem));
     margin: 0 auto;
