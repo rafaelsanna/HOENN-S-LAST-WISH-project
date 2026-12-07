@@ -4038,6 +4038,29 @@ header nav {
     font-size: 1.8rem;
 }
 
+.qol-section h3 {
+    margin: 1.75rem 0 0.85rem;
+    color: #d3a7e2;
+    font-family: 'Tiny5', 'Oxanium', cursive;
+    font-size: 1.35rem;
+}
+
+.qol-intro {
+    margin: 0 0 1rem;
+    color: #d0d0d0;
+    line-height: 1.6;
+}
+
+.qol-warning {
+    margin: 0 0 1.5rem;
+    padding: 0.9rem 1rem;
+    border-left: 4px solid #c486dc;
+    border-radius: 0 8px 8px 0;
+    background: rgba(196, 134, 220, 0.12);
+    color: #e0e0e0;
+    line-height: 1.55;
+}
+
 .qol-list {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));

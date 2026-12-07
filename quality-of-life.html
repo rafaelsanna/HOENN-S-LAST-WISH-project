@@ -6,7 +6,7 @@
     <title>Quality of Life - Pokémon: Hoenn's Last Wish</title>
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
     <link rel="icon" type="image/png" href="images/favicon.png">
-    <link rel="stylesheet" href="style.css?v=qol-1">
+    <link rel="stylesheet" href="style.css?v=qol-2">
     <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;700&family=Tiny5&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
@@ -119,9 +119,59 @@
             </section>
 
             <section class="qol-section">
+                <h2>Wish Menu / Player Debug Menu</h2>
+                <p class="qol-intro">The Wish Menu is Hoenn's Last Wish's in-game Player Debug Menu. Enable it from the difficulty menu, then open it from the Start Menu or with <span class="qol-control"><kbd>L</kbd><span>+</span><kbd>START</kbd></span> in the overworld.</p>
+                <p class="qol-warning"><strong>Use with care:</strong> this is a powerful testing and sandbox tool. The game itself warns that some options can cause glitches or permanent bugs. The randomizer options also permanently mark the save's Trainer ID when enabled.</p>
+
+                <h3>Map information and travel</h3>
+                <ul class="qol-list">
+                    <li><strong>Info Items</strong> lists every hidden item and visible Poké Ball on the current map, including whether each one is still available or has already been collected</li>
+                    <li><strong>Encounter Info</strong> shows the current map's encounter tables for land, water, Rock Smash and Old, Good and Super Rod fishing</li>
+                    <li>Encounter tables display the Pokémon, level ranges and encounter rates, using the active time-of-day data when applicable</li>
+                    <li>Fly directly to a map, warp to a specific map warp, or return to the last recorded healing point</li>
+                    <li>Set the current weather and inspect or change the in-game clock, time of day and weekday</li>
+                </ul>
+
+                <h3>Player and battle controls</h3>
+                <ul class="qol-list">
+                    <li>Change the player's name or toggle the player's gender</li>
+                    <li>Set overworld movement to normal speed, 5× or 10×; restoring normal speed brings followers back, while boosted movement can disable the follower until then</li>
+                    <li>Toggle a temporary 10× battle-speed mode; disabling it returns battles to the speed saved in Options</li>
+                    <li>Toggle Full Battle Info for expanded battle information</li>
+                    <li>Toggle control of all party Pokémon in battle and enable or disable the all-moves cheat; these tools are unavailable in Hard mode</li>
+                    <li>Open the Sprite Visualizer, Font Test, title-screen tests, credits playback and achievement tools</li>
+                </ul>
+
+                <h3>Party, Pokémon and resources</h3>
+                <ul class="qol-list">
+                    <li>Give items, decorations, a Day Care Egg, maximum money, Coins or Battle Points</li>
+                    <li>Create a basic Pokémon or configure a complex Pokémon with species, level, nature, ability, Tera Type, Dynamax level, Gigantamax factor, IVs and moves</li>
+                    <li>Use the Move Reminder, hatch an egg, heal the party, maximize or reset friendship, set Hidden Nature and inspect EVs or IVs</li>
+                    <li>Set or clear the party and start a Debug Battle for quick testing</li>
+                    <li>Fill PC boxes or item pockets for testing, including Poké Balls, TM/HMs, Berries and Key Items</li>
+                    <li>Toggle infinite Time Gear use and run map Berry functions such as clearing, readying, growing, adding pests or adding weeds</li>
+                </ul>
+
+                <h3>Progress and world flags</h3>
+                <ul class="qol-list">
+                    <li>Complete or reset Pokédex flags, toggle the Pokédex, National Dex and DexNav</li>
+                    <li>Toggle Running Shoes, Fly flags, all Badges, Game Clear and the Frontier Pass</li>
+                    <li>Temporarily turn collision, wild encounters, trainer sight and catching on or off</li>
+                    <li>Create or destroy special follower NPCs, including Zenno, Zinnia, Stella, Luka, Red and Leaf</li>
+                </ul>
+
+                <h3>Randomizer sandbox</h3>
+                <ul class="qol-list">
+                    <li><strong>Full Chaos Random</strong> replaces wild Pokémon and starter options with Pokémon from every generation, including Legendary Pokémon, while keeping encounter levels. It excludes fillers and special forms and is unavailable in Hard mode</li>
+                    <li><strong>Chaos Random Trainers</strong> randomizes trainer Pokémon from the full pool while preserving team size, levels and held items; newly assigned species use their level-up moves</li>
+                    <li>For League teams in Chaos Trainer mode, the randomizer uses a 500+ BST floor for the Elite Four and a 550+ BST floor for the Champion</li>
+                    <li>Both chaos options require confirmation and permanently mark the Trainer ID, so they are best treated as a separate sandbox save</li>
+                </ul>
+            </section>
+
+            <section class="qol-section">
                 <h2>Wish Menu and Link Features</h2>
                 <ul class="qol-list">
-                    <li>The debug menu, called the Wish Menu, can be enabled from the difficulty menu</li>
                     <li>Pokémon obtained through the Wish Menu are permanently marked as “wished”</li>
                     <li>Pokémon can be traded between games while keeping their “wished” tags</li>
                     <li>Players can challenge one another to battles like trading, emulating link cables</li>
