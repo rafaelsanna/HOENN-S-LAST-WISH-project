@@ -622,7 +622,7 @@ nav {
     margin-bottom: 2rem;
 }
 
-.download-info .download-counter {
+.download-counter {
     display: flex;
     align-items: center;
     justify-content: center;
