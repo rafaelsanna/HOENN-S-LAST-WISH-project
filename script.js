@@ -306,13 +306,33 @@ document.addEventListener('DOMContentLoaded', function () {
     if (downloadCount) {
         // HackDex reports its own download total separately from this site's counter.
         const hackdexDownloads = 4400;
+        const localSiteCountKey = 'hlw-site-download-count';
         const counterUrl =
             'https://counterapi.com/api/hoenns-last-wish/download/total';
 
-        function displayDownloadCount(value) {
-            const siteCount = Number(value);
+        function getRememberedSiteCount() {
+            try {
+                const value = Number(window.localStorage.getItem(localSiteCountKey));
+                return Number.isFinite(value) && value >= 0 ? value : 0;
+            } catch (error) {
+                return 0;
+            }
+        }
 
-            if (Number.isFinite(siteCount) && siteCount >= 0) {
+        function rememberSiteCount(value) {
+            try {
+                window.localStorage.setItem(localSiteCountKey, String(value));
+            } catch (error) {
+                // Continue normally when storage is unavailable or blocked.
+            }
+        }
+
+        function displayDownloadCount(value) {
+            const serverSiteCount = Number(value);
+
+            if (Number.isFinite(serverSiteCount) && serverSiteCount >= 0) {
+                const siteCount = Math.max(serverSiteCount, getRememberedSiteCount());
+                rememberSiteCount(siteCount);
                 const totalCount = siteCount + hackdexDownloads;
                 downloadCount.textContent = totalCount.toLocaleString('en-US');
                 downloadCount.removeAttribute('title');
@@ -320,7 +340,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }
 
         function refreshDownloadCount() {
-            return fetch(counterUrl + '?readOnly=true', {
+            return fetch(counterUrl + '?readOnly=true&_=' + Date.now(), {
                 cache: 'no-store',
                 credentials: 'omit'
             })
@@ -333,7 +353,10 @@ document.addEventListener('DOMContentLoaded', function () {
                 })
                 .catch(function () {
                     if (downloadCount.textContent === 'Loading…') {
-                        downloadCount.textContent = hackdexDownloads.toLocaleString('en-US') + '+';
+                        const rememberedSiteCount = getRememberedSiteCount();
+                        downloadCount.textContent = rememberedSiteCount > 0
+                            ? (hackdexDownloads + rememberedSiteCount).toLocaleString('en-US')
+                            : hackdexDownloads.toLocaleString('en-US') + '+';
                         downloadCount.title = 'The site counter could not be loaded; HackDex downloads are included.';
                     }
                 });
