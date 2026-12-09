@@ -107,9 +107,9 @@ window.WISHDEX_DATA = [
     "id": 2,
     "name": "Ivysaur",
     "species": "Toad Pokémon",
-    "sprite": "images/wishdex/02.png?v=fe02b1b52bf7",
-    "frameSprite": "images/wishdex/02-frame.png?v=529e86708406",
-    "shinySprite": "images/wishdex/02-shiny.png?v=03119a6cb9ab",
+    "sprite": "images/wishdex/02.png?v=ad3942b5003e",
+    "frameSprite": "images/wishdex/02-frame.png?v=f6ff881775ea",
+    "shinySprite": "images/wishdex/02-shiny.png?v=9e2d161742e3",
     "spriteArtists": [
       "Rafael Sanna"
     ],
@@ -4010,9 +4010,9 @@ window.WISHDEX_DATA = [
     "id": 36,
     "name": "Chimecho",
     "species": "Soul Lantern Pokémon",
-    "sprite": "images/wishdex/36.png?v=ce80831b335c",
-    "frameSprite": "images/wishdex/36-frame.png?v=9138b14d173e",
-    "shinySprite": "images/wishdex/36-shiny.png?v=c8b7cf5f0456",
+    "sprite": "images/wishdex/36.png?v=81220f153a99",
+    "frameSprite": "images/wishdex/36-frame.png?v=7a057e5cdd7c",
+    "shinySprite": "images/wishdex/36-shiny.png?v=7d2037d13850",
     "spriteArtists": [
       "Number52"
     ],
@@ -4098,20 +4098,20 @@ window.WISHDEX_DATA = [
     "id": 37,
     "name": "Wooper",
     "species": "Mud Fish Pokémon",
-    "sprite": "images/wishdex/37.png?v=37d1904996b1",
-    "frameSprite": "images/wishdex/37-frame.png?v=b8a2f54354d9",
-    "shinySprite": "images/wishdex/37-shiny.png?v=aa64cbbbf128",
+    "sprite": "images/wishdex/37.png?v=3a2ddaf5d405",
+    "frameSprite": "images/wishdex/37-frame.png?v=ed17acb4f608",
+    "shinySprite": "images/wishdex/37-shiny.png?v=015240a55a90",
     "spriteArtists": [
       "Gerbo"
     ],
     "types": [
-      "Water",
+      "Grass",
       "Ground"
     ],
     "height": "0.4 m",
     "weight": "8.5 kg",
     "abilities": [
-      "Damp",
+      "Thick Fat",
       "Water Absorb",
       "Unaware (Hidden)"
     ],
@@ -12291,9 +12291,9 @@ window.WISHDEX_DATA = [
     "id": 105,
     "name": "Charizard",
     "species": "Fairy Dragon Pokémon",
-    "sprite": "images/wishdex/105.png?v=1e3e24eb5b55",
-    "frameSprite": "images/wishdex/105-frame.png?v=5144f61928cc",
-    "shinySprite": "images/wishdex/105-shiny.png?v=4b4a4c880a2e",
+    "sprite": "images/wishdex/105.png?v=4b3919a4a7f7",
+    "frameSprite": "images/wishdex/105-frame.png?v=5a9ea3c7bd91",
+    "shinySprite": "images/wishdex/105-shiny.png?v=b6269266b83e",
     "spriteArtists": [
       "Rafael Sanna"
     ],
