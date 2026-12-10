@@ -26,6 +26,7 @@
         type: 'Type',
         pp: 'PP',
         stats: 'Stats',
+        moves: 'Moves',
         ability: 'Ability'
     };
     const pokemonDexOrder = {
@@ -35,6 +36,7 @@
         Arbok: 24,
         Raichu: 26,
         Golduck: 55,
+        Parasect: 47,
         Victreebel: 71,
         Rapidash: 78,
         Dewgong: 87,
@@ -49,6 +51,7 @@
         Ariados: 168,
         Ampharos: 181,
         Mantine: 226,
+        Octillery: 224,
         Houndoom: 229,
         Sableye: 302,
         Mawile: 303,
@@ -57,9 +60,11 @@
         Volbeat: 313,
         Illumise: 314,
         Grumpig: 326,
+        Spinda: 327,
         Altaria: 334,
         Zangoose: 335,
         Banette: 354,
+        Kecleon: 352,
         Tropius: 357,
         Absol: 359,
         Glalie: 362,

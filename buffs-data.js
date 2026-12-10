@@ -170,8 +170,9 @@
         {
             "name": "Butterfree",
             "sprite": "images/teams/pokemon/butterfree.png",
-            "tags": ["ability"],
+            "tags": ["moves", "ability"],
             "changes": [
+                "Late-game Spore learned at level 55",
                 "Second Ability: Swarm → Shield Dust"
             ]
         },
@@ -313,6 +314,14 @@
             ]
         },
         {
+            "name": "Parasect",
+            "sprite": "images/teams/pokemon/parasect.png",
+            "tags": ["stats"],
+            "changes": [
+                "HP 60 → 80"
+            ]
+        },
+        {
             "name": "Houndoom",
             "sprite": "images/teams/pokemon/houndoom.png",
             "tags": ["ability"],
@@ -358,8 +367,35 @@
             "sprite": "images/teams/pokemon/mantine.png",
             "tags": ["stats", "ability"],
             "changes": [
-                "Defense 105 → 90",
+                "Defense 70 → 90",
                 "Water Veil → Water Bubble"
+            ]
+        },
+        {
+            "name": "Octillery",
+            "sprite": "images/teams/pokemon/octillery.png",
+            "tags": ["ability"],
+            "changes": [
+                "Hidden Ability: Moody → Mega Launcher"
+            ]
+        },
+        {
+            "name": "Kecleon",
+            "sprite": "images/teams/pokemon/kecleon.png",
+            "tags": ["stats"],
+            "changes": [
+                "HP 60 → 75",
+                "Attack 90 → 100",
+                "Special Attack 60 → 50"
+            ]
+        },
+        {
+            "name": "Spinda",
+            "sprite": "images/teams/pokemon/spinda.png",
+            "tags": ["stats"],
+            "changes": [
+                "Base Stat Total 360 → 420",
+                "All six base stats 60 → 70"
             ]
         },
         {
@@ -467,24 +503,26 @@
         {
             "name": "Volbeat",
             "sprite": "images/teams/pokemon/volbeat.png",
-            "tags": ["type", "stats", "ability"],
+            "tags": ["type", "stats", "moves", "ability"],
             "typesBefore": ["bug"],
             "typesAfter": ["bug", "electric"],
             "changes": [
                 "Type Bug → Bug / Electric",
                 "Special Attack 47 → 90",
+                "Tail Glow moved to level 85",
                 "Illuminate → Volt Absorb"
             ]
         },
         {
             "name": "Illumise",
             "sprite": "images/teams/pokemon/illumise.png",
-            "tags": ["type", "stats", "ability"],
+            "tags": ["type", "stats", "moves", "ability"],
             "typesBefore": ["bug"],
             "typesAfter": ["bug", "fairy"],
             "changes": [
                 "Type Bug → Bug / Fairy",
                 "Special Attack 73 → 90",
+                "Tail Glow added at level 85",
                 "Oblivious → Sweet Veil"
             ]
         }
