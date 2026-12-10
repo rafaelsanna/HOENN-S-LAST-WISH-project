@@ -33,6 +33,7 @@
         Beedrill: 15,
         Fearow: 22,
         Arbok: 24,
+        Raichu: 26,
         Golduck: 55,
         Victreebel: 71,
         Rapidash: 78,

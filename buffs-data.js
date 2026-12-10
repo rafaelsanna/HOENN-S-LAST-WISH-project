@@ -202,6 +202,15 @@
             ]
         },
         {
+            "name": "Raichu",
+            "sprite": "images/teams/pokemon/raichu.png",
+            "tags": ["ability"],
+            "changes": [
+                "Second Ability: None → Lightning Rod",
+                "Hidden Ability: Lightning Rod → Electric Surge"
+            ]
+        },
+        {
             "name": "Victreebel",
             "sprite": "images/teams/pokemon/victreebel.png",
             "tags": ["ability"],
