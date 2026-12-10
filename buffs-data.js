@@ -172,7 +172,6 @@
             "sprite": "images/teams/pokemon/butterfree.png",
             "tags": ["moves", "ability"],
             "changes": [
-                "Late-game Spore learned at level 55",
                 "Second Ability: Swarm → Shield Dust"
             ]
         },
