@@ -98,7 +98,7 @@
         Sandslash: ['0:SPIKES'],
         Parasect: ['29:LEECH_LIFE', '33:LEECH_SEED', '44:SEED_BOMB', '55:STRENGTH_SAP'],
         Golduck: ['34:PSYCHIC', '38:FLIP_TURN', '47:NASTY_PLOT', '50:FOCUS_BLAST'],
-        Victreebel: ['50:POWER_WHIP'],
+        Victreebel: ['35:SNAP_TRAP', '42:SLUDGE_BOMB', '46:STRENGTH_SAP', '55:SLUDGE_WAVE'],
         Kingler: ['45:HAMMER_ARM'],
         Rapidash: ['52:MEGAHORN'],
         Scyther: ['34:BUG_BITE'],
