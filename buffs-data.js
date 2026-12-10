@@ -192,7 +192,7 @@
             "changes": [
                 "Type Water → Water / Psychic",
                 "Attack 82 → 95",
-                "Speed 85 → 102"
+                "Speed 85 → 95"
             ]
         },
         {
@@ -216,8 +216,18 @@
             "sprite": "images/teams/pokemon/mantine.png",
             "tags": ["stats", "ability"],
             "changes": [
-                "Defense 70 → 105",
+                "Defense 70 → 100",
                 "Water Veil → Water Bubble"
+            ]
+        },
+        {
+            "name": "Rapidash",
+            "sprite": "images/teams/pokemon/rapidash.png",
+            "tags": ["stats"],
+            "changes": [
+                "Speed 105 → 115",
+                "Special Defense 80 → 70",
+                "Stat redistribution; total BST unchanged"
             ]
         },
         {
@@ -244,9 +254,8 @@
         {
             "name": "Zangoose",
             "sprite": "images/teams/pokemon/zangoose.png",
-            "tags": ["stats", "ability"],
+            "tags": ["ability"],
             "changes": [
-                "Speed 90 → 100",
                 "Tough Claws added as an Ability",
                 "Toxic Boost featured on the Champion's set"
             ]
@@ -274,6 +283,18 @@
             "tags": ["ability"],
             "changes": [
                 "Inner Focus → Refrigerate"
+            ]
+        },
+        {
+            "name": "Ariados",
+            "sprite": "images/teams/pokemon/ariados.png",
+            "tags": ["stats", "ability"],
+            "changes": [
+                "HP 70 → 80",
+                "Attack 90 → 100",
+                "Special Attack 60 → 40",
+                "Insomnia → Intimidate",
+                "Sniper → Toxic Debris"
             ]
         },
         {
