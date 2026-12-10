@@ -192,6 +192,34 @@
             ]
         },
         {
+            "name": "Kangaskhan",
+            "sprite": "images/teams/pokemon/kangaskhan.png",
+            "tags": ["ability"],
+            "changes": [
+                "First Ability: Early Bird → Inner Focus",
+                "Hidden Ability: Inner Focus → Parental Bond"
+            ]
+        },
+        {
+            "name": "Ampharos",
+            "sprite": "images/teams/pokemon/ampharos.png",
+            "tags": ["stats", "ability"],
+            "changes": [
+                "Attack 75 → 65",
+                "Special Attack 115 → 125",
+                "Second Ability: None → Plus",
+                "Hidden Ability: Plus → Mold Breaker"
+            ]
+        },
+        {
+            "name": "Sableye",
+            "sprite": "images/teams/pokemon/sableye.png",
+            "tags": ["stats"],
+            "changes": [
+                "Base Stat Total 380 → 410"
+            ]
+        },
+        {
             "name": "Scyther",
             "sprite": "images/teams/pokemon/scyther.png",
             "tags": ["ability"],
@@ -353,12 +381,14 @@
         {
             "name": "Aggron",
             "sprite": "images/teams/pokemon/aggron.png",
-            "tags": ["type", "stats"],
+            "tags": ["type", "stats", "ability"],
             "typesBefore": ["steel", "rock"],
             "typesAfter": ["steel"],
             "changes": [
                 "Type Steel / Rock → Steel",
-                "Special Defense 60 → 80"
+                "Special Defense 60 → 80",
+                "Second Ability: Rock Head → Heavy Metal",
+                "Hidden Ability: Heavy Metal → Filter"
             ]
         },
         {
