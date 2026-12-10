@@ -96,6 +96,7 @@
         Arbok: ['24:POISON_FANG', '46:PSYCHIC_FANGS', '53:JAW_LOCK'],
         Raichu: ['30:NASTY_PLOT', '50:THUNDER'],
         Sandslash: ['0:SPIKES'],
+        Parasect: ['29:LEECH_LIFE', '33:LEECH_SEED', '44:SEED_BOMB', '55:STRENGTH_SAP'],
         Golduck: ['34:PSYCHIC', '38:FLIP_TURN', '47:NASTY_PLOT', '50:FOCUS_BLAST'],
         Victreebel: ['50:POWER_WHIP'],
         Kingler: ['45:HAMMER_ARM'],
