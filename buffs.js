@@ -28,6 +28,36 @@
         stats: 'Stats',
         ability: 'Ability'
     };
+    const pokemonDexOrder = {
+        Butterfree: 12,
+        Beedrill: 15,
+        Golduck: 55,
+        Victreebel: 71,
+        Rapidash: 78,
+        Dewgong: 87,
+        Hypno: 97,
+        Kangaskhan: 115,
+        Scyther: 123,
+        Ledian: 166,
+        Ariados: 168,
+        Ampharos: 181,
+        Mantine: 226,
+        Houndoom: 229,
+        Sableye: 302,
+        Mawile: 303,
+        Aggron: 306,
+        Manectric: 310,
+        Volbeat: 313,
+        Illumise: 314,
+        Grumpig: 326,
+        Altaria: 334,
+        Zangoose: 335,
+        Banette: 354,
+        Tropius: 357,
+        Absol: 359,
+        Glalie: 362,
+        Dudunsparce: 982
+    };
     const moveMeta = {
         'Cut': ['bug', 'physical'],
         'Covet': ['fairy', 'physical'],
@@ -242,7 +272,9 @@
         tuningGrid.innerHTML = tuningItems.map(function (item) {
             return renderCard(item, false);
         }).join('');
-        pokemonGrid.innerHTML = data.pokemon.map(pokemonCard).join('');
+        pokemonGrid.innerHTML = data.pokemon.slice().sort(function (left, right) {
+            return (pokemonDexOrder[left.name] || Number.MAX_SAFE_INTEGER) - (pokemonDexOrder[right.name] || Number.MAX_SAFE_INTEGER);
+        }).map(pokemonCard).join('');
 
         featuredGrid.parentElement.hidden = featuredItems.length === 0;
         tuningGrid.parentElement.hidden = tuningItems.length === 0;

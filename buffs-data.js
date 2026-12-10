@@ -192,6 +192,15 @@
             ]
         },
         {
+            "name": "Dewgong",
+            "sprite": "images/teams/pokemon/dewgong.png",
+            "tags": ["stats"],
+            "changes": [
+                "Attack 70 → 50",
+                "Special Attack 70 → 100"
+            ]
+        },
+        {
             "name": "Kangaskhan",
             "sprite": "images/teams/pokemon/kangaskhan.png",
             "tags": ["ability"],
