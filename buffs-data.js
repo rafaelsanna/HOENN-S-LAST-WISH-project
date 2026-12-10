@@ -239,6 +239,14 @@
             ]
         },
         {
+            "name": "Kingler",
+            "sprite": "images/teams/pokemon/kingler.png",
+            "tags": ["stats"],
+            "changes": [
+                "HP 55 → 75"
+            ]
+        },
+        {
             "name": "Noctowl",
             "sprite": "images/teams/pokemon/noctowl.png",
             "tags": ["type", "stats"],
@@ -462,6 +470,17 @@
             "changes": [
                 "Attack 70 → 40",
                 "Special Attack 70 → 100"
+            ]
+        },
+        {
+            "name": "Armaldo",
+            "sprite": "images/teams/pokemon/armaldo.png",
+            "tags": ["stats", "ability"],
+            "changes": [
+                "Speed 45 → 65",
+                "Special Attack 70 → 50",
+                "Second Ability: None → Swift Swim",
+                "Hidden Ability: Swift Swim → Tough Claws"
             ]
         },
         {
