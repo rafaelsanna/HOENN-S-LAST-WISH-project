@@ -169,6 +169,7 @@
     "pokemon": [
         {
             "name": "Butterfree",
+            "sprite": "images/teams/pokemon/butterfree.png",
             "tags": ["ability"],
             "changes": [
                 "Second Ability None → Swarm"
@@ -176,6 +177,7 @@
         },
         {
             "name": "Beedrill",
+            "sprite": "images/teams/pokemon/beedrill.png",
             "tags": ["ability"],
             "changes": [
                 "Adaptability added as an Ability"
@@ -203,6 +205,7 @@
         },
         {
             "name": "Hypno",
+            "sprite": "images/teams/pokemon/hypno.png",
             "tags": ["ability"],
             "changes": [
                 "Hidden Ability: Inner Focus → Psychic Surge"
@@ -219,6 +222,7 @@
         },
         {
             "name": "Dudunsparce",
+            "sprite": "images/teams/pokemon/dudunsparce.png",
             "tags": ["type"],
             "typesBefore": ["normal"],
             "typesAfter": ["ground", "flying"],
@@ -249,6 +253,7 @@
         },
         {
             "name": "Banette",
+            "sprite": "images/teams/pokemon/banette.png",
             "tags": ["ability"],
             "changes": [
                 "Frisk → Prankster"
@@ -265,6 +270,7 @@
         },
         {
             "name": "Glalie",
+            "sprite": "images/teams/pokemon/glalie.png",
             "tags": ["ability"],
             "changes": [
                 "Inner Focus → Refrigerate"
@@ -272,6 +278,7 @@
         },
         {
             "name": "Ledian",
+            "sprite": "images/teams/pokemon/ledian.png",
             "tags": ["type", "stats", "ability"],
             "typesBefore": ["bug", "flying"],
             "typesAfter": ["bug", "fighting"],
@@ -306,6 +313,7 @@
         },
         {
             "name": "Illumise",
+            "sprite": "images/teams/pokemon/illumise.png",
             "tags": ["type", "stats", "ability"],
             "typesBefore": ["bug"],
             "typesAfter": ["bug", "fairy"],
