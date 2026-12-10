@@ -410,6 +410,24 @@
             ]
         },
         {
+            "name": "Lunatone",
+            "sprite": "images/teams/pokemon/lunatone.png",
+            "tags": ["stats"],
+            "changes": [
+                "Attack 55 → 45",
+                "Special Attack 95 → 105"
+            ]
+        },
+        {
+            "name": "Solrock",
+            "sprite": "images/teams/pokemon/solrock.png",
+            "tags": ["stats"],
+            "changes": [
+                "Attack 95 → 105",
+                "Special Attack 55 → 45"
+            ]
+        },
+        {
             "name": "Rapidash",
             "sprite": "images/teams/pokemon/rapidash.png",
             "tags": ["stats"],
