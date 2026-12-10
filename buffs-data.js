@@ -399,6 +399,17 @@
             ]
         },
         {
+            "name": "Castform",
+            "sprite": "images/teams/pokemon/castform.png",
+            "tags": ["stats"],
+            "changes": [
+                "Weather forms redistribute stats while preserving the 420 BST",
+                "Sunny: HP 70 → 40, Attack 70 → 100, Speed 70 → 40, Special Attack 70 → 100",
+                "Rainy: Attack 70 → 40, Defense 70 → 40, Speed 70 → 100, Special Defense 70 → 100",
+                "Snowy: Attack 70 → 40, Defense 70 → 40, Speed 70 → 100, Special Attack 70 → 100"
+            ]
+        },
+        {
             "name": "Rapidash",
             "sprite": "images/teams/pokemon/rapidash.png",
             "tags": ["stats"],

@@ -65,6 +65,7 @@
         Zangoose: 335,
         Banette: 354,
         Kecleon: 352,
+        Castform: 351,
         Tropius: 357,
         Absol: 359,
         Glalie: 362,
