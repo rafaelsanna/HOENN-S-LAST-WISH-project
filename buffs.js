@@ -55,6 +55,7 @@
         Ariados: 168,
         Ampharos: 181,
         Sudowoodo: 185,
+        Wailord: 321,
         Mantine: 226,
         Delibird: 225,
         Octillery: 224,

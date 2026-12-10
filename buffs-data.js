@@ -304,6 +304,17 @@
             ]
         },
         {
+            "name": "Wailord",
+            "sprite": "images/teams/pokemon/wailord.png",
+            "tags": ["stats", "ability"],
+            "changes": [
+                "Attack 90 → 60",
+                "Defense 45 → 60",
+                "Special Defense 45 → 60",
+                "Second Ability: Oblivious → Thick Fat"
+            ]
+        },
+        {
             "name": "Sudowoodo",
             "sprite": "images/teams/pokemon/sudowoodo.png",
             "tags": ["type", "stats"],
