@@ -40,6 +40,7 @@
         Parasect: 47,
         Victreebel: 71,
         Rapidash: 78,
+        "Farfetch'd": 83,
         Dewgong: 87,
         Kingler: 99,
         Hypno: 97,

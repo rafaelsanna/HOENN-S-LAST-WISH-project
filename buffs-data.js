@@ -494,6 +494,14 @@
             ]
         },
         {
+            "name": "Farfetch'd",
+            "sprite": "images/teams/pokemon/farfetchd.png",
+            "tags": ["stats"],
+            "changes": [
+                "Speed 60 → 80"
+            ]
+        },
+        {
             "name": "Dudunsparce",
             "sprite": "images/teams/pokemon/dudunsparce.png",
             "tags": ["type"],
