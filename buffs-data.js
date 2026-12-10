@@ -304,6 +304,17 @@
             ]
         },
         {
+            "name": "Sudowoodo",
+            "sprite": "images/teams/pokemon/sudowoodo.png",
+            "tags": ["type", "stats"],
+            "typesBefore": ["rock"],
+            "typesAfter": ["rock", "grass"],
+            "changes": [
+                "HP 70 → 90",
+                "Type Rock → Rock / Grass"
+            ]
+        },
+        {
             "name": "Sableye",
             "sprite": "images/teams/pokemon/sableye.png",
             "tags": ["stats"],

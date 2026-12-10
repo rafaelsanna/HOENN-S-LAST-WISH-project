@@ -54,6 +54,7 @@
         Ledian: 166,
         Ariados: 168,
         Ampharos: 181,
+        Sudowoodo: 185,
         Mantine: 226,
         Delibird: 225,
         Octillery: 224,
