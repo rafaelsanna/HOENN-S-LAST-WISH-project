@@ -101,6 +101,7 @@
         Victreebel: ['35:SNAP_TRAP', '42:SLUDGE_BOMB', '46:STRENGTH_SAP', '55:SLUDGE_WAVE'],
         Kingler: ['45:HAMMER_ARM'],
         Rapidash: ['40:TEMPER_FLARE', '45:HIGH_HORSEPOWER', '52:MEGAHORN', '60:JUMP_KICK'],
+        "Farfetch'd": ['63:SACRED_SWORD', '70:CEASELESS_EDGE'],
         Scyther: ['34:BUG_BITE'],
         Noctowl: ['45:SKY_ATTACK', '50:PSYCHIC', '60:HURRICANE'],
         Sunflora: ['0:FIRE_SPIN', '34:MYSTICAL_FIRE', '49:WEATHER_BALL', '60:OVERHEAT'],
