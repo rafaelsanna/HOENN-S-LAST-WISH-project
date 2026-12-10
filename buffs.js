@@ -15,6 +15,8 @@
     const featuredStat = document.getElementById('buff-stat-featured');
     const pokemonStat = document.getElementById('buff-stat-pokemon');
     const filterButtons = Array.from(document.querySelectorAll('[data-buff-filter]'));
+    const panelLinks = Array.from(document.querySelectorAll('[data-buffs-panel-link]'));
+    const panelElements = Array.from(document.querySelectorAll('[data-buffs-panel]'));
     if (!featuredGrid || !tuningGrid || !pokemonGrid || !emptyState || !searchInput || !resultCount) return;
 
     const tagLabels = {
@@ -23,7 +25,8 @@
         accuracy: 'Accuracy',
         type: 'Type',
         pp: 'PP',
-        stats: 'Stats'
+        stats: 'Stats',
+        ability: 'Ability'
     };
     const moveMeta = {
         'Cut': ['bug', 'physical'],
@@ -196,15 +199,16 @@
 
     function pokemonCard(item) {
         const sprite = item.sprite ? '<img class="pokemon-buff-sprite" src="' + escapeHtml(item.sprite) + '" alt="' + escapeHtml(item.name) + '">' : '<span class="pokemon-buff-sprite-fallback" aria-hidden="true">✦</span>';
-        return '<article class="pokemon-buff-card">' +
-            '<div class="pokemon-buff-card-top">' + sprite + '<div><p class="buff-card-eyebrow">Obtainable Pokémon</p><h3>' + escapeHtml(item.name) + '</h3></div><span class="buff-card-mark" aria-hidden="true">✦</span></div>' +
+        const typeChange = item.typesBefore && item.typesAfter ?
             '<div class="pokemon-buff-type-change">' +
                 '<div><span class="pokemon-buff-type-label">Before</span>' + pokemonTypesHtml(item.typesBefore, 'Original typing') + '</div>' +
                 '<span class="pokemon-buff-type-arrow" aria-hidden="true">→</span>' +
                 '<div><span class="pokemon-buff-type-label">HLW</span>' + pokemonTypesHtml(item.typesAfter, "Hoenn's Last Wish typing") + '</div>' +
-            '</div>' +
+            '</div>' : '';
+        return '<article class="pokemon-buff-card">' +
+            '<div class="pokemon-buff-card-top">' + sprite + '<div><h3>' + escapeHtml(item.name) + '</h3></div><span class="buff-card-mark" aria-hidden="true">✦</span></div>' +
+            typeChange +
             '<div class="buff-tags">' + tagsHtml(item.tags) + '</div>' +
-            '<p class="buff-card-summary">' + escapeHtml(item.summary) + '</p>' +
             changesHtml(item.changes) +
             '</article>';
     }
@@ -262,4 +266,32 @@
 
     searchInput.addEventListener('input', render);
     render();
+
+    function showPanel(panelId, updateHash) {
+        panelElements.forEach(function (panel) {
+            panel.hidden = panel.dataset.buffsPanel !== panelId;
+        });
+        panelLinks.forEach(function (link) {
+            const isActive = link.dataset.buffsPanelLink === panelId;
+            link.classList.toggle('active', isActive);
+            link.setAttribute('aria-current', isActive ? 'page' : 'false');
+        });
+        if (updateHash) {
+            history.replaceState(null, '', '#' + panelId);
+        }
+    }
+
+    panelLinks.forEach(function (link) {
+        link.addEventListener('click', function (event) {
+            event.preventDefault();
+            showPanel(link.dataset.buffsPanelLink, true);
+        });
+    });
+
+    const requestedPanel = window.location.hash.slice(1);
+    showPanel(requestedPanel === 'pokemon-buffs' || requestedPanel === 'move-buffs' ? requestedPanel : '', false);
+    window.addEventListener('hashchange', function () {
+        const panel = window.location.hash.slice(1);
+        showPanel(panel === 'pokemon-buffs' || panel === 'move-buffs' ? panel : '', false);
+    });
 }());

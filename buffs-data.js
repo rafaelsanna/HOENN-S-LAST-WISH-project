@@ -168,16 +168,117 @@
     ],
     "pokemon": [
         {
-            "name": "Volbeat",
-            "sprite": "images/teams/pokemon/volbeat.png",
-            "tags": ["type", "stats"],
-            "typesBefore": ["bug"],
-            "typesAfter": ["bug", "electric"],
-            "summary": "A special-oriented identity and an Electric typing give Volbeat a real niche.",
+            "name": "Butterfree",
+            "tags": ["ability"],
             "changes": [
-                "Type Bug → Bug / Electric",
-                "Special Attack 47 → 90",
-                "Ability Illuminate → Volt Absorb"
+                "Second Ability None → Swarm"
+            ]
+        },
+        {
+            "name": "Beedrill",
+            "tags": ["ability"],
+            "changes": [
+                "Adaptability added as an Ability"
+            ]
+        },
+        {
+            "name": "Golduck",
+            "sprite": "images/teams/pokemon/golduck.png",
+            "tags": ["type", "stats"],
+            "typesBefore": ["water"],
+            "typesAfter": ["water", "psychic"],
+            "changes": [
+                "Type Water → Water / Psychic",
+                "Attack 82 → 95",
+                "Speed 85 → 102"
+            ]
+        },
+        {
+            "name": "Grumpig",
+            "sprite": "images/teams/pokemon/grumpig.png",
+            "tags": ["ability"],
+            "changes": [
+                "Hidden Ability: Gluttony → Psychic Surge"
+            ]
+        },
+        {
+            "name": "Hypno",
+            "tags": ["ability"],
+            "changes": [
+                "Hidden Ability: Inner Focus → Psychic Surge"
+            ]
+        },
+        {
+            "name": "Mantine",
+            "sprite": "images/teams/pokemon/mantine.png",
+            "tags": ["stats", "ability"],
+            "changes": [
+                "Defense 70 → 105",
+                "Water Veil → Water Bubble"
+            ]
+        },
+        {
+            "name": "Dudunsparce",
+            "tags": ["type"],
+            "typesBefore": ["normal"],
+            "typesAfter": ["ground", "flying"],
+            "changes": [
+                "Type Normal → Ground / Flying"
+            ]
+        },
+        {
+            "name": "Altaria",
+            "sprite": "images/teams/pokemon/altaria.png",
+            "tags": ["type", "ability"],
+            "typesBefore": ["dragon", "flying"],
+            "typesAfter": ["dragon", "fairy"],
+            "changes": [
+                "Type Dragon / Flying → Dragon / Fairy",
+                "Pixilate added to the Swablu line"
+            ]
+        },
+        {
+            "name": "Zangoose",
+            "sprite": "images/teams/pokemon/zangoose.png",
+            "tags": ["stats", "ability"],
+            "changes": [
+                "Speed 90 → 100",
+                "Tough Claws added as an Ability",
+                "Toxic Boost featured on the Champion's set"
+            ]
+        },
+        {
+            "name": "Banette",
+            "tags": ["ability"],
+            "changes": [
+                "Frisk → Prankster"
+            ]
+        },
+        {
+            "name": "Absol",
+            "sprite": "images/teams/pokemon/absol.png",
+            "tags": ["stats", "ability"],
+            "changes": [
+                "Speed 75 → 95",
+                "Super Luck → Magic Bounce"
+            ]
+        },
+        {
+            "name": "Glalie",
+            "tags": ["ability"],
+            "changes": [
+                "Inner Focus → Refrigerate"
+            ]
+        },
+        {
+            "name": "Ledian",
+            "tags": ["type", "stats", "ability"],
+            "typesBefore": ["bug", "flying"],
+            "typesAfter": ["bug", "fighting"],
+            "changes": [
+                "Type Bug / Flying → Bug / Fighting",
+                "Attack 35 → 110",
+                "Early Bird → Guts"
             ]
         },
         {
@@ -186,143 +287,32 @@
             "tags": ["type", "stats"],
             "typesBefore": ["steel", "rock"],
             "typesAfter": ["steel"],
-            "summary": "Aggron becomes a pure Steel physical wall, with a better Special Defense profile to support its role.",
             "changes": [
                 "Type Steel / Rock → Steel",
-                "Special Defense 60 → 80",
-                "Special Attack 60 → 40 as a physical-tank trade-off"
+                "Special Defense 60 → 80"
             ]
         },
         {
-            "name": "Ledian",
-            "tags": ["type", "stats"],
-            "typesBefore": ["bug", "flying"],
-            "typesAfter": ["bug", "fighting"],
-            "summary": "Ledian trades its famously weak Attack for a physical Fighting presence that matches its new typing.",
+            "name": "Volbeat",
+            "sprite": "images/teams/pokemon/volbeat.png",
+            "tags": ["type", "stats", "ability"],
+            "typesBefore": ["bug"],
+            "typesAfter": ["bug", "electric"],
             "changes": [
-                "Type Bug / Flying → Bug / Fighting",
-                "Attack 35 → 110",
-                "Ability Early Bird → Guts"
-            ]
-        },
-        {
-            "name": "Granbull",
-            "sprite": "images/teams/pokemon/granbull.png",
-            "tags": ["type"],
-            "typesBefore": ["fairy"],
-            "typesAfter": ["fire", "fighting"],
-            "summary": "Granbull gets a more aggressive Fire/Fighting identity that fits its physical presence.",
-            "changes": [
-                "Type Fairy → Fire / Fighting"
-            ]
-        },
-        {
-            "name": "Numel",
-            "tags": ["type"],
-            "typesBefore": ["fire", "ground"],
-            "typesAfter": ["water"],
-            "summary": "Numel is reimagined as a Water-type option, opening a very different early-game path.",
-            "changes": [
-                "Type Fire / Ground → Water"
-            ]
-        },
-        {
-            "name": "Cacturne",
-            "sprite": "images/teams/pokemon/cacturne.png",
-            "tags": ["type", "stats"],
-            "typesBefore": ["grass", "dark"],
-            "typesAfter": ["ice", "dark"],
-            "summary": "Cacturne becomes a sturdier Ice/Dark attacker with a snow-focused ability package.",
-            "changes": [
-                "Type Grass / Dark → Ice / Dark",
-                "HP 70 → 85",
-                "Sand Veil replaced by Ice Body, Snow Cloak and Refrigerate"
-            ]
-        },
-        {
-            "name": "Swablu",
-            "tags": ["type"],
-            "typesBefore": ["normal", "flying"],
-            "typesAfter": ["fairy", "flying"],
-            "summary": "Swablu gains a Fairy identity before evolving into the reworked Altaria line.",
-            "changes": [
-                "Type Normal / Flying → Fairy / Flying",
-                "Pixilate added as an ability"
-            ]
-        },
-        {
-            "name": "Altaria",
-            "sprite": "images/teams/pokemon/altaria.png",
-            "tags": ["type"],
-            "typesBefore": ["dragon", "flying"],
-            "typesAfter": ["dragon", "fairy"],
-            "summary": "Altaria keeps its Dragon side while gaining the Fairy typing that better defines its role.",
-            "changes": [
-                "Type Dragon / Flying → Dragon / Fairy",
-                "Pixilate added as an ability"
-            ]
-        },
-        {
-            "name": "Salamence",
-            "sprite": "images/teams/pokemon/salamence.png",
-            "tags": ["type"],
-            "typesBefore": ["dragon", "flying"],
-            "typesAfter": ["dragon", "steel"],
-            "summary": "Salamence exchanges its Flying typing for Steel, giving the obtainable form a distinctive defensive angle.",
-            "changes": [
-                "Type Dragon / Flying → Dragon / Steel"
-            ]
-        },
-        {
-            "name": "Vileplume",
-            "sprite": "images/teams/pokemon/vileplume.png",
-            "tags": ["type", "stats"],
-            "typesBefore": ["grass", "poison"],
-            "typesAfter": ["grass", "fairy"],
-            "summary": "Vileplume gains a Fairy typing and a faster profile, helping it compete beyond a single status role.",
-            "changes": [
-                "Type Grass / Poison → Grass / Fairy",
-                "Speed 50 → 80",
-                "Special Defense 90 → 100"
-            ]
-        },
-        {
-            "name": "Seviper",
-            "sprite": "images/teams/pokemon/seviper.png",
-            "tags": ["type", "stats"],
-            "typesBefore": ["poison"],
-            "typesAfter": ["ground", "electric"],
-            "summary": "Seviper becomes a Ground/Electric attacker with stronger defensive stats and a new immunity angle.",
-            "changes": [
-                "Type Poison → Ground / Electric",
-                "Defense 60 → 80",
-                "Special Defense 60 → 80",
-                "Earth Eater added as an ability"
-            ]
-        },
-        {
-            "name": "Delcatty",
-            "sprite": "images/teams/pokemon/delcatty.png",
-            "tags": ["type", "stats"],
-            "typesBefore": ["normal"],
-            "typesAfter": ["normal", "steel"],
-            "summary": "Delcatty gains Steel traits and a much more threatening physical profile instead of fading after the early game.",
-            "changes": [
-                "Type Normal → Normal / Steel",
-                "Attack 65 → 95",
-                "Speed 70 → 110"
+                "Type Bug → Bug / Electric",
+                "Special Attack 47 → 90",
+                "Illuminate → Volt Absorb"
             ]
         },
         {
             "name": "Illumise",
-            "tags": ["type", "stats"],
+            "tags": ["type", "stats", "ability"],
             "typesBefore": ["bug"],
             "typesAfter": ["bug", "fairy"],
-            "summary": "Illumise gets a Fairy typing and a special-attacking direction that separates it from Volbeat.",
             "changes": [
                 "Type Bug → Bug / Fairy",
                 "Special Attack 73 → 90",
-                "Sweet Veil replaces Oblivious"
+                "Oblivious → Sweet Veil"
             ]
         }
     ],

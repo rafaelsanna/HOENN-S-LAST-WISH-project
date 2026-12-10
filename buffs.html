@@ -6,7 +6,7 @@
     <title>Buffs - Pokémon: Hoenn's Last Wish</title>
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
     <link rel="icon" type="image/png" href="images/favicon.png">
-    <link rel="stylesheet" href="style.css?v=buffs-page-2">
+    <link rel="stylesheet" href="style.css?v=buffs-page-3">
     <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;700&family=Tiny5&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
@@ -48,7 +48,7 @@
             </a>
             <p class="buffs-kicker">THE HOENN'S LAST WISH REBALANCE</p>
             <h1>Buffs</h1>
-            <p>Alongside its carefully designed Wish Forms, Hoenn's Last Wish also buffs moves and Pokémon to make the adventure more enjoyable and fun — especially by giving weaker and less-used Pokémon a real chance to shine.</p>
+            <p>Move reworks and obtainable Pokémon buffs from Hoenn's Last Wish.</p>
             <div class="buffs-stats" aria-label="Buffs summary">
                 <div class="buff-stat"><strong id="buff-stat-total">0</strong><span>moves tracked</span></div>
                 <div class="buff-stat"><strong id="buff-stat-featured">0</strong><span>headline reworks</span></div>
@@ -57,32 +57,30 @@
         </section>
 
         <section class="buffs-content" aria-labelledby="buffs-content-title">
-            <div class="buffs-intro">
+            <div class="buffs-intro buffs-intro-choice">
                 <div>
-                    <p class="buffs-section-label">WHAT CHANGED?</p>
-                    <h2 id="buffs-content-title">A better chance to shine</h2>
+                    <p class="buffs-section-label">BUFFS</p>
+                    <h2 id="buffs-content-title">Choose a category</h2>
                 </div>
-                <p>Browse the move and Pokémon changes that make Hoenn's Last Wish more enjoyable, with special attention to weaker and less-used options. Wish Forms remain documented in the WishDex.</p>
             </div>
 
             <nav class="buffs-switcher" aria-label="Choose a Buffs section">
-                <a href="#pokemon-buffs" class="buffs-switcher-link buffs-switcher-link-pokemon"><span>Pokémon Buffs</span><small>13 obtainable reworks</small></a>
-                <a href="#move-buffs" class="buffs-switcher-link buffs-switcher-link-moves"><span>Move Buffs</span><small>All move changes</small></a>
+                <a href="#pokemon-buffs" data-buffs-panel-link="pokemon-buffs" class="buffs-switcher-link buffs-switcher-link-pokemon"><i class="fas fa-paw" aria-hidden="true"></i><span>Pokémon Buffs</span><small>16 obtainable reworks</small></a>
+                <a href="#move-buffs" data-buffs-panel-link="move-buffs" class="buffs-switcher-link buffs-switcher-link-moves"><i class="fas fa-arrow-up" aria-hidden="true"></i><span>Move Buffs</span><small>All move changes</small></a>
             </nav>
 
-            <section id="pokemon-buffs" class="buffs-list-section buffs-pokemon-section">
+            <section id="pokemon-buffs" data-buffs-panel="pokemon-buffs" class="buffs-list-section buffs-pokemon-section" hidden>
                 <div class="buffs-list-heading">
                     <div>
                         <p class="buffs-section-label">POKÉMON BUFFS</p>
-                        <h2>More Pokémon worth using</h2>
+                        <h2>Pokémon Buffs</h2>
                     </div>
                     <span class="buffs-heading-spark" aria-hidden="true">✦</span>
                 </div>
-                <p class="buffs-list-description">These are obtainable Pokémon with updated typings, abilities, or base stats. Wish Forms are not repeated here because they already have their own WishDex entries.</p>
                 <div id="pokemon-buff-grid" class="pokemon-buff-grid"></div>
             </section>
 
-            <div class="buffs-toolbar">
+            <div class="buffs-toolbar" data-buffs-panel="move-buffs" hidden>
                 <label class="buff-search">
                     <i class="fas fa-search" aria-hidden="true"></i>
                     <span class="sr-only">Search buffed moves</span>
@@ -99,22 +97,22 @@
                 <p id="buff-result-count" class="buff-result-count" aria-live="polite"></p>
             </div>
 
-            <section id="move-buffs" class="buffs-list-section">
+            <section id="move-buffs" data-buffs-panel="move-buffs" class="buffs-list-section" hidden>
                 <div class="buffs-list-heading">
                     <div>
                         <p class="buffs-section-label">FEATURED</p>
-                        <h2>Reworks worth knowing</h2>
+                        <h2>Featured Move Buffs</h2>
                     </div>
                     <span class="buffs-heading-spark" aria-hidden="true">✦</span>
                 </div>
                 <div id="buff-featured-grid" class="buff-card-grid"></div>
             </section>
 
-            <section class="buffs-list-section">
+            <section data-buffs-panel="move-buffs" class="buffs-list-section" hidden>
                 <div class="buffs-list-heading">
                     <div>
                         <p class="buffs-section-label">MOVE TUNING</p>
-                        <h2>Power and precision pass</h2>
+                        <h2>Move Buffs</h2>
                     </div>
                     <span class="buffs-heading-spark" aria-hidden="true">✦</span>
                 </div>
@@ -140,7 +138,7 @@
     </footer>
 
     <script src="script.js"></script>
-    <script src="buffs-data.js?v=buffs-data-3"></script>
-    <script src="buffs.js?v=buffs-ui-3"></script>
+    <script src="buffs-data.js?v=buffs-data-4"></script>
+    <script src="buffs.js?v=buffs-ui-4"></script>
 </body>
 </html>

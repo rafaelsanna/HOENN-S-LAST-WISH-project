@@ -293,20 +293,16 @@ nav {
 /* Button Row */
 .button-row {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     justify-content: center;
     align-items: center;
     gap: 1rem;
-    width: min(100%, 1040px);
+    width: min(100%, 1120px);
     margin: 0 auto;
 }
 
 .button-row-secondary {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1rem;
-    width: min(100%, 520px);
-    margin: 1rem auto 0;
+    display: none;
 }
 
 .cta-button, .discord-button, .youtube-button, .wishdex-button, .teams-button, .credits-button {
@@ -4366,7 +4362,8 @@ header nav {
 }
 
 .buffs-switcher-link:hover,
-.buffs-switcher-link:focus-visible {
+.buffs-switcher-link:focus-visible,
+.buffs-switcher-link.active {
     border-color: #c486dc;
     background: #2d2d2d;
     color: #ffffff;
@@ -4376,6 +4373,11 @@ header nav {
 .buffs-switcher-link span {
     font-family: 'Tiny5', 'Oxanium', cursive;
     font-size: 1.05rem;
+}
+
+.buffs-switcher-link > i {
+    margin-bottom: 0.2rem;
+    font-size: 1.15rem;
 }
 
 .buffs-switcher-link small {
@@ -4641,6 +4643,7 @@ header nav {
 .buff-tag-accuracy { background: rgba(74, 144, 226, 0.3); }
 .buff-tag-type { background: rgba(39, 174, 96, 0.28); }
 .buff-tag-stats { background: rgba(74, 144, 226, 0.24); }
+.buff-tag-ability { background: rgba(241, 196, 15, 0.24); }
 .buff-tag-pp { background: rgba(241, 196, 15, 0.24); }
 .buff-tag-rework { background: rgba(155, 89, 182, 0.38); }
 
@@ -5087,8 +5090,8 @@ body.light-mode .buffs-teaser p {
 }
 
 @media (min-width: 769px) {
-    /* The extra Buffs CTA adds a third desktop button row. */
+    /* Keep all hero links in a balanced two-row, five-column grid. */
     .hero-content-overlay {
-        top: 80%;
+        top: 79%;
     }
 }
