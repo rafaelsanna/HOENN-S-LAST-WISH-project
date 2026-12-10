@@ -62,8 +62,25 @@
                     <p class="buffs-section-label">WHAT CHANGED?</p>
                     <h2 id="buffs-content-title">A better chance to shine</h2>
                 </div>
-                <p>Browse the move and Pokémon changes that make Hoenn's Last Wish more enjoyable, with special attention to weaker and less-used options. Search or filter the move list, then explore the obtainable Pokémon reworks below. Wish Forms remain documented in the WishDex.</p>
+                <p>Browse the move and Pokémon changes that make Hoenn's Last Wish more enjoyable, with special attention to weaker and less-used options. Wish Forms remain documented in the WishDex.</p>
             </div>
+
+            <nav class="buffs-switcher" aria-label="Choose a Buffs section">
+                <a href="#pokemon-buffs" class="buffs-switcher-link buffs-switcher-link-pokemon"><span>Pokémon Buffs</span><small>13 obtainable reworks</small></a>
+                <a href="#move-buffs" class="buffs-switcher-link buffs-switcher-link-moves"><span>Move Buffs</span><small>All move changes</small></a>
+            </nav>
+
+            <section id="pokemon-buffs" class="buffs-list-section buffs-pokemon-section">
+                <div class="buffs-list-heading">
+                    <div>
+                        <p class="buffs-section-label">POKÉMON BUFFS</p>
+                        <h2>More Pokémon worth using</h2>
+                    </div>
+                    <span class="buffs-heading-spark" aria-hidden="true">✦</span>
+                </div>
+                <p class="buffs-list-description">These are obtainable Pokémon with updated typings, abilities, or base stats. Wish Forms are not repeated here because they already have their own WishDex entries.</p>
+                <div id="pokemon-buff-grid" class="pokemon-buff-grid"></div>
+            </section>
 
             <div class="buffs-toolbar">
                 <label class="buff-search">
@@ -82,7 +99,7 @@
                 <p id="buff-result-count" class="buff-result-count" aria-live="polite"></p>
             </div>
 
-            <section class="buffs-list-section">
+            <section id="move-buffs" class="buffs-list-section">
                 <div class="buffs-list-heading">
                     <div>
                         <p class="buffs-section-label">FEATURED</p>
@@ -102,18 +119,6 @@
                     <span class="buffs-heading-spark" aria-hidden="true">✦</span>
                 </div>
                 <div id="buff-tuning-grid" class="buff-card-grid buff-card-grid-compact"></div>
-            </section>
-
-            <section class="buffs-list-section buffs-pokemon-section">
-                <div class="buffs-list-heading">
-                    <div>
-                        <p class="buffs-section-label">POKÉMON BUFFS</p>
-                        <h2>More Pokémon worth using</h2>
-                    </div>
-                    <span class="buffs-heading-spark" aria-hidden="true">✦</span>
-                </div>
-                <p class="buffs-list-description">These are obtainable Pokémon with updated typings, abilities, or base stats. Wish Forms are not repeated here because they already have their own WishDex entries.</p>
-                <div id="pokemon-buff-grid" class="pokemon-buff-grid"></div>
             </section>
 
             <div id="buffs-empty" class="buffs-empty" hidden>

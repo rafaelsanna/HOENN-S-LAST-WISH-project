@@ -4345,6 +4345,52 @@ header nav {
     line-height: 1.6;
 }
 
+.buffs-switcher {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+    margin: 1.5rem 0 0;
+}
+
+.buffs-switcher-link {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    padding: 0.9rem 1rem;
+    border: 1px solid #5a5a5a;
+    border-radius: 10px;
+    background: #242424;
+    color: #ffffff;
+    text-decoration: none;
+    transition: border-color 0.2s ease, transform 0.2s ease, background 0.2s ease;
+}
+
+.buffs-switcher-link:hover,
+.buffs-switcher-link:focus-visible {
+    border-color: #c486dc;
+    background: #2d2d2d;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.buffs-switcher-link span {
+    font-family: 'Tiny5', 'Oxanium', cursive;
+    font-size: 1.05rem;
+}
+
+.buffs-switcher-link small {
+    color: #bcbcbc;
+    font-size: 0.78rem;
+}
+
+.buffs-switcher-link-pokemon span {
+    color: #7fd49a;
+}
+
+.buffs-switcher-link-moves span {
+    color: #c486dc;
+}
+
 .buffs-toolbar {
     display: grid;
     grid-template-columns: minmax(220px, 1fr) auto;
@@ -4799,6 +4845,16 @@ body.light-mode .buff-card-summary {
     color: #3c4653;
 }
 
+body.light-mode .buffs-switcher-link {
+    border-color: #cdd2dc;
+    background: #ffffff;
+    color: #2c3e50;
+}
+
+body.light-mode .buffs-switcher-link small {
+    color: #5d6875;
+}
+
 body.light-mode .buffs-content {
     border-color: #d8dce5;
     background: #ffffff;
@@ -4854,6 +4910,10 @@ body.light-mode .buff-change-list li {
     .buffs-intro {
         grid-template-columns: 1fr;
         gap: 0.75rem;
+    }
+
+    .buffs-switcher {
+        grid-template-columns: 1fr;
     }
 
     .buffs-toolbar {
