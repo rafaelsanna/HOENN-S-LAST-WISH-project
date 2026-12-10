@@ -201,6 +201,18 @@
             ]
         },
         {
+            "name": "Noctowl",
+            "sprite": "images/teams/pokemon/noctowl.png",
+            "tags": ["type", "stats"],
+            "typesBefore": ["normal", "flying"],
+            "typesAfter": ["dark", "flying"],
+            "changes": [
+                "Type Normal / Flying → Dark / Flying",
+                "Defense 50 → 65",
+                "Special Attack 86 → 100"
+            ]
+        },
+        {
             "name": "Kangaskhan",
             "sprite": "images/teams/pokemon/kangaskhan.png",
             "tags": ["ability"],

@@ -36,6 +36,7 @@
         Rapidash: 78,
         Dewgong: 87,
         Hypno: 97,
+        Noctowl: 164,
         Kangaskhan: 115,
         Scyther: 123,
         Ledian: 166,
