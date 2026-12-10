@@ -91,6 +91,8 @@
     };
     const pokemonLearnsetBuffs = {
         Butterfree: ['1:STRUGGLE_BUG', '38:PSYCHIC', '55:SPORE'],
+        Beedrill: ['55:FIRST_IMPRESSION'],
+        Fearow: ['50:DOUBLE_EDGE', '60:BRAVE_BIRD'],
         Raichu: ['30:NASTY_PLOT', '50:THUNDER'],
         Sandslash: ['0:SPIKES'],
         Golduck: ['34:PSYCHIC', '38:FLIP_TURN', '47:NASTY_PLOT', '50:FOCUS_BLAST'],
