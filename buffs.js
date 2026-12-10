@@ -30,6 +30,7 @@
         'Bide': ['normal', 'physical'],
         'Constrict': ['normal', 'physical'],
         'Odor Sleuth': ['normal', 'status'],
+        'Foresight': ['normal', 'status'],
         'Spite': ['ghost', 'status'],
         'Grudge': ['ghost', 'status'],
         'Mega Punch': ['normal', 'physical'],

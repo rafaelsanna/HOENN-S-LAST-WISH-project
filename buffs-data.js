@@ -88,9 +88,22 @@
                 "rework"
             ],
             "eyebrow": "Battle information",
-            "summary": "Odor Sleuth keeps its anti-evasion and Ghost-busting effect while revealing the target's hidden battle information.",
+            "summary": "Odor Sleuth keeps its anti-evasion and Ghost-busting effect while revealing the target's held item.",
             "changes": [
-                "Reveals held item and Ability",
+                "Reveals the target's held item",
+                "Still ignores evasion",
+                "Still lets Normal- and Fighting-type moves hit Ghosts"
+            ]
+        },
+        {
+            "move": "Foresight",
+            "tags": [
+                "rework"
+            ],
+            "eyebrow": "Battle information",
+            "summary": "Foresight keeps its anti-evasion and Ghost-busting effect while revealing the target's Ability.",
+            "changes": [
+                "Reveals the target's Ability",
                 "Still ignores evasion",
                 "Still lets Normal- and Fighting-type moves hit Ghosts"
             ]
