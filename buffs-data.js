@@ -109,6 +109,35 @@
             ]
         },
         {
+            "move": "Attract",
+            "tags": [
+                "rework",
+                "type"
+            ],
+            "eyebrow": "Infatuation rework",
+            "summary": "Attract now works regardless of the target's gender, so same-gender Pokémon can fall in love too.",
+            "changes": [
+                "Type Normal → Fairy",
+                "Infatuates targets regardless of gender",
+                "Genderless Pokémon remain unaffected"
+            ]
+        },
+        {
+            "move": "Temper Flare",
+            "tags": [
+                "rework",
+                "power",
+                "pp"
+            ],
+            "eyebrow": "Desperation attack",
+            "summary": "Temper Flare is stronger and more reliable while keeping its double-power payoff after a failed move.",
+            "changes": [
+                "Power 75 → 80",
+                "PP 10 → 20",
+                "Power still doubles if the last move failed"
+            ]
+        },
+        {
             "move": "Spite",
             "tags": [
                 "rework",
@@ -484,20 +513,6 @@
             ],
             "changes": [
                 "Type Normal → Steel"
-            ]
-        },
-        {
-            "move": "Attract",
-            "tags": [
-                "rework",
-                "type"
-            ],
-            "eyebrow": "Infatuation rework",
-            "summary": "Attract now works regardless of the target's gender, so same-gender Pokémon can fall in love too.",
-            "changes": [
-                "Type Normal → Fairy",
-                "Infatuates targets regardless of gender",
-                "Genderless Pokémon remain unaffected"
             ]
         },
         {

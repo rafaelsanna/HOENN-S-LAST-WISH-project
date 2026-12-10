@@ -4506,6 +4506,25 @@ header nav {
     font-size: 1.35rem;
 }
 
+.buff-card .buff-move-title.buff-type-normal { color: #c2b98b; }
+.buff-card .buff-move-title.buff-type-fire { color: #f28b45; }
+.buff-card .buff-move-title.buff-type-water { color: #79a7ff; }
+.buff-card .buff-move-title.buff-type-electric { color: #f4d95b; }
+.buff-card .buff-move-title.buff-type-grass { color: #8bd261; }
+.buff-card .buff-move-title.buff-type-ice { color: #9fdfdf; }
+.buff-card .buff-move-title.buff-type-fighting { color: #e06059; }
+.buff-card .buff-move-title.buff-type-poison { color: #c06ac0; }
+.buff-card .buff-move-title.buff-type-ground { color: #e4c978; }
+.buff-card .buff-move-title.buff-type-flying { color: #bca8ff; }
+.buff-card .buff-move-title.buff-type-psychic { color: #ff78a2; }
+.buff-card .buff-move-title.buff-type-bug { color: #b8cc4c; }
+.buff-card .buff-move-title.buff-type-rock { color: #c7b85b; }
+.buff-card .buff-move-title.buff-type-ghost { color: #9d7fc2; }
+.buff-card .buff-move-title.buff-type-dragon { color: #9878ff; }
+.buff-card .buff-move-title.buff-type-dark { color: #b18c78; }
+.buff-card .buff-move-title.buff-type-steel { color: #c6c6dc; }
+.buff-card .buff-move-title.buff-type-fairy { color: #ed9ec3; }
+
 .buff-card-mark {
     color: #f1c40f;
     font-size: 1.15rem;

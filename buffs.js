@@ -75,7 +75,8 @@
         'Recover': ['normal', 'status'],
         'Protect': ['normal', 'status'],
         'Sunny Day': ['fire', 'status'],
-        'Rain Dance': ['water', 'status']
+        'Rain Dance': ['water', 'status'],
+        'Temper Flare': ['fire', 'physical']
     };
     const typeLabels = {
         bug: 'Bug',
@@ -179,7 +180,7 @@
         return '<article class="buff-card' + (featured ? ' buff-card-featured' : '') + '">' +
             '<div class="buff-card-heading">' +
                 '<div><p class="buff-card-eyebrow">' + escapeHtml(eyebrow) + '</p>' +
-                '<h3>' + escapeHtml(item.move) + '</h3></div>' +
+                '<h3 class="buff-move-title buff-type-' + escapeHtml((moveMeta[item.move] || ['normal'])[0]) + '">' + escapeHtml(item.move) + '</h3></div>' +
                 '<span class="buff-card-mark" aria-hidden="true">✦</span>' +
             '</div>' +
             moveMetaHtml(item.move) +
