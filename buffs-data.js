@@ -1,0 +1,1075 @@
+// Data for the Buffed Moves page. Keep this list close to the move changes in the ROM.
+(function () {
+    'use strict';
+
+    window.HLW_BUFFS = {
+    "featured": [
+        {
+            "move": "Cut",
+            "tags": [
+                "power",
+                "type",
+                "accuracy"
+            ],
+            "eyebrow": "HM rework",
+            "summary": "Cut is now a reliable physical Bug-type attack instead of a forgettable Normal-type utility move.",
+            "changes": [
+                "Power 50 → 70",
+                "Type Normal → Bug",
+                "Accuracy 95% → 100%"
+            ]
+        },
+        {
+            "move": "Covet",
+            "tags": [
+                "type"
+            ],
+            "eyebrow": "Item utility",
+            "summary": "Covet keeps its item-stealing identity while joining the Fairy type.",
+            "changes": [
+                "Type Normal → Fairy",
+                "Still steals the target's held item"
+            ]
+        },
+        {
+            "move": "Flash",
+            "tags": [
+                "rework"
+            ],
+            "eyebrow": "Field rework",
+            "summary": "Flash now lights the battlefield for every Pokémon instead of lowering one target's accuracy.",
+            "changes": [
+                "Field effect shared by all battlers",
+                "Moves cannot miss for 5 turns",
+                "No target selection required"
+            ]
+        },
+        {
+            "move": "Meditate",
+            "tags": [
+                "rework"
+            ],
+            "eyebrow": "Stat buff",
+            "summary": "Meditate becomes a compact offensive and defensive setup option.",
+            "changes": [
+                "Raises Attack",
+                "Raises Special Defense"
+            ]
+        },
+        {
+            "move": "Bide",
+            "tags": [
+                "rework",
+                "power"
+            ],
+            "eyebrow": "Variable retaliation",
+            "summary": "Bide now charges for one or two turns, rewarding the longer charge with a stronger release.",
+            "changes": [
+                "1 charge turn: 2× damage received",
+                "2 charge turns: 3× damage received"
+            ]
+        },
+        {
+            "move": "Constrict",
+            "tags": [
+                "power",
+                "rework"
+            ],
+            "eyebrow": "Early-game buff",
+            "summary": "Constrict is no longer a weak gamble: every hit now reliably slows the target.",
+            "changes": [
+                "Power 10 → 40",
+                "Speed -1 chance 10% → 100%"
+            ]
+        },
+        {
+            "move": "Odor Sleuth",
+            "tags": [
+                "rework"
+            ],
+            "eyebrow": "Battle information",
+            "summary": "Odor Sleuth keeps its anti-evasion and Ghost-busting effect while revealing the target's hidden battle information.",
+            "changes": [
+                "Reveals held item and Ability",
+                "Still ignores evasion",
+                "Still lets Normal- and Fighting-type moves hit Ghosts"
+            ]
+        },
+        {
+            "move": "Spite",
+            "tags": [
+                "rework",
+                "pp"
+            ],
+            "eyebrow": "Double-battle buff",
+            "summary": "Spite now applies to both opposing Pokémon, making its PP denial useful in doubles.",
+            "changes": [
+                "Targets both opposing Pokémon",
+                "Reduces each foe's last move PP"
+            ]
+        },
+        {
+            "move": "Grudge",
+            "tags": [
+                "rework",
+                "pp"
+            ],
+            "eyebrow": "Last stand",
+            "summary": "When the user faints after being hit, the attacking Pokémon loses all four move PP. It can still switch out normally.",
+            "changes": [
+                "Zeros all PP of the attacker",
+                "The affected Pokémon uses Struggle if it stays in",
+                "Only the attacker that caused the faint is affected"
+            ]
+        }
+    ],
+    "tuning": [
+        {
+            "move": "Mega Punch",
+            "tags": [
+                "power",
+                "accuracy"
+            ],
+            "changes": [
+                "Power 80 → 100",
+                "Accuracy 85% → 95%"
+            ]
+        },
+        {
+            "move": "Fly",
+            "tags": [
+                "accuracy"
+            ],
+            "changes": [
+                "Accuracy 95% → 100%"
+            ]
+        },
+        {
+            "move": "Slam",
+            "tags": [
+                "accuracy"
+            ],
+            "changes": [
+                "Accuracy 75% → 95%"
+            ]
+        },
+        {
+            "move": "Mega Kick",
+            "tags": [
+                "accuracy"
+            ],
+            "changes": [
+                "Accuracy 75% → 85%"
+            ]
+        },
+        {
+            "move": "Take Down",
+            "tags": [
+                "accuracy"
+            ],
+            "changes": [
+                "Accuracy 85% → 100%"
+            ]
+        },
+        {
+            "move": "Poison Sting",
+            "tags": [
+                "power"
+            ],
+            "changes": [
+                "Power 15 → 25"
+            ]
+        },
+        {
+            "move": "Sonic Boom",
+            "tags": [
+                "accuracy"
+            ],
+            "changes": [
+                "Accuracy 90% → 100%"
+            ]
+        },
+        {
+            "move": "Hydro Pump",
+            "tags": [
+                "accuracy",
+                "pp"
+            ],
+            "changes": [
+                "Accuracy 80% → 85%",
+                "PP 5 → 15"
+            ]
+        },
+        {
+            "move": "Blizzard",
+            "tags": [
+                "accuracy",
+                "pp"
+            ],
+            "changes": [
+                "Accuracy 70% → 85%",
+                "PP 5 → 15"
+            ]
+        },
+        {
+            "move": "Hyper Beam",
+            "tags": [
+                "accuracy"
+            ],
+            "changes": [
+                "Accuracy 90% → 100%"
+            ]
+        },
+        {
+            "move": "Absorb",
+            "tags": [
+                "power"
+            ],
+            "changes": [
+                "Power 20 → 30"
+            ]
+        },
+        {
+            "move": "Mega Drain",
+            "tags": [
+                "power"
+            ],
+            "changes": [
+                "Power 40 → 50"
+            ]
+        },
+        {
+            "move": "Razor Leaf",
+            "tags": [
+                "accuracy"
+            ],
+            "changes": [
+                "Accuracy 95% → 100%"
+            ]
+        },
+        {
+            "move": "String Shot",
+            "tags": [
+                "accuracy"
+            ],
+            "changes": [
+                "Accuracy 95% → 100%"
+            ]
+        },
+        {
+            "move": "Thunder",
+            "tags": [
+                "accuracy",
+                "pp"
+            ],
+            "changes": [
+                "Accuracy 70% → 85%",
+                "PP 10 → 20"
+            ]
+        },
+        {
+            "move": "Rock Throw",
+            "tags": [
+                "accuracy"
+            ],
+            "changes": [
+                "Accuracy 90% → 95%"
+            ]
+        },
+        {
+            "move": "Egg Bomb",
+            "tags": [
+                "accuracy"
+            ],
+            "changes": [
+                "Accuracy 75% → 95%"
+            ]
+        },
+        {
+            "move": "Smog",
+            "tags": [
+                "accuracy"
+            ],
+            "changes": [
+                "Accuracy 70% → 90%"
+            ]
+        },
+        {
+            "move": "Bone Club",
+            "tags": [
+                "accuracy"
+            ],
+            "changes": [
+                "Accuracy 85% → 100%"
+            ]
+        },
+        {
+            "move": "Swift",
+            "tags": [
+                "power",
+                "type"
+            ],
+            "changes": [
+                "Power 60 → 70",
+                "Type Normal → Fairy",
+                "Always hits"
+            ]
+        },
+        {
+            "move": "Dream Eater",
+            "tags": [
+                "power"
+            ],
+            "changes": [
+                "Power 100 → 110"
+            ]
+        },
+        {
+            "move": "Sky Attack",
+            "tags": [
+                "accuracy"
+            ],
+            "changes": [
+                "Accuracy 90% → 100%"
+            ]
+        },
+        {
+            "move": "Bonemerang",
+            "tags": [
+                "accuracy"
+            ],
+            "changes": [
+                "Accuracy 90% → 100%"
+            ]
+        },
+        {
+            "move": "Hyper Fang",
+            "tags": [
+                "accuracy"
+            ],
+            "changes": [
+                "Accuracy 90% → 95%"
+            ]
+        },
+        {
+            "move": "Submission",
+            "tags": [
+                "power",
+                "accuracy"
+            ],
+            "changes": [
+                "Power 80 → 90",
+                "Accuracy 80% → 100%"
+            ]
+        },
+        {
+            "move": "Rock Slide",
+            "tags": [
+                "accuracy",
+                "pp"
+            ],
+            "changes": [
+                "Accuracy 90% → 100%",
+                "PP 10 → 20"
+            ]
+        },
+        {
+            "move": "Zap Cannon",
+            "tags": [
+                "accuracy",
+                "pp"
+            ],
+            "changes": [
+                "Accuracy 50% → 70%",
+                "PP 5 → 15"
+            ]
+        },
+        {
+            "move": "Dynamic Punch",
+            "tags": [
+                "accuracy",
+                "pp"
+            ],
+            "changes": [
+                "Accuracy 50% → 70%",
+                "PP 5 → 15"
+            ]
+        },
+        {
+            "move": "Overheat",
+            "tags": [
+                "accuracy",
+                "pp"
+            ],
+            "changes": [
+                "Accuracy 90% → 100%",
+                "PP 5 → 15"
+            ]
+        },
+        {
+            "move": "Focus Blast",
+            "tags": [
+                "accuracy",
+                "pp"
+            ],
+            "changes": [
+                "Accuracy 70% → 80%",
+                "PP 5 → 15"
+            ]
+        },
+        {
+            "move": "Draco Meteor",
+            "tags": [
+                "accuracy",
+                "pp"
+            ],
+            "changes": [
+                "Accuracy 90% → 100%",
+                "PP 5 → 15"
+            ]
+        },
+        {
+            "move": "Thunder Wave",
+            "tags": [
+                "accuracy"
+            ],
+            "changes": [
+                "Accuracy 90% → 100%"
+            ]
+        },
+        {
+            "move": "Wild Charge",
+            "tags": [
+                "power"
+            ],
+            "changes": [
+                "Power 90 → 100"
+            ]
+        },
+        {
+            "move": "Hurricane",
+            "tags": [
+                "accuracy"
+            ],
+            "changes": [
+                "Accuracy 70% → 80%"
+            ]
+        },
+        {
+            "move": "Strength",
+            "tags": [
+                "type"
+            ],
+            "changes": [
+                "Type Normal → Fighting"
+            ]
+        },
+        {
+            "move": "Slash",
+            "tags": [
+                "type"
+            ],
+            "changes": [
+                "Type Normal → Steel"
+            ]
+        },
+        {
+            "move": "Attract",
+            "tags": [
+                "type"
+            ],
+            "changes": [
+                "Type Normal → Fairy"
+            ]
+        },
+        {
+            "move": "Comet Punch",
+            "tags": [
+                "power",
+                "type",
+                "accuracy"
+            ],
+            "changes": [
+                "Power 18 → 20",
+                "Type Normal → Fairy",
+                "Accuracy 85% → 90%"
+            ]
+        },
+        {
+            "move": "Toxic",
+            "tags": [
+                "pp"
+            ],
+            "changes": [
+                "PP 10 → 20"
+            ]
+        },
+        {
+            "move": "Recover",
+            "tags": [
+                "pp"
+            ],
+            "changes": [
+                "PP increased for more reliable recovery"
+            ]
+        },
+        {
+            "move": "Protect",
+            "tags": [
+                "pp"
+            ],
+            "changes": [
+                "PP 10 → 20"
+            ]
+        },
+        {
+            "move": "Sunny Day",
+            "tags": [
+                "pp"
+            ],
+            "changes": [
+                "PP 5 → 15"
+            ]
+        },
+        {
+            "move": "Rain Dance",
+            "tags": [
+                "pp"
+            ],
+            "changes": [
+                "PP 5 → 15"
+            ]
+        }
+    ],
+    "ppNames": [
+        "10000000_VOLT_THUNDERBOLT",
+        "ACID_DOWNPOUR",
+        "AEROBLAST",
+        "ALLURING_VOICE",
+        "ALL_OUT_PUMMELING",
+        "ANCIENT_POWER",
+        "APPLE_ACID",
+        "AQUA_CUTTER",
+        "AQUA_STEP",
+        "AQUA_TAIL",
+        "ARMOR_CANNON",
+        "AROMATHERAPY",
+        "ASSURANCE",
+        "ASTRAL_BARRAGE",
+        "AURA_WHEEL",
+        "AUTOTOMIZE",
+        "AVALANCHE",
+        "AXE_KICK",
+        "BANEFUL_BUNKER",
+        "BEAT_UP",
+        "BEHEMOTH_BASH",
+        "BEHEMOTH_BLADE",
+        "BELCH",
+        "BELLY_DRUM",
+        "BIDE",
+        "BITTER_BLADE",
+        "BITTER_MALICE",
+        "BLACK_HOLE_ECLIPSE",
+        "BLAST_BURN",
+        "BLAZE_KICK",
+        "BLAZING_TORQUE",
+        "BLOCK",
+        "BLOOD_MOON",
+        "BLOOM_DOOM",
+        "BLUE_FLARE",
+        "BODY_PRESS",
+        "BOLT_BEAK",
+        "BOLT_STRIKE",
+        "BONEMERANG",
+        "BONE_RUSH",
+        "BOOMBURST",
+        "BOUNCE",
+        "BREAKNECK_BLITZ",
+        "BRINE",
+        "BUG_BITE",
+        "BUG_BUZZ",
+        "BURNING_BULWARK",
+        "BURNING_JEALOUSY",
+        "BURN_UP",
+        "CAPTIVATE",
+        "CATASTROPIKA",
+        "CELEBRATE",
+        "CHARGE_BEAM",
+        "CHILLY_RECEPTION",
+        "CHLOROBLAST",
+        "CIRCLE_THROW",
+        "CLANGING_SCALES",
+        "CLANGOROUS_SOUL",
+        "CLANGOROUS_SOULBLAZE",
+        "CLOSE_COMBAT",
+        "COACHING",
+        "COLLISION_COURSE",
+        "COMBAT_TORQUE",
+        "COMEUPPANCE",
+        "CONFUSE_RAY",
+        "CONTINENTAL_CRUSH",
+        "CORE_ENFORCER",
+        "CORKSCREW_CRASH",
+        "CORROSIVE_GAS",
+        "COTTON_GUARD",
+        "COURT_CHANGE",
+        "CRABHAMMER",
+        "CRAFTY_SHIELD",
+        "CROSS_CHOP",
+        "CRUSH_CLAW",
+        "CRUSH_GRIP",
+        "CURSE",
+        "CUT",
+        "DARKEST_LARIAT",
+        "DARK_VOID",
+        "DAZZLING_GLEAM",
+        "DEFEND_ORDER",
+        "DESTINY_BOND",
+        "DETECT",
+        "DEVASTATING_DRAKE",
+        "DIAMOND_STORM",
+        "DIG",
+        "DIVE",
+        "DIZZY_PUNCH",
+        "DOODLE",
+        "DOOM_DESIRE",
+        "DOUBLE_HIT",
+        "DOUBLE_IRON_BASH",
+        "DOUBLE_SHOCK",
+        "DOUBLE_SLAP",
+        "DRACO_METEOR",
+        "DRAGON_ASCENT",
+        "DRAGON_CHEER",
+        "DRAGON_DARTS",
+        "DRAGON_ENERGY",
+        "DRAGON_PULSE",
+        "DRAGON_RAGE",
+        "DRAGON_RUSH",
+        "DRAGON_TAIL",
+        "DRAINING_KISS",
+        "DRILL_RUN",
+        "DRUM_BEATING",
+        "DUAL_CHOP",
+        "DUAL_WINGBEAT",
+        "DYNAMAX_CANNON",
+        "DYNAMIC_PUNCH",
+        "EARTHQUAKE",
+        "EARTH_POWER",
+        "EERIE_SPELL",
+        "EGG_BOMB",
+        "ELECTRIC_TERRAIN",
+        "ELECTRO_BALL",
+        "ELECTRO_DRIFT",
+        "ELECTRO_SHOT",
+        "EMBARGO",
+        "ENCORE",
+        "ENDEAVOR",
+        "ENDURE",
+        "ENERGY_BALL",
+        "ERUPTION",
+        "ESPER_WING",
+        "ETERNABEAM",
+        "EXPANDING_FORCE",
+        "EXPLOSION",
+        "EXTREME_EVOBOOST",
+        "EXTREME_SPEED",
+        "FAIRY_LOCK",
+        "FAKE_OUT",
+        "FALSE_SURRENDER",
+        "FEINT",
+        "FICKLE_BEAM",
+        "FIERY_DANCE",
+        "FIERY_WRATH",
+        "FILLET_AWAY",
+        "FINAL_GAMBIT",
+        "FIRE_BLAST",
+        "FIRE_PLEDGE",
+        "FIRST_IMPRESSION",
+        "FISHIOUS_REND",
+        "FISSURE",
+        "FLASH_CANNON",
+        "FLEUR_CANNON",
+        "FLING",
+        "FLORAL_HEALING",
+        "FLOWER_SHIELD",
+        "FLOWER_TRICK",
+        "FLYING_PRESS",
+        "FOCUS_BLAST",
+        "FORCE_PALM",
+        "FREEZE_SHOCK",
+        "FREEZING_GLARE",
+        "FRENZY_PLANT",
+        "FROST_BREATH",
+        "FUSION_BOLT",
+        "FUSION_FLARE",
+        "GASTRO_ACID",
+        "GENESIS_SUPERNOVA",
+        "GEOMANCY",
+        "GIGATON_HAMMER",
+        "GIGAVOLT_HAVOC",
+        "GIGA_IMPACT",
+        "GLACIAL_LANCE",
+        "GLACIATE",
+        "GLAIVE_RUSH",
+        "GRASSY_GLIDE",
+        "GRASSY_TERRAIN",
+        "GRASS_PLEDGE",
+        "GRAVITY",
+        "GRAV_APPLE",
+        "GRUDGE",
+        "GUARDIAN_OF_ALOLA",
+        "GUARD_SPLIT",
+        "GUARD_SWAP",
+        "GUILLOTINE",
+        "GUNK_SHOT",
+        "GYRO_BALL",
+        "G_MAX_BEFUDDLE",
+        "G_MAX_CANNONADE",
+        "G_MAX_CENTIFERNO",
+        "G_MAX_CHI_STRIKE",
+        "G_MAX_CUDDLE",
+        "G_MAX_DEPLETION",
+        "G_MAX_DRUM_SOLO",
+        "G_MAX_FINALE",
+        "G_MAX_FIREBALL",
+        "G_MAX_FOAM_BURST",
+        "G_MAX_GOLD_RUSH",
+        "G_MAX_GRAVITAS",
+        "G_MAX_HYDROSNIPE",
+        "G_MAX_MALODOR",
+        "G_MAX_MELTDOWN",
+        "G_MAX_ONE_BLOW",
+        "G_MAX_RAPID_FLOW",
+        "G_MAX_REPLENISH",
+        "G_MAX_RESONANCE",
+        "G_MAX_SANDBLAST",
+        "G_MAX_SMITE",
+        "G_MAX_SNOOZE",
+        "G_MAX_STEELSURGE",
+        "G_MAX_STONESURGE",
+        "G_MAX_STUN_SHOCK",
+        "G_MAX_SWEETNESS",
+        "G_MAX_TARTNESS",
+        "G_MAX_TERROR",
+        "G_MAX_VINE_LASH",
+        "G_MAX_VOLCALITH",
+        "G_MAX_VOLT_CRASH",
+        "G_MAX_WILDFIRE",
+        "G_MAX_WIND_RAGE",
+        "HAMMER_ARM",
+        "HARD_PRESS",
+        "HEADLONG_RUSH",
+        "HEAD_SMASH",
+        "HEALING_WISH",
+        "HEAL_BELL",
+        "HEAL_BLOCK",
+        "HEAL_ORDER",
+        "HEAL_PULSE",
+        "HEART_SWAP",
+        "HEAT_CRASH",
+        "HEAT_WAVE",
+        "HEAVY_SLAM",
+        "HEX",
+        "HIGH_HORSEPOWER",
+        "HORN_DRILL",
+        "HORN_LEECH",
+        "HURRICANE",
+        "HYDRO_CANNON",
+        "HYDRO_PUMP",
+        "HYDRO_VORTEX",
+        "HYPERSPACE_FURY",
+        "HYPERSPACE_HOLE",
+        "HYPER_BEAM",
+        "HYPER_DRILL",
+        "HYPER_VOICE",
+        "ICE_BURN",
+        "ICE_HAMMER",
+        "ICE_SHARD",
+        "ICE_SPINNER",
+        "ICICLE_CRASH",
+        "IMPRISON",
+        "INFERNO",
+        "INFERNO_OVERDRIVE",
+        "IVY_CUDGEL",
+        "JAW_LOCK",
+        "JUDGMENT",
+        "JUNGLE_HEALING",
+        "KINGS_SHIELD",
+        "KOWTOW_CLEAVE",
+        "LANDS_WRATH",
+        "LASH_OUT",
+        "LAST_RESORT",
+        "LAST_RESPECTS",
+        "LEAF_STORM",
+        "LEAF_TORNADO",
+        "LEECH_SEED",
+        "LETS_SNUGGLE_FOREVER",
+        "LIFE_DEW",
+        "LIGHT_OF_RUIN",
+        "LIGHT_THAT_BURNS_THE_SKY",
+        "LIQUIDATION",
+        "LOCK_ON",
+        "LOVELY_KISS",
+        "LUMINA_CRASH",
+        "LUNAR_BLESSING",
+        "LUNAR_DANCE",
+        "LUSTER_PURGE",
+        "MAGICAL_TORQUE",
+        "MAGIC_ROOM",
+        "MAGMA_STORM",
+        "MAGNET_RISE",
+        "MAKE_IT_RAIN",
+        "MALICIOUS_MOONSAULT",
+        "MALIGNANT_CHAIN",
+        "MATCHA_GOTCHA",
+        "MAX_AIRSTREAM",
+        "MAX_DARKNESS",
+        "MAX_FLARE",
+        "MAX_FLUTTERBY",
+        "MAX_GEYSER",
+        "MAX_GUARD",
+        "MAX_HAILSTORM",
+        "MAX_KNUCKLE",
+        "MAX_LIGHTNING",
+        "MAX_MINDSTORM",
+        "MAX_OOZE",
+        "MAX_OVERGROWTH",
+        "MAX_PHANTASM",
+        "MAX_QUAKE",
+        "MAX_ROCKFALL",
+        "MAX_STARFALL",
+        "MAX_STEELSPIKE",
+        "MAX_STRIKE",
+        "MAX_WYRMWIND",
+        "MEAN_LOOK",
+        "MEGAHORN",
+        "MEGA_KICK",
+        "MEMENTO",
+        "MENACING_MOONRAZE_MAELSTROM",
+        "METAL_BURST",
+        "METEOR_ASSAULT",
+        "METEOR_BEAM",
+        "METEOR_MASH",
+        "METRONOME",
+        "MIGHTY_CLEAVE",
+        "MIMIC",
+        "MIND_BLOWN",
+        "MIND_READER",
+        "MIRROR_SHOT",
+        "MISTY_EXPLOSION",
+        "MISTY_TERRAIN",
+        "MIST_BALL",
+        "MOONGEIST_BEAM",
+        "MOONLIGHT",
+        "MORNING_SUN",
+        "MORTAL_SPIN",
+        "MOUNTAIN_GALE",
+        "MUDDY_WATER",
+        "MUD_BOMB",
+        "MUD_SLAP",
+        "MULTI_ATTACK",
+        "MYSTICAL_FIRE",
+        "MYSTICAL_POWER",
+        "NATURAL_GIFT",
+        "NATURES_MADNESS",
+        "NEVER_ENDING_NIGHTMARE",
+        "NIGHT_DAZE",
+        "NOXIOUS_TORQUE",
+        "NO_RETREAT",
+        "OBLIVION_WING",
+        "OBSTRUCT",
+        "OCEANIC_OPERETTA",
+        "OCTAZOOKA",
+        "OMINOUS_WIND",
+        "ORDER_UP",
+        "ORIGIN_PULSE",
+        "OVERDRIVE",
+        "OVERHEAT",
+        "PAYBACK",
+        "PERISH_SONG",
+        "PHANTOM_FORCE",
+        "PHOTON_GEYSER",
+        "PLAY_ROUGH",
+        "POLTERGEIST",
+        "POPULATION_BOMB",
+        "POUNCE",
+        "POWER_SHIFT",
+        "POWER_SPLIT",
+        "POWER_SWAP",
+        "POWER_TRICK",
+        "POWER_TRIP",
+        "POWER_WHIP",
+        "PRECIPICE_BLADES",
+        "PRISMATIC_LASER",
+        "PROTECT",
+        "PSYCHIC",
+        "PSYCHIC_NOISE",
+        "PSYCHIC_TERRAIN",
+        "PSYCHO_BOOST",
+        "PSYCHO_SHIFT",
+        "PSYCH_UP",
+        "PSYSHIELD_BASH",
+        "PSYSHOCK",
+        "PSYSTRIKE",
+        "PULVERIZING_PANCAKE",
+        "PUNISHMENT",
+        "PURIFY",
+        "PYRO_BALL",
+        "QUICK_GUARD",
+        "RAGE_FIST",
+        "RAGING_BULL",
+        "RAGING_FURY",
+        "RAIN_DANCE",
+        "RAZOR_SHELL",
+        "RAZOR_WIND",
+        "RECOVER",
+        "RECYCLE",
+        "RELIC_SONG",
+        "RETALIATE",
+        "REVENGE",
+        "REVIVAL_BLESSING",
+        "ROAR_OF_TIME",
+        "ROCK_BLAST",
+        "ROCK_SLIDE",
+        "ROCK_WRECKER",
+        "ROLE_PLAY",
+        "ROTOTILLER",
+        "RUINATION",
+        "SACRED_FIRE",
+        "SALT_CURE",
+        "SANDSTORM",
+        "SAVAGE_SPIN_OUT",
+        "SCARY_FACE",
+        "SCORCHING_SANDS",
+        "SEARING_SHOT",
+        "SEARING_SUNRAZE_SMASH",
+        "SECRET_SWORD",
+        "SEED_BOMB",
+        "SEED_FLARE",
+        "SELF_DESTRUCT",
+        "SHADOW_BONE",
+        "SHADOW_FORCE",
+        "SHATTERED_PSYCHE",
+        "SHED_TAIL",
+        "SHEER_COLD",
+        "SHELL_SIDE_ARM",
+        "SHELL_TRAP",
+        "SHELTER",
+        "SHIFT_GEAR",
+        "SHOCK_WAVE",
+        "SIGNAL_BEAM",
+        "SILK_TRAP",
+        "SILVER_WIND",
+        "SINISTER_ARROW_RAID",
+        "SKETCH",
+        "SKILL_SWAP",
+        "SKITTER_SMACK",
+        "SKY_ATTACK",
+        "SKY_DROP",
+        "SLEEP_TALK",
+        "SLUDGE_BOMB",
+        "SLUDGE_WAVE",
+        "SMART_STRIKE",
+        "SMELLING_SALTS",
+        "SNATCH",
+        "SNOWSCAPE",
+        "SOAK",
+        "SOLAR_BEAM",
+        "SOLAR_BLADE",
+        "SOUL_STEALING_7_STAR_STRIKE",
+        "SPACIAL_REND",
+        "SPARKLING_ARIA",
+        "SPECTRAL_THIEF",
+        "SPEED_SWAP",
+        "SPIDER_WEB",
+        "SPIKY_SHIELD",
+        "SPIN_OUT",
+        "SPIRIT_SHACKLE",
+        "SPIT_UP",
+        "SPLINTERED_STORMSHARDS",
+        "SPRINGTIDE_STORM",
+        "STEAM_ERUPTION",
+        "STEEL_BEAM",
+        "STEEL_ROLLER",
+        "STOKED_SPARKSURFER",
+        "STOMPING_TANTRUM",
+        "STONE_AXE",
+        "STONE_EDGE",
+        "STORED_POWER",
+        "STORM_THROW",
+        "STRANGE_STEAM",
+        "STRENGTH",
+        "STRENGTH_SAP",
+        "STUFF_CHEEKS",
+        "SUBMISSION",
+        "SUBSTITUTE",
+        "SUBZERO_SLAMMER",
+        "SUCKER_PUNCH",
+        "SUNNY_DAY",
+        "SUNSTEEL_STRIKE",
+        "SUPERCELL_SLAM",
+        "SUPERPOWER",
+        "SUPERSONIC_SKYSTRIKE",
+        "SUPER_FANG",
+        "SURF",
+        "SURGING_STRIKES",
+        "SWALLOW",
+        "SWEET_KISS",
+        "SWITCHEROO",
+        "SYNTHESIS",
+        "SYRUP_BOMB",
+        "TACHYON_CUTTER",
+        "TAIL_SLAP",
+        "TAKE_HEART",
+        "TEATIME",
+        "TECHNO_BLAST",
+        "TECTONIC_RAGE",
+        "TEMPER_FLARE",
+        "TERA_BLAST",
+        "TERA_STARSTORM",
+        "TERRAIN_PULSE",
+        "THOUSAND_ARROWS",
+        "THOUSAND_WAVES",
+        "THUNDER",
+        "THUNDERCLAP",
+        "THUNDEROUS_KICK",
+        "THUNDER_WAVE",
+        "TIDY_UP",
+        "TORCH_SONG",
+        "TOXIC",
+        "TOXIC_SPIKES",
+        "TRANSFORM",
+        "TRICK",
+        "TRICK_ROOM",
+        "TRIPLE_ARROWS",
+        "TRIPLE_AXEL",
+        "TRIPLE_DIVE",
+        "TRIPLE_KICK",
+        "TRUMP_CARD",
+        "TWINKLE_TACKLE",
+        "TWIN_BEAM",
+        "U_TURN",
+        "VENOSHOCK",
+        "VINE_WHIP",
+        "VITAL_THROW",
+        "VOLT_SWITCH",
+        "V_CREATE",
+        "WAKE_UP_SLAP",
+        "WATER_PLEDGE",
+        "WATER_SPOUT",
+        "WAVE_CRASH",
+        "WEATHER_BALL",
+        "WICKED_BLOW",
+        "WICKED_TORQUE",
+        "WIDE_GUARD",
+        "WILD_CHARGE",
+        "WISH",
+        "WONDER_ROOM",
+        "WORRY_SEED",
+        "WRING_OUT",
+        "YAWN",
+        "ZAP_CANNON",
+        "ZING_ZAP"
+    ]
+};
+}());

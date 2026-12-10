@@ -4225,3 +4225,626 @@ header nav {
         grid-template-columns: 1fr;
     }
 }
+
+/* ----- Buffed Moves page ----- */
+.buffs-page {
+    min-height: 100vh;
+    padding-bottom: 5rem;
+    background:
+        radial-gradient(circle at 12% 8%, rgba(74, 144, 226, 0.18), transparent 28rem),
+        radial-gradient(circle at 88% 12%, rgba(196, 134, 220, 0.14), transparent 30rem),
+        linear-gradient(180deg, rgba(42, 30, 55, 0.82), rgba(36, 36, 36, 0) 520px);
+}
+
+.buffs-header {
+    padding: 140px 1rem 2.5rem;
+    text-align: center;
+}
+
+.buffs-header .wishdex-logo-link {
+    display: inline-block;
+    margin-bottom: 1.25rem;
+}
+
+.buffs-header .wishdex-logo {
+    max-width: 270px;
+}
+
+.buffs-kicker,
+.buffs-section-label {
+    color: #c486dc;
+    font-family: 'Tiny5', 'Oxanium', cursive;
+    font-size: 0.86rem;
+    letter-spacing: 0.13em;
+}
+
+.buffs-kicker {
+    margin-bottom: 0.45rem;
+}
+
+.buffs-header h1 {
+    margin-bottom: 0.65rem;
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+}
+
+.buffs-header > p:not(.buffs-kicker) {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #c8c8c8;
+    font-size: 1.08rem;
+}
+
+.buffs-stats {
+    display: flex;
+    justify-content: center;
+    gap: 0.8rem;
+    margin: 1.7rem auto 0;
+}
+
+.buff-stat {
+    min-width: 145px;
+    padding: 0.75rem 1rem;
+    border: 1px solid rgba(196, 134, 220, 0.36);
+    border-radius: 10px;
+    background: rgba(48, 48, 48, 0.72);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+}
+
+.buff-stat strong,
+.buff-stat span {
+    display: block;
+}
+
+.buff-stat strong {
+    color: #ffffff;
+    font-family: 'Tiny5', 'Oxanium', cursive;
+    font-size: 1.55rem;
+}
+
+.buff-stat span {
+    color: #bdbdbd;
+    font-size: 0.78rem;
+}
+
+.buffs-content {
+    width: min(1180px, calc(100% - 2rem));
+    margin: 0 auto;
+    padding: 2.2rem clamp(1rem, 3vw, 3rem);
+    border: 2px solid #444;
+    border-radius: 18px;
+    background: rgba(48, 48, 48, 0.97);
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.2);
+}
+
+.buffs-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 1fr);
+    gap: 2rem;
+    align-items: end;
+    padding-bottom: 1.8rem;
+    border-bottom: 1px solid #4a4a4a;
+}
+
+.buffs-intro h2,
+.buffs-list-heading h2 {
+    margin-top: 0.25rem;
+    font-size: clamp(1.45rem, 3vw, 2rem);
+}
+
+.buffs-intro > p,
+.buffs-list-description {
+    color: #cfcfcf;
+    line-height: 1.6;
+}
+
+.buffs-toolbar {
+    display: grid;
+    grid-template-columns: minmax(220px, 1fr) auto;
+    gap: 0.8rem 1rem;
+    align-items: center;
+    margin: 1.4rem 0 2.2rem;
+}
+
+.buff-search {
+    position: relative;
+    display: block;
+}
+
+.buff-search i {
+    position: absolute;
+    top: 50%;
+    left: 1rem;
+    color: #c486dc;
+    transform: translateY(-50%);
+}
+
+.buff-search input {
+    width: 100%;
+    min-height: 46px;
+    padding: 0.7rem 1rem 0.7rem 2.7rem;
+    border: 1px solid #5a5a5a;
+    border-radius: 8px;
+    outline: none;
+    background: #242424;
+    color: #ffffff;
+    font: inherit;
+}
+
+.buff-search input:focus {
+    border-color: #c486dc;
+    box-shadow: 0 0 0 3px rgba(196, 134, 220, 0.15);
+}
+
+.buff-filters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.45rem;
+}
+
+.buff-filter {
+    padding: 0.58rem 0.82rem;
+    border: 1px solid #5a5a5a;
+    border-radius: 999px;
+    background: #242424;
+    color: #d7d7d7;
+    cursor: pointer;
+    font: 0.84rem 'Tiny5', 'Oxanium', cursive;
+    transition: 0.2s ease;
+}
+
+.buff-filter:hover,
+.buff-filter:focus-visible,
+.buff-filter.active {
+    border-color: #c486dc;
+    background: #9b59b6;
+    color: #ffffff;
+}
+
+.buff-result-count {
+    grid-column: 1 / -1;
+    justify-self: end;
+    margin: 0;
+    color: #a9a9a9;
+    font-size: 0.84rem;
+}
+
+.buffs-list-section + .buffs-list-section {
+    margin-top: 2.8rem;
+    padding-top: 2.2rem;
+    border-top: 1px solid #4a4a4a;
+}
+
+.buffs-list-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.15rem;
+}
+
+.buffs-heading-spark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.4rem;
+    height: 2.4rem;
+    border: 1px solid rgba(196, 134, 220, 0.55);
+    border-radius: 50%;
+    background: rgba(155, 89, 182, 0.18);
+    color: #f1c40f;
+    font-size: 1.25rem;
+}
+
+.buff-card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.buff-card-grid-compact {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.buff-card {
+    position: relative;
+    min-width: 0;
+    padding: 1.1rem;
+    overflow: hidden;
+    border: 1px solid #4b4b4b;
+    border-radius: 12px;
+    background: linear-gradient(145deg, #292929, #242424);
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.buff-card::before {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #4a90e2, #c486dc);
+    content: '';
+}
+
+.buff-card:hover {
+    border-color: #9b59b6;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+    transform: translateY(-3px);
+}
+
+.buff-card-featured {
+    background: linear-gradient(145deg, rgba(74, 144, 226, 0.13), #242424 45%);
+}
+
+.buff-card-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+.buff-card-eyebrow {
+    margin-bottom: 0.2rem;
+    color: #c486dc;
+    font-family: 'Tiny5', 'Oxanium', cursive;
+    font-size: 0.76rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.buff-card h3 {
+    color: #ffffff;
+    font-size: 1.35rem;
+}
+
+.buff-card-mark {
+    color: #f1c40f;
+    font-size: 1.15rem;
+}
+
+.buff-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin: 0.72rem 0;
+}
+
+.buff-tag {
+    padding: 0.2rem 0.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 999px;
+    color: #eeeeee;
+    font-size: 0.68rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.buff-tag-power { background: rgba(231, 76, 60, 0.28); }
+.buff-tag-accuracy { background: rgba(74, 144, 226, 0.3); }
+.buff-tag-type { background: rgba(39, 174, 96, 0.28); }
+.buff-tag-pp { background: rgba(241, 196, 15, 0.24); }
+.buff-tag-rework { background: rgba(155, 89, 182, 0.38); }
+
+.buff-card-summary {
+    min-height: 3.15rem;
+    margin-bottom: 0.9rem;
+    color: #cfcfcf;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.buff-change-list {
+    display: grid;
+    gap: 0.35rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.buff-change-list li {
+    position: relative;
+    padding-left: 1rem;
+    color: #f0f0f0;
+    font-size: 0.84rem;
+}
+
+.buff-change-list li::before {
+    position: absolute;
+    top: 0.52em;
+    left: 0;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #c486dc;
+    content: '';
+}
+
+.buffs-list-description {
+    margin: -0.55rem 0 1rem;
+    font-size: 0.9rem;
+}
+
+.buff-pp-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.buff-pp-item {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    min-width: 0;
+    padding: 0.62rem 0.7rem;
+    border: 1px solid #444;
+    border-radius: 7px;
+    background: #272727;
+    color: #dddddd;
+    font-size: 0.78rem;
+}
+
+.buff-pp-item > span:nth-child(2) {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.buff-pp-icon {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    width: 1.6rem;
+    height: 1.25rem;
+    border-radius: 4px;
+    background: #9b59b6;
+    color: #ffffff;
+    font: 0.68rem 'Tiny5', 'Oxanium', cursive;
+}
+
+.buff-pp-arrow {
+    margin-left: auto;
+    color: #f1c40f;
+    font-weight: 700;
+}
+
+.buffs-empty {
+    padding: 3rem 1rem 1rem;
+    text-align: center;
+}
+
+.buffs-empty > span {
+    color: #f1c40f;
+    font-size: 2rem;
+}
+
+.buffs-empty h2 {
+    margin: 0.5rem 0;
+}
+
+.buffs-empty p {
+    color: #bcbcbc;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+body.light-mode .buffs-page {
+    background: linear-gradient(180deg, #eef0fa 0, #f8f9fa 520px);
+}
+
+body.light-mode .buffs-header > p:not(.buffs-kicker),
+body.light-mode .buffs-intro > p,
+body.light-mode .buffs-list-description,
+body.light-mode .buff-card-summary {
+    color: #3c4653;
+}
+
+body.light-mode .buffs-content {
+    border-color: #d8dce5;
+    background: #ffffff;
+}
+
+body.light-mode .buffs-intro,
+body.light-mode .buffs-list-section + .buffs-list-section {
+    border-color: #e0e3e9;
+}
+
+body.light-mode .buff-stat,
+body.light-mode .buff-card,
+body.light-mode .buff-pp-item {
+    border-color: #d8dce5;
+    background: #f7f8fb;
+}
+
+body.light-mode .buff-search input,
+body.light-mode .buff-filter {
+    border-color: #cdd2dc;
+    background: #ffffff;
+    color: #2c3e50;
+}
+
+body.light-mode .buff-card h3,
+body.light-mode .buff-change-list li,
+body.light-mode .buff-pp-item {
+    color: #2c3e50;
+}
+
+@media (max-width: 900px) {
+    .buff-card-grid,
+    .buff-card-grid-compact {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .buff-pp-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .buffs-header {
+        padding-top: 105px;
+    }
+
+    .buffs-content {
+        width: calc(100% - 1.5rem);
+        padding: 1.25rem;
+    }
+
+    .buffs-intro {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+    }
+
+    .buffs-toolbar {
+        grid-template-columns: 1fr;
+    }
+
+    .buff-filters {
+        justify-content: flex-start;
+    }
+
+    .buff-result-count {
+        justify-self: start;
+    }
+
+    .buff-pp-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 520px) {
+    .buffs-stats {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.45rem;
+    }
+
+    .buff-stat {
+        min-width: 0;
+        padding: 0.65rem 0.35rem;
+    }
+
+    .buff-stat strong {
+        font-size: 1.2rem;
+    }
+
+    .buff-stat span {
+        font-size: 0.68rem;
+    }
+
+    .buff-card-grid,
+    .buff-card-grid-compact,
+    .buff-pp-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Buffed Moves home entry */
+.buffs-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 50px;
+    padding: 12px 25px;
+    border-radius: 5px;
+    background: linear-gradient(135deg, #7157c9, #a153b8);
+    color: #ffffff;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+}
+
+.buffs-button:hover,
+.buffs-button:focus-visible {
+    background: linear-gradient(135deg, #8d70e0, #c16bd0);
+    color: #ffffff;
+    box-shadow: 0 6px 14px rgba(155, 89, 182, 0.35);
+    transform: translateY(-2px);
+}
+
+.buffs-button i {
+    margin-right: 8px;
+}
+
+.buffs-teaser {
+    padding: 3.2rem 0;
+    border-top: 1px solid rgba(196, 134, 220, 0.16);
+    background: linear-gradient(135deg, #29253d, #302438);
+    text-align: center;
+}
+
+.buffs-teaser h2 {
+    margin-bottom: 0.75rem;
+}
+
+.buffs-teaser h2 a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.buffs-teaser h2 a:hover {
+    color: #d3a7e2;
+}
+
+.buffs-teaser p {
+    max-width: 700px;
+    margin: 0 auto 1rem;
+    color: #d2d2d2;
+}
+
+.buffs-teaser .qol-teaser-link {
+    color: #d3a7e2;
+}
+
+.buffs-teaser .qol-teaser-link:hover {
+    color: #ffffff;
+}
+
+body.light-mode .buffs-teaser {
+    background: #f1eff7 !important;
+}
+
+body.light-mode .buffs-teaser p {
+    color: #2c3e50;
+}
+
+@media (max-width: 768px) {
+    .buffs-button {
+        height: auto !important;
+        min-height: 43px;
+        padding: 10px 13px !important;
+        font-size: 0.88rem !important;
+        line-height: 1.15;
+        white-space: nowrap !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .buffs-button {
+        min-height: 41px;
+        padding: 9px 11px !important;
+        font-size: 0.83rem !important;
+    }
+}
+
+@media (min-width: 769px) {
+    /* The extra Buffed Moves CTA adds a third desktop button row. */
+    .hero-content-overlay {
+        top: 80%;
+    }
+}

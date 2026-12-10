@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buffed Moves - Pokémon: Hoenn's Last Wish</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="style.css?v=buffs-page-1">
+    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;700&family=Tiny5&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo-link" aria-label="Pokémon: Hoenn's Last Wish - Home">
+                <img src="images/logo.png" alt="Pokémon: Hoenn's Last Wish" class="logo-img">
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-controls="nav-links" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="nav-menu" id="nav-links">
+                <ul class="nav-links nav-links-left">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#screenshots">Screenshots</a></li>
+                    <li><a href="credits.html">Credits</a></li>
+                    <li><a href="https://docs.google.com/spreadsheets/d/1m-Odz6r7YLsyuA7sznMbcbzC6AvCG2SNT5GG7vP1MRg/edit?gid=1605379588#gid=1605379588" target="_blank" rel="noopener noreferrer">Documentation</a></li>
+                </ul>
+                <a href="index.html" class="header-animated" aria-label="Back to Home">
+                    <img src="images/jirachi-celebi00.png" alt="Jirachi &amp; Celebi" class="animated-header-img"
+                         data-normal="images/jirachi-celebi00.png" data-hover="images/jirachi-celebi01.png">
+                </a>
+                <ul class="nav-links nav-links-right">
+                    <li><a href="index.html#applypatch">Download</a></li>
+                    <li><a href="wishdex.html">WishDex</a></li>
+                    <li><a href="teams.html">Trainer Teams</a></li>
+                    <li><a href="quality-of-life.html">Quality of Life</a></li>
+                    <li><a href="buffs.html" class="active">Buffed Moves</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="buffs-page">
+        <section class="buffs-header">
+            <a href="index.html" class="wishdex-logo-link">
+                <img src="images/logo.png" alt="Hoenn's Last Wish" class="wishdex-logo">
+            </a>
+            <p class="buffs-kicker">THE HOENN'S LAST WISH MOVEDEX</p>
+            <h1>Buffed Moves</h1>
+            <p>Every custom move improvement, from dependable HMs to battle-changing reworks.</p>
+            <div class="buffs-stats" aria-label="Buffed moves summary">
+                <div class="buff-stat"><strong id="buff-stat-total">0</strong><span>moves tracked</span></div>
+                <div class="buff-stat"><strong id="buff-stat-featured">0</strong><span>headline reworks</span></div>
+                <div class="buff-stat"><strong id="buff-stat-pp">0</strong><span>PP upgrades</span></div>
+            </div>
+        </section>
+
+        <section class="buffs-content" aria-labelledby="buffs-content-title">
+            <div class="buffs-intro">
+                <div>
+                    <p class="buffs-section-label">WHAT CHANGED?</p>
+                    <h2 id="buffs-content-title">A stronger move pool</h2>
+                </div>
+                <p>Browse the moves that received a power, accuracy, type, PP or effect update in Hoenn's Last Wish. Search by name or filter the list to find exactly what you need.</p>
+            </div>
+
+            <div class="buffs-toolbar">
+                <label class="buff-search">
+                    <i class="fas fa-search" aria-hidden="true"></i>
+                    <span class="sr-only">Search buffed moves</span>
+                    <input id="buff-search" type="search" placeholder="Search a move..." autocomplete="off">
+                </label>
+                <div class="buff-filters" role="group" aria-label="Filter buffed moves">
+                    <button type="button" class="buff-filter active" data-buff-filter="all" aria-pressed="true">All</button>
+                    <button type="button" class="buff-filter" data-buff-filter="rework" aria-pressed="false">Reworks</button>
+                    <button type="button" class="buff-filter" data-buff-filter="power" aria-pressed="false">Power</button>
+                    <button type="button" class="buff-filter" data-buff-filter="accuracy" aria-pressed="false">Accuracy</button>
+                    <button type="button" class="buff-filter" data-buff-filter="type" aria-pressed="false">Type</button>
+                    <button type="button" class="buff-filter" data-buff-filter="pp" aria-pressed="false">PP</button>
+                </div>
+                <p id="buff-result-count" class="buff-result-count" aria-live="polite"></p>
+            </div>
+
+            <section class="buffs-list-section">
+                <div class="buffs-list-heading">
+                    <div>
+                        <p class="buffs-section-label">FEATURED</p>
+                        <h2>Reworks worth knowing</h2>
+                    </div>
+                    <span class="buffs-heading-spark" aria-hidden="true">✦</span>
+                </div>
+                <div id="buff-featured-grid" class="buff-card-grid"></div>
+            </section>
+
+            <section class="buffs-list-section">
+                <div class="buffs-list-heading">
+                    <div>
+                        <p class="buffs-section-label">MOVE TUNING</p>
+                        <h2>Power and precision pass</h2>
+                    </div>
+                    <span class="buffs-heading-spark" aria-hidden="true">✦</span>
+                </div>
+                <div id="buff-tuning-grid" class="buff-card-grid buff-card-grid-compact"></div>
+            </section>
+
+            <section class="buffs-list-section">
+                <div class="buffs-list-heading">
+                    <div>
+                        <p class="buffs-section-label">PP &amp; USABILITY</p>
+                        <h2>More chances to use the good stuff</h2>
+                    </div>
+                    <span class="buffs-heading-spark" aria-hidden="true">↑</span>
+                </div>
+                <p class="buffs-list-description">This list includes every move that received the project's broad PP expansion pass.</p>
+                <ul id="buff-pp-grid" class="buff-pp-grid"></ul>
+            </section>
+
+            <div id="buffs-empty" class="buffs-empty" hidden>
+                <span aria-hidden="true">✦</span>
+                <h2>No move found</h2>
+                <p>Try another search or choose a different filter.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <a href="https://www.behance.net/rafaelsanna" target="_blank" rel="noopener noreferrer" class="footer-logo-link">
+                <img src="images/rs-logo.png" alt="RS - Rafael Sanna Graphics" class="footer-logo">
+            </a>
+            <p>Pokémon: Hoenn's Last Wish - A Pokémon ROM Hack</p>
+            <p>This is a non-profit fan project. Pokémon is © Nintendo/Creatures Inc./GAME FREAK Inc.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="buffs-data.js?v=buffs-data-1"></script>
+    <script src="buffs.js?v=buffs-ui-1"></script>
+</body>
+</html>
