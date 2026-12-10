@@ -31,13 +31,17 @@
     const pokemonDexOrder = {
         Butterfree: 12,
         Beedrill: 15,
+        Arbok: 24,
         Golduck: 55,
         Victreebel: 71,
         Rapidash: 78,
         Dewgong: 87,
         Hypno: 97,
         Noctowl: 164,
+        Sunflora: 192,
+        Dudunsparce: 206,
         Kangaskhan: 115,
+        Seaking: 119,
         Scyther: 123,
         Ledian: 166,
         Ariados: 168,
@@ -57,7 +61,6 @@
         Tropius: 357,
         Absol: 359,
         Glalie: 362,
-        Dudunsparce: 982
     };
     const moveMeta = {
         'Cut': ['bug', 'physical'],

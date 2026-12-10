@@ -184,6 +184,14 @@
             ]
         },
         {
+            "name": "Arbok",
+            "sprite": "images/teams/pokemon/arbok.png",
+            "tags": ["ability"],
+            "changes": [
+                "Strong Jaw added as an Ability"
+            ]
+        },
+        {
             "name": "Victreebel",
             "sprite": "images/teams/pokemon/victreebel.png",
             "tags": ["ability"],
@@ -213,12 +221,28 @@
             ]
         },
         {
+            "name": "Sunflora",
+            "sprite": "images/teams/pokemon/sunflora.png",
+            "tags": ["ability"],
+            "changes": [
+                "Hidden Ability: Early Bird → Fire Mane"
+            ]
+        },
+        {
             "name": "Kangaskhan",
             "sprite": "images/teams/pokemon/kangaskhan.png",
             "tags": ["ability"],
             "changes": [
                 "First Ability: Early Bird → Inner Focus",
                 "Hidden Ability: Inner Focus → Parental Bond"
+            ]
+        },
+        {
+            "name": "Seaking",
+            "sprite": "images/teams/pokemon/seaking.png",
+            "tags": ["stats"],
+            "changes": [
+                "Special Attack 65 → 92"
             ]
         },
         {
@@ -243,8 +267,9 @@
         {
             "name": "Tropius",
             "sprite": "images/teams/pokemon/tropius.png",
-            "tags": ["ability"],
+            "tags": ["stats", "ability"],
             "changes": [
+                "Special Attack 72 → 92",
                 "First Ability: Chlorophyll → Thick Fat"
             ]
         },
@@ -314,7 +339,7 @@
             "sprite": "images/teams/pokemon/mantine.png",
             "tags": ["stats", "ability"],
             "changes": [
-                "Defense 70 → 100",
+                "Defense 105 → 90",
                 "Water Veil → Water Bubble"
             ]
         },
