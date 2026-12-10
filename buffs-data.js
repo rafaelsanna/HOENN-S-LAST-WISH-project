@@ -184,6 +184,14 @@
             ]
         },
         {
+            "name": "Victreebel",
+            "sprite": "images/teams/pokemon/victreebel.png",
+            "tags": ["ability"],
+            "changes": [
+                "Second Ability: None → Innards Out"
+            ]
+        },
+        {
             "name": "Scyther",
             "sprite": "images/teams/pokemon/scyther.png",
             "tags": ["ability"],
