@@ -172,7 +172,7 @@
             "sprite": "images/teams/pokemon/butterfree.png",
             "tags": ["ability"],
             "changes": [
-                "Second Ability None → Swarm"
+                "Second Ability: Swarm → Shield Dust"
             ]
         },
         {
@@ -181,6 +181,14 @@
             "tags": ["ability"],
             "changes": [
                 "Adaptability added as an Ability"
+            ]
+        },
+        {
+            "name": "Scyther",
+            "sprite": "images/teams/pokemon/scyther.png",
+            "tags": ["ability"],
+            "changes": [
+                "Swarm → Sharpness"
             ]
         },
         {
@@ -193,6 +201,31 @@
                 "Type Water → Water / Psychic",
                 "Attack 82 → 95",
                 "Speed 85 → 95"
+            ]
+        },
+        {
+            "name": "Houndoom",
+            "sprite": "images/teams/pokemon/houndoom.png",
+            "tags": ["ability"],
+            "changes": [
+                "Early Bird → Unnerve",
+                "Hidden Ability: Unnerve → Solar Power"
+            ]
+        },
+        {
+            "name": "Mawile",
+            "sprite": "images/teams/pokemon/mawile.png",
+            "tags": ["ability"],
+            "changes": [
+                "Hyper Cutter → Huge Power"
+            ]
+        },
+        {
+            "name": "Manectric",
+            "sprite": "images/teams/pokemon/manectric.png",
+            "tags": ["ability"],
+            "changes": [
+                "Hidden Ability: Minus → Intimidate"
             ]
         },
         {
