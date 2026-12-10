@@ -220,6 +220,14 @@
             ]
         },
         {
+            "name": "Tropius",
+            "sprite": "images/teams/pokemon/tropius.png",
+            "tags": ["ability"],
+            "changes": [
+                "First Ability: Chlorophyll → Thick Fat"
+            ]
+        },
+        {
             "name": "Scyther",
             "sprite": "images/teams/pokemon/scyther.png",
             "tags": ["ability"],
