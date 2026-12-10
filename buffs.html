@@ -48,7 +48,6 @@
             </a>
             <p class="buffs-kicker">THE HOENN'S LAST WISH REBALANCE</p>
             <h1>Buffs</h1>
-            <p>Move reworks and obtainable Pokémon buffs from Hoenn's Last Wish.</p>
             <div class="buffs-stats" aria-label="Buffs summary">
                 <div class="buff-stat"><strong id="buff-stat-total">0</strong><span>moves tracked</span></div>
                 <div class="buff-stat"><strong id="buff-stat-featured">0</strong><span>headline reworks</span></div>
@@ -76,6 +75,14 @@
                         <h2>Pokémon Buffs</h2>
                     </div>
                     <span class="buffs-heading-spark" aria-hidden="true">✦</span>
+                </div>
+                <div class="pokemon-toolbar" aria-label="Sort Pokémon buffs">
+                    <span class="pokemon-toolbar-label">SORT POKÉMON BY</span>
+                    <div class="pokemon-sort-options" role="group" aria-label="Pokémon buff order">
+                        <button type="button" class="pokemon-sort-button active" data-pokemon-sort="dex" aria-pressed="true">National Dex</button>
+                        <button type="button" class="pokemon-sort-button" data-pokemon-sort="changes" aria-pressed="false">Most Changes</button>
+                        <button type="button" class="pokemon-sort-button" data-pokemon-sort="relevance" aria-pressed="false">Relevance</button>
+                    </div>
                 </div>
                 <div id="pokemon-buff-grid" class="pokemon-buff-grid"></div>
             </section>
@@ -139,6 +146,6 @@
 
     <script src="script.js"></script>
     <script src="buffs-data.js?v=buffs-data-39"></script>
-    <script src="buffs.js?v=buffs-ui-29"></script>
+    <script src="buffs.js?v=buffs-ui-30"></script>
 </body>
 </html>

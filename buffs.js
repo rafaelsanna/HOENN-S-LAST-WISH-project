@@ -15,6 +15,7 @@
     const featuredStat = document.getElementById('buff-stat-featured');
     const pokemonStat = document.getElementById('buff-stat-pokemon');
     const filterButtons = Array.from(document.querySelectorAll('[data-buff-filter]'));
+    const pokemonSortButtons = Array.from(document.querySelectorAll('[data-pokemon-sort]'));
     const panelLinks = Array.from(document.querySelectorAll('[data-buffs-panel-link]'));
     const panelElements = Array.from(document.querySelectorAll('[data-buffs-panel]'));
     if (!featuredGrid || !tuningGrid || !pokemonGrid || !emptyState || !searchInput || !resultCount) return;
@@ -28,6 +29,12 @@
         stats: 'Stats',
         moves: 'Moves',
         ability: 'Ability'
+    };
+    const pokemonTagWeights = {
+        moves: 6,
+        type: 5,
+        ability: 4,
+        stats: 3
     };
     const pokemonDexOrder = {
         Butterfree: 12,
@@ -168,6 +175,7 @@
         status: 'Status'
     };
     let activeFilter = 'all';
+    let activePokemonSort = 'dex';
 
     if (totalStat && featuredStat) {
         const allMoveNames = new Set(data.featured.concat(data.tuning).map(function (item) {
@@ -230,6 +238,34 @@
         return '<ul class="buff-change-list">' + changes.map(function (change) {
             return '<li>' + escapeHtml(change) + '</li>';
         }).join('') + '</ul>';
+    }
+
+    function pokemonDexValue(item) {
+        return pokemonDexOrder[item.name] || Number.MAX_SAFE_INTEGER;
+    }
+
+    function pokemonRelevanceValue(item) {
+        const tagScore = (item.tags || []).reduce(function (score, tag) {
+            return score + (pokemonTagWeights[tag] || 1);
+        }, 0);
+        return tagScore + ((item.changes || []).length * 2);
+    }
+
+    function comparePokemon(left, right) {
+        if (activePokemonSort === 'dex') {
+            return pokemonDexValue(left) - pokemonDexValue(right);
+        }
+
+        const leftValue = activePokemonSort === 'changes' ? (left.changes || []).length : pokemonRelevanceValue(left);
+        const rightValue = activePokemonSort === 'changes' ? (right.changes || []).length : pokemonRelevanceValue(right);
+        if (rightValue !== leftValue) return rightValue - leftValue;
+
+        if (activePokemonSort === 'relevance') {
+            const leftChanges = (left.changes || []).length;
+            const rightChanges = (right.changes || []).length;
+            if (rightChanges !== leftChanges) return rightChanges - leftChanges;
+        }
+        return pokemonDexValue(left) - pokemonDexValue(right);
     }
 
     function moveMetaHtml(move) {
@@ -296,9 +332,7 @@
         tuningGrid.innerHTML = tuningItems.map(function (item) {
             return renderCard(item, false);
         }).join('');
-        pokemonGrid.innerHTML = data.pokemon.slice().sort(function (left, right) {
-            return (pokemonDexOrder[left.name] || Number.MAX_SAFE_INTEGER) - (pokemonDexOrder[right.name] || Number.MAX_SAFE_INTEGER);
-        }).map(pokemonCard).join('');
+        pokemonGrid.innerHTML = data.pokemon.slice().sort(comparePokemon).map(pokemonCard).join('');
 
         featuredGrid.parentElement.hidden = featuredItems.length === 0;
         tuningGrid.parentElement.hidden = tuningItems.length === 0;
@@ -312,6 +346,18 @@
         button.addEventListener('click', function () {
             activeFilter = button.dataset.buffFilter;
             filterButtons.forEach(function (otherButton) {
+                const isActive = otherButton === button;
+                otherButton.classList.toggle('active', isActive);
+                otherButton.setAttribute('aria-pressed', String(isActive));
+            });
+            render();
+        });
+    });
+
+    pokemonSortButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            activePokemonSort = button.dataset.pokemonSort;
+            pokemonSortButtons.forEach(function (otherButton) {
                 const isActive = otherButton === button;
                 otherButton.classList.toggle('active', isActive);
                 otherButton.setAttribute('aria-pressed', String(isActive));

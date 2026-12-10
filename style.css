@@ -4465,6 +4465,50 @@ header nav {
     font-size: 0.84rem;
 }
 
+.pokemon-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin: 0 0 1.25rem;
+    padding: 0.75rem;
+    border: 1px solid #4a4a4a;
+    border-radius: 10px;
+    background: #242424;
+}
+
+.pokemon-toolbar-label {
+    color: #a9a9a9;
+    font: 0.78rem 'Tiny5', 'Oxanium', cursive;
+    letter-spacing: 0.08em;
+}
+
+.pokemon-sort-options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.45rem;
+}
+
+.pokemon-sort-button {
+    padding: 0.58rem 0.82rem;
+    border: 1px solid #5a5a5a;
+    border-radius: 999px;
+    background: #2d2d2d;
+    color: #d7d7d7;
+    cursor: pointer;
+    font: 0.84rem 'Tiny5', 'Oxanium', cursive;
+    transition: 0.2s ease;
+}
+
+.pokemon-sort-button:hover,
+.pokemon-sort-button:focus-visible,
+.pokemon-sort-button.active {
+    border-color: #7fd49a;
+    background: #277c52;
+    color: #ffffff;
+}
+
 .buffs-list-section + .buffs-list-section {
     margin-top: 2.8rem;
     padding-top: 2.2rem;
@@ -4882,6 +4926,17 @@ body.light-mode .buff-filter {
     color: #2c3e50;
 }
 
+body.light-mode .pokemon-toolbar {
+    border-color: #cdd2dc;
+    background: #f7f8fb;
+}
+
+body.light-mode .pokemon-sort-button {
+    border-color: #cdd2dc;
+    background: #ffffff;
+    color: #2c3e50;
+}
+
 body.light-mode .buff-card h3,
 body.light-mode .pokemon-buff-card h3,
 body.light-mode .buff-change-list li {
@@ -4921,6 +4976,15 @@ body.light-mode .buff-change-list li {
 
     .buffs-toolbar {
         grid-template-columns: 1fr;
+    }
+
+    .pokemon-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .pokemon-sort-options {
+        justify-content: flex-start;
     }
 
     .buff-filters {
