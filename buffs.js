@@ -60,6 +60,7 @@
         Octillery: 224,
         Houndoom: 229,
         Sableye: 302,
+        Exploud: 295,
         Mawile: 303,
         Aggron: 306,
         Manectric: 310,

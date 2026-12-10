@@ -369,6 +369,15 @@
             ]
         },
         {
+            "name": "Exploud",
+            "sprite": "images/teams/pokemon/exploud.png",
+            "tags": ["ability"],
+            "changes": [
+                "Second Ability: None → Scrappy",
+                "Hidden Ability: Scrappy → Punk Rock"
+            ]
+        },
+        {
             "name": "Mawile",
             "sprite": "images/teams/pokemon/mawile.png",
             "tags": ["ability"],
