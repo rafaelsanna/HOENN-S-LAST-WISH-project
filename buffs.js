@@ -89,6 +89,59 @@
         Absol: 359,
         Glalie: 362,
     };
+    const pokemonLearnsetBuffs = {
+        Butterfree: ['1:HARDEN', '1:TACKLE', '1:STRING_SHOT', '1:BUG_BITE', '1:STRUGGLE_BUG', '24:AIR_SLASH', '32:BUG_BUZZ', '36:TAILWIND', '38:PSYCHIC', '40:RAGE_POWDER', '44:QUIVER_DANCE', '55:SPORE'],
+        Beedrill: ['1:GUST', '5:SAND_ATTACK', '7:DISARMING_VOICE', '12:QUICK_ATTACK', '15:AIR_CUTTER', '19:WHIRLWIND', '25:AIR_SLASH', '28:WING_ATTACK', '40:TAILWIND', '44:MIRROR_MOVE', '46:HURRICANE'],
+        Fearow: ['1:DRILL_RUN', '1:PLUCK', '1:SNATCH', '8:ASSURANCE', '15:AERIAL_ACE', '18:WING_ATTACK', '23:TAKE_DOWN', '32:FOCUS_ENERGY', '36:ROOST'],
+        Arbok: ['0:CRUNCH', '1:FIRE_FANG', '1:ICE_FANG', '1:THUNDER_FANG', '32:ACID_SPRAY', '39:SLUDGE_BOMB', '44:GASTRO_ACID', '48:BELCH', '56:COIL', '63:GUNK_SHOT'],
+        Raichu: ['0:THUNDER_PUNCH', '1:ELECTRO_BALL', '1:DISCHARGE', '1:FEINT', '1:IRON_TAIL', '1:SPARK', '1:CHARM', '1:SWEET_KISS', '1:PLAY_NICE', '1:NUZZLE', '1:AGILITY', '1:THUNDER_WAVE', '1:GROWL', '1:DOUBLE_TEAM', '1:LIGHT_SCREEN', '30:NASTY_PLOT', '50:THUNDER'],
+        Sandslash: ['0:SPIKES', '1:CRUSH_CLAW', '9:ROLLOUT', '12:FURY_CUTTER', '15:RAPID_SPIN', '18:BULLDOZE', '41:DIG', '46:GYRO_BALL', '51:SWORDS_DANCE', '61:EARTHQUAKE'],
+        Victreebel: ['0:LEAF_STORM', '1:STOCKPILE', '1:SPIT_UP', '1:SWALLOW', '1:GASTRO_ACID', '44:LEAF_BLADE', '50:POWER_WHIP'],
+        Dewgong: ['13:ENCORE', '17:ICE_SHARD', '23:AQUA_RING', '31:AQUA_JET', '33:BRINE', '45:DIVE', '49:AQUA_TAIL', '65:SNOWSCAPE'],
+        Kingler: ['1:WIDE_GUARD', '1:WATER_GUN', '1:METAL_CLAW', '20:BUBBLE_BEAM', '31:FLAIL', '36:RAZOR_SHELL', '42:SLAM', '45:HAMMER_ARM', '48:SWORDS_DANCE'],
+        Noctowl: ['1:ECHOED_VOICE', '15:DEFOG', '18:AIR_SLASH', '23:EXTRASENSORY', '33:UPROAR', '38:ROOST', '43:MOONBLAST', '45:SKY_ATTACK', '50:PSYCHIC', '60:HURRICANE'],
+        Flareon: ['1:SWIFT', '1:TAKE_DOWN', '1:DOUBLE_EDGE', '1:COPYCAT', '1:GROWL', '1:COVET', '1:BATON_PASS', '1:CHARM', '15:BABY_DOLL_EYES', '30:FIRE_FANG', '40:LAVA_PLUME', '45:SCARY_FACE', '50:FLARE_BLITZ', '55:LAST_RESORT'],
+        Sunflora: ['0:FIRE_SPIN', '1:TACKLE', '10:MEGA_DRAIN', '13:LEECH_SEED', '19:WORRY_SEED', '22:GIGA_DRAIN', '34:MYSTICAL_FIRE', '43:LEAF_STORM', '49:WEATHER_BALL', '50:PETAL_BLIZZARD', '60:OVERHEAT'],
+        Kangaskhan: ['1:POUND', '4:GROWL', '16:STOMP', '20:FOCUS_ENERGY', '24:HEADBUTT', '28:SUCKER_PUNCH', '32:DOUBLE_HIT', '36:CRUNCH', '48:OUTRAGE', '52:LAST_RESORT'],
+        Seaking: ['1:WATER_PULSE', '25:AQUA_RING', '44:SOAK', '51:MEGAHORN'],
+        Ampharos: ['1:FIRE_PUNCH', '1:DRAGON_PULSE', '1:MAGNETIC_FLUX', '16:CHARGE', '20:TAKE_DOWN', '25:ELECTRO_BALL', '29:CONFUSE_RAY', '35:POWER_GEM', '40:DISCHARGE', '46:COTTON_GUARD', '51:DAZZLING_GLEAM', '58:ZAP_CANNON'],
+        Wailord: ['1:SOAK', '1:NOBLE_ROAR', '21:HEAVY_SLAM', '24:BRINE', '30:DIVE', '33:BOUNCE', '36:BODY_SLAM'],
+        Sudowoodo: ['1:COPYCAT', '1:FAKE_TEARS', '20:ROCK_TOMB', '24:TEARFUL_LOOK', '28:SUCKER_PUNCH', '40:COUNTER', '45:WOOD_HAMMER', '50:HAMMER_ARM', '50:HEAD_SMASH', '60:STONE_EDGE'],
+        Sableye: ['9:SHADOW_SNEAK', '15:DISABLE', '30:QUASH', '33:SHADOW_CLAW', '39:POWER_GEM', '42:ZEN_HEADBUTT', '48:FOUL_PLAY'],
+        Tropius: ['30:WIDE_GUARD', '36:AIR_SLASH', '46:OUTRAGE', '60:LEAF_STORM'],
+        Scyther: ['20:DOUBLE_HIT', '34:BUG_BITE', '36:AIR_SLASH', '40:X_SCISSOR'],
+        Golduck: ['1:WATER_GUN', '1:AQUA_JET', '1:RAIN_DANCE', '12:WATER_PULSE', '18:ZEN_HEADBUTT', '23:PSYBEAM', '24:AQUA_TAIL', '25:DAZZLING_GLEAM', '27:SOAK', '33:CALM_MIND', '34:PSYCHIC', '36:AMNESIA', '38:FLIP_TURN', '42:PLAY_ROUGH', '45:WONDER_ROOM', '47:NASTY_PLOT', '50:FOCUS_BLAST', '55:FUTURE_SIGHT', '60:STORED_POWER'],
+        Parasect: ['1:CROSS_POISON', '1:ABSORB', '17:FURY_CUTTER', '59:RAGE_POWDER', '66:X_SCISSOR'],
+        Houndoom: ['1:THUNDER_FANG', '20:INCINERATE', '26:BEAT_UP', '30:FIRE_FANG', '35:TORMENT', '41:COMEUPPANCE', '45:FOUL_PLAY', '52:NASTY_PLOT', '62:INFERNO'],
+        Exploud: ['0:CRUNCH', '1:BITE', '1:ICE_FANG', '1:FIRE_FANG', '1:THUNDER_FANG', '1:ECHOED_VOICE', '72:BOOMBURST'],
+        Mawile: ['1:GROWL', '4:FAIRY_WIND', '20:SUCKER_PUNCH', '36:IRON_HEAD', '40:TAUNT', '48:PLAY_ROUGH'],
+        Manectric: ['1:FIRE_FANG', '16:SHOCK_WAVE', '24:THUNDER_FANG', '36:DISCHARGE', '44:THUNDERBOLT', '48:WILD_CHARGE', '60:ELECTRIC_TERRAIN'],
+        Grumpig: ['0:TEETER_DANCE', '1:CONFUSION', '1:BELCH', '26:ZEN_HEADBUTT', '29:POWER_GEM', '42:PSYSHOCK', '46:PAYBACK'],
+        Hypno: ['1:SWITCHEROO', '21:PSYBEAM', '32:ZEN_HEADBUTT', '37:SWAGGER', '47:NASTY_PLOT', '51:PSYSHOCK'],
+        Mantine: ['1:PSYBEAM', '1:BULLET_SEED', '1:ROOST', '1:WATER_GUN', '16:WIDE_GUARD', '28:HEADBUTT', '32:AIR_SLASH', '36:AQUA_RING', '40:BOUNCE', '48:HYDRO_PUMP'],
+        Delibird: ['25:DRILL_PECK'],
+        Octillery: ['1:GUNK_SHOT', '1:ROCK_BLAST', '1:HELPING_HAND', '1:WRAP', '1:WATER_PULSE', '24:LOCK_ON', '30:BULLET_SEED', '42:HYDRO_PUMP', '48:SOAK'],
+        Kecleon: ['7:SHADOW_SNEAK', '10:FEINT', '16:DISABLE', '30:DETECT', '33:SHADOW_CLAW', '46:SUCKER_PUNCH', '50:FOUL_PLAY'],
+        Spinda: ['5:COPYCAT', '23:BODY_SLAM', '28:SUCKER_PUNCH'],
+        Castform: ['15:HEADBUTT', '35:HYDRO_PUMP', '35:FIRE_BLAST', '35:BLIZZARD', '45:HURRICANE'],
+        Lunatone: ['1:MOONLIGHT', '10:ROCK_POLISH', '15:ROCK_SLIDE', '20:PSYSHOCK', '35:MOONBLAST', '35:STONE_EDGE', '45:MAGIC_ROOM'],
+        Solrock: ['1:MORNING_SUN', '5:HYPNOSIS', '10:ROCK_POLISH', '20:ZEN_HEADBUTT', '30:PSYCHIC', '35:STONE_EDGE', '45:WONDER_ROOM', '55:FLARE_BLITZ'],
+        Claydol: ['12:POWER_TRICK', '21:IMPRISON', '27:EXTRASENSORY', '30:EARTH_POWER', '38:GUARD_SPLIT', '38:POWER_SPLIT'],
+        Armaldo: ['1:SMACK_DOWN', '20:BUG_BITE', '24:BRINE', '32:CRUSH_CLAW', '48:X_SCISSOR'],
+        Rapidash: ['0:SMART_STRIKE', '1:POISON_JAB', '1:QUICK_ATTACK', '15:FLAME_CHARGE', '25:FLAME_WHEEL', '49:INFERNO', '52:MEGAHORN', '63:FLARE_BLITZ'],
+        "Farfetch'd": ['15:CUT', '20:AERIAL_ACE', '25:AIR_CUTTER', '50:AIR_SLASH', '55:LEAF_BLADE', '65:BRAVE_BIRD'],
+        Dudunsparce: ['50:BOUNCE'],
+        Altaria: ['0:DRAGON_PULSE', '1:PLUCK', '1:DISARMING_VOICE', '16:ROUND', '18:COVET', '32:COTTON_GUARD', '44:MOONBLAST', '51:PLAY_ROUGH'],
+        Zangoose: ['1:DOUBLE_KICK', '1:DISABLE', '1:FURY_SWIPES', '1:CURSE', '1:FLAIL', '1:FEINT', '1:NIGHT_SLASH', '1:DOUBLE_HIT', '1:QUICK_GUARD', '3:BITE', '10:MUD_SHOT', '12:METAL_CLAW', '15:HONE_CLAWS', '20:DIG', '22:POWER_TRIP', '24:FOUL_PLAY', '25:BULLDOZE', '30:COUNTER', '30:KNOCK_OFF', '33:SWITCHEROO', '35:BELLY_DRUM', '38:CRUNCH', '40:X_SCISSOR', '45:SUCKER_PUNCH', '50:CLOSE_COMBAT', '55:FINAL_GAMBIT', '55:EARTHQUAKE'],
+        Banette: ['19:SHADOW_SNEAK', '22:HEX', '34:ROLE_PLAY', '40:SUCKER_PUNCH', '46:TRICK', '53:PHANTOM_FORCE'],
+        Absol: ['1:ME_FIRST', '1:FEINT', '1:MIST', '1:FAIRY_WIND', '10:KNOCK_OFF', '15:DETECT', '17:PURSUIT', '22:HONE_CLAWS', '24:DAZZLING_GLEAM', '27:PSYCHO_CUT', '30:NIGHT_SLASH', '32:AERIAL_ACE', '34:WILL_O_WISP', '35:FOCUS_ENERGY', '36:MOONBLAST', '40:SUCKER_PUNCH', '45:PLAY_ROUGH', '69:MOONLIGHT'],
+        Glalie: ['0:FREEZE_DRY', '1:ASTONISH', '15:ICE_SHARD', '30:FROST_BREATH', '40:ICE_FANG', '47:SNOWSCAPE', '54:WEATHER_BALL'],
+        Ariados: ['0:FELL_STINGER', '1:ABSORB', '1:BUG_BITE', '1:FOCUS_ENERGY', '8:INFESTATION', '19:SHADOW_SNEAK', '28:SUCKER_PUNCH', '33:TOXIC_SPIKES', '35:PIN_MISSILE', '39:SWORDS_DANCE', '41:ZEN_HEADBUTT', '43:HORN_LEECH', '46:POISON_JAB', '50:CROSS_POISON', '54:STICKY_WEB', '59:TOXIC_THREAD', '62:LUNGE', '65:FIRST_IMPRESSION', '70:MEGAHORN'],
+        Ledian: ['0:MACH_PUNCH', '1:STRUGGLE_BUG', '8:KARATE_CHOP', '15:BUG_BITE', '20:ROOST', '24:DRAIN_PUNCH', '31:U_TURN', '36:BRICK_BREAK', '38:FACADE', '42:ACROBATICS', '55:CLOSE_COMBAT', '65:FIRST_IMPRESSION'],
+        Aggron: ['1:ROCK_TOMB', '22:BULLDOZE', '24:ROCK_SLIDE', '28:IRON_HEAD', '31:MAGNITUDE', '48:AUTOTOMIZE', '62:EARTHQUAKE', '72:HEAVY_SLAM', '82:FISSURE', '88:METAL_BURST'],
+        Volbeat: ['15:STRUGGLE_BUG', '29:ZEN_HEADBUTT', '36:BUG_BUZZ', '40:PLAY_ROUGH', '47:INFESTATION'],
+        Illumise: ['1:PLAY_NICE', '15:STRUGGLE_BUG', '33:ZEN_HEADBUTT', '40:BUG_BUZZ', '43:PLAY_ROUGH', '47:INFESTATION'],
+    };
     const moveMeta = {
         'Cut': ['bug', 'physical'],
         'Covet': ['fairy', 'physical'],
@@ -240,15 +293,40 @@
         }).join('') + '</ul>';
     }
 
+    function pokemonLearnsetMoves(item) {
+        return pokemonLearnsetBuffs[item.name] || [];
+    }
+
+    function pokemonChangeCount(item) {
+        return (item.changes || []).length + pokemonLearnsetMoves(item).length;
+    }
+
+    function pokemonLearnsetHtml(item) {
+        const moves = pokemonLearnsetMoves(item);
+        if (!moves.length) return '';
+        return '<div class="pokemon-buff-learnset">' +
+            '<span class="pokemon-buff-learnset-label">Learnset buffs</span>' +
+            '<ul class="pokemon-buff-learnset-list">' + moves.map(function (entry) {
+                const parts = entry.split(':');
+                const level = Number(parts.shift());
+                const move = prettyMoveName(parts.join(':'));
+                const timing = level === 0 ? 'Upon evolution' : 'Level ' + level;
+                return '<li><span>' + escapeHtml(move) + '</span><small>' + escapeHtml(timing) + '</small></li>';
+            }).join('') + '</ul>' +
+            '</div>';
+    }
+
     function pokemonDexValue(item) {
         return pokemonDexOrder[item.name] || Number.MAX_SAFE_INTEGER;
     }
 
     function pokemonRelevanceValue(item) {
-        const tagScore = (item.tags || []).reduce(function (score, tag) {
+        const tags = (item.tags || []).slice();
+        if (pokemonLearnsetMoves(item).length && tags.indexOf('moves') === -1) tags.push('moves');
+        const tagScore = tags.reduce(function (score, tag) {
             return score + (pokemonTagWeights[tag] || 1);
         }, 0);
-        return tagScore + ((item.changes || []).length * 2);
+        return tagScore + (pokemonChangeCount(item) * 2);
     }
 
     function comparePokemon(left, right) {
@@ -256,13 +334,13 @@
             return pokemonDexValue(left) - pokemonDexValue(right);
         }
 
-        const leftValue = activePokemonSort === 'changes' ? (left.changes || []).length : pokemonRelevanceValue(left);
-        const rightValue = activePokemonSort === 'changes' ? (right.changes || []).length : pokemonRelevanceValue(right);
+        const leftValue = activePokemonSort === 'changes' ? pokemonChangeCount(left) : pokemonRelevanceValue(left);
+        const rightValue = activePokemonSort === 'changes' ? pokemonChangeCount(right) : pokemonRelevanceValue(right);
         if (rightValue !== leftValue) return rightValue - leftValue;
 
         if (activePokemonSort === 'relevance') {
-            const leftChanges = (left.changes || []).length;
-            const rightChanges = (right.changes || []).length;
+            const leftChanges = pokemonChangeCount(left);
+            const rightChanges = pokemonChangeCount(right);
             if (rightChanges !== leftChanges) return rightChanges - leftChanges;
         }
         return pokemonDexValue(left) - pokemonDexValue(right);
@@ -289,6 +367,8 @@
 
     function pokemonCard(item) {
         const sprite = item.sprite ? '<img class="pokemon-buff-sprite" src="' + escapeHtml(item.sprite) + '" alt="' + escapeHtml(item.name) + '">' : '<span class="pokemon-buff-sprite-fallback" aria-hidden="true">✦</span>';
+        const tags = (item.tags || []).slice();
+        if (pokemonLearnsetMoves(item).length && tags.indexOf('moves') === -1) tags.push('moves');
         const typeChange = item.typesBefore && item.typesAfter ?
             '<div class="pokemon-buff-type-change">' +
                 '<div><span class="pokemon-buff-type-label">Before</span>' + pokemonTypesHtml(item.typesBefore, 'Original typing') + '</div>' +
@@ -298,7 +378,8 @@
         return '<article class="pokemon-buff-card">' +
             '<div class="pokemon-buff-card-top">' + sprite + '<div><h3>' + escapeHtml(item.name) + '</h3></div><span class="buff-card-mark" aria-hidden="true">✦</span></div>' +
             typeChange +
-            '<div class="buff-tags">' + tagsHtml(item.tags) + '</div>' +
+            '<div class="buff-tags">' + tagsHtml(tags) + '</div>' +
+            pokemonLearnsetHtml(item) +
             changesHtml(item.changes) +
             '</article>';
     }

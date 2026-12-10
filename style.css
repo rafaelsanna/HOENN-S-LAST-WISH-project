@@ -4690,6 +4690,7 @@ header nav {
 .buff-tag-ability { background: rgba(241, 196, 15, 0.24); }
 .buff-tag-pp { background: rgba(241, 196, 15, 0.24); }
 .buff-tag-rework { background: rgba(155, 89, 182, 0.38); }
+.buff-tag-moves { background: rgba(39, 174, 96, 0.28); }
 
 .buff-card-summary {
     min-height: 3.15rem;
@@ -4723,6 +4724,58 @@ header nav {
     border-radius: 50%;
     background: #c486dc;
     content: '';
+}
+
+.pokemon-buff-learnset {
+    margin: 0.95rem 0;
+    padding-top: 0.8rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.pokemon-buff-learnset-label {
+    display: block;
+    margin-bottom: 0.55rem;
+    color: #7fd49a;
+    font: 0.76rem 'Tiny5', 'Oxanium', cursive;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+}
+
+.pokemon-buff-learnset-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.35rem 0.55rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.pokemon-buff-learnset-list li {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.45rem;
+    min-width: 0;
+    padding: 0.28rem 0.42rem;
+    border: 1px solid rgba(127, 212, 154, 0.2);
+    border-radius: 5px;
+    background: rgba(39, 174, 96, 0.08);
+    color: #f0f0f0;
+    font-size: 0.78rem;
+}
+
+.pokemon-buff-learnset-list li span {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.pokemon-buff-learnset-list small {
+    flex: 0 0 auto;
+    color: #a9a9a9;
+    font-size: 0.66rem;
+    white-space: nowrap;
 }
 
 .buffs-list-description {
@@ -4937,6 +4990,16 @@ body.light-mode .pokemon-sort-button {
     color: #2c3e50;
 }
 
+body.light-mode .pokemon-buff-learnset {
+    border-color: #e0e3e9;
+}
+
+body.light-mode .pokemon-buff-learnset-list li {
+    border-color: rgba(39, 174, 96, 0.24);
+    background: rgba(39, 174, 96, 0.07);
+    color: #2c3e50;
+}
+
 body.light-mode .buff-card h3,
 body.light-mode .pokemon-buff-card h3,
 body.light-mode .buff-change-list li {
@@ -5020,6 +5083,10 @@ body.light-mode .buff-change-list li {
     .buff-card-grid,
     .buff-card-grid-compact,
     .pokemon-buff-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pokemon-buff-learnset-list {
         grid-template-columns: 1fr;
     }
 }
