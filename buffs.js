@@ -64,6 +64,7 @@
         Altaria: 334,
         Lunatone: 337,
         Solrock: 338,
+        Claydol: 344,
         Zangoose: 335,
         Banette: 354,
         Kecleon: 352,

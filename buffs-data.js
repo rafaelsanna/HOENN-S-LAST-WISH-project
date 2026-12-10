@@ -428,6 +428,15 @@
             ]
         },
         {
+            "name": "Claydol",
+            "sprite": "images/teams/pokemon/claydol.png",
+            "tags": ["stats"],
+            "changes": [
+                "Attack 70 → 40",
+                "Special Attack 70 → 100"
+            ]
+        },
+        {
             "name": "Rapidash",
             "sprite": "images/teams/pokemon/rapidash.png",
             "tags": ["stats"],
