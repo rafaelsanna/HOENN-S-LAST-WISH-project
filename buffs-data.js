@@ -1,4 +1,4 @@
-// Data for the Buffed Moves page. Keep this list close to the move changes in the ROM.
+// Data for the Buffs page. Keep this list close to the changes in the ROM.
 (function () {
     'use strict';
 
@@ -32,6 +32,20 @@
             ]
         },
         {
+            "move": "Rock Smash",
+            "tags": [
+                "rework",
+                "power"
+            ],
+            "eyebrow": "HM utility",
+            "summary": "The early HM finally feels worth carrying: Rock Smash is a dependable Fighting-type attack with a useful Defense drop.",
+            "changes": [
+                "Power 20 → 40",
+                "100% accuracy",
+                "50% chance to lower Defense"
+            ]
+        },
+        {
             "move": "Flash",
             "tags": [
                 "rework"
@@ -54,19 +68,6 @@
             "changes": [
                 "Raises Attack",
                 "Raises Special Defense"
-            ]
-        },
-        {
-            "move": "Bide",
-            "tags": [
-                "rework",
-                "power"
-            ],
-            "eyebrow": "Variable retaliation",
-            "summary": "Bide now charges for one or two turns, rewarding the longer charge with a stronger release.",
-            "changes": [
-                "1 charge turn: 2× damage received",
-                "2 charge turns: 3× damage received"
             ]
         },
         {
@@ -165,7 +166,180 @@
             ]
         }
     ],
+    "pokemon": [
+        {
+            "name": "Volbeat",
+            "sprite": "images/teams/pokemon/volbeat.png",
+            "tags": ["type", "stats"],
+            "typesBefore": ["bug"],
+            "typesAfter": ["bug", "electric"],
+            "summary": "A special-oriented identity and an Electric typing give Volbeat a real niche.",
+            "changes": [
+                "Type Bug → Bug / Electric",
+                "Special Attack 47 → 90",
+                "Ability Illuminate → Volt Absorb"
+            ]
+        },
+        {
+            "name": "Aggron",
+            "sprite": "images/teams/pokemon/aggron.png",
+            "tags": ["type", "stats"],
+            "typesBefore": ["steel", "rock"],
+            "typesAfter": ["steel"],
+            "summary": "Aggron becomes a pure Steel physical wall, with a better Special Defense profile to support its role.",
+            "changes": [
+                "Type Steel / Rock → Steel",
+                "Special Defense 60 → 80",
+                "Special Attack 60 → 40 as a physical-tank trade-off"
+            ]
+        },
+        {
+            "name": "Ledian",
+            "tags": ["type", "stats"],
+            "typesBefore": ["bug", "flying"],
+            "typesAfter": ["bug", "fighting"],
+            "summary": "Ledian trades its famously weak Attack for a physical Fighting presence that matches its new typing.",
+            "changes": [
+                "Type Bug / Flying → Bug / Fighting",
+                "Attack 35 → 110",
+                "Ability Early Bird → Guts"
+            ]
+        },
+        {
+            "name": "Granbull",
+            "sprite": "images/teams/pokemon/granbull.png",
+            "tags": ["type"],
+            "typesBefore": ["fairy"],
+            "typesAfter": ["fire", "fighting"],
+            "summary": "Granbull gets a more aggressive Fire/Fighting identity that fits its physical presence.",
+            "changes": [
+                "Type Fairy → Fire / Fighting"
+            ]
+        },
+        {
+            "name": "Numel",
+            "tags": ["type"],
+            "typesBefore": ["fire", "ground"],
+            "typesAfter": ["water"],
+            "summary": "Numel is reimagined as a Water-type option, opening a very different early-game path.",
+            "changes": [
+                "Type Fire / Ground → Water"
+            ]
+        },
+        {
+            "name": "Cacturne",
+            "sprite": "images/teams/pokemon/cacturne.png",
+            "tags": ["type", "stats"],
+            "typesBefore": ["grass", "dark"],
+            "typesAfter": ["ice", "dark"],
+            "summary": "Cacturne becomes a sturdier Ice/Dark attacker with a snow-focused ability package.",
+            "changes": [
+                "Type Grass / Dark → Ice / Dark",
+                "HP 70 → 85",
+                "Sand Veil replaced by Ice Body, Snow Cloak and Refrigerate"
+            ]
+        },
+        {
+            "name": "Swablu",
+            "tags": ["type"],
+            "typesBefore": ["normal", "flying"],
+            "typesAfter": ["fairy", "flying"],
+            "summary": "Swablu gains a Fairy identity before evolving into the reworked Altaria line.",
+            "changes": [
+                "Type Normal / Flying → Fairy / Flying",
+                "Pixilate added as an ability"
+            ]
+        },
+        {
+            "name": "Altaria",
+            "sprite": "images/teams/pokemon/altaria.png",
+            "tags": ["type"],
+            "typesBefore": ["dragon", "flying"],
+            "typesAfter": ["dragon", "fairy"],
+            "summary": "Altaria keeps its Dragon side while gaining the Fairy typing that better defines its role.",
+            "changes": [
+                "Type Dragon / Flying → Dragon / Fairy",
+                "Pixilate added as an ability"
+            ]
+        },
+        {
+            "name": "Salamence",
+            "sprite": "images/teams/pokemon/salamence.png",
+            "tags": ["type"],
+            "typesBefore": ["dragon", "flying"],
+            "typesAfter": ["dragon", "steel"],
+            "summary": "Salamence exchanges its Flying typing for Steel, giving the obtainable form a distinctive defensive angle.",
+            "changes": [
+                "Type Dragon / Flying → Dragon / Steel"
+            ]
+        },
+        {
+            "name": "Vileplume",
+            "sprite": "images/teams/pokemon/vileplume.png",
+            "tags": ["type", "stats"],
+            "typesBefore": ["grass", "poison"],
+            "typesAfter": ["grass", "fairy"],
+            "summary": "Vileplume gains a Fairy typing and a faster profile, helping it compete beyond a single status role.",
+            "changes": [
+                "Type Grass / Poison → Grass / Fairy",
+                "Speed 50 → 80",
+                "Special Defense 90 → 100"
+            ]
+        },
+        {
+            "name": "Seviper",
+            "sprite": "images/teams/pokemon/seviper.png",
+            "tags": ["type", "stats"],
+            "typesBefore": ["poison"],
+            "typesAfter": ["ground", "electric"],
+            "summary": "Seviper becomes a Ground/Electric attacker with stronger defensive stats and a new immunity angle.",
+            "changes": [
+                "Type Poison → Ground / Electric",
+                "Defense 60 → 80",
+                "Special Defense 60 → 80",
+                "Earth Eater added as an ability"
+            ]
+        },
+        {
+            "name": "Delcatty",
+            "sprite": "images/teams/pokemon/delcatty.png",
+            "tags": ["type", "stats"],
+            "typesBefore": ["normal"],
+            "typesAfter": ["normal", "steel"],
+            "summary": "Delcatty gains Steel traits and a much more threatening physical profile instead of fading after the early game.",
+            "changes": [
+                "Type Normal → Normal / Steel",
+                "Attack 65 → 95",
+                "Speed 70 → 110"
+            ]
+        },
+        {
+            "name": "Illumise",
+            "tags": ["type", "stats"],
+            "typesBefore": ["bug"],
+            "typesAfter": ["bug", "fairy"],
+            "summary": "Illumise gets a Fairy typing and a special-attacking direction that separates it from Volbeat.",
+            "changes": [
+                "Type Bug → Bug / Fairy",
+                "Special Attack 73 → 90",
+                "Sweet Veil replaces Oblivious"
+            ]
+        }
+    ],
     "tuning": [
+        {
+            "move": "Bide",
+            "tags": [
+                "rework",
+                "power"
+            ],
+            "eyebrow": "Variable retaliation",
+            "summary": "Bide now charges for one or two turns, rewarding the longer charge with a stronger release.",
+            "changes": [
+                "1 charge turn: 2× damage received",
+                "2 charge turns: 3× damage received"
+            ]
+        },
         {
             "move": "Mega Punch",
             "tags": [

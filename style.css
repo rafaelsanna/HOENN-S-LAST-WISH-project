@@ -4234,7 +4234,7 @@ header nav {
     }
 }
 
-/* ----- Buffed Moves page ----- */
+/* ----- Buffs page ----- */
 .buffs-page {
     min-height: 100vh;
     padding-bottom: 5rem;
@@ -4594,6 +4594,7 @@ header nav {
 .buff-tag-power { background: rgba(231, 76, 60, 0.28); }
 .buff-tag-accuracy { background: rgba(74, 144, 226, 0.3); }
 .buff-tag-type { background: rgba(39, 174, 96, 0.28); }
+.buff-tag-stats { background: rgba(74, 144, 226, 0.24); }
 .buff-tag-pp { background: rgba(241, 196, 15, 0.24); }
 .buff-tag-rework { background: rgba(155, 89, 182, 0.38); }
 
@@ -4654,6 +4655,128 @@ header nav {
     color: #bcbcbc;
 }
 
+.pokemon-buff-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.pokemon-buff-card {
+    position: relative;
+    min-width: 0;
+    padding: 1.1rem;
+    overflow: hidden;
+    border: 1px solid #4b4b4b;
+    border-radius: 12px;
+    background: linear-gradient(145deg, #292929, #242424);
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pokemon-buff-card::before {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #27ae60, #4a90e2);
+    content: '';
+}
+
+.pokemon-buff-card:hover {
+    border-color: #4a90e2;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+    transform: translateY(-3px);
+}
+
+.pokemon-buff-card-top {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.pokemon-buff-card-top > div {
+    min-width: 0;
+    flex: 1;
+}
+
+.pokemon-buff-card h3 {
+    color: #ffffff;
+    font-size: 1.35rem;
+}
+
+.pokemon-buff-sprite,
+.pokemon-buff-sprite-fallback {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    flex: 0 0 56px;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+.pokemon-buff-sprite-fallback {
+    border: 1px solid rgba(196, 134, 220, 0.38);
+    border-radius: 50%;
+    background: rgba(155, 89, 182, 0.16);
+    color: #f1c40f;
+    font-size: 1.35rem;
+}
+
+.pokemon-buff-type-change {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    gap: 0.55rem;
+    align-items: end;
+    margin: 1rem 0 0.85rem;
+}
+
+.pokemon-buff-type-change > div {
+    min-width: 0;
+}
+
+.pokemon-buff-type-label {
+    display: block;
+    margin-bottom: 0.3rem;
+    color: #a9a9a9;
+    font-size: 0.65rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.pokemon-buff-types {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+}
+
+.pokemon-buff-type {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    min-height: 1.25rem;
+    padding: 0.14rem 0.35rem;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 999px;
+    background: rgba(0, 0, 0, 0.18);
+    color: #e7e7e7;
+    font-size: 0.62rem;
+    text-transform: uppercase;
+}
+
+.pokemon-buff-type img {
+    width: 32px;
+    height: 16px;
+    image-rendering: pixelated;
+}
+
+.pokemon-buff-type-arrow {
+    padding-bottom: 0.15rem;
+    color: #c486dc;
+    font-size: 1.25rem;
+}
+
 .sr-only {
     position: absolute;
     width: 1px;
@@ -4687,7 +4810,8 @@ body.light-mode .buffs-list-section + .buffs-list-section {
 }
 
 body.light-mode .buff-stat,
-body.light-mode .buff-card {
+body.light-mode .buff-card,
+body.light-mode .pokemon-buff-card {
     border-color: #d8dce5;
     background: #f7f8fb;
 }
@@ -4700,6 +4824,7 @@ body.light-mode .buff-filter {
 }
 
 body.light-mode .buff-card h3,
+body.light-mode .pokemon-buff-card h3,
 body.light-mode .buff-change-list li {
     color: #2c3e50;
 }
@@ -4707,6 +4832,10 @@ body.light-mode .buff-change-list li {
 @media (max-width: 900px) {
     .buff-card-grid,
     .buff-card-grid-compact {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .pokemon-buff-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
@@ -4762,12 +4891,13 @@ body.light-mode .buff-change-list li {
     }
 
     .buff-card-grid,
-    .buff-card-grid-compact {
+    .buff-card-grid-compact,
+    .pokemon-buff-grid {
         grid-template-columns: 1fr;
     }
 }
 
-/* Buffed Moves home entry */
+/* Buffs home entry */
 .qol-button {
     display: inline-flex;
     align-items: center;
@@ -4826,8 +4956,7 @@ body.light-mode .buff-change-list li {
 
 .buffs-teaser {
     padding: 3.2rem 0;
-    border-top: 1px solid rgba(196, 134, 220, 0.16);
-    background: linear-gradient(135deg, #29253d, #302438);
+    background: #292929 !important;
     text-align: center;
 }
 
@@ -4859,7 +4988,7 @@ body.light-mode .buff-change-list li {
 }
 
 body.light-mode .buffs-teaser {
-    background: #f1eff7 !important;
+    background: #f4f4f4 !important;
 }
 
 body.light-mode .buffs-teaser p {
@@ -4898,7 +5027,7 @@ body.light-mode .buffs-teaser p {
 }
 
 @media (min-width: 769px) {
-    /* The extra Buffed Moves CTA adds a third desktop button row. */
+    /* The extra Buffs CTA adds a third desktop button row. */
     .hero-content-overlay {
         top: 80%;
     }

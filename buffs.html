@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Buffed Moves - Pokémon: Hoenn's Last Wish</title>
+    <title>Buffs - Pokémon: Hoenn's Last Wish</title>
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
     <link rel="icon" type="image/png" href="images/favicon.png">
     <link rel="stylesheet" href="style.css?v=buffs-page-2">
@@ -35,7 +35,7 @@
                     <li><a href="wishdex.html">WishDex</a></li>
                     <li><a href="teams.html">Trainer Teams</a></li>
                     <li><a href="quality-of-life.html">Quality of Life</a></li>
-                    <li><a href="buffs.html" class="active">Buffed Moves</a></li>
+                    <li><a href="buffs.html" class="active">Buffs</a></li>
                 </ul>
             </div>
         </nav>
@@ -46,12 +46,13 @@
             <a href="index.html" class="wishdex-logo-link">
                 <img src="images/logo.png" alt="Hoenn's Last Wish" class="wishdex-logo">
             </a>
-            <p class="buffs-kicker">THE HOENN'S LAST WISH MOVEDEX</p>
-            <h1>Buffed Moves</h1>
-            <p>Every custom move improvement, from dependable HMs to battle-changing reworks.</p>
-            <div class="buffs-stats" aria-label="Buffed moves summary">
+            <p class="buffs-kicker">THE HOENN'S LAST WISH REBALANCE</p>
+            <h1>Buffs</h1>
+            <p>Alongside its carefully designed Wish Forms, Hoenn's Last Wish also buffs moves and Pokémon to make the adventure more enjoyable and fun — especially by giving weaker and less-used Pokémon a real chance to shine.</p>
+            <div class="buffs-stats" aria-label="Buffs summary">
                 <div class="buff-stat"><strong id="buff-stat-total">0</strong><span>moves tracked</span></div>
                 <div class="buff-stat"><strong id="buff-stat-featured">0</strong><span>headline reworks</span></div>
+                <div class="buff-stat"><strong id="buff-stat-pokemon">0</strong><span>Pokémon buffed</span></div>
             </div>
         </section>
 
@@ -59,9 +60,9 @@
             <div class="buffs-intro">
                 <div>
                     <p class="buffs-section-label">WHAT CHANGED?</p>
-                    <h2 id="buffs-content-title">A stronger move pool</h2>
+                    <h2 id="buffs-content-title">A better chance to shine</h2>
                 </div>
-                <p>Browse the moves that received a power, accuracy, type, PP or effect update in Hoenn's Last Wish. Search by name or filter the list to find exactly what you need.</p>
+                <p>Browse the move and Pokémon changes that make Hoenn's Last Wish more enjoyable, with special attention to weaker and less-used options. Search or filter the move list, then explore the obtainable Pokémon reworks below. Wish Forms remain documented in the WishDex.</p>
             </div>
 
             <div class="buffs-toolbar">
@@ -103,6 +104,18 @@
                 <div id="buff-tuning-grid" class="buff-card-grid buff-card-grid-compact"></div>
             </section>
 
+            <section class="buffs-list-section buffs-pokemon-section">
+                <div class="buffs-list-heading">
+                    <div>
+                        <p class="buffs-section-label">POKÉMON BUFFS</p>
+                        <h2>More Pokémon worth using</h2>
+                    </div>
+                    <span class="buffs-heading-spark" aria-hidden="true">✦</span>
+                </div>
+                <p class="buffs-list-description">These are obtainable Pokémon with updated typings, abilities, or base stats. Wish Forms are not repeated here because they already have their own WishDex entries.</p>
+                <div id="pokemon-buff-grid" class="pokemon-buff-grid"></div>
+            </section>
+
             <div id="buffs-empty" class="buffs-empty" hidden>
                 <span aria-hidden="true">✦</span>
                 <h2>No move found</h2>
@@ -122,7 +135,7 @@
     </footer>
 
     <script src="script.js"></script>
-    <script src="buffs-data.js?v=buffs-data-2"></script>
-    <script src="buffs.js?v=buffs-ui-2"></script>
+    <script src="buffs-data.js?v=buffs-data-3"></script>
+    <script src="buffs.js?v=buffs-ui-3"></script>
 </body>
 </html>
