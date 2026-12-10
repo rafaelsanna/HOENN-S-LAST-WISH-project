@@ -212,6 +212,16 @@
             ]
         },
         {
+            "name": "Sandslash",
+            "sprite": "images/teams/pokemon/sandslash.png",
+            "tags": ["stats", "ability"],
+            "changes": [
+                "Speed 65 → 75",
+                "Second Ability: None → Sand Rush",
+                "Hidden Ability: Sand Rush → Tough Claws"
+            ]
+        },
+        {
             "name": "Victreebel",
             "sprite": "images/teams/pokemon/victreebel.png",
             "tags": ["ability"],
@@ -378,6 +388,15 @@
             "changes": [
                 "Defense 70 → 90",
                 "Water Veil → Water Bubble"
+            ]
+        },
+        {
+            "name": "Delibird",
+            "sprite": "images/teams/pokemon/delibird.png",
+            "tags": ["stats", "ability"],
+            "changes": [
+                "Attack 55 → 85",
+                "Hidden Ability: Insomnia → Technician"
             ]
         },
         {
