@@ -266,7 +266,9 @@
     }
 
     function pokemonLearnsetMoves(item) {
-        return pokemonLearnsetBuffs[item.name] || [];
+        return (pokemonLearnsetBuffs[item.name] || []).filter(function (entry) {
+            return Number(entry.split(':')[0]) !== 1;
+        });
     }
 
     function pokemonChangeCount(item) {
