@@ -100,7 +100,7 @@
         Golduck: ['34:PSYCHIC', '38:FLIP_TURN', '47:NASTY_PLOT', '50:FOCUS_BLAST'],
         Victreebel: ['35:SNAP_TRAP', '42:SLUDGE_BOMB', '46:STRENGTH_SAP', '55:SLUDGE_WAVE'],
         Kingler: ['45:HAMMER_ARM'],
-        Rapidash: ['52:MEGAHORN'],
+        Rapidash: ['40:TEMPER_FLARE', '45:HIGH_HORSEPOWER', '52:MEGAHORN', '60:JUMP_KICK'],
         Scyther: ['34:BUG_BITE'],
         Noctowl: ['45:SKY_ATTACK', '50:PSYCHIC', '60:HURRICANE'],
         Sunflora: ['0:FIRE_SPIN', '34:MYSTICAL_FIRE', '49:WEATHER_BALL', '60:OVERHEAT'],
