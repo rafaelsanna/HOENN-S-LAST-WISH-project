@@ -42,6 +42,7 @@
         Dewgong: 87,
         Hypno: 97,
         Noctowl: 164,
+        Flareon: 136,
         Sunflora: 192,
         Dudunsparce: 206,
         Kangaskhan: 115,

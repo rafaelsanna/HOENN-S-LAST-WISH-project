@@ -241,6 +241,15 @@
             ]
         },
         {
+            "name": "Flareon",
+            "sprite": "images/teams/pokemon/flareon.png",
+            "tags": ["stats"],
+            "changes": [
+                "Speed 65 → 85",
+                "Special Attack 95 → 75"
+            ]
+        },
+        {
             "name": "Sunflora",
             "sprite": "images/teams/pokemon/sunflora.png",
             "tags": ["ability"],
