@@ -184,11 +184,21 @@
             ]
         },
         {
+            "name": "Fearow",
+            "sprite": "images/teams/pokemon/fearow.png",
+            "tags": ["stats", "ability"],
+            "changes": [
+                "Attack 90 → 100",
+                "Second Ability: None → Spiner",
+                "Hidden Ability: Sniper → Reckless"
+            ]
+        },
+        {
             "name": "Arbok",
             "sprite": "images/teams/pokemon/arbok.png",
             "tags": ["ability"],
             "changes": [
-                "Strong Jaw added as an Ability"
+                "Hidden Ability: Unnerve → Strong Jaw"
             ]
         },
         {

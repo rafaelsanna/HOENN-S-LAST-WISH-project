@@ -31,6 +31,7 @@
     const pokemonDexOrder = {
         Butterfree: 12,
         Beedrill: 15,
+        Fearow: 22,
         Arbok: 24,
         Golduck: 55,
         Victreebel: 71,
