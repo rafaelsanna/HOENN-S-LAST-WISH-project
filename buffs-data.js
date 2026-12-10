@@ -489,10 +489,15 @@
         {
             "move": "Attract",
             "tags": [
+                "rework",
                 "type"
             ],
+            "eyebrow": "Infatuation rework",
+            "summary": "Attract now works regardless of the target's gender, so same-gender Pokémon can fall in love too.",
             "changes": [
-                "Type Normal → Fairy"
+                "Type Normal → Fairy",
+                "Infatuates targets regardless of gender",
+                "Genderless Pokémon remain unaffected"
             ]
         },
         {
