@@ -234,29 +234,7 @@
     let activeAbilityFilter = 'all';
     let activePokemonSort = 'dex';
 
-    function isAbilityChange(change) {
-        const text = String(change);
-        if (/ability|pixilate|toxic boost/i.test(text)) return true;
-        if (!/→/.test(text)) return false;
-        return !/^(type|hp|attack|defense|special attack|special defense|speed|base stat|tail glow|quiver dance)/i.test(text);
-    }
-
-    const pokemonAbilityItems = data.pokemon.filter(function (item) {
-        return (item.tags || []).indexOf('ability') !== -1;
-    }).map(function (item) {
-        const changes = (item.changes || []).filter(isAbilityChange);
-        return {
-            name: item.name,
-            kind: 'rework',
-            tags: ['rework', 'pokemon'],
-            eyebrow: 'Pokémon ability update',
-            summary: 'Ability changes applied to obtainable ' + item.name + '.',
-            changes: changes
-        };
-    }).filter(function (item) {
-        return item.changes.length > 0;
-    });
-    const abilityItems = (data.abilities || []).concat(pokemonAbilityItems);
+    const abilityItems = data.abilities || [];
 
     if (totalStat && featuredStat) {
         const allMoveNames = new Set(data.featured.concat(data.tuning).map(function (item) {

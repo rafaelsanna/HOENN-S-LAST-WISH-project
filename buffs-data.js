@@ -659,10 +659,10 @@
             "tags": ["rework", "buff", "global"],
             "eyebrow": "Castform ability rework",
             "affected": "Castform",
-            "summary": "Forecast now responds to the weather and, when the sky is clear, to the type of the move Castform is about to use.",
+            "summary": "Forecast changes Castform's form based on active weather effects and, when no weather effect is active, on the type of the move Castform is about to use.",
             "changes": [
                 "Weather still determines Castform's form",
-                "With no weather active, a Fire-, Water- or Ice-type move changes Castform before it attacks",
+                "When no weather effect is active, a Fire-, Water- or Ice-type move changes Castform before it attacks",
                 "The reworked forms receive +5 to every base stat (450 BST)"
             ]
         },
@@ -682,13 +682,11 @@
             "name": "Toxic Boost",
             "kind": "buff",
             "tags": ["buff", "pokemon"],
-            "eyebrow": "Champion set buff",
+            "eyebrow": "Pokémon Champions-inspired buff",
             "affected": "Zangoose",
-            "summary": "Toxic Boost is stronger in Hoenn's Last Wish, and Zangoose's Champion set showcases the intended Toxic Orb combination.",
+            "summary": "Toxic Boost receives the stronger physical-damage multiplier implemented in Hoenn's Last Wish, inspired by Pokémon Champions.",
             "changes": [
-                "Physical damage while poisoned 1.5× → 2×",
-                "Champion's Zangoose carries Toxic Orb",
-                "Champion's Zangoose uses Toxic Boost"
+                "Physical damage dealt while poisoned: 1.5× → 2×"
             ]
         },
         {
@@ -771,9 +769,10 @@
             "tags": ["rework", "buff", "global"],
             "eyebrow": "Item recovery rework",
             "affected": "Pickup users",
-            "summary": "Pickup can now recover the user's own consumed held item once per battle when the Pokémon is empty-handed.",
+            "summary": "Pickup can recover the user's own consumed held item once per battle when the Pokémon has no held item.",
             "changes": [
                 "Recovers the user's own consumed item",
+                "Activates only when the Pokémon has no held item",
                 "Works in trainer battles as well as wild battles",
                 "Can activate only once per battle for that Pokémon"
             ]
