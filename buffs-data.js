@@ -246,6 +246,38 @@
             ]
         },
         {
+            "name": "Electabuzz",
+            "sprite": "images/teams/pokemon/electabuzz.png",
+            "tags": ["ability"],
+            "changes": [
+                "Second Ability: None → Minus"
+            ]
+        },
+        {
+            "name": "Magmar",
+            "sprite": "images/teams/pokemon/magmar.png",
+            "tags": ["ability"],
+            "changes": [
+                "Second Ability: None → Flash Fire"
+            ]
+        },
+        {
+            "name": "Magmortar",
+            "sprite": "images/teams/pokemon/magmortar.png",
+            "tags": ["ability"],
+            "changes": [
+                "Second Ability: None → Mega Launcher"
+            ]
+        },
+        {
+            "name": "Electivire",
+            "sprite": "images/teams/pokemon/electivire.png",
+            "tags": ["ability"],
+            "changes": [
+                "Second Ability: None → Reckless"
+            ]
+        },
+        {
             "name": "Noctowl",
             "sprite": "images/teams/pokemon/noctowl.png",
             "tags": ["type", "stats"],
