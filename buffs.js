@@ -108,7 +108,7 @@
         Seaking: ['20:AQUA_JET', '37:DRILL_RUN', '44:SWORDS_DANCE', '48:LIQUIDATION'],
         Scyther: ['34:BUG_BITE', '50:DUAL_WINGBEAT', '60:LUNGE'],
         Flareon: ['25:FLAME_CHARGE', '40:TEMPER_FLARE', '60:PLAY_ROUGH', '65:MORNING_SUN'],
-        Noctowl: ['45:SKY_ATTACK', '50:PSYCHIC', '60:HURRICANE'],
+        Noctowl: ['35:DARK_PULSE', '40:PARTING_SHOT', '55:FOUL_PLAY', '65:NASTY_PLOT'],
         Sunflora: ['0:FIRE_SPIN', '34:MYSTICAL_FIRE', '49:WEATHER_BALL', '60:OVERHEAT'],
         Ampharos: ['58:ZAP_CANNON'],
         Sudowoodo: ['45:WOOD_HAMMER', '50:HAMMER_ARM', '50:HEAD_SMASH', '60:STONE_EDGE'],
