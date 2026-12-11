@@ -119,7 +119,7 @@
         Absol: ['27:PSYCHO_CUT', '34:WILL_O_WISP', '36:MOONBLAST', '45:PLAY_ROUGH'],
         Ariados: ['33:TOXIC_SPIKES', '39:SWORDS_DANCE', '65:FIRST_IMPRESSION', '70:MEGAHORN'],
         Ledian: ['24:DRAIN_PUNCH', '31:U_TURN', '55:CLOSE_COMBAT', '65:FIRST_IMPRESSION'],
-        Aggron: ['22:BULLDOZE', '31:MAGNITUDE', '62:EARTHQUAKE', '82:FISSURE'],
+        Aggron: ['60:BODY_PRESS', '68:HEAD_SMASH', '85:HARD_PRESS'],
         Lunatone: ['35:MOONBLAST'],
         Solrock: ['55:FLARE_BLITZ'],
         Tropius: ['60:LEAF_STORM'],
