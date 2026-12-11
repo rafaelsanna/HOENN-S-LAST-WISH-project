@@ -123,6 +123,7 @@
         Lunatone: ['35:MOONBLAST'],
         Solrock: ['55:FLARE_BLITZ'],
         Tropius: ['60:LEAF_STORM'],
+        Dudunsparce: ['26:SPIKES', '34:AIR_SLASH', '38:SCORCHING_SANDS', '46:EARTH_POWER'],
     };
     const moveMeta = {
         'Cut': ['bug', 'physical'],
