@@ -739,6 +739,19 @@
             ]
         },
         {
+            "name": "Protean",
+            "kind": "rework",
+            "tags": ["rework", "buff", "global"],
+            "eyebrow": "Gen 6 behavior rework",
+            "affected": "Protean and Libero users",
+            "summary": "Protean and Libero now change the user's type before each compatible move, with no once-per-battle activation limit.",
+            "changes": [
+                "Changes the user's type to the move's type before the move is used",
+                "Can activate repeatedly during the same battle",
+                "Does not activate for Struggle or while the user is Terastallized"
+            ]
+        },
+        {
             "name": "Heavy Metal",
             "kind": "rework",
             "tags": ["rework", "buff", "global"],
