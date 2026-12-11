@@ -99,7 +99,7 @@
         Parasect: ['29:LEECH_LIFE', '33:LEECH_SEED', '44:SEED_BOMB', '55:STRENGTH_SAP'],
         Golduck: ['34:PSYCHIC', '38:FLIP_TURN', '47:NASTY_PLOT', '50:FOCUS_BLAST'],
         Victreebel: ['35:SNAP_TRAP', '42:SLUDGE_BOMB', '46:STRENGTH_SAP', '55:SLUDGE_WAVE'],
-        Kingler: ['45:HAMMER_ARM'],
+        Kingler: ['24:AQUA_JET', '45:HAMMER_ARM', '51:LIQUIDATION', '57:CLOSE_COMBAT'],
         Rapidash: ['40:TEMPER_FLARE', '45:HIGH_HORSEPOWER', '52:MEGAHORN', '60:JUMP_KICK'],
         "Farfetch'd": ['63:SACRED_SWORD', '70:CEASELESS_EDGE'],
         Dewgong: ['33:SCALD', '39:FREEZE_DRY', '43:SLACK_OFF', '45:AURORA_VEIL'],
