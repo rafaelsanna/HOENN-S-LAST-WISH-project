@@ -838,9 +838,10 @@
             "tags": ["rework", "buff", "global"],
             "eyebrow": "Flash field rework",
             "affected": "Illuminate users",
-            "summary": "Illuminate activates Flash when the user enters battle, applying the shared five-turn field effect.",
+            "summary": "Illuminate uses Flash when the user enters battle, including Flash's normal move animation and five-turn field effect.",
             "changes": [
-                "Activates Flash on switch-in",
+                "Uses Flash on switch-in",
+                "Plays Flash's normal move animation",
                 "Moves cannot miss for 5 turns",
                 "The effect applies to every Pokémon on the field"
             ]
@@ -849,12 +850,13 @@
             "name": "Stench",
             "kind": "rework",
             "tags": ["rework", "buff", "global"],
-            "eyebrow": "Contact item rework",
+            "eyebrow": "Contact move rework",
             "affected": "Stench users",
-            "summary": "Stench removes the attacking Pokémon's held item when a physical contact move hits the user.",
+            "summary": "Stench keeps its 10% flinch chance and now uses Corrosive Gas when a physical contact move hits the user.",
             "changes": [
-                "Contact physical hits remove the attacker's held item",
-                "Uses Corrosive Gas-style item removal",
+                "Retains the original 10% flinch chance",
+                "Physical contact hits trigger Corrosive Gas",
+                "Corrosive Gas uses its normal move animation and item-removal rules",
                 "Sticky Hold and Suction Cups can still protect the item"
             ]
         },
