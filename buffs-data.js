@@ -751,6 +751,32 @@
                 "Prevents Roar and Whirlwind",
                 "Prevents Dragon Tail, Circle Throw and Red Card phazing"
             ]
+        },
+        {
+            "name": "Suction Cups",
+            "kind": "rework",
+            "tags": ["rework", "buff", "global"],
+            "eyebrow": "Anchored item rework",
+            "affected": "Suction Cups users",
+            "summary": "Suction Cups keeps the user anchored and now also protects its held item from opposing removal effects.",
+            "changes": [
+                "Still prevents forced switching",
+                "Prevents Knock Off, Thief, Covet, Trick and Switcheroo from removing or exchanging the held item",
+                "Also blocks Corrosive Gas and berry removal from Bug Bite or Pluck"
+            ]
+        },
+        {
+            "name": "Pickup",
+            "kind": "rework",
+            "tags": ["rework", "buff", "global"],
+            "eyebrow": "Item recovery rework",
+            "affected": "Pickup users",
+            "summary": "Pickup can now recover the user's own consumed held item once per battle when the Pokémon is empty-handed.",
+            "changes": [
+                "Recovers the user's own consumed item",
+                "Works in trainer battles as well as wild battles",
+                "Can activate only once per battle for that Pokémon"
+            ]
         }
     ],
     "tuning": [
