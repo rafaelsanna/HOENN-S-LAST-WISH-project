@@ -809,6 +809,18 @@
             ]
         },
         {
+            "name": "Insomnia",
+            "kind": "buff",
+            "tags": ["buff", "global"],
+            "eyebrow": "Status and stat buff",
+            "affected": "Insomnia users",
+            "summary": "Insomnia prevents the user from falling asleep and prevents Special Attack-stage reductions.",
+            "changes": [
+                "Immune to sleep",
+                "Special Attack cannot be lowered"
+            ]
+        },
+        {
             "name": "Heavy Metal",
             "kind": "rework",
             "tags": ["rework", "buff", "global"],
