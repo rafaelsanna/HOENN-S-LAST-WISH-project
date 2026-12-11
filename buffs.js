@@ -124,6 +124,7 @@
         Solrock: ['55:FLARE_BLITZ'],
         Tropius: ['60:LEAF_STORM'],
         Dudunsparce: ['26:SPIKES', '34:AIR_SLASH', '38:SCORCHING_SANDS', '46:EARTH_POWER'],
+        Octillery: ['33:DARK_PULSE', '39:FLASH_CANNON', '51:DRAGON_PULSE', '60:SNIPE_SHOT'],
     };
     const moveMeta = {
         'Cut': ['bug', 'physical'],
