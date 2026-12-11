@@ -126,6 +126,7 @@
         Dudunsparce: ['26:SPIKES', '34:AIR_SLASH', '38:SCORCHING_SANDS', '46:EARTH_POWER'],
         Octillery: ['33:DARK_PULSE', '39:FLASH_CANNON', '51:DRAGON_PULSE', '60:SNIPE_SHOT'],
         Delibird: ['22:FAKE_OUT', '52:CHILLY_RECEPTION', '55:TRIPLE_AXEL', '60:BRAVE_BIRD'],
+        Mantine: ['30:FLIP_TURN', '38:SCALD', '46:HAZE', '65:HURRICANE'],
     };
     const moveMeta = {
         'Cut': ['bug', 'physical'],
