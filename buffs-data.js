@@ -598,9 +598,11 @@
         {
             "name": "Banette",
             "sprite": "images/teams/pokemon/banette.png",
-            "tags": ["ability"],
+            "tags": ["stats", "moves"],
             "changes": [
-                "Frisk → Prankster"
+                "HP 64 → 87",
+                "Attack 115 → 125",
+                "Special Attack 83 → 50 (physical redistribution)"
             ]
         },
         {
