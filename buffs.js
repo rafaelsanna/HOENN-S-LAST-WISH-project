@@ -8,17 +8,22 @@
     const featuredGrid = document.getElementById('buff-featured-grid');
     const tuningGrid = document.getElementById('buff-tuning-grid');
     const pokemonGrid = document.getElementById('pokemon-buff-grid');
+    const abilityGrid = document.getElementById('ability-buff-grid');
     const emptyState = document.getElementById('buffs-empty');
+    const abilityEmptyState = document.getElementById('abilities-empty');
     const searchInput = document.getElementById('buff-search');
+    const abilitySearchInput = document.getElementById('ability-search');
     const resultCount = document.getElementById('buff-result-count');
+    const abilityResultCount = document.getElementById('ability-result-count');
     const totalStat = document.getElementById('buff-stat-total');
     const featuredStat = document.getElementById('buff-stat-featured');
     const pokemonStat = document.getElementById('buff-stat-pokemon');
     const filterButtons = Array.from(document.querySelectorAll('[data-buff-filter]'));
+    const abilityFilterButtons = Array.from(document.querySelectorAll('[data-ability-filter]'));
     const pokemonSortButtons = Array.from(document.querySelectorAll('[data-pokemon-sort]'));
     const panelLinks = Array.from(document.querySelectorAll('[data-buffs-panel-link]'));
     const panelElements = Array.from(document.querySelectorAll('[data-buffs-panel]'));
-    if (!featuredGrid || !tuningGrid || !pokemonGrid || !emptyState || !searchInput || !resultCount) return;
+    if (!featuredGrid || !tuningGrid || !pokemonGrid || !abilityGrid || !emptyState || !abilityEmptyState || !searchInput || !abilitySearchInput || !resultCount || !abilityResultCount) return;
 
     const tagLabels = {
         rework: 'Rework',
@@ -28,7 +33,11 @@
         pp: 'PP',
         stats: 'Stats',
         moves: 'Moves',
-        ability: 'Ability'
+        ability: 'Ability',
+        buff: 'Buff',
+        nerf: 'Nerf',
+        global: 'Global',
+        pokemon: 'Pokémon'
     };
     const pokemonTagWeights = {
         moves: 6,
@@ -222,7 +231,32 @@
         status: 'Status'
     };
     let activeFilter = 'all';
+    let activeAbilityFilter = 'all';
     let activePokemonSort = 'dex';
+
+    function isAbilityChange(change) {
+        const text = String(change);
+        if (/ability|pixilate|toxic boost/i.test(text)) return true;
+        if (!/→/.test(text)) return false;
+        return !/^(type|hp|attack|defense|special attack|special defense|speed|base stat|tail glow|quiver dance)/i.test(text);
+    }
+
+    const pokemonAbilityItems = data.pokemon.filter(function (item) {
+        return (item.tags || []).indexOf('ability') !== -1;
+    }).map(function (item) {
+        const changes = (item.changes || []).filter(isAbilityChange);
+        return {
+            name: item.name,
+            kind: 'rework',
+            tags: ['rework', 'pokemon'],
+            eyebrow: 'Pokémon ability update',
+            summary: 'Ability changes applied to obtainable ' + item.name + '.',
+            changes: changes
+        };
+    }).filter(function (item) {
+        return item.changes.length > 0;
+    });
+    const abilityItems = (data.abilities || []).concat(pokemonAbilityItems);
 
     if (totalStat && featuredStat) {
         const allMoveNames = new Set(data.featured.concat(data.tuning).map(function (item) {
@@ -262,6 +296,8 @@
 
     function searchableText(item) {
         return normalized([
+            item.name || '',
+            item.affected || '',
             item.move,
             item.eyebrow || '',
             item.summary || '',
@@ -395,6 +431,23 @@
             '</article>';
     }
 
+    function renderAbilityCard(item) {
+        const kind = item.kind || 'rework';
+        const affected = item.affected ?
+            '<p class="ability-card-affected"><span>Affected:</span> ' + escapeHtml(item.affected) + '</p>' : '';
+        return '<article class="buff-card ability-card ability-card-' + escapeHtml(kind) + '">' +
+            '<div class="buff-card-heading">' +
+                '<div><p class="buff-card-eyebrow">' + escapeHtml(item.eyebrow || 'Ability change') + '</p>' +
+                '<h3 class="ability-title ability-title-' + escapeHtml(kind) + '">' + escapeHtml(item.name) + '</h3></div>' +
+                '<span class="buff-card-mark" aria-hidden="true">✦</span>' +
+            '</div>' +
+            affected +
+            '<div class="buff-tags">' + tagsHtml(item.tags || [kind]) + '</div>' +
+            (item.summary ? '<p class="buff-card-summary">' + escapeHtml(item.summary) + '</p>' : '') +
+            changesHtml(item.changes || []) +
+            '</article>';
+    }
+
     function render() {
         const query = normalized(searchInput.value.trim());
         const featuredItems = data.featured.filter(function (item) {
@@ -417,12 +470,32 @@
         const visibleCount = featuredItems.length + tuningItems.length;
         resultCount.textContent = visibleCount.toLocaleString() + ' changes shown';
         emptyState.hidden = visibleCount !== 0;
+
+        const abilityQuery = normalized(abilitySearchInput.value.trim());
+        const visibleAbilities = abilityItems.filter(function (item) {
+            return matches(item, activeAbilityFilter, abilityQuery);
+        });
+        abilityGrid.innerHTML = visibleAbilities.map(renderAbilityCard).join('');
+        abilityResultCount.textContent = visibleAbilities.length.toLocaleString() + ' changes shown';
+        abilityEmptyState.hidden = visibleAbilities.length !== 0;
     }
 
     filterButtons.forEach(function (button) {
         button.addEventListener('click', function () {
             activeFilter = button.dataset.buffFilter;
             filterButtons.forEach(function (otherButton) {
+                const isActive = otherButton === button;
+                otherButton.classList.toggle('active', isActive);
+                otherButton.setAttribute('aria-pressed', String(isActive));
+            });
+            render();
+        });
+    });
+
+    abilityFilterButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+            activeAbilityFilter = button.dataset.abilityFilter;
+            abilityFilterButtons.forEach(function (otherButton) {
                 const isActive = otherButton === button;
                 otherButton.classList.toggle('active', isActive);
                 otherButton.setAttribute('aria-pressed', String(isActive));
@@ -444,6 +517,7 @@
     });
 
     searchInput.addEventListener('input', render);
+    abilitySearchInput.addEventListener('input', render);
     render();
 
     function showPanel(panelId, updateHash) {
@@ -468,9 +542,10 @@
     });
 
     const requestedPanel = window.location.hash.slice(1);
-    showPanel(requestedPanel === 'pokemon-buffs' || requestedPanel === 'move-buffs' ? requestedPanel : '', false);
+    const validPanels = ['pokemon-buffs', 'move-buffs', 'ability-buffs'];
+    showPanel(validPanels.indexOf(requestedPanel) !== -1 ? requestedPanel : '', false);
     window.addEventListener('hashchange', function () {
         const panel = window.location.hash.slice(1);
-        showPanel(panel === 'pokemon-buffs' || panel === 'move-buffs' ? panel : '', false);
+        showPanel(validPanels.indexOf(panel) !== -1 ? panel : '', false);
     });
 }());

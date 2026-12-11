@@ -4343,7 +4343,7 @@ header nav {
 
 .buffs-switcher {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 0.75rem;
     margin: 1.5rem 0 0;
 }
@@ -4391,6 +4391,10 @@ header nav {
 
 .buffs-switcher-link-moves span {
     color: #c486dc;
+}
+
+.buffs-switcher-link-abilities span {
+    color: #f1c40f;
 }
 
 .buffs-toolbar {
@@ -4577,6 +4581,18 @@ header nav {
     background: linear-gradient(145deg, rgba(74, 144, 226, 0.13), #242424 45%);
 }
 
+.ability-card::before {
+    background: linear-gradient(90deg, #f1c40f, #c486dc);
+}
+
+.ability-card-buff::before {
+    background: linear-gradient(90deg, #3bb273, #7fd49a);
+}
+
+.ability-card-nerf::before {
+    background: linear-gradient(90deg, #e06059, #f1c40f);
+}
+
 .buff-card-heading {
     display: flex;
     align-items: flex-start;
@@ -4616,6 +4632,20 @@ header nav {
 .buff-card .buff-move-title.buff-type-dark { color: #b18c78; }
 .buff-card .buff-move-title.buff-type-steel { color: #c6c6dc; }
 .buff-card .buff-move-title.buff-type-fairy { color: #ed9ec3; }
+
+.ability-title-buff { color: #7fd49a !important; }
+.ability-title-rework { color: #c486dc !important; }
+.ability-title-nerf { color: #f28b45 !important; }
+
+.ability-card-affected {
+    margin: 0.65rem 0 0;
+    color: #d7d7d7;
+    font-size: 0.84rem;
+}
+
+.ability-card-affected span {
+    color: #a9a9a9;
+}
 
 .buff-card-mark {
     color: #f1c40f;
@@ -4691,6 +4721,10 @@ header nav {
 .buff-tag-pp { background: rgba(241, 196, 15, 0.24); }
 .buff-tag-rework { background: rgba(155, 89, 182, 0.38); }
 .buff-tag-moves { background: rgba(39, 174, 96, 0.28); }
+.buff-tag-buff { background: rgba(39, 174, 96, 0.28); }
+.buff-tag-nerf { background: rgba(231, 76, 60, 0.28); }
+.buff-tag-global { background: rgba(241, 196, 15, 0.24); }
+.buff-tag-pokemon { background: rgba(74, 144, 226, 0.24); }
 
 .buff-card-summary {
     min-height: 3.15rem;

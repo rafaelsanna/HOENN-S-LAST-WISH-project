@@ -652,6 +652,45 @@
             ]
         }
     ],
+    "abilities": [
+        {
+            "name": "Forecast",
+            "kind": "rework",
+            "tags": ["rework", "buff", "global"],
+            "eyebrow": "Castform ability rework",
+            "affected": "Castform",
+            "summary": "Forecast now responds to the weather and, when the sky is clear, to the type of the move Castform is about to use.",
+            "changes": [
+                "Weather still determines Castform's form",
+                "With no weather active, a Fire-, Water- or Ice-type move changes Castform before it attacks",
+                "The reworked forms receive +5 to every base stat (450 BST)"
+            ]
+        },
+        {
+            "name": "Parental Bond",
+            "kind": "nerf",
+            "tags": ["nerf", "global"],
+            "eyebrow": "Damage nerf",
+            "affected": "Kangaskhan",
+            "summary": "Parental Bond keeps its second hit, but the follow-up is intentionally less overwhelming.",
+            "changes": [
+                "Second-hit damage 25% → 20%",
+                "The ability still gives damaging moves a second hit"
+            ]
+        },
+        {
+            "name": "Toxic Boost",
+            "kind": "buff",
+            "tags": ["buff", "pokemon"],
+            "eyebrow": "Champion set buff",
+            "affected": "Zangoose",
+            "summary": "Zangoose's Champion set now showcases the Toxic Orb + Toxic Boost combination that defines its offensive identity.",
+            "changes": [
+                "Champion's Zangoose carries Toxic Orb",
+                "Champion's Zangoose uses Toxic Boost"
+            ]
+        }
+    ],
     "tuning": [
         {
             "move": "Bide",

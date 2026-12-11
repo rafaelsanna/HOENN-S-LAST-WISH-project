@@ -6,7 +6,7 @@
     <title>Buffs - Pokémon: Hoenn's Last Wish</title>
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
     <link rel="icon" type="image/png" href="images/favicon.png">
-    <link rel="stylesheet" href="style.css?v=buffs-page-4">
+    <link rel="stylesheet" href="style.css?v=buffs-page-5">
     <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;700&family=Tiny5&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
@@ -66,6 +66,7 @@
             <nav class="buffs-switcher" aria-label="Choose a Buffs section">
                 <a href="#pokemon-buffs" data-buffs-panel-link="pokemon-buffs" class="buffs-switcher-link buffs-switcher-link-pokemon"><span class="pokeball-icon" aria-hidden="true"></span><span>Pokémon Buffs</span><small>51 obtainable reworks</small></a>
                 <a href="#move-buffs" data-buffs-panel-link="move-buffs" class="buffs-switcher-link buffs-switcher-link-moves"><i class="fas fa-arrow-up" aria-hidden="true"></i><span>Move Buffs</span><small>All move changes</small></a>
+                <a href="#ability-buffs" data-buffs-panel-link="ability-buffs" class="buffs-switcher-link buffs-switcher-link-abilities"><i class="fas fa-bolt" aria-hidden="true"></i><span>Ability Changes</span><small>Buffs, reworks &amp; nerfs</small></a>
             </nav>
 
             <section id="pokemon-buffs" data-buffs-panel="pokemon-buffs" class="buffs-list-section buffs-pokemon-section" hidden>
@@ -85,6 +86,32 @@
                     </div>
                 </div>
                 <div id="pokemon-buff-grid" class="pokemon-buff-grid"></div>
+            </section>
+
+            <div class="buffs-toolbar ability-toolbar" data-buffs-panel="ability-buffs" hidden>
+                <label class="buff-search">
+                    <i class="fas fa-search" aria-hidden="true"></i>
+                    <span class="sr-only">Search ability changes</span>
+                    <input id="ability-search" type="search" placeholder="Search an ability..." autocomplete="off">
+                </label>
+                <div class="buff-filters" role="group" aria-label="Filter ability changes">
+                    <button type="button" class="buff-filter ability-filter active" data-ability-filter="all" aria-pressed="true">All</button>
+                    <button type="button" class="buff-filter ability-filter" data-ability-filter="buff" aria-pressed="false">Buffs</button>
+                    <button type="button" class="buff-filter ability-filter" data-ability-filter="rework" aria-pressed="false">Reworks</button>
+                    <button type="button" class="buff-filter ability-filter" data-ability-filter="nerf" aria-pressed="false">Nerfs</button>
+                </div>
+                <p id="ability-result-count" class="buff-result-count" aria-live="polite"></p>
+            </div>
+
+            <section id="ability-buffs" data-buffs-panel="ability-buffs" class="buffs-list-section ability-buffs-section" hidden>
+                <div class="buffs-list-heading">
+                    <div>
+                        <p class="buffs-section-label">ABILITY CHANGES</p>
+                        <h2>Ability Buffs &amp; Nerfs</h2>
+                    </div>
+                    <span class="buffs-heading-spark" aria-hidden="true">✦</span>
+                </div>
+                <div id="ability-buff-grid" class="buff-card-grid ability-card-grid"></div>
             </section>
 
             <div class="buffs-toolbar" data-buffs-panel="move-buffs" hidden>
@@ -126,9 +153,15 @@
                 <div id="buff-tuning-grid" class="buff-card-grid buff-card-grid-compact"></div>
             </section>
 
-            <div id="buffs-empty" class="buffs-empty" hidden>
+            <div id="buffs-empty" data-buffs-panel="move-buffs" class="buffs-empty" hidden>
                 <span aria-hidden="true">✦</span>
                 <h2>No move found</h2>
+                <p>Try another search or choose a different filter.</p>
+            </div>
+
+            <div id="abilities-empty" data-buffs-panel="ability-buffs" class="buffs-empty" hidden>
+                <span aria-hidden="true">✦</span>
+                <h2>No ability found</h2>
                 <p>Try another search or choose a different filter.</p>
             </div>
         </section>
@@ -145,7 +178,7 @@
     </footer>
 
     <script src="script.js"></script>
-    <script src="buffs-data.js?v=buffs-data-42"></script>
-    <script src="buffs.js?v=buffs-ui-68"></script>
+    <script src="buffs-data.js?v=buffs-data-43"></script>
+    <script src="buffs.js?v=buffs-ui-69"></script>
 </body>
 </html>
