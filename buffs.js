@@ -127,6 +127,7 @@
         Octillery: ['33:DARK_PULSE', '39:FLASH_CANNON', '51:DRAGON_PULSE', '60:SNIPE_SHOT'],
         Delibird: ['22:FAKE_OUT', '52:CHILLY_RECEPTION', '55:TRIPLE_AXEL', '60:BRAVE_BIRD'],
         Mantine: ['30:FLIP_TURN', '38:SCALD', '46:HAZE', '65:HURRICANE'],
+        Exploud: ['42:PARTING_SHOT', '49:PSYCHIC_NOISE', '58:OVERDRIVE', '67:ALLURING_VOICE'],
     };
     const moveMeta = {
         'Cut': ['bug', 'physical'],
