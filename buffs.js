@@ -104,6 +104,7 @@
         "Farfetch'd": ['63:SACRED_SWORD', '70:CEASELESS_EDGE'],
         Dewgong: ['33:SCALD', '39:FREEZE_DRY', '43:SLACK_OFF', '45:AURORA_VEIL'],
         Hypno: ['35:PSYCHIC_NOISE', '45:CALM_MIND', '60:DAZZLING_GLEAM', '70:EXPANDING_FORCE'],
+        Kangaskhan: ['42:BODY_SLAM', '58:HAMMER_ARM', '65:DOUBLE_EDGE'],
         Scyther: ['34:BUG_BITE'],
         Noctowl: ['45:SKY_ATTACK', '50:PSYCHIC', '60:HURRICANE'],
         Sunflora: ['0:FIRE_SPIN', '34:MYSTICAL_FIRE', '49:WEATHER_BALL', '60:OVERHEAT'],
