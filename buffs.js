@@ -110,7 +110,7 @@
         Flareon: ['25:FLAME_CHARGE', '40:TEMPER_FLARE', '60:PLAY_ROUGH', '65:MORNING_SUN'],
         Noctowl: ['35:DARK_PULSE', '40:PARTING_SHOT', '55:FOUL_PLAY', '65:NASTY_PLOT'],
         Sunflora: ['0:FIRE_SPIN', '34:MYSTICAL_FIRE', '49:WEATHER_BALL', '60:OVERHEAT'],
-        Ampharos: ['58:ZAP_CANNON'],
+        Ampharos: ['51:DAZZLING_GLEAM', '65:PARABOLIC_CHARGE', '70:RISING_VOLTAGE', '80:TAIL_GLOW'],
         Sudowoodo: ['45:WOOD_HAMMER', '50:HAMMER_ARM', '50:HEAD_SMASH', '60:STONE_EDGE'],
         Houndoom: ['52:NASTY_PLOT'],
         Manectric: ['44:THUNDERBOLT'],
