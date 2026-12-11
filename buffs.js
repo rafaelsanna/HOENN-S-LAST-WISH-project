@@ -128,6 +128,7 @@
         Lunatone: ['38:TRICK_ROOM', '56:STORED_POWER', '60:HEALING_WISH', '70:METEOR_BEAM'],
         Solrock: ['38:SUNNY_DAY', '44:WILL_O_WISP', '52:SOLAR_BLADE', '70:HEAD_SMASH'],
         Claydol: ['53:PSYCHIC_NOISE', '55:SHORE_UP', '70:CALM_MIND', '75:STORED_POWER'],
+        Armaldo: ['18:AQUA_JET', '45:WIDE_GUARD', '65:WAVE_CRASH', '75:HEAD_SMASH'],
         Tropius: ['60:LEAF_STORM'],
         Dudunsparce: ['26:SPIKES', '34:AIR_SLASH', '38:SCORCHING_SANDS', '46:EARTH_POWER'],
         Octillery: ['33:DARK_PULSE', '39:FLASH_CANNON', '51:DRAGON_PULSE', '60:SNIPE_SHOT'],
