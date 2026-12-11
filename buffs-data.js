@@ -821,6 +821,151 @@
             ]
         },
         {
+            "name": "Limber",
+            "kind": "buff",
+            "tags": ["buff", "global"],
+            "eyebrow": "Stat immunity buff",
+            "affected": "Limber users",
+            "summary": "Limber prevents paralysis and prevents Speed-stage reductions.",
+            "changes": [
+                "Immune to paralysis",
+                "Speed cannot be lowered"
+            ]
+        },
+        {
+            "name": "Illuminate",
+            "kind": "rework",
+            "tags": ["rework", "buff", "global"],
+            "eyebrow": "Flash field rework",
+            "affected": "Illuminate users",
+            "summary": "Illuminate activates Flash when the user enters battle, applying the shared five-turn field effect.",
+            "changes": [
+                "Activates Flash on switch-in",
+                "Moves cannot miss for 5 turns",
+                "The effect applies to every Pokémon on the field"
+            ]
+        },
+        {
+            "name": "Stench",
+            "kind": "rework",
+            "tags": ["rework", "buff", "global"],
+            "eyebrow": "Contact item rework",
+            "affected": "Stench users",
+            "summary": "Stench removes the attacking Pokémon's held item when a physical contact move hits the user.",
+            "changes": [
+                "Contact physical hits remove the attacker's held item",
+                "Uses Corrosive Gas-style item removal",
+                "Sticky Hold and Suction Cups can still protect the item"
+            ]
+        },
+        {
+            "name": "Water Veil",
+            "kind": "buff",
+            "tags": ["buff", "global"],
+            "eyebrow": "Fire resistance buff",
+            "affected": "Water Veil users",
+            "summary": "Water Veil prevents burns and reduces damage from Fire-type moves by 30%.",
+            "changes": [
+                "Fire damage: 1× → 0.7×",
+                "Still prevents burns"
+            ]
+        },
+        {
+            "name": "Light Metal",
+            "kind": "buff",
+            "tags": ["buff", "global"],
+            "eyebrow": "Speed buff",
+            "affected": "Light Metal users",
+            "summary": "Light Metal keeps its weight reduction and now increases the user's Speed by 20%.",
+            "changes": [
+                "Speed: 1× → 1.2×",
+                "Still halves weight"
+            ]
+        },
+        {
+            "name": "Run Away",
+            "kind": "buff",
+            "tags": ["buff", "global"],
+            "eyebrow": "Pivot damage buff",
+            "affected": "Run Away users",
+            "summary": "Run Away boosts the damage of moves that hit and switch the user out.",
+            "changes": [
+                "Pivot move damage: 1× → 1.3×",
+                "Applies to U-turn, Volt Switch, Flip Turn and similar moves"
+            ]
+        },
+        {
+            "name": "Leaf Guard",
+            "kind": "buff",
+            "tags": ["buff", "global"],
+            "eyebrow": "Sun status buff",
+            "affected": "Leaf Guard users",
+            "summary": "In sunlight, Leaf Guard blocks major status conditions and cures an existing one at the end of the turn.",
+            "changes": [
+                "Prevents sleep, burn, poison, paralysis and freeze in sun",
+                "Cures an existing major status in sun"
+            ]
+        },
+        {
+            "name": "Rain Dish",
+            "kind": "buff",
+            "tags": ["buff", "global"],
+            "eyebrow": "Weather recovery buff",
+            "affected": "Rain Dish users",
+            "summary": "Rain Dish restores 1/14 of the user's maximum HP at the end of each turn in rain.",
+            "changes": [
+                "Recovery: 1/16 → 1/14 max HP"
+            ]
+        },
+        {
+            "name": "Ice Body",
+            "kind": "buff",
+            "tags": ["buff", "global"],
+            "eyebrow": "Weather recovery buff",
+            "affected": "Ice Body users",
+            "summary": "Ice Body restores 1/14 of the user's maximum HP at the end of each turn in snow.",
+            "changes": [
+                "Recovery: 1/16 → 1/14 max HP"
+            ]
+        },
+        {
+            "name": "Anticipation",
+            "kind": "buff",
+            "tags": ["buff", "global"],
+            "eyebrow": "Switch-in information",
+            "affected": "Anticipation users",
+            "summary": "Anticipation reveals the opponent's strongest super-effective move by base power on entry.",
+            "changes": [
+                "Reveals the strongest super-effective move",
+                "Selects the move by base power"
+            ]
+        },
+        {
+            "name": "Frisk",
+            "kind": "buff",
+            "tags": ["buff", "global"],
+            "eyebrow": "Switch-in information",
+            "affected": "Frisk users",
+            "summary": "Frisk reveals the target's held item and Ability on entry.",
+            "changes": [
+                "Reveals held item",
+                "Reveals Ability",
+                "Works even when the target has no held item"
+            ]
+        },
+        {
+            "name": "Early Bird",
+            "kind": "buff",
+            "tags": ["buff", "global"],
+            "eyebrow": "Sleep recovery buff",
+            "affected": "Early Bird users",
+            "summary": "Early Bird still halves sleep duration and restores 1/8 of the user's maximum HP when it wakes naturally.",
+            "changes": [
+                "Natural wake-up restores 1/8 max HP",
+                "Still wakes twice as fast"
+            ]
+        },
+        {
             "name": "Heavy Metal",
             "kind": "rework",
             "tags": ["rework", "buff", "global"],
