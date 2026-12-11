@@ -684,10 +684,35 @@
             "tags": ["buff", "pokemon"],
             "eyebrow": "Champion set buff",
             "affected": "Zangoose",
-            "summary": "Zangoose's Champion set now showcases the Toxic Orb + Toxic Boost combination that defines its offensive identity.",
+            "summary": "Toxic Boost is stronger in Hoenn's Last Wish, and Zangoose's Champion set showcases the intended Toxic Orb combination.",
             "changes": [
+                "Physical damage while poisoned 1.5× → 2×",
                 "Champion's Zangoose carries Toxic Orb",
                 "Champion's Zangoose uses Toxic Boost"
+            ]
+        },
+        {
+            "name": "Mega Launcher",
+            "kind": "buff",
+            "tags": ["buff", "global"],
+            "eyebrow": "Pulse move coverage",
+            "affected": "Octillery",
+            "summary": "Mega Launcher keeps its 1.5× pulse-move boost while gaining four additional moves in the HLW move data.",
+            "changes": [
+                "Now also boosts Octazooka, Zap Cannon, Hydro Cannon and Snipe Shot",
+                "Pulse moves still receive a 1.5× power multiplier"
+            ]
+        },
+        {
+            "name": "Sharpness",
+            "kind": "buff",
+            "tags": ["buff", "global"],
+            "eyebrow": "Slicing move coverage",
+            "affected": "Scyther and other Sharpness users",
+            "summary": "Sharpness applies its 1.5× power boost to the expanded slicing-move group recognized by HLW.",
+            "changes": [
+                "Boosts Cut, Razor Leaf, Slash, Fury Cutter, Air Cutter, Aerial Ace, Leaf Blade, Night Slash, Air Slash, X-Scissor, Psycho Cut, Cross Poison and Sacred Sword",
+                "Also covers Razor Shell, Secret Sword, Solar Blade, Behemoth Blade, Stone Axe, Ceaseless Edge, Population Bomb, Kowtow Cleave, Bitter Blade, Aqua Cutter, Psyblade, Mighty Cleave and Tachyon Cutter"
             ]
         }
     ],
