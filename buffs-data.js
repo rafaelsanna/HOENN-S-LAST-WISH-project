@@ -714,6 +714,43 @@
                 "Boosts Cut, Razor Leaf, Slash, Fury Cutter, Air Cutter, Aerial Ace, Leaf Blade, Night Slash, Air Slash, X-Scissor, Psycho Cut, Cross Poison and Sacred Sword",
                 "Also covers Razor Shell, Secret Sword, Solar Blade, Behemoth Blade, Stone Axe, Ceaseless Edge, Population Bomb, Kowtow Cleave, Bitter Blade, Aqua Cutter, Psyblade, Mighty Cleave and Tachyon Cutter"
             ]
+        },
+        {
+            "name": "Forewarn",
+            "kind": "rework",
+            "tags": ["rework", "global"],
+            "eyebrow": "Switch-in information",
+            "affected": "Forewarn users",
+            "summary": "Forewarn now reveals the complete moveset currently known for every active opposing Pokémon.",
+            "changes": [
+                "Reveals all moves of the opposing active Pokémon",
+                "In double battles, reveals the moves of both opposing Pokémon"
+            ]
+        },
+        {
+            "name": "Color Change",
+            "kind": "rework",
+            "tags": ["rework", "global"],
+            "eyebrow": "Defensive type rework",
+            "affected": "Color Change users",
+            "summary": "Color Change changes the user's type before the incoming damaging move calculates its effectiveness.",
+            "changes": [
+                "Changes type before taking a damaging move",
+                "The new type applies to that hit's damage calculation",
+                "Status, Struggle, Stellar and Mystery moves do not trigger the change"
+            ]
+        },
+        {
+            "name": "Heavy Metal",
+            "kind": "rework",
+            "tags": ["rework", "buff", "global"],
+            "eyebrow": "Anti-phazing rework",
+            "affected": "Heavy Metal users",
+            "summary": "Heavy Metal now anchors the Pokémon to the field against forced-switch effects.",
+            "changes": [
+                "Prevents Roar and Whirlwind",
+                "Prevents Dragon Tail, Circle Throw and Red Card phazing"
+            ]
         }
     ],
     "tuning": [
