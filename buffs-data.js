@@ -329,7 +329,9 @@
             "sprite": "images/teams/pokemon/sableye.png",
             "tags": ["stats"],
             "changes": [
-                "Base Stat Total 380 → 410"
+                "HP 50 → 60",
+                "Defense 75 → 85",
+                "Special Defense 65 → 75"
             ]
         },
         {
