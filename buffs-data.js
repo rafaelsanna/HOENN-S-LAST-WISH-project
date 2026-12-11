@@ -765,6 +765,18 @@
             ]
         },
         {
+            "name": "Vital Spirit",
+            "kind": "buff",
+            "tags": ["buff", "global"],
+            "eyebrow": "Status and stat buff",
+            "affected": "Vital Spirit users",
+            "summary": "Vital Spirit prevents the user from falling asleep and prevents Speed-stage reductions.",
+            "changes": [
+                "Immune to sleep",
+                "Speed cannot be lowered"
+            ]
+        },
+        {
             "name": "Heavy Metal",
             "kind": "rework",
             "tags": ["rework", "buff", "global"],
