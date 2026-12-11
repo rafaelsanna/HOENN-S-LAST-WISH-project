@@ -748,7 +748,20 @@
             "changes": [
                 "Changes the user's type to the move's type before the move is used",
                 "Can activate repeatedly during the same battle",
-                "Does not activate for Struggle or while the user is Terastallized"
+                "Does not activate for Struggle"
+            ]
+        },
+        {
+            "name": "Keen Eye",
+            "kind": "buff",
+            "tags": ["buff", "global"],
+            "eyebrow": "Accuracy buff",
+            "affected": "Keen Eye users",
+            "summary": "Keen Eye prevents accuracy-stage reductions, ignores the target's evasion stages, and increases the user's move accuracy by 30%.",
+            "changes": [
+                "Accuracy cannot be lowered",
+                "Ignores the target's evasion stages",
+                "Move accuracy: 1× → 1.3×"
             ]
         },
         {
