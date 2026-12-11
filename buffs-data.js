@@ -634,7 +634,7 @@
             "changes": [
                 "Type Bug → Bug / Electric",
                 "Special Attack 47 → 90",
-                "Tail Glow moved to level 85",
+                "Tail Glow moved to level 75",
                 "Illuminate → Volt Absorb"
             ]
         },
@@ -647,7 +647,7 @@
             "changes": [
                 "Type Bug → Bug / Fairy",
                 "Special Attack 73 → 90",
-                "Tail Glow added at level 85",
+                "Quiver Dance added at level 75",
                 "Oblivious → Sweet Veil"
             ]
         }
