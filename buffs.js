@@ -112,7 +112,7 @@
         Sunflora: ['0:FIRE_SPIN', '34:MYSTICAL_FIRE', '49:WEATHER_BALL', '60:OVERHEAT'],
         Ampharos: ['51:DAZZLING_GLEAM', '65:PARABOLIC_CHARGE', '70:RISING_VOLTAGE', '80:TAIL_GLOW'],
         Sudowoodo: ['45:WOOD_HAMMER', '50:HAMMER_ARM', '50:HEAD_SMASH', '60:STONE_EDGE'],
-        Houndoom: ['52:NASTY_PLOT'],
+        Houndoom: ['43:SCORCHING_SANDS', '48:DARK_PULSE', '52:NASTY_PLOT', '72:OVERHEAT'],
         Manectric: ['44:THUNDERBOLT'],
         Altaria: ['18:COVET', '51:PLAY_ROUGH'],
         Zangoose: ['35:BELLY_DRUM', '38:CRUNCH', '45:SUCKER_PUNCH', '55:EARTHQUAKE'],
