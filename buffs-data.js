@@ -178,7 +178,7 @@
         {
             "name": "Beedrill",
             "sprite": "images/teams/pokemon/beedrill.png",
-            "tags": ["ability"],
+            "tags": ["moves", "ability"],
             "changes": [
                 "Adaptability added as an Ability"
             ]
@@ -189,7 +189,7 @@
             "tags": ["stats", "ability"],
             "changes": [
                 "Attack 90 → 100",
-                "Second Ability: None → Spiner",
+                "Second Ability: None → Sniper",
                 "Hidden Ability: Sniper → Reckless"
             ]
         },
@@ -290,12 +290,67 @@
             ]
         },
         {
+            "name": "Vaporeon",
+            "sprite": "images/teams/pokemon/vaporeon.png",
+            "tags": ["ability"],
+            "changes": [
+                "Second Ability: Water Absorb → Rain Dish"
+            ]
+        },
+        {
             "name": "Flareon",
             "sprite": "images/teams/pokemon/flareon.png",
-            "tags": ["stats"],
+            "tags": ["stats", "ability"],
             "changes": [
                 "Speed 65 → 85",
-                "Special Attack 95 → 75"
+                "Special Attack 95 → 75",
+                "Second Ability: Flash Fire → Solar Power"
+            ]
+        },
+        {
+            "name": "Espeon",
+            "sprite": "images/teams/pokemon/espeon.png",
+            "tags": ["ability"],
+            "changes": [
+                "Second Ability: Synchronize → Telepathy"
+            ]
+        },
+        {
+            "name": "Umbreon",
+            "sprite": "images/teams/pokemon/umbreon.png",
+            "tags": ["ability"],
+            "changes": [
+                "Second Ability: Synchronize → Inner Focus",
+                "Hidden Ability: Inner Focus → Magic Guard"
+            ]
+        },
+        {
+            "name": "Glaceon",
+            "sprite": "images/teams/pokemon/glaceon.png",
+            "tags": ["stats", "moves", "ability"],
+            "changes": [
+                "HP 65 → 75",
+                "Attack 60 → 40",
+                "Speed 65 → 75",
+                "Second Ability: Snow Cloak → Ice Body",
+                "Hidden Ability: Ice Body → Slush Rush"
+            ]
+        },
+        {
+            "name": "Leafeon",
+            "sprite": "images/teams/pokemon/leafeon.png",
+            "tags": ["ability"],
+            "changes": [
+                "Second Ability: Leaf Guard → Chlorophyll",
+                "Hidden Ability: Chlorophyll → Sharpness"
+            ]
+        },
+        {
+            "name": "Sylveon",
+            "sprite": "images/teams/pokemon/sylveon.png",
+            "tags": ["ability"],
+            "changes": [
+                "Second Ability: Cute Charm → Healer"
             ]
         },
         {
@@ -472,6 +527,15 @@
             ]
         },
         {
+            "name": "Donphan",
+            "sprite": "images/teams/pokemon/donphan.png",
+            "tags": ["ability"],
+            "changes": [
+                "Second Ability: None → Sand Veil",
+                "Hidden Ability: Sand Veil → Stamina"
+            ]
+        },
+        {
             "name": "Octillery",
             "sprite": "images/teams/pokemon/octillery.png",
             "tags": ["ability"],
@@ -623,6 +687,26 @@
             "changes": [
                 "Inner Focus → Refrigerate",
                 "Normal moves such as Body Slam, Hyper Voice, Double-Edge and Explosion become Ice-type STAB"
+            ]
+        },
+        {
+            "name": "Dusclops",
+            "sprite": "images/teams/pokemon/dusclops.png",
+            "tags": ["moves", "ability"],
+            "changes": [
+                "Second Ability: None → Frisk",
+                "Hidden Ability: Frisk → Perish Body"
+            ]
+        },
+        {
+            "name": "Dusknoir",
+            "sprite": "images/teams/pokemon/dusknoir.png",
+            "tags": ["stats", "moves", "ability"],
+            "changes": [
+                "HP 45 → 65",
+                "Special Attack 65 → 45",
+                "Second Ability: None → Frisk",
+                "Hidden Ability: Frisk → Iron Fist"
             ]
         },
         {
