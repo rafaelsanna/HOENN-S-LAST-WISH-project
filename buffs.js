@@ -127,6 +127,7 @@
         Minun: 312,
         Lanturn: 171,
         Golem: 76,
+        Xatu: 178,
     };
     const pokemonLearnsetBuffs = {
         Butterfree: ['1:STRUGGLE_BUG', '38:PSYCHIC', '55:SPORE'],
@@ -193,6 +194,7 @@
         Minun: ['28:EERIE_IMPULSE', '30:FOLLOW_ME', '45:LIFE_DEW', '55:HEAL_PULSE'],
         Lanturn: ['48:PARABOLIC_CHARGE', '54:HYDRO_PUMP', '58:LIFE_DEW', '70:ZAP_CANNON'],
         Golem: ['70:HEAD_SMASH'],
+        Xatu: ['52:KNOCK_OFF', '58:PSYCHIC_FANGS', '65:SHADOW_CLAW', '70:BRAVE_BIRD'],
         Dusclops: ['35:PAIN_SPLIT', '50:TRICK_ROOM', '60:PERISH_SONG', '65:BODY_PRESS'],
         Dusknoir: ['0:FOCUS_PUNCH', '46:DRAIN_PUNCH', '52:SUCKER_PUNCH', '65:POLTERGEIST'],
         Dudunsparce: ['26:SPIKES', '34:AIR_SLASH', '38:SCORCHING_SANDS', '46:EARTH_POWER'],
@@ -445,6 +447,7 @@
             '<div class="pokemon-buff-card-top">' + sprite + '<div><h3>' + escapeHtml(item.name) + '</h3></div><span class="buff-card-mark" aria-hidden="true">✦</span></div>' +
             typeChange +
             '<div class="buff-tags">' + tagsHtml(tags) + '</div>' +
+            (item.designNote ? '<p class="buff-card-summary"><strong>Design note:</strong> ' + escapeHtml(item.designNote) + '</p>' : '') +
             pokemonLearnsetHtml(item) +
             changesHtml(item.changes) +
             '</article>';

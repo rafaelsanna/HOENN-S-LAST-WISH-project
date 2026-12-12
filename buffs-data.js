@@ -719,6 +719,20 @@
             ]
         },
         {
+            "name": "Xatu",
+            "sprite": "images/teams/pokemon/xatu.png",
+            "tags": ["stats", "moves", "ability"],
+            "designNote": "Xatu's offensive stats were swapped to give it a physical identity alongside HLW's Pidgeot, which focuses on special attacks. Tough Claws powers its contact moves, while Magic Bounce remains an alternative.",
+            "changes": [
+                "Attack 75 → 95",
+                "Special Attack 95 → 75",
+                "Second Ability: Early Bird → Tough Claws",
+                "Tough Claws strengthens Knock Off, Psychic Fangs, Shadow Claw and Brave Bird",
+                "Magic Bounce retained as the Hidden Ability",
+                "Stat redistribution; total BST remains 470"
+            ]
+        },
+        {
             "name": "Golem",
             "sprite": "images/teams/pokemon/golem.png",
             "tags": ["moves", "ability"],
