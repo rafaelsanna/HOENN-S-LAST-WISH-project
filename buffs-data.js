@@ -685,7 +685,7 @@
                 "Attack 115 → 125",
                 "Special Attack 83 → 50 (physical redistribution)",
                 "Second Ability: Frisk → Prankster",
-                "Prankster gives priority to Encore and Parting Shot",
+                "Prankster gives priority to Encore",
                 "Body Slam, Retaliate and Double-Edge gain Normal-type STAB"
             ]
         },
