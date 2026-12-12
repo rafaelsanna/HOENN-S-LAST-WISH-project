@@ -292,8 +292,11 @@
         {
             "name": "Vaporeon",
             "sprite": "images/teams/pokemon/vaporeon.png",
-            "tags": ["moves", "ability"],
+            "tags": ["stats", "moves", "ability"],
             "changes": [
+                "Attack 65 → 40",
+                "Special Defense 95 → 110",
+                "Speed 65 → 75",
                 "Rain Dish added as a second Ability; Water Absorb and Hydration remain unchanged"
             ]
         },
