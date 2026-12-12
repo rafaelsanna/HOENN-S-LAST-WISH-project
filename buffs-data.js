@@ -855,10 +855,11 @@
             "tags": ["rework", "buff", "global"],
             "eyebrow": "Flash field rework",
             "affected": "Illuminate users",
-            "summary": "Illuminate uses Flash when the user enters battle, including Flash's normal move animation and five-turn field effect.",
+            "summary": "Illuminate uses Flash when the user enters battle and passively lights caves when the user leads the party.",
             "changes": [
                 "Uses Flash on switch-in",
                 "Plays Flash's normal move animation",
+                "The lead Pokémon activates Flash in caves",
                 "Moves cannot miss for 5 turns",
                 "The effect applies to every Pokémon on the field"
             ]
