@@ -292,7 +292,7 @@
         {
             "name": "Vaporeon",
             "sprite": "images/teams/pokemon/vaporeon.png",
-            "tags": ["ability"],
+            "tags": ["moves", "ability"],
             "changes": [
                 "Rain Dish added as a second Ability; Water Absorb and Hydration remain unchanged"
             ]
@@ -300,7 +300,7 @@
         {
             "name": "Jolteon",
             "sprite": "images/teams/pokemon/jolteon.png",
-            "tags": ["ability"],
+            "tags": ["moves", "ability"],
             "changes": [
                 "Lightning Rod added as a second Ability; Volt Absorb remains primary",
                 "Quick Feet replaced by Galvanize as the Hidden Ability"
@@ -309,7 +309,7 @@
         {
             "name": "Flareon",
             "sprite": "images/teams/pokemon/flareon.png",
-            "tags": ["stats", "ability"],
+            "tags": ["stats", "moves", "ability"],
             "changes": [
                 "Speed 65 → 85",
                 "Special Attack 95 → 75",
@@ -319,7 +319,7 @@
         {
             "name": "Espeon",
             "sprite": "images/teams/pokemon/espeon.png",
-            "tags": ["ability"],
+            "tags": ["moves", "ability"],
             "changes": [
                 "Telepathy added as a second Ability; Synchronize and Magic Bounce remain unchanged"
             ]
@@ -327,7 +327,7 @@
         {
             "name": "Umbreon",
             "sprite": "images/teams/pokemon/umbreon.png",
-            "tags": ["ability"],
+            "tags": ["moves", "ability"],
             "changes": [
                 "Inner Focus moved to the second Ability slot; Synchronize remains primary",
                 "Magic Guard added as the Hidden Ability"
@@ -348,7 +348,7 @@
         {
             "name": "Leafeon",
             "sprite": "images/teams/pokemon/leafeon.png",
-            "tags": ["ability"],
+            "tags": ["moves", "ability"],
             "changes": [
                 "Chlorophyll moved to the second Ability slot; Leaf Guard remains primary",
                 "Sharpness added as the Hidden Ability"
@@ -357,7 +357,7 @@
         {
             "name": "Sylveon",
             "sprite": "images/teams/pokemon/sylveon.png",
-            "tags": ["ability"],
+            "tags": ["moves", "ability"],
             "changes": [
                 "Healer added as a second Ability; Cute Charm and Pixilate remain available"
             ]
