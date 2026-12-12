@@ -719,6 +719,29 @@
             ]
         },
         {
+            "name": "Lileep",
+            "sprite": "images/teams/pokemon/lileep.png",
+            "tags": ["moves", "ability"],
+            "changes": [
+                "Second Ability: None → Regenerator",
+                "Regenerator adds recovery when switching out",
+                "Synthesis adds reliable recovery; Acid Spray supports special offense"
+            ]
+        },
+        {
+            "name": "Cradily",
+            "sprite": "images/teams/pokemon/cradily.png",
+            "tags": ["stats", "moves", "ability"],
+            "changes": [
+                "Attack 81 → 61",
+                "Special Attack 81 → 101",
+                "Stat redistribution; total BST unchanged",
+                "Second Ability: None → Regenerator",
+                "Regenerator and Strength Sap provide recovery options",
+                "Power Gem supplies special Rock-type STAB; Body Press uses Defense for damage"
+            ]
+        },
+        {
             "name": "Murkrow",
             "sprite": "images/teams/pokemon/murkrow.png",
             "tags": ["moves", "ability"],
