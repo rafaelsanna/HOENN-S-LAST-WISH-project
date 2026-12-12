@@ -719,6 +719,28 @@
             ]
         },
         {
+            "name": "Murkrow",
+            "sprite": "images/teams/pokemon/murkrow.png",
+            "tags": ["moves", "ability"],
+            "changes": [
+                "Tailwind available at level 28 and Parting Shot added at level 30",
+                "Prankster gives both support moves priority",
+                "Tailwind boosts the team's Speed; Parting Shot weakens the target and pivots to a teammate"
+            ]
+        },
+        {
+            "name": "Honchkrow",
+            "sprite": "images/teams/pokemon/honchkrow.png",
+            "tags": ["stats", "moves"],
+            "changes": [
+                "Defense 52 → 62",
+                "Special Defense 52 → 62",
+                "Speed 71 → 81",
+                "Special Attack 105 → 75",
+                "Stat redistribution; total BST unchanged"
+            ]
+        },
+        {
             "name": "Misdreavus",
             "sprite": "images/teams/pokemon/misdreavus.png",
             "tags": ["moves", "ability"],

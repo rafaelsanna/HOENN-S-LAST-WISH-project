@@ -117,6 +117,8 @@
         Ambipom: 190.1,
         Misdreavus: 200,
         Mismagius: 200.1,
+        Murkrow: 198,
+        Honchkrow: 198.1,
     };
     const pokemonLearnsetBuffs = {
         Butterfree: ['1:STRUGGLE_BUG', '38:PSYCHIC', '55:SPORE'],
@@ -173,6 +175,8 @@
         Ambipom: ['20:ARM_THRUST', '34:BULLET_SEED', '40:ROCK_BLAST', '44:TAIL_SLAP'],
         Misdreavus: ['12:DISABLE', '30:SNATCH', '48:ALLURING_VOICE', '65:MOONBLAST'],
         Mismagius: ['12:DISABLE', '34:SNATCH', '52:ALLURING_VOICE', '69:MOONBLAST'],
+        Murkrow: ['28:TAILWIND', '30:PARTING_SHOT'],
+        Honchkrow: ['28:TAILWIND', '30:PARTING_SHOT', '50:KNOCK_OFF', '58:THROAT_CHOP'],
         Dusclops: ['35:PAIN_SPLIT', '50:TRICK_ROOM', '60:PERISH_SONG', '65:BODY_PRESS'],
         Dusknoir: ['0:FOCUS_PUNCH', '46:DRAIN_PUNCH', '52:SUCKER_PUNCH', '65:POLTERGEIST'],
         Dudunsparce: ['26:SPIKES', '34:AIR_SLASH', '38:SCORCHING_SANDS', '46:EARTH_POWER'],
