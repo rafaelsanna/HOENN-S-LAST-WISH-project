@@ -121,6 +121,8 @@
         Honchkrow: 198.1,
         Lileep: 345,
         Cradily: 346,
+        Barboach: 339,
+        Whiscash: 340,
     };
     const pokemonLearnsetBuffs = {
         Butterfree: ['1:STRUGGLE_BUG', '38:PSYCHIC', '55:SPORE'],
@@ -181,6 +183,8 @@
         Honchkrow: ['28:TAILWIND', '30:PARTING_SHOT', '50:KNOCK_OFF', '58:THROAT_CHOP'],
         Lileep: ['10:INFESTATION', '22:ACID_SPRAY', '26:SYNTHESIS', '34:POWER_GEM'],
         Cradily: ['22:ACID_SPRAY', '34:POWER_GEM', '58:STRENGTH_SAP', '62:BODY_PRESS'],
+        Barboach: ['7:ACID_ARMOR', '16:AQUA_JET', '28:YAWN', '35:STOCKPILE'],
+        Whiscash: ['1:ACID_ARMOR', '18:AMNESIA', '55:WORK_UP', '60:BODY_PRESS'],
         Dusclops: ['35:PAIN_SPLIT', '50:TRICK_ROOM', '60:PERISH_SONG', '65:BODY_PRESS'],
         Dusknoir: ['0:FOCUS_PUNCH', '46:DRAIN_PUNCH', '52:SUCKER_PUNCH', '65:POLTERGEIST'],
         Dudunsparce: ['26:SPIKES', '34:AIR_SLASH', '38:SCORCHING_SANDS', '46:EARTH_POWER'],
@@ -347,7 +351,7 @@
 
     function pokemonLearnsetMoves(item) {
         return (pokemonLearnsetBuffs[item.name] || []).filter(function (entry) {
-            return Number(entry.split(':')[0]) !== 1;
+            return Number(entry.split(':')[0]) !== 1 || item.includeLevelOneBuffs === true;
         });
     }
 

@@ -719,6 +719,30 @@
             ]
         },
         {
+            "name": "Barboach",
+            "sprite": "images/teams/pokemon/barboach.png",
+            "tags": ["moves"],
+            "changes": [
+                "Acid Armor adds strong physical setup",
+                "Aqua Jet provides Water-type priority",
+                "Yawn pressures opponents to switch or fall asleep",
+                "Stockpile raises both defenses and supports Swallow or Spit Up"
+            ]
+        },
+        {
+            "name": "Whiscash",
+            "sprite": "images/teams/pokemon/whiscash.png",
+            "tags": ["moves", "ability"],
+            "includeLevelOneBuffs": true,
+            "changes": [
+                "Hidden Ability: Hydration → Simple",
+                "Acid Armor: +4 Defense with Simple",
+                "Amnesia: +4 Special Defense with Simple",
+                "Work Up: +2 Attack and Special Attack with Simple",
+                "Body Press turns the boosted Defense into offensive pressure"
+            ]
+        },
+        {
             "name": "Lileep",
             "sprite": "images/teams/pokemon/lileep.png",
             "tags": ["moves", "ability"],
