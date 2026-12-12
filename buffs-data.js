@@ -54,7 +54,7 @@
             "summary": "Flash now lights the battlefield for every Pokémon instead of lowering one target's accuracy.",
             "changes": [
                 "Field effect shared by all battlers",
-                "Moves cannot miss for 5 turns",
+                "Most moves bypass accuracy checks for 5 turns; one-hit-KO moves are excluded",
                 "No target selection required"
             ]
         },
@@ -719,6 +719,20 @@
             ]
         },
         {
+            "name": "Lanturn",
+            "sprite": "images/teams/pokemon/lanturn.png",
+            "tags": ["stats", "moves", "ability"],
+            "changes": [
+                "Attack 58 → 38",
+                "Special Attack 76 → 96",
+                "Illuminate activates Flash on entry",
+                "Flash lets most moves bypass accuracy checks for 5 turns on both sides",
+                "Hydro Pump and Zap Cannon benefit from the Flash field",
+                "Parabolic Charge and Life Dew add recovery options",
+                "Illuminate also prevents Accuracy drops and ignores the target's evasion boosts"
+            ]
+        },
+        {
             "name": "Plusle",
             "sprite": "images/teams/pokemon/plusle.png",
             "tags": ["stats", "moves", "ability"],
@@ -1133,7 +1147,7 @@
                 "Uses Flash on switch-in",
                 "Plays Flash's normal move animation",
                 "The lead Pokémon activates Flash in caves",
-                "Moves cannot miss for 5 turns",
+                "Most moves bypass accuracy checks for 5 turns; one-hit-KO moves are excluded",
                 "The effect applies to every Pokémon on the field"
             ]
         },
