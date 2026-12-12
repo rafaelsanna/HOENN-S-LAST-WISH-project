@@ -110,7 +110,10 @@
         Dusclops: 356,
         Absol: 359,
         Glalie: 362,
-        Dusknoir: 477,
+        // Keep cross-generation evolutions beside their original families.
+        Dusknoir: 356.1,
+        Froslass: 362.1,
+        Lickilicky: 108.1,
     };
     const pokemonLearnsetBuffs = {
         Butterfree: ['1:STRUGGLE_BUG', '38:PSYCHIC', '55:SPORE'],
@@ -162,6 +165,8 @@
         Banette: ['58:PARTING_SHOT', '62:DESTINY_BOND', '68:SWORDS_DANCE', '70:POLTERGEIST'],
         Tropius: ['60:LEAF_STORM'],
         Glalie: ['44:BODY_SLAM', '48:HYPER_VOICE', '60:DOUBLE_EDGE', '75:EXPLOSION'],
+        Froslass: ['40:AURORA_VEIL', '50:FREEZE_DRY', '54:NASTY_PLOT', '58:MOONBLAST'],
+        Lickilicky: ['38:STOCKPILE', '62:AMNESIA', '65:WORK_UP', '75:COIL'],
         Dusclops: ['35:PAIN_SPLIT', '50:TRICK_ROOM', '60:PERISH_SONG', '65:BODY_PRESS'],
         Dusknoir: ['0:FOCUS_PUNCH', '46:DRAIN_PUNCH', '52:SUCKER_PUNCH', '65:POLTERGEIST'],
         Dudunsparce: ['26:SPIKES', '34:AIR_SLASH', '38:SCORCHING_SANDS', '46:EARTH_POWER'],

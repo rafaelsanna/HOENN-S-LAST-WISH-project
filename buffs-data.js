@@ -702,6 +702,29 @@
             ]
         },
         {
+            "name": "Froslass",
+            "sprite": "images/teams/pokemon/froslass.png",
+            "tags": ["stats", "moves", "ability"],
+            "changes": [
+                "Attack 80 → 60",
+                "Special Attack 80 → 100",
+                "Second Ability: None → Cursed Body",
+                "Hidden Ability: Cursed Body → Snow Warning"
+            ]
+        },
+        {
+            "name": "Lickilicky",
+            "sprite": "images/teams/pokemon/lickilicky.png",
+            "tags": ["moves", "ability"],
+            "changes": [
+                "Hidden Ability: Cloud Nine → Simple",
+                "Coil: +2 Attack, Defense and Accuracy with Simple",
+                "Amnesia: +4 Special Defense with Simple",
+                "Stockpile: +2 Defense and Special Defense per use with Simple",
+                "Work Up: +2 Attack and Special Attack with Simple"
+            ]
+        },
+        {
             "name": "Dusclops",
             "sprite": "images/teams/pokemon/dusclops.png",
             "tags": ["moves", "ability"],
