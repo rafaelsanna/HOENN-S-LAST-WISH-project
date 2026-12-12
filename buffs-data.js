@@ -789,6 +789,18 @@
             ]
         },
         {
+            "name": "Super Luck",
+            "kind": "buff",
+            "tags": ["buff", "global"],
+            "eyebrow": "Out-of-battle shiny buff",
+            "affected": "Super Luck users",
+            "summary": "Super Luck keeps its critical-hit effect and raises shiny odds by 10% when the user leads the party outside battle.",
+            "changes": [
+                "Critical-hit effect retained",
+                "The lead Pokémon raises wild-encounter shiny odds by 10%"
+            ]
+        },
+        {
             "name": "Keen Eye",
             "kind": "buff",
             "tags": ["buff", "global"],
