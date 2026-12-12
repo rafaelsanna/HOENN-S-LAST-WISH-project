@@ -415,6 +415,12 @@
     }
 
     function moveMetaHtml(move) {
+        if (move === 'Hidden Power') {
+            return '<div class="buff-move-meta" aria-label="IV-based type, adaptive Physical or Special category">' +
+                '<span class="buff-move-type"><span>IV-based type</span></span>' +
+                '<span class="buff-move-category"><span>Physical / Special</span></span>' +
+                '</div>';
+        }
         const meta = moveMeta[move];
         if (!meta) return '';
         const type = meta[0];

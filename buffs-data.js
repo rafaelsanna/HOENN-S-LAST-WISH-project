@@ -5,6 +5,22 @@
     window.HLW_BUFFS = {
     "featured": [
         {
+            "move": "Hidden Power",
+            "tags": [
+                "rework"
+            ],
+            "eyebrow": "Adaptive category + visual QoL",
+            "summary": "Hidden Power now chooses Physical or Special damage from the user's offensive stats, giving physical attackers IV-based coverage too.",
+            "changes": [
+                "60 power · 100% accuracy · 15 PP",
+                "Physical when Attack > Sp. Atk; Special when Sp. Atk is higher or tied.",
+                "IVs determine the type. Category uses stats with IVs, EVs and Nature, ignoring stat stages, held items and Abilities. Damage bonuses still work normally.",
+                "Does not make contact. Technician still boosts its 60 power.",
+                "Visual QoL: the orbiting and scattering orbs, plus the user's flash, match the actual type: green for Grass, orange for Fire, blue for Water and yellow for Electric, with distinct palettes for all 16 Hidden Power types.",
+                "The effective type and category appear in the summary, battle and teaching previews, so you can check before teaching."
+            ]
+        },
+        {
             "move": "Cut",
             "tags": [
                 "power",
