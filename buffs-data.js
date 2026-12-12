@@ -482,11 +482,13 @@
         {
             "name": "Kecleon",
             "sprite": "images/teams/pokemon/kecleon.png",
-            "tags": ["stats"],
+            "tags": ["stats", "ability"],
             "changes": [
                 "HP 60 → 75",
                 "Attack 90 → 100",
-                "Special Attack 60 → 50"
+                "Special Attack 60 → 50",
+                "Protean uses its Gen 6 behavior and can change type before every compatible move",
+                "Color Change changes type before incoming damage is calculated"
             ]
         },
         {
