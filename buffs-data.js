@@ -713,6 +713,16 @@
             ]
         },
         {
+            "name": "Ambipom",
+            "sprite": "images/teams/pokemon/ambipom.png",
+            "tags": ["stats", "moves"],
+            "changes": [
+                "Attack 100 → 105",
+                "Special Attack 60 → 55",
+                "Expanded multi-hit coverage for Technician or Skill Link"
+            ]
+        },
+        {
             "name": "Lickilicky",
             "sprite": "images/teams/pokemon/lickilicky.png",
             "tags": ["moves", "ability"],
