@@ -294,7 +294,16 @@
             "sprite": "images/teams/pokemon/vaporeon.png",
             "tags": ["ability"],
             "changes": [
-                "Second Ability: Water Absorb → Rain Dish"
+                "Rain Dish added as a second Ability; Water Absorb and Hydration remain unchanged"
+            ]
+        },
+        {
+            "name": "Jolteon",
+            "sprite": "images/teams/pokemon/jolteon.png",
+            "tags": ["ability"],
+            "changes": [
+                "Lightning Rod added as a second Ability; Volt Absorb remains primary",
+                "Quick Feet replaced by Galvanize as the Hidden Ability"
             ]
         },
         {
@@ -304,7 +313,7 @@
             "changes": [
                 "Speed 65 → 85",
                 "Special Attack 95 → 75",
-                "Second Ability: Flash Fire → Solar Power"
+                "Solar Power added as a second Ability; Flash Fire and Guts remain unchanged"
             ]
         },
         {
@@ -312,7 +321,7 @@
             "sprite": "images/teams/pokemon/espeon.png",
             "tags": ["ability"],
             "changes": [
-                "Second Ability: Synchronize → Telepathy"
+                "Telepathy added as a second Ability; Synchronize and Magic Bounce remain unchanged"
             ]
         },
         {
@@ -320,8 +329,8 @@
             "sprite": "images/teams/pokemon/umbreon.png",
             "tags": ["ability"],
             "changes": [
-                "Second Ability: Synchronize → Inner Focus",
-                "Hidden Ability: Inner Focus → Magic Guard"
+                "Inner Focus moved to the second Ability slot; Synchronize remains primary",
+                "Magic Guard added as the Hidden Ability"
             ]
         },
         {
@@ -332,8 +341,8 @@
                 "HP 65 → 75",
                 "Attack 60 → 40",
                 "Speed 65 → 75",
-                "Second Ability: Snow Cloak → Ice Body",
-                "Hidden Ability: Ice Body → Slush Rush"
+                "Ice Body moved to the second Ability slot; Snow Cloak remains primary",
+                "Slush Rush added as the Hidden Ability"
             ]
         },
         {
@@ -341,8 +350,8 @@
             "sprite": "images/teams/pokemon/leafeon.png",
             "tags": ["ability"],
             "changes": [
-                "Second Ability: Leaf Guard → Chlorophyll",
-                "Hidden Ability: Chlorophyll → Sharpness"
+                "Chlorophyll moved to the second Ability slot; Leaf Guard remains primary",
+                "Sharpness added as the Hidden Ability"
             ]
         },
         {
@@ -350,7 +359,7 @@
             "sprite": "images/teams/pokemon/sylveon.png",
             "tags": ["ability"],
             "changes": [
-                "Second Ability: Cute Charm → Healer"
+                "Healer added as a second Ability; Cute Charm and Pixilate remain available"
             ]
         },
         {
