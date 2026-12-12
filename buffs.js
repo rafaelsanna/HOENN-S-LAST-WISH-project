@@ -123,6 +123,8 @@
         Cradily: 346,
         Barboach: 339,
         Whiscash: 340,
+        Plusle: 311,
+        Minun: 312,
     };
     const pokemonLearnsetBuffs = {
         Butterfree: ['1:STRUGGLE_BUG', '38:PSYCHIC', '55:SPORE'],
@@ -185,6 +187,8 @@
         Cradily: ['22:ACID_SPRAY', '34:POWER_GEM', '58:STRENGTH_SAP', '62:BODY_PRESS'],
         Barboach: ['7:ACID_ARMOR', '16:AQUA_JET', '28:YAWN', '35:STOCKPILE'],
         Whiscash: ['1:ACID_ARMOR', '18:AMNESIA', '55:WORK_UP', '60:BODY_PRESS'],
+        Plusle: ['28:PARABOLIC_CHARGE', '45:DAZZLING_GLEAM', '55:RISING_VOLTAGE', '58:MAGNET_RISE'],
+        Minun: ['28:EERIE_IMPULSE', '30:FOLLOW_ME', '45:LIFE_DEW', '55:HEAL_PULSE'],
         Dusclops: ['35:PAIN_SPLIT', '50:TRICK_ROOM', '60:PERISH_SONG', '65:BODY_PRESS'],
         Dusknoir: ['0:FOCUS_PUNCH', '46:DRAIN_PUNCH', '52:SUCKER_PUNCH', '65:POLTERGEIST'],
         Dudunsparce: ['26:SPIKES', '34:AIR_SLASH', '38:SCORCHING_SANDS', '46:EARTH_POWER'],

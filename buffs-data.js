@@ -719,6 +719,32 @@
             ]
         },
         {
+            "name": "Plusle",
+            "sprite": "images/teams/pokemon/plusle.png",
+            "tags": ["stats", "moves", "ability"],
+            "changes": [
+                "Special Attack 85 → 95",
+                "Special Defense 75 → 65",
+                "Second Ability: None → Lightning Rod",
+                "Hidden Ability: Lightning Rod → Transistor",
+                "Transistor strengthens Electric attacks",
+                "Electric Terrain supports Rising Voltage; Parabolic Charge adds recovery"
+            ]
+        },
+        {
+            "name": "Minun",
+            "sprite": "images/teams/pokemon/minun.png",
+            "tags": ["stats", "moves", "ability"],
+            "changes": [
+                "Special Attack 75 → 65",
+                "Special Defense 85 → 95",
+                "Second Ability: None → Volt Absorb",
+                "Hidden Ability: Volt Absorb → Battery",
+                "Battery strengthens allies' special attacks in doubles",
+                "Follow Me redirects attacks; Life Dew and Heal Pulse provide team healing"
+            ]
+        },
+        {
             "name": "Barboach",
             "sprite": "images/teams/pokemon/barboach.png",
             "tags": ["moves"],
