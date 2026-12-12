@@ -126,6 +126,7 @@
         Plusle: 311,
         Minun: 312,
         Lanturn: 171,
+        Golem: 76,
     };
     const pokemonLearnsetBuffs = {
         Butterfree: ['1:STRUGGLE_BUG', '38:PSYCHIC', '55:SPORE'],
@@ -191,6 +192,7 @@
         Plusle: ['28:PARABOLIC_CHARGE', '45:DAZZLING_GLEAM', '55:RISING_VOLTAGE', '58:MAGNET_RISE'],
         Minun: ['28:EERIE_IMPULSE', '30:FOLLOW_ME', '45:LIFE_DEW', '55:HEAL_PULSE'],
         Lanturn: ['48:PARABOLIC_CHARGE', '54:HYDRO_PUMP', '58:LIFE_DEW', '70:ZAP_CANNON'],
+        Golem: ['70:HEAD_SMASH'],
         Dusclops: ['35:PAIN_SPLIT', '50:TRICK_ROOM', '60:PERISH_SONG', '65:BODY_PRESS'],
         Dusknoir: ['0:FOCUS_PUNCH', '46:DRAIN_PUNCH', '52:SUCKER_PUNCH', '65:POLTERGEIST'],
         Dudunsparce: ['26:SPIKES', '34:AIR_SLASH', '38:SCORCHING_SANDS', '46:EARTH_POWER'],

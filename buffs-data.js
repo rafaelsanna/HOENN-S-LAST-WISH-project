@@ -719,6 +719,17 @@
             ]
         },
         {
+            "name": "Golem",
+            "sprite": "images/teams/pokemon/golem.png",
+            "tags": ["moves", "ability"],
+            "changes": [
+                "Hidden Ability: Sand Veil → Solid Rock",
+                "Solid Rock reduces damage from super-effective attacks",
+                "Head Smash gains recoil immunity when used with Rock Head",
+                "130 base Defense and Iron Defense support Body Press"
+            ]
+        },
+        {
             "name": "Lanturn",
             "sprite": "images/teams/pokemon/lanturn.png",
             "tags": ["stats", "moves", "ability"],
