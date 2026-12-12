@@ -619,9 +619,10 @@
         {
             "name": "Glalie",
             "sprite": "images/teams/pokemon/glalie.png",
-            "tags": ["ability"],
+            "tags": ["moves", "ability"],
             "changes": [
-                "Inner Focus → Refrigerate"
+                "Inner Focus → Refrigerate",
+                "Normal moves such as Body Slam, Hyper Voice, Double-Edge and Explosion become Ice-type STAB"
             ]
         },
         {
