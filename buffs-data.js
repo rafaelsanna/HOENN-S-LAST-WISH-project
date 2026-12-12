@@ -801,6 +801,19 @@
             ]
         },
         {
+            "name": "Healer",
+            "kind": "buff",
+            "tags": ["buff", "global"],
+            "eyebrow": "Out-of-battle status buff",
+            "affected": "Healer users",
+            "summary": "Healer keeps its battle effect and may cure a party member's status when the user leads the party.",
+            "changes": [
+                "Battle effect retained",
+                "Every 50 steps, the lead rolls a 30% chance to cure one party member's status",
+                "The lead Pokémon is not selected as the out-of-battle target"
+            ]
+        },
+        {
             "name": "Keen Eye",
             "kind": "buff",
             "tags": ["buff", "global"],
