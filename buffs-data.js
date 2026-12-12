@@ -912,7 +912,33 @@
             "summary": "Water Veil prevents burns and reduces damage from Fire-type moves by 30%.",
             "changes": [
                 "Fire damage: 1× → 0.7×",
-                "Still prevents burns"
+                "Still prevents burns",
+                "Lead Pokémon halves wild encounter rate while Surfing"
+            ]
+        },
+        {
+            "name": "Rock Head",
+            "kind": "buff",
+            "tags": ["buff", "global"],
+            "eyebrow": "Headbutt field buff",
+            "affected": "Rock Head users",
+            "summary": "Rock Head keeps recoil immunity and doubles the Pokémon and item odds when its user Headbutts a tree.",
+            "changes": [
+                "Recoil immunity retained",
+                "Headbutt tree Pokémon chance doubled",
+                "Headbutt tree item chance doubled"
+            ]
+        },
+        {
+            "name": "Swift Swim",
+            "kind": "buff",
+            "tags": ["buff", "global"],
+            "eyebrow": "Surf movement buff",
+            "affected": "Swift Swim users",
+            "summary": "Swift Swim keeps its battle effect and makes Surf 20% faster when the Swift Swim Pokémon is the one being used to Surf.",
+            "changes": [
+                "Battle effect retained",
+                "Surf movement speed: 1× → 1.2× for the user"
             ]
         },
         {
@@ -959,9 +985,10 @@
             "tags": ["buff", "global"],
             "eyebrow": "Weather recovery buff",
             "affected": "Rain Dish users",
-            "summary": "Rain Dish restores 1/14 of the user's maximum HP at the end of each turn in rain.",
+            "summary": "Rain Dish keeps its battle recovery and restores 1 HP to the lead Pokémon after each step in overworld rain.",
             "changes": [
-                "Recovery: 1/16 → 1/14 max HP"
+                "Battle recovery retained",
+                "Lead Pokémon: +1 HP per step in rain"
             ]
         },
         {
@@ -970,9 +997,34 @@
             "tags": ["buff", "global"],
             "eyebrow": "Weather recovery buff",
             "affected": "Ice Body users",
-            "summary": "Ice Body restores 1/14 of the user's maximum HP at the end of each turn in snow.",
+            "summary": "Ice Body keeps its battle recovery and restores 1 HP to the lead Pokémon after each step in overworld snow.",
             "changes": [
-                "Recovery: 1/16 → 1/14 max HP"
+                "Battle recovery retained",
+                "Lead Pokémon: +1 HP per step in snow"
+            ]
+        },
+        {
+            "name": "Sand Veil",
+            "kind": "buff",
+            "tags": ["buff", "global"],
+            "eyebrow": "Sandstorm encounter buff",
+            "affected": "Sand Veil users",
+            "summary": "Sand Veil keeps its evasion effect and halves wild encounter frequency when the user leads during a sandstorm.",
+            "changes": [
+                "Evasion effect retained",
+                "Lead Pokémon halves wild encounter rate in sandstorms"
+            ]
+        },
+        {
+            "name": "Speed Boost",
+            "kind": "buff",
+            "tags": ["buff", "global"],
+            "eyebrow": "Movement speed buff",
+            "affected": "Speed Boost users",
+            "summary": "Speed Boost keeps its battle effect and makes the lead Pokémon 10% faster with Running Shoes and bicycles.",
+            "changes": [
+                "Battle effect retained",
+                "Running Shoes and bicycle movement: 1× → 1.1× for the lead"
             ]
         },
         {
