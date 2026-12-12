@@ -814,6 +814,18 @@
             ]
         },
         {
+            "name": "Harvest",
+            "kind": "buff",
+            "tags": ["buff", "global"],
+            "eyebrow": "Berry harvest buff",
+            "affected": "Harvest users",
+            "summary": "Harvest keeps its battle effect and gives the lead Pokémon a 20% chance to receive one extra Berry when harvesting a Berry tree.",
+            "changes": [
+                "Battle effect retained",
+                "Lead Pokémon: 20% chance to receive one additional Berry during harvest"
+            ]
+        },
+        {
             "name": "Keen Eye",
             "kind": "buff",
             "tags": ["buff", "global"],
