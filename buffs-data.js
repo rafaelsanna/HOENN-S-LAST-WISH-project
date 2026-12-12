@@ -719,6 +719,24 @@
             ]
         },
         {
+            "name": "Misdreavus",
+            "sprite": "images/teams/pokemon/misdreavus.png",
+            "tags": ["moves", "ability"],
+            "changes": [
+                "Second Ability: None → Magician",
+                "Hidden Ability: None → Perish Body"
+            ]
+        },
+        {
+            "name": "Mismagius",
+            "sprite": "images/teams/pokemon/mismagius.png",
+            "tags": ["moves", "ability"],
+            "changes": [
+                "Second Ability: None → Magician",
+                "Hidden Ability: None → Perish Body"
+            ]
+        },
+        {
             "name": "Ambipom",
             "sprite": "images/teams/pokemon/ambipom.png",
             "tags": ["stats", "moves"],
