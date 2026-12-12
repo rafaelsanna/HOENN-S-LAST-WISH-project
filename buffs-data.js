@@ -676,11 +676,17 @@
         {
             "name": "Banette",
             "sprite": "images/teams/pokemon/banette.png",
-            "tags": ["stats", "moves"],
+            "tags": ["type", "stats", "moves", "ability"],
+            "typesBefore": ["ghost"],
+            "typesAfter": ["ghost", "normal"],
             "changes": [
+                "Type Ghost → Ghost / Normal",
                 "HP 64 → 87",
                 "Attack 115 → 125",
-                "Special Attack 83 → 50 (physical redistribution)"
+                "Special Attack 83 → 50 (physical redistribution)",
+                "Second Ability: Frisk → Prankster",
+                "Prankster gives priority to Encore and Parting Shot",
+                "Body Slam, Retaliate and Double-Edge gain Normal-type STAB"
             ]
         },
         {
