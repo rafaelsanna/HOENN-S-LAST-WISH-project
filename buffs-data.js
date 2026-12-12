@@ -906,12 +906,14 @@
             "name": "Run Away",
             "kind": "buff",
             "tags": ["buff", "global"],
-            "eyebrow": "Pivot damage buff",
+            "eyebrow": "Escape and Repel buff",
             "affected": "Run Away users",
-            "summary": "Run Away boosts the damage of moves that hit and switch the user out.",
+            "summary": "Run Away boosts pivot damage and doubles Repel duration when the user leads the party.",
             "changes": [
                 "Pivot move damage: 1× → 1.3×",
-                "Applies to U-turn, Volt Switch, Flip Turn and similar moves"
+                "Applies to U-turn, Volt Switch, Flip Turn and similar moves",
+                "Lead doubles Repel duration in steps",
+                "The original escape effect is retained"
             ]
         },
         {
