@@ -1320,8 +1320,8 @@ window.HLW_BUFFS = {
         {
             "name": "Mega Launcher",
             "kind": "buff",
-            "summary": "Now boosts Octazooka, Zap Cannon, Hydro Cannon and Snipe Shot by 50%, just like pulse moves.",
-            "affected": "Octillery"
+            "summary": "Flash Cannon, Octazooka, Zap Cannon, Hydro Cannon and Snipe Shot now get the same 50% boost as pulse moves. Shiftry and Blastoise also get STAB on Flash Cannon.",
+            "affected": "Shiftry, Blastoise, Octillery"
         },
         {
             "name": "Sharpness",
