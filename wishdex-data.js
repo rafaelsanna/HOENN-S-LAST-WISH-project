@@ -2604,6 +2604,10 @@ window.WISHDEX_DATA = [
         "move": "Astonish"
       },
       {
+        "level": 8,
+        "move": "Poison Tail"
+      },
+      {
         "level": 10,
         "move": "Mean Look"
       },
@@ -2618,6 +2622,10 @@ window.WISHDEX_DATA = [
       {
         "level": 17,
         "move": "Metal Claw"
+      },
+      {
+        "level": 19,
+        "move": "Acid Armor"
       },
       {
         "level": 20,
@@ -2640,8 +2648,12 @@ window.WISHDEX_DATA = [
         "move": "Bite"
       },
       {
+        "level": 32,
+        "move": "Autotomize"
+      },
+      {
         "level": 35,
-        "move": "Haze"
+        "move": "Metal Burst"
       },
       {
         "level": 37,
@@ -2661,7 +2673,7 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 50,
-        "move": "Air Slash"
+        "move": "Poison Jab"
       },
       {
         "level": 55,
@@ -2669,7 +2681,7 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 60,
-        "move": "Sludge Wave"
+        "move": "Acrobatics"
       }
     ],
     "hp": 40,
@@ -2733,6 +2745,10 @@ window.WISHDEX_DATA = [
         "move": "Mean Look"
       },
       {
+        "level": 8,
+        "move": "Poison Tail"
+      },
+      {
         "level": 12,
         "move": "Metal Sound"
       },
@@ -2743,6 +2759,10 @@ window.WISHDEX_DATA = [
       {
         "level": 17,
         "move": "Metal Claw"
+      },
+      {
+        "level": 19,
+        "move": "Acid Armor"
       },
       {
         "level": 20,
@@ -2765,12 +2785,20 @@ window.WISHDEX_DATA = [
         "move": "Bite"
       },
       {
+        "level": 37,
+        "move": "Autotomize"
+      },
+      {
         "level": 41,
-        "move": "Haze"
+        "move": "Metal Burst"
       },
       {
         "level": 43,
         "move": "Iron Head"
+      },
+      {
+        "level": 46,
+        "move": "Belch"
       },
       {
         "level": 48,
@@ -2785,8 +2813,12 @@ window.WISHDEX_DATA = [
         "move": "Confuse Ray"
       },
       {
+        "level": 58,
+        "move": "Poison Jab"
+      },
+      {
         "level": 62,
-        "move": "Air Slash"
+        "move": "Acrobatics"
       },
       {
         "level": 64,
@@ -2794,7 +2826,7 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 66,
-        "move": "Sludge Wave"
+        "move": "Gunk Shot"
       }
     ],
     "hp": 75,
@@ -2828,6 +2860,10 @@ window.WISHDEX_DATA = [
     "description": "Its four steel wings let it fly silently through caverns and moonlit skies. It hunts at incredible speed, striking foes with poison-coated steel fangs.",
     "evolutions": [],
     "moveset": [
+      {
+        "level": 0,
+        "move": "Anchor Shot"
+      },
       {
         "level": 0,
         "move": "Cross Poison"
@@ -2869,6 +2905,10 @@ window.WISHDEX_DATA = [
         "move": "Mean Look"
       },
       {
+        "level": 8,
+        "move": "Poison Tail"
+      },
+      {
         "level": 12,
         "move": "Metal Sound"
       },
@@ -2879,6 +2919,10 @@ window.WISHDEX_DATA = [
       {
         "level": 17,
         "move": "Metal Claw"
+      },
+      {
+        "level": 19,
+        "move": "Acid Armor"
       },
       {
         "level": 20,
@@ -2901,12 +2945,20 @@ window.WISHDEX_DATA = [
         "move": "Bite"
       },
       {
+        "level": 37,
+        "move": "Autotomize"
+      },
+      {
         "level": 41,
-        "move": "Haze"
+        "move": "Metal Burst"
       },
       {
         "level": 43,
         "move": "Iron Head"
+      },
+      {
+        "level": 46,
+        "move": "Belch"
       },
       {
         "level": 48,
@@ -2921,8 +2973,12 @@ window.WISHDEX_DATA = [
         "move": "Confuse Ray"
       },
       {
+        "level": 58,
+        "move": "Poison Jab"
+      },
+      {
         "level": 62,
-        "move": "Air Slash"
+        "move": "Acrobatics"
       },
       {
         "level": 66,
@@ -2930,7 +2986,7 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 69,
-        "move": "Sludge Wave"
+        "move": "Gunk Shot"
       }
     ],
     "hp": 85,

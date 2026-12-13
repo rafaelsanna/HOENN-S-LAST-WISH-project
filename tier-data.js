@@ -12,7 +12,7 @@ window.HLW_TIERS = {
             {"name": "Ninetales", "types": ["Fire", "Fairy"], "sprite": "images/wishdex/64.png?v=edf0d7a81a25", "note": "Drought gives you sun the moment you switch in. It hits hard with Flamethrower right away, and Moonblast catches the Dragons that resist it."},
             {"name": "Politoed", "types": ["Water", "Electric"], "sprite": "images/wishdex/42.png?v=6d8ebc9b56a4", "note": "Drizzle powers up Scald and makes Thunder a safe bet. Volt Switch brings in a Swift Swim teammate while the rain is still up."},
             {"name": "Cursola", "types": ["Water", "Fairy"], "sprite": "images/wishdex/73.png?v=6f0bf55d8b88", "note": "Queenly Majesty protects both Pokémon from priority moves in doubles. That buys its partner time while Cursola fires off Moonblast with 145 Sp. Atk."},
-            {"name": "Crobat", "types": ["Poison", "Steel"], "sprite": "images/wishdex/26.png?v=e6254f66cd1f", "note": "Levitate gives Crobat a free switch into Earthquake. With 115 Attack and 115 Speed, it can go for a flinch with Iron Head or use Taunt to stop a foe from setting up."},
+            {"name": "Crobat", "types": ["Poison", "Steel"], "sprite": "images/wishdex/26.png?v=e6254f66cd1f", "note": "Levitate lets Crobat switch in on Earthquake. With 115 Attack and 115 Speed, it can go for a flinch with Iron Head or trap a foe with Anchor Shot. Taunt keeps the trapped Pokémon from using Recover."},
             {"name": "Pidgeot", "types": ["Flying", "Psychic"], "sprite": "images/wishdex/12.png?v=912989b49a00", "note": "No Guard takes the gamble out of Hurricane and Focus Blast. Focus Blast also covers the Rock and Steel types that resist Hurricane."}
         ],
         'A': [
@@ -39,7 +39,7 @@ window.HLW_TIERS = {
             {"name": "Skarmory", "types": ["Steel", "Fighting"], "sprite": "images/wishdex/92.png?v=e080eea268f8", "note": "At full HP, Sturdy can buy a turn for Swords Dance. With 115 Speed, it can often land a boosted Close Combat before the next hit."}
         ],
         'B': [
-            {"name": "Golbat", "types": ["Poison", "Steel"], "sprite": "images/wishdex/25.png?v=b63acf637480", "note": "Eviolite makes Golbat tough to take down, and Levitate gives it a free switch into Earthquake. It can clear boosts with Haze or put its 100 Attack to work with Iron Head."},
+            {"name": "Golbat", "types": ["Poison", "Steel"], "sprite": "images/wishdex/25.png?v=b63acf637480", "note": "Eviolite helps Golbat take a hit from a faster foe and strike back with Metal Burst. With Levitate, it can switch in on Earthquake for free."},
             {"name": "Delcatty", "types": ["Normal", "Steel"], "sprite": "images/wishdex/31.png?v=20f7a81e5053", "note": "Sharpness boosts Slash, which is a Steel move here. Ceaseless Edge sets Spikes while attacking, but Delcatty can’t afford to take a Fighting move."},
             {"name": "Poliwrath", "types": ["Electric", "Fighting"], "sprite": "images/wishdex/41.png?v=540b9196e27a", "note": "Electric Surge gives Thunder Punch some extra bite. Ice Punch is handy against Ground types, though faster attackers can get to it first."},
             {"name": "Electrode", "types": ["Rock", "Dark"], "sprite": "images/wishdex/49.png?v=359784e927c1", "note": "Skill Link makes Rock Blast hit five times. It can clear hazards with Rapid Spin, but 40 Speed makes an unlucky matchup hard to escape."},
