@@ -42,15 +42,17 @@
             nextButton.setAttribute('aria-label', atEnd ? 'No next Pokémon' : 'Next Pokémon');
         }
 
+        const baseStats = [
+            ['hp', 'HP'], ['attack', 'Attack'], ['defense', 'Defense'],
+            ['spAttack', 'Sp. Attack'], ['spDefense', 'Sp. Defense'], ['speed', 'Speed']
+        ];
+
         function renderPokemon(pokemon) {
-            const stats = [
-                ['HP', pokemon.hp], ['Attack', pokemon.attack], ['Defense', pokemon.defense],
-                ['Sp. Attack', pokemon.spAttack], ['Sp. Defense', pokemon.spDefense], ['Speed', pokemon.speed]
-            ];
-            const statHtml = stats.map(function (stat) {
-                const percentage = Math.max(0, Math.min(255, Number(stat[1]))) / 255 * 100;
-                return '<div class="stat"><span class="stat-name">' + stat[0] + '</span>' +
-                    '<span class="stat-value">' + escapeHtml(stat[1]) + '</span>' +
+            const statHtml = baseStats.map(function ([key, label]) {
+                const value = pokemon[key];
+                const percentage = Math.max(0, Math.min(255, Number(value))) / 255 * 100;
+                return '<div class="stat" data-stat="' + key + '"><span class="stat-name">' + label + '</span>' +
+                    '<span class="stat-value">' + escapeHtml(value) + '</span>' +
                     '<div class="stat-bar" aria-hidden="true"><div class="stat-fill" style="width: ' +
                     percentage + '%;"></div></div></div>';
             }).join('');
