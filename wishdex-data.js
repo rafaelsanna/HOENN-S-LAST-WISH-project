@@ -573,12 +573,12 @@ window.WISHDEX_DATA = [
         "move": "Outrage"
       }
     ],
-    "hp": 65,
-    "attack": 80,
-    "defense": 80,
+    "hp": 60,
+    "attack": 75,
+    "defense": 60,
     "speed": 58,
-    "spAttack": 59,
-    "spDefense": 63
+    "spAttack": 87,
+    "spDefense": 65
   },
   {
     "id": 6,
