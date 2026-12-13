@@ -42,6 +42,25 @@
             nextButton.setAttribute('aria-label', atEnd ? 'No next Pokémon' : 'Next Pokémon');
         }
 
+        function recommendedSetHtml(pokemon) {
+            const recommendations = window.WISHDEX_SETS;
+            const set = recommendations?.sets[pokemon.name];
+            if (!set) return '';
+
+            const moves = set.map(function (move) {
+                const [type, sourceHint] = recommendations.moves[move];
+                const icon = type === 'fighting' ? 'fight' : type;
+                const learned = pokemon.moveset.find(entry => entry.move === move);
+                const source = learned ? (learned.level === 0 ? 'On evolution' : 'Lv. ' + learned.level)
+                    : sourceHint;
+                return '<li class="type-name" data-type="' + escapeHtml(type) + '" title="' + escapeHtml(source) + '">' +
+                    '<img src="images/move-types/' + escapeHtml(icon) + '.png" alt="' + escapeHtml(type) +
+                    '" width="32" height="16">' + escapeHtml(move) + '</li>';
+            }).join('');
+            return '<section class="pokemon-moveset"><h3>Recommended Set</h3>' +
+                '<ul class="recommended-moves">' + moves + '</ul></section>';
+        }
+
         const baseStats = [
             ['hp', 'HP'], ['attack', 'Attack'], ['defense', 'Defense'],
             ['spAttack', 'Sp. Attack'], ['spDefense', 'Sp. Defense'], ['speed', 'Speed']
@@ -87,6 +106,7 @@
                 '<div class="pokemon-description"><h3>Description</h3><p>' + escapeHtml(pokemon.description) + '</p></div>' +
                 '<div class="pokemon-stats"><h3>Base Stats</h3><div class="stats-grid">' + statHtml + '</div></div>' +
                 '<div class="pokemon-moveset"><h3>Level-up Learnset</h3><div class="moveset-grid">' + movesHtml + '</div></div>' +
+                recommendedSetHtml(pokemon) +
                 '<div class="pokemon-details">' +
                 '<div class="detail-item"><h4>Height</h4><p>' + escapeHtml(pokemon.height) + '</p></div>' +
                 '<div class="detail-item"><h4>Weight</h4><p>' + escapeHtml(pokemon.weight) + '</p></div>' +
