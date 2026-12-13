@@ -6558,6 +6558,10 @@ window.WISHDEX_DATA = [
         "move": "Hail"
       },
       {
+        "level": 31,
+        "move": "Darkest Lariat"
+      },
+      {
         "level": 34,
         "move": "Knock Off"
       },
@@ -6588,6 +6592,10 @@ window.WISHDEX_DATA = [
       {
         "level": 65,
         "move": "Blizzard"
+      },
+      {
+        "level": 70,
+        "move": "Power Trip"
       }
     ],
     "hp": 50,
@@ -6658,6 +6666,14 @@ window.WISHDEX_DATA = [
         "move": "Pursuit"
       },
       {
+        "level": 1,
+        "move": "Memento"
+      },
+      {
+        "level": 1,
+        "move": "Parting Shot"
+      },
+      {
         "level": 10,
         "move": "Mist"
       },
@@ -6700,6 +6716,10 @@ window.WISHDEX_DATA = [
       {
         "level": 30,
         "move": "Hail"
+      },
+      {
+        "level": 31,
+        "move": "Darkest Lariat"
       },
       {
         "level": 33,
@@ -6746,10 +6766,6 @@ window.WISHDEX_DATA = [
         "move": "Icicle Crash"
       },
       {
-        "level": 56,
-        "move": "Self-Destruct"
-      },
-      {
         "level": 58,
         "move": "Destiny Bond"
       },
@@ -6762,12 +6778,20 @@ window.WISHDEX_DATA = [
         "move": "Belly Drum"
       },
       {
+        "level": 63,
+        "move": "Nasty Plot"
+      },
+      {
         "level": 65,
         "move": "Blizzard"
       },
       {
         "level": 75,
         "move": "Explosion"
+      },
+      {
+        "level": 80,
+        "move": "Power Trip"
       }
     ],
     "hp": 85,
