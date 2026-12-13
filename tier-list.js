@@ -81,7 +81,7 @@
         const body = dialog.querySelector('#pick-note');
         body.replaceChildren();
         // Keep move and Ability names intact, e.g. Ice Punch and Water Bubble.
-        const types = /\b(Normal|Fire|Water|Grass|Electric|Ice|Fighting|Poison|Ground|Flying|Psychic|Bug|Rock|Ghost|Dragon|Dark|Steel|Fairy)\b(?! [A-Z])/g;
+        const types = /(?<!Stealth )\b(Normal|Fire|Water|Grass|Electric|Ice|Fighting|Poison|Ground|Flying|Psychic|Bug|Rock|Ghost|Dragon|Dark|Steel|Fairy)\b(?! [A-Z])/g;
         let start = 0;
         for (const match of note.matchAll(types)) {
             body.append(note.slice(start, match.index), typeLabel(match[0]));
