@@ -6,178 +6,203 @@
     <title>Quality of Life - Pokémon: Hoenn's Last Wish</title>
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
     <link rel="icon" type="image/png" href="images/favicon.png">
-    <link rel="stylesheet" href="style.css?v=qol-2">
+    <link rel="stylesheet" href="style.css?v=guide-1">
     <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;700&family=Tiny5&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
     <header>
-        <nav>
-            <a href="index.html" class="logo-link" aria-label="Pokémon: Hoenn's Last Wish - Home">
+        <nav aria-label="Main">
+            <a href="index.html" class="logo-link">
                 <img src="images/logo.png" alt="Pokémon: Hoenn's Last Wish" class="logo-img">
             </a>
             <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-controls="nav-links" aria-expanded="false">
                 <i class="fas fa-bars"></i>
             </button>
+
             <div class="nav-menu" id="nav-links">
                 <ul class="nav-links nav-links-left">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="index.html#screenshots">Screenshots</a></li>
+                    <li><a href="quality-of-life.html#faq">FAQ</a></li>
                     <li><a href="credits.html">Credits</a></li>
                     <li><a href="https://docs.google.com/spreadsheets/d/1m-Odz6r7YLsyuA7sznMbcbzC6AvCG2SNT5GG7vP1MRg/edit?gid=1605379588#gid=1605379588" target="_blank" rel="noopener noreferrer">Documentation</a></li>
                 </ul>
+
                 <a href="index.html" class="header-animated" aria-label="Back to Home">
                     <img src="images/jirachi-celebi00.png" alt="Jirachi &amp; Celebi" class="animated-header-img"
                          data-normal="images/jirachi-celebi00.png" data-hover="images/jirachi-celebi01.png">
                 </a>
+
                 <ul class="nav-links nav-links-right">
                     <li><a href="index.html#applypatch">Download</a></li>
                     <li><a href="wishdex.html">WishDex</a></li>
                     <li><a href="teams.html">Trainer Teams</a></li>
-                    <li><a href="quality-of-life.html" class="active">Quality of Life</a></li>
+                    <li><a href="quality-of-life.html" class="active" aria-current="page">Quality of Life</a></li>
                     <li><a href="buffs.html">Buffs</a></li>
                 </ul>
             </div>
+            <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to light mode"><i class="fas fa-sun" aria-hidden="true"></i></button>
         </nav>
     </header>
 
-    <main class="qol-page">
-        <section class="qol-header">
-            <a href="index.html" class="wishdex-logo-link">
-                <img src="images/logo.png" alt="Hoenn's Last Wish" class="wishdex-logo">
-            </a>
+    <main class="guide-page">
+        <div class="page-heading">
             <h1>Quality of Life</h1>
-            <p>Hoenn's Last Wish Quality of Life, full list</p>
-            <p class="qol-patch-note">Last patch: <strong>0.4.7</strong></p>
-            <p class="qol-docs">Full docs: <a href="https://docs.google.com/spreadsheets/d/1m-Odz6r7YLsyuA7sznMbcbzC6AvCG2SNT5GG7vP1MRg/edit?gid=1605379588#gid=1605379588" target="_blank" rel="noopener noreferrer">HERE</a></p>
-        </section>
+            <p>Controls and settings for patch 0.4.7 · <a href="https://docs.google.com/spreadsheets/d/1m-Odz6r7YLsyuA7sznMbcbzC6AvCG2SNT5GG7vP1MRg/edit?gid=1605379588#gid=1605379588" target="_blank" rel="noopener noreferrer">Full documentation</a></p>
+        </div>
 
-        <div class="qol-content">
-            <section class="qol-section">
-                <h2>Core Improvements</h2>
-                <ul class="qol-list">
-                    <li>Pokémon Emerald Expansion v1.13.3</li>
-                    <li>Physical / Special split</li>
-                    <li>Relearnable moves in the party menu: open the Moves screen and press <span class="qol-control" aria-label="Start"><kbd>START</kbd></span></li>
-                    <li>HM moves are forgettable and have been buffed</li>
-                    <li>HM moves can be used as long as a Pokémon can learn them, without teaching the move first</li>
-                    <li>Moves have been rebalanced, with higher accuracy where needed</li>
-                    <li>Balanced stats and learnsets</li>
-                    <li>EVs are disabled and set to 0, so there is no EV grinding</li>
-                    <li>Trade evolutions can be completed with the Linking Cable</li>
-                    <li>New moves and abilities from Generations 1–9</li>
-                    <li>IVs can be raised with former EV items such as Protein and Calcium, up to 31</li>
-                    <li>Rare Candies greatly increase happiness and give one level</li>
-                    <li>Exp. All works like in newer generations and can be turned off</li>
-                    <li>Headbutting trees can drop items and encounter Pokémon</li>
-                    <li>Evolution stones are sold in Slateport</li>
-                    <li>All Nature Mints are sold in Oldale Town</li>
-                    <li>Improved AI from Expansion v1.13.3</li>
-                </ul>
+        <div class="guide-content">
+            <nav class="guide-tabs qol-nav" aria-label="On this page">
+                <a href="#controls">Controls</a>
+                <a href="#training">Training</a>
+                <a href="#battles">Battles</a>
+                <a href="#exploring">Exploring</a>
+                <a href="#wish-menu">Wish Menu</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+
+            <section id="controls" class="qol-section">
+                <h2>Controls</h2>
+                <div class="controls-grid">
+                    <div>
+                        <h3>In the field</h3>
+                        <dl class="shortcuts">
+                            <div><dt>Open the Bag</dt><dd><kbd>A</kbd> + <kbd>START</kbd></dd></div>
+                            <div><dt>Open your party</dt><dd><kbd>L</kbd> + <kbd>START</kbd></dd></div>
+                            <div><dt>Open Options</dt><dd><kbd>R</kbd> + <kbd>START</kbd></dd></div>
+                            <div><dt>Toggle Auto Run</dt><dd><kbd>L</kbd> + <kbd>B</kbd></dd></div>
+                            <div><dt>Switch bikes while riding</dt><dd><kbd>L</kbd></dd></div>
+                            <div><dt>Use a registered item</dt><dd><kbd>SELECT</kbd> <span>or</span> <kbd>L</kbd> <span>or</span> <kbd>R</kbd></dd></div>
+                        </dl>
+                    </div>
+                    <div>
+                        <h3>Menus and battles</h3>
+                        <dl class="shortcuts">
+                            <div><dt>Open the PC from your party</dt><dd><kbd>START</kbd></dd></div>
+                            <div><dt>Relearn a move on the Moves screen</dt><dd><kbd>START</kbd></dd></div>
+                            <div><dt>Check IVs on the stats screen</dt><dd><kbd>START</kbd></dd></div>
+                            <div><dt>Open the Pokédex from the stats screen</dt><dd><kbd>A</kbd></dd></div>
+                            <div><dt>Open Configuration in Options</dt><dd><kbd>R</kbd></dd></div>
+                            <div><dt>Throw the last Poké Ball you used</dt><dd><kbd>R</kbd></dd></div>
+                        </dl>
+                    </div>
+                </div>
             </section>
 
-            <section class="qol-section">
-                <h2>World, Interface and Collection</h2>
-                <ul class="qol-list">
-                    <li>Follower Pokémon</li>
-                    <li>Throw a Poké Ball with <span class="qol-control"><kbd>R</kbd></span></li>
-                    <li>Day / night system</li>
-                    <li>Faster egg hatching</li>
-                    <li>Buffed shiny Pokémon and a Shiny Charm obtainable through the prologue</li>
-                    <li>Optional prologue skip for faster replaying and resets</li>
-                    <li>Updated graphics, including Gen 4-style Pokémon sprites with two-frame animations</li>
-                    <li>FR/LG-style overworld trainer sprites</li>
-                    <li>Custom dark UI for text screens, menus and battles</li>
-                    <li>PokéNav is disabled</li>
-                    <li>DexNav works like the ORAS DexNav</li>
-                    <li>Open the bag in the overworld with <span class="qol-control"><kbd>A</kbd><span>+</span><kbd>START</kbd></span></li>
-                    <li>Open the Options menu in the overworld with <span class="qol-control"><kbd>R</kbd><span>+</span><kbd>START</kbd></span></li>
-                    <li>Open the party menu with <span class="qol-control"><kbd>L</kbd><span>+</span><kbd>START</kbd></span></li>
-                    <li>Register two additional bag items with <span class="qol-control"><kbd>R</kbd></span> and <span class="qol-control"><kbd>L</kbd></span></li>
-                    <li>Access the PC from the party menu with <span class="qol-control"><kbd>R</kbd></span></li>
-                    <li>More bag item slots</li>
-                    <li>View IVs in the summary stats screen with <span class="qol-control"><kbd>SELECT</kbd></span></li>
-                    <li>Open the Pokédex from the party summary with <span class="qol-control"><kbd>A</kbd></span></li>
-                    <li>Auto-run with <span class="qol-control"><kbd>L</kbd><span>+</span><kbd>B</kbd></span></li>
-                </ul>
+            <div class="qol-grid">
+                <section id="training" class="qol-section">
+                    <h2>Training and evolution</h2>
+                    <ul>
+                        <li>EVs stay at zero. Vitamins raise IVs up to 31. Protein raises Attack IVs and Calcium raises Sp. Atk IVs.</li>
+                        <li>Use the Exp. Share in Key Items to turn party-wide experience on or off.</li>
+                        <li>Rare Candies raise a Pokémon’s level by one and give it a big friendship boost. Eggs hatch faster, too.</li>
+                        <li>Buy Nature Mints in Oldale Town and evolution stones in Slateport City.</li>
+                        <li>Use a Linking Cord to evolve Pokémon like Kadabra and Haunter without trading.</li>
+                        <li>To relearn a move, select a party member, open Summary and press <kbd>START</kbd> on the Moves screen.</li>
+                    </ul>
+                </section>
+                <section id="battles" class="qol-section">
+                    <h2>Battle settings</h2>
+                    <p>Open <strong>Options</strong> and press <kbd>R</kbd> for <strong>Configuration</strong>.</p>
+                    <ul>
+                        <li>Choose Casual or Hard under NPC Teams. <a href="teams.html">Compare teams</a> before your next fight.</li>
+                        <li>Infinite Candy gives one level per use up to the cap. You can also adjust level caps and battle items. Hard locks some settings, including level caps.</li>
+                        <li>Set Battle Speed to 2× or 4× in General to speed up fights. Menus stay at normal speed.</li>
+                        <li>Physical and special moves use the modern split. You’ll find moves and Abilities from Generations 1–9. <a href="buffs.html">See what changed</a>.</li>
+                        <li>Nuzlocke rules are a separate setting. <a href="#faq-nuzlocke">Check the rules</a> before you start.</li>
+                    </ul>
+                </section>
+                <section id="exploring" class="qol-section">
+                    <h2>Exploring Hoenn</h2>
+                    <ul>
+                        <li>You can run indoors, bring a Pokémon along behind you and use another Repel as soon as one wears off.</li>
+                        <li>Use HMs in the field without teaching them. You still need the right Badge and a Pokémon that can learn the move. You can forget HMs like any other move.</li>
+                        <li>Use Headbutt on trees to find Pokémon and items. Turn on Auto Fish in Options to reel in catches automatically.</li>
+                        <li>Wild Pokémon can change with the time of day. Use the DexNav to search for a specific Pokémon.</li>
+                        <li>Change a Pokémon’s ball with one from your Bag. This uses up the new ball.</li>
+                        <li>You can skip the prologue on a new run. If you play it, Grandma gives you the Shiny Charm.</li>
+                    </ul>
+                    <details>
+                        <summary>What else has changed?</summary>
+                        <p>The Bag holds more items. The PokéNav is disabled, and the DexNav works like it does in Omega Ruby and Alpha Sapphire.</p>
+                        <p>Hoenn’s Last Wish uses Pokémon Emerald Expansion v1.13.3, with a dark menu theme, animated Gen IV-style Pokémon sprites and Trainer sprites in the style of FireRed and LeafGreen.</p>
+                    </details>
+                </section>
+                <section id="wish-menu" class="qol-section">
+                    <h2>Wish Menu</h2>
+                    <p>Turn on <strong>Wish Menu</strong> in Configuration, then open it from the Start menu.</p>
+                    <p class="save-note"><strong>Back up your save first.</strong> Changing story flags or warping past events can break your save. Pokémon you create keep their “wished” mark, even after a trade.</p>
+                    <details>
+                        <summary>Items and wild Pokémon</summary>
+                        <p><strong>Info Items</strong> lists visible and hidden items on this map and shows which ones you’ve picked up. <strong>Encounter Info</strong> shows levels and encounter rates for grass, water, Rock Smash and each fishing rod.</p>
+                    </details>
+                    <details>
+                        <summary>Travel and time</summary>
+                        <p>Fly to another map, pick a warp point or return to where you last healed. You can also set the weather, clock and day of the week.</p>
+                    </details>
+                    <details>
+                        <summary>Party, items and battles</summary>
+                        <p>Heal your party, hatch Eggs, set friendship or build a Pokémon with specific moves, IVs and an Ability. You can also give yourself items, money, Coins or Battle Points.</p>
+                        <p>Run a test battle, turn on Full Battle Info or speed up battles to 10×. Walking at 5× or 10× can hide your follower until you return to normal speed. Hard mode limits which tools you can use.</p>
+                    </details>
+                    <details>
+                        <summary>Progress and testing</summary>
+                        <p>Change Badges, Fly destinations and Pokédex entries, or toggle wild encounters and Trainer battles. You can also preview sprites, fonts and the credits.</p>
+                    </details>
+                </section>
+            </div>
+
+            <section id="faq" class="qol-section">
+                <h2>Frequently asked questions</h2>
+                <details>
+                    <summary>Which ROM do I need?</summary>
+                    <p>Use a clean copy of Pokémon Emerald (USA/Europe). Its CRC32 should be <code>1F1C08FB</code>. The <a href="index.html#applypatch">browser patcher</a> shows the checksum when you choose your file. The download only includes the patch.</p>
+                </details>
+                <details>
+                    <summary>How do I play on a computer or phone?</summary>
+                    <p>Open the <a href="index.html#applypatch">patcher</a>, select your Emerald ROM and choose <strong>Apply patch</strong>. Open the new <code>.gba</code> file in a GBA emulator. If you downloaded a <code>.bps</code> file, follow the <a href="index.html#installation-guide">manual patching guide</a> first.</p>
+                </details>
+                <details>
+                    <summary>Why does the patcher say my ROM doesn’t match?</summary>
+                    <p>Check that you selected the original <code>.gba</code> file. Extract it from the ZIP if needed. A translated ROM, another hack or an older build of Hoenn’s Last Wish will have a different checksum.</p>
+                </details>
+                <details>
+                    <summary>Can I keep my save when I update?</summary>
+                    <p>Compatibility depends on the version. Save in the game, close your emulator and back up the <code>.sav</code> file. Apply the new patch to a clean Emerald ROM. If the update supports old saves, import a copy of your save in the emulator. Avoid loading a save state from a different version.</p>
+                </details>
+                <details>
+                    <summary>Why is a move or Ability different from the Buffs page?</summary>
+                    <p>The <a href="buffs.html">Buffs page</a> includes changes in development. For example, the new physical version of Hidden Power isn’t in the 0.4.7 download.</p>
+                </details>
+                <details>
+                    <summary>What are the Shiny odds?</summary>
+                    <p>The base chance is 1 in 8,192 per roll. The Shiny Charm gives you two extra rolls, about 1 in 2,731 before other bonuses. Grandma gives you the charm during the prologue.</p>
+                </details>
+                <details>
+                    <summary>Do I have to trade to evolve my Pokémon?</summary>
+                    <p>You can use a Linking Cord on Kadabra, Machoke, Graveler or Haunter. For other evolutions, check the <a href="https://docs.google.com/spreadsheets/d/1m-Odz6r7YLsyuA7sznMbcbzC6AvCG2SNT5GG7vP1MRg/edit?gid=1605379588#gid=1605379588" target="_blank" rel="noopener noreferrer">evolution requirements</a>. You can also trade and battle with another player through a compatible link connection.</p>
+                </details>
+                <details id="faq-nuzlocke">
+                    <summary>Does Hard mode turn on Nuzlocke rules?</summary>
+                    <p>No. NPC Teams sets the difficulty of Trainer battles. Nuzlocke has its own setting in Configuration.</p>
+                    <p>Normal Nuzlocke lets you catch one non-Shiny per route, plus any Shinies. Hard Nuzlocke only lets you catch the first Pokémon you encounter on each route. Read the in-game warning before enabling it. In development builds a team wipe can erase your save.</p>
+                </details>
+                <details>
+                    <summary>Is there a randomizer?</summary>
+                    <p>Yes. Check Configuration for wild Pokémon and Trainer randomizers. Hard mode restricts these options.</p>
+                    <p>In development builds, the Wish Menu also offers <strong>Full Chaos Random</strong> for starters and wild encounters, and <strong>Chaos Random Trainers</strong> for Trainer teams. Both permanently mark your Trainer ID. Use a separate save if you want to try them.</p>
+                </details>
+                <details>
+                    <summary>How do I switch Poké Balls in battle?</summary>
+                    <p>Hold <kbd>R</kbd> and use the D-pad to cycle through your Poké Balls. Release it, then tap <kbd>R</kbd> to throw the selected ball in a wild battle. <a href="#controls">See all shortcuts</a>.</p>
+                </details>
+                <details>
+                    <summary>Where can I report a bug or ask about the next patch?</summary>
+                    <p>Join the <a href="https://discord.gg/nfzXFsPbgS" target="_blank" rel="noopener noreferrer">Hoenn’s Last Wish Discord</a>. For bugs, include your patch version, emulator, where you were and what happened just before the bug.</p>
+                </details>
             </section>
-
-            <section class="qol-section">
-                <h2>Movement and Battle Options</h2>
-                <ul class="qol-list">
-                    <li>Change a Pokémon's Poké Ball using any Poké Ball from the bag; the item is consumed</li>
-                    <li>Run inside houses and buildings</li>
-                    <li>Repels can automatically be used again when they run out</li>
-                    <li>Switch between the Mach and Acro Bikes with <span class="qol-control"><kbd>L</kbd></span> or <span class="qol-control"><kbd>L</kbd><span>+</span><kbd>A</kbd></span></li>
-                    <li>Open the custom difficulty menu with <span class="qol-control"><kbd>R</kbd></span> in the Options menu</li>
-                    <li>Casual and Hard difficulties, with Vanilla and Competitive variants</li>
-                    <li>Battle items can be turned on or off</li>
-                    <li>Infinite Candy can be turned on or off and reaches the level cap</li>
-                    <li>The level cap can be turned on or off</li>
-                    <li>Nuzlocke mode includes Off, Normal and Hard settings</li>
-                    <li>Auto-fishing mode can be enabled from the difficulty menu</li>
-                </ul>
-            </section>
-
-            <section class="qol-section">
-                <h2>Wish Menu / Player Debug Menu</h2>
-                <p class="qol-intro">The Wish Menu is Hoenn's Last Wish's in-game Player Debug Menu. Enable it from the difficulty menu, then open it from the Start Menu or with <span class="qol-control"><kbd>L</kbd><span>+</span><kbd>START</kbd></span> in the overworld.</p>
-                <p class="qol-warning"><strong>Use with care:</strong> this is a powerful testing and sandbox tool. The game itself warns that some options can cause glitches or permanent bugs. The randomizer options also permanently mark the save's Trainer ID when enabled.</p>
-
-                <h3>Map information and travel</h3>
-                <ul class="qol-list">
-                    <li><strong>Info Items</strong> lists every hidden item and visible Poké Ball on the current map, including whether each one is still available or has already been collected</li>
-                    <li><strong>Encounter Info</strong> shows the current map's encounter tables for land, water, Rock Smash and Old, Good and Super Rod fishing</li>
-                    <li>Encounter tables display the Pokémon, level ranges and encounter rates, using the active time-of-day data when applicable</li>
-                    <li>Fly directly to a map, warp to a specific map warp, or return to the last recorded healing point</li>
-                    <li>Set the current weather and inspect or change the in-game clock, time of day and weekday</li>
-                </ul>
-
-                <h3>Player and battle controls</h3>
-                <ul class="qol-list">
-                    <li>Change the player's name or toggle the player's gender</li>
-                    <li>Set overworld movement to normal speed, 5× or 10×; restoring normal speed brings followers back, while boosted movement can disable the follower until then</li>
-                    <li>Toggle a temporary 10× battle-speed mode; disabling it returns battles to the speed saved in Options</li>
-                    <li>Toggle Full Battle Info for expanded battle information</li>
-                    <li>Toggle control of all party Pokémon in battle and enable or disable the all-moves cheat; these tools are unavailable in Hard mode</li>
-                    <li>Open the Sprite Visualizer, Font Test, title-screen tests, credits playback and achievement tools</li>
-                </ul>
-
-                <h3>Party, Pokémon and resources</h3>
-                <ul class="qol-list">
-                    <li>Give items, decorations, a Day Care Egg, maximum money, Coins or Battle Points</li>
-                    <li>Create a basic Pokémon or configure a complex Pokémon with species, level, nature, ability, IVs and moves</li>
-                    <li>Use the Move Reminder, hatch an egg, heal the party, maximize or reset friendship, set Hidden Nature and inspect IVs</li>
-                    <li>Set or clear the party and start a Debug Battle for quick testing</li>
-                    <li>Fill PC boxes or item pockets for testing, including Poké Balls, TM/HMs, Berries and Key Items</li>
-                    <li>Toggle infinite Time Gear use and run map Berry functions such as clearing, readying, growing, adding pests or adding weeds</li>
-                </ul>
-
-                <h3>Progress and world flags</h3>
-                <ul class="qol-list">
-                    <li>Complete or reset Pokédex flags, toggle the Pokédex, National Dex and DexNav</li>
-                    <li>Toggle Running Shoes, Fly flags, all Badges, Game Clear and the Frontier Pass</li>
-                    <li>Temporarily turn collision, wild encounters, trainer sight and catching on or off</li>
-                    <li>Create or destroy special follower NPCs, including Zenno, Zinnia, Stella, Luka, Red and Leaf</li>
-                </ul>
-
-                <h3>Randomizer sandbox</h3>
-                <ul class="qol-list">
-                    <li><strong>Full Chaos Random</strong> replaces wild Pokémon and starter options with Pokémon from every generation, including Legendary Pokémon, while keeping encounter levels. It excludes fillers and special forms and is unavailable in Hard mode</li>
-                    <li><strong>Chaos Random Trainers</strong> randomizes trainer Pokémon from the full pool while preserving team size, levels and held items; newly assigned species use their level-up moves</li>
-                    <li>For League teams in Chaos Trainer mode, the randomizer uses a 500+ BST floor for the Elite Four and a 550+ BST floor for the Champion</li>
-                    <li>Both chaos options require confirmation and permanently mark the Trainer ID, so they are best treated as a separate sandbox save</li>
-                </ul>
-            </section>
-
-            <section class="qol-section">
-                <h2>Wish Menu and Link Features</h2>
-                <ul class="qol-list">
-                    <li>Pokémon obtained through the Wish Menu are permanently marked as “wished”</li>
-                    <li>Pokémon can be traded between games while keeping their “wished” tags</li>
-                    <li>Players can challenge one another to battles like trading, emulating link cables</li>
-                </ul>
-            </section>
+            <a class="back-to-controls" href="#controls">Back to controls</a>
         </div>
     </main>
 
@@ -186,11 +211,12 @@
             <a href="https://www.behance.net/rafaelsanna" target="_blank" rel="noopener noreferrer" class="footer-logo-link">
                 <img src="images/rs-logo.png" alt="RS - Rafael Sanna Graphics" class="footer-logo">
             </a>
+            <a class="footer-faq" href="quality-of-life.html#faq">Frequently asked questions</a>
             <p>Pokémon: Hoenn's Last Wish - A Pokémon ROM Hack</p>
             <p>This is a non-profit fan project. Pokémon is © Nintendo/Creatures Inc./GAME FREAK Inc.</p>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=guide-1"></script>
 </body>
 </html>

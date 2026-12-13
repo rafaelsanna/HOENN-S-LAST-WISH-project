@@ -83,12 +83,11 @@
                     '<h3>' + escapeHtml(tipEntry.displayName || tipEntry.name) + '</h3>' + note + '</article>';
             }).join('');
             const leagueGuidance = entry.role === 'Elite Four' || entry.role === 'Champion'
-                ? '<p class="tips-modal-description">For the League, Hard battles are not fully predictable: each Elite Four battle has a 50/50 chance of being Singles or Doubles, while the Champion has three prepared Hard variants.</p>'
+                ? '<p class="tips-modal-description">In Hard mode, each Elite Four battle has a 50% chance of being a Double Battle. The Champion has three possible teams.</p>'
                 : '';
             return '<div class="tips-modal-header"><p class="team-kicker">Battle preparation</p>' +
                 '<h2 id="tips-modal-title">How to prepare for ' + escapeHtml(entry.name) + '</h2>' +
-                '<p class="tips-modal-description">Viable Pokémon options for this battle. These are individual suggestions, not a complete team to copy, but flexible choices to consider alongside your own team.</p>' +
-                '<p class="tips-modal-description">Casual teams are more forgiving; Hard teams expect preparation and a clear strategy.</p>' +
+                '<p class="tips-modal-description">These Pokémon can help with this fight. Pick the ones that fit your team.</p>' +
                 leagueGuidance +
                 (entry.tipsDescription ? '<p class="tips-modal-description tips-modal-leader-note">' + escapeHtml(entry.tipsDescription) + '</p>' : '') +
                 '</div>' +
@@ -176,11 +175,10 @@
         function renderModeOptions(entry, options, mode) {
             if (options.length === 1) {
                 const option = options[0];
-                return '<div class="team-single-mode-heading"><span class="team-battle-type">' +
-                    escapeHtml(option.battleType) + '</span></div>' + renderMemberGroups(option.members);
+                return renderMemberGroups(option.members);
             }
             const note = mode === 'hard'
-                ? '<p class="team-variant-note">' + escapeHtml(entry.hardNote || 'Hard battles use a 50/50 roll between Singles and Doubles. Both possible teams are shown because the format cannot be predicted before the battle.') + '</p>'
+                ? '<p class="team-variant-note">' + escapeHtml(entry.hardNote || 'In Hard mode, Singles and Doubles are equally likely.') + '</p>'
                 : '';
             return note + options.map(function (option) {
                 return '<section class="team-variant-section"><h3 class="team-variant-heading"><span>' +
@@ -193,7 +191,6 @@
             const encounter = currentEncounter === 'rematch' && entry.rematch ? entry.rematch : entry;
             const options = modeOptions(encounter, currentMode);
             const progression = activeProgression(encounter);
-            const modeLabel = currentMode === 'casual' ? 'Casual' : 'Hard';
             const modeButtons = ['casual', 'hard'].map(function (mode) {
                 const label = mode === 'casual' ? 'Casual' : 'Hard';
                 const selected = mode === currentMode;
@@ -205,7 +202,8 @@
                 : entry.badge ? '<img src="' + escapeHtml(entry.badgeSprite) +
                 '" alt="" class="team-badge-sprite" width="16" height="16">' + escapeHtml(entry.badge) :
                 '<span>' + escapeHtml(entry.role || 'Battle team') + '</span>';
-            const typeLabel = entry.type ? ' · ' + escapeHtml(entry.type) + ' ' +
+            const typeLabel = entry.type ? ' · ' + escapeHtml(entry.type).replace(/[A-Z][a-z]+/g, type =>
+                '<span class="type-name" data-type="' + type.toLowerCase() + '">' + type + '</span>') + ' ' +
                 escapeHtml(entry.typeLabel || (entry.type.indexOf('&') !== -1 ? 'specialists' : 'specialist')) : '';
             const battleSummary = options.length === 1
                 ? ' · ' + escapeHtml(options[0].battleType)
@@ -219,7 +217,7 @@
                 ? '<button type="button" class="team-encounter-button team-tips-button" data-team-tips="true">Tips</button>'
                 : '';
             const progressionButtons = Array.isArray(entry.progressions) && entry.progressions.length
-                ? '<div class="team-selection-block"><span class="team-selection-label">Battle stage</span><div class="team-selection-switch" role="group" aria-label="Battle stage">' +
+                ? '<div class="team-selection-block"><span class="team-selection-label">Battle</span><div class="team-selection-switch" role="group" aria-label="Battle">' +
                     entry.progressions.map(function (stage) {
                         const selected = progression && stage.id === progression.id;
                         return '<button type="button" class="team-selection-button' + (selected ? ' active' : '') +
@@ -227,7 +225,7 @@
                             escapeHtml(stage.label) + '</button>';
                     }).join('') + '</div></div>' : '';
             const starterButtons = Array.isArray(entry.starterOptions) && entry.starterOptions.length
-                ? '<div class="team-selection-block"><span class="team-selection-label">Starter path</span><div class="team-selection-switch" role="group" aria-label="Starter path">' +
+                ? '<div class="team-selection-block"><span class="team-selection-label">Your starter</span><div class="team-selection-switch" role="group" aria-label="Your starter">' +
                     entry.starterOptions.map(function (starter) {
                         const selected = starter === currentStarter;
                         return '<button type="button" class="team-selection-button' + (selected ? ' active' : '') +
@@ -246,7 +244,7 @@
                 '</div>' +
                 selectionControls +
                 '<div class="team-modal-controls"><div class="team-mode-switch" role="group" aria-label="Battle difficulty">' + modeButtons + '</div>' +
-                '<div class="team-modal-control-actions"><p class="team-mode-label">' + modeLabel + (options.length === 1 ? ' · ' + escapeHtml(options[0].battleType) : ' · ' + escapeHtml(entry.hardSummary || '50/50 Singles / Doubles')) + '</p>' + tipsButton + encounterButton + '</div></div>' +
+                '<div class="team-modal-control-actions">' + tipsButton + encounterButton + '</div></div>' +
                 renderModeOptions(encounter, options, currentMode);
         }
 

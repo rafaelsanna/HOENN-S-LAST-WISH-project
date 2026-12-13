@@ -10,18 +10,17 @@
     <link rel="icon" type="image/png" href="images/favicon.png">
     
     <!-- CSS -->
-    <link rel="stylesheet" href="style.css?v=shared-header-fix-1">
+    <link rel="stylesheet" href="style.css?v=guide-1">
     <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;700&family=Tiny5&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
     <!-- Header -->
     <header>
-        <nav>
+        <nav aria-label="Main">
             <a href="index.html" class="logo-link">
                 <img src="images/logo.png" alt="Pokémon: Hoenn's Last Wish" class="logo-img">
             </a>
-            
             <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-controls="nav-links" aria-expanded="false">
                 <i class="fas fa-bars"></i>
             </button>
@@ -30,6 +29,7 @@
                 <ul class="nav-links nav-links-left">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="index.html#screenshots">Screenshots</a></li>
+                    <li><a href="quality-of-life.html#faq">FAQ</a></li>
                     <li><a href="credits.html">Credits</a></li>
                     <li><a href="https://docs.google.com/spreadsheets/d/1m-Odz6r7YLsyuA7sznMbcbzC6AvCG2SNT5GG7vP1MRg/edit?gid=1605379588#gid=1605379588" target="_blank" rel="noopener noreferrer">Documentation</a></li>
                 </ul>
@@ -41,34 +41,20 @@
 
                 <ul class="nav-links nav-links-right">
                     <li><a href="index.html#applypatch">Download</a></li>
-                    <li><a href="wishdex.html" class="active">WishDex</a></li>
+                    <li><a href="wishdex.html" class="active" aria-current="page">WishDex</a></li>
                     <li><a href="teams.html">Trainer Teams</a></li>
                     <li><a href="quality-of-life.html">Quality of Life</a></li>
                     <li><a href="buffs.html">Buffs</a></li>
                 </ul>
             </div>
+            <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to light mode"><i class="fas fa-sun" aria-hidden="true"></i></button>
         </nav>
     </header>
 
-<!-- WishDex Header com link -->
-<section class="wishdex-header">
-    <div class="container">
-        <a href="index.html" class="wishdex-logo-link">
-            <img src="images/logo.png" alt="Hoenn's Last Wish" class="wishdex-logo">
-        </a>
+    <div class="page-heading">
+        <h1>WishDex</h1>
+        <p>Choose a Pokémon to see its stats, Abilities and moves. Silhouettes mark forms we haven’t revealed yet.</p>
     </div>
-</section>
-
-<!-- WishDex Intro - formato retangular -->
-<section class="wishdex-intro">
-    <h2 class="wishdex-title"> WishDex </h2>
-    <div class="wishdex-intro-content">
-        <p>
-            Welcome to the official <strong>WishDex</strong> database for Hoenn's Last Wish! This project reimagines the classic Hoenn region with a vast array of newly discovered regional forms, hidden evolutions, and mystical encounters influenced by Jirachi's power. Every Pokémon listed here has been carefully rebalanced with updated base stats and custom movepools to ensure a fresh, strategic experience for veteran players. Dive into the data below to master the new typings and abilities that define this unique journey, and prepare your team for the ultimate challenge that awaits in the shadows of the Hoenn region.
-        </p>
-        <p class="wishdex-help">Select a Pokémon to view its details. Hidden forms remain silhouettes until they are revealed.</p>
-    </div>
-</section>
 
     <!-- WishDex Grid -->
     <section class="wishdex-grid">
@@ -564,6 +550,7 @@
             <a href="https://www.behance.net/rafaelsanna" target="_blank" class="footer-logo-link">
                 <img src="images/rs-logo.png" alt="RS - Rafael Sanna Graphics" class="footer-logo">
             </a>
+            <a class="footer-faq" href="quality-of-life.html#faq">Frequently asked questions</a>
             <p>Pokémon: Hoenn's Last Wish - A Pokémon ROM Hack</p>
             <p>This is a non-profit fan project. Pokémon is © Nintendo/Creatures Inc./GAME FREAK Inc.</p>
             <a href="https://docs.google.com/document/d/1K_1i6doDUI3dhyyjtoNYlCZQZiFuHJBfjhZC-yJ3x-s/edit?usp=sharing" class="credits-btn" target="_blank">
@@ -573,7 +560,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script src="script.js"></script>
+    <script src="script.js?v=guide-1"></script>
     <script src="wishdex-data.js?v=e0bdccd6d29b"></script>
     <script src="wishdex.js"></script>
 
@@ -581,8 +568,10 @@
     <div id="kofi-floating-btn"></div>
     <script type='text/javascript' src='https://storage.ko-fi.com/cdn/widget/Widget_2.js'></script>
     <script type='text/javascript'>
-        kofiwidget2.init('Support me on Ko-fi', '#72a4f2', 'K1U827MYHT');
-        document.getElementById('kofi-floating-btn').innerHTML = kofiwidget2.getHTML();
+        if (window.kofiwidget2) {
+            kofiwidget2.init('Support me on Ko-fi', '#72a4f2', 'K1U827MYHT');
+            document.getElementById('kofi-floating-btn').innerHTML = kofiwidget2.getHTML();
+        }
     </script>
 </body>
 </html>

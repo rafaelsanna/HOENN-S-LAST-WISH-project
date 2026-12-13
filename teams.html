@@ -6,13 +6,13 @@
     <title>Trainer Teams - Pokémon: Hoenn's Last Wish</title>
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
     <link rel="icon" type="image/png" href="images/favicon.png">
-    <link rel="stylesheet" href="style.css?v=shared-header-fix-1">
+    <link rel="stylesheet" href="style.css?v=guide-1">
     <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;700&family=Tiny5&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
     <header>
-        <nav>
+        <nav aria-label="Main">
             <a href="index.html" class="logo-link">
                 <img src="images/logo.png" alt="Pokémon: Hoenn's Last Wish" class="logo-img">
             </a>
@@ -24,6 +24,7 @@
                 <ul class="nav-links nav-links-left">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="index.html#screenshots">Screenshots</a></li>
+                    <li><a href="quality-of-life.html#faq">FAQ</a></li>
                     <li><a href="credits.html">Credits</a></li>
                     <li><a href="https://docs.google.com/spreadsheets/d/1m-Odz6r7YLsyuA7sznMbcbzC6AvCG2SNT5GG7vP1MRg/edit?gid=1605379588#gid=1605379588" target="_blank" rel="noopener noreferrer">Documentation</a></li>
                 </ul>
@@ -36,24 +37,20 @@
                 <ul class="nav-links nav-links-right">
                     <li><a href="index.html#applypatch">Download</a></li>
                     <li><a href="wishdex.html">WishDex</a></li>
-                    <li><a href="teams.html" class="active">Trainer Teams</a></li>
+                    <li><a href="teams.html" class="active" aria-current="page">Trainer Teams</a></li>
                     <li><a href="quality-of-life.html">Quality of Life</a></li>
                     <li><a href="buffs.html">Buffs</a></li>
                 </ul>
             </div>
+            <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to light mode"><i class="fas fa-sun" aria-hidden="true"></i></button>
         </nav>
     </header>
 
     <main>
-        <section class="teams-header">
-            <div class="container">
-                <a href="index.html" class="wishdex-logo-link">
-                    <img src="images/logo.png" alt="Hoenn's Last Wish" class="wishdex-logo">
-                </a>
-                <h1>Trainer Teams</h1>
-                <p>Explore the battle preparations for Hoenn's Gym Leaders, rivals, special battles, villain teams and the Pokémon League. Choose a group to compare Casual and Hard teams, battle formats, abilities, moves and held items.</p>
-            </div>
-        </section>
+        <div class="page-heading">
+            <h1>Trainer Teams</h1>
+            <p>Choose a Trainer to compare their Casual and Hard teams, moves and held items.</p>
+        </div>
 
         <section class="team-categories-section">
             <div class="container">
@@ -70,11 +67,10 @@
                             <a class="team-category-sprite-link" href="gym-leaders.html#juan" aria-label="Open Rio's team"><img src="images/teams/trainers/leader_juan.png" alt="Gym Leader Rio" width="64" height="64"></a>
                         </div>
                         <div>
-                            <p class="team-category-kicker">Eight challengers</p>
                             <h2>Gym Leaders</h2>
-                            <p>Terra, Renton, Den and the other Gym Leaders, with their Casual and Hard teams.</p>
+                            <p>From Terra’s first Gym to Rio’s eighth.</p>
                         </div>
-                        <a class="team-category-cta" href="gym-leaders.html">View Gym Leader teams →</a>
+                        <a class="team-category-cta" href="gym-leaders.html">View teams →</a>
                     </div>
                     <div class="team-category-card" role="link" tabindex="0" data-category-href="elite-four.html" aria-label="Open Elite Four and Champion teams">
                         <div class="team-category-art team-category-art-elite">
@@ -85,11 +81,10 @@
                             <a class="team-category-sprite-link" href="elite-four.html#stella" aria-label="Open Champion Stella's team"><img src="images/teams/trainers/steven.png" alt="Champion Stella" width="64" height="64"></a>
                         </div>
                         <div>
-                            <p class="team-category-kicker">The Pokémon League</p>
                             <h2>Elite Four &amp; Champion</h2>
-                            <p>Tsubaki, Stark, Phoebe, Daemon and Champion Stella, including the Hard Singles/Doubles possibilities.</p>
+                            <p>Tsubaki, Stark, Phoebe, Daemon and Champion Stella.</p>
                         </div>
-                        <a class="team-category-cta" href="elite-four.html">View League teams →</a>
+                        <a class="team-category-cta" href="elite-four.html">View teams →</a>
                     </div>
                     <div class="team-category-card" role="link" tabindex="0" data-category-href="special-battles.html" aria-label="Open Special Battle teams">
                         <div class="team-category-art team-category-art-compact">
@@ -99,11 +94,10 @@
                             <a class="team-category-sprite-link" href="special-battles.html#mar" aria-label="Open Mar's team"><img src="images/teams/trainers/mar.png" alt="Special Battle Mar" width="64" height="64"></a>
                         </div>
                         <div>
-                            <p class="team-category-kicker">Story encounters</p>
                             <h2>Special Battles</h2>
-                            <p>Important custom battles that sit outside the Gym Leaders, Rivals and Pokémon League.</p>
+                            <p>Story battles, optional fights and rewards.</p>
                         </div>
-                        <a class="team-category-cta" href="special-battles.html">View Special Battles →</a>
+                        <a class="team-category-cta" href="special-battles.html">View teams →</a>
                     </div>
                     <div class="team-category-card" role="link" tabindex="0" data-category-href="rivals.html" aria-label="Open rival teams">
                         <div class="team-category-art team-category-art-compact">
@@ -112,11 +106,10 @@
                             <a class="team-category-sprite-link" href="rivals.html#luka" aria-label="Open Luka's team"><img src="images/teams/trainers/luka.png" alt="Rival Luka" width="64" height="64"></a>
                         </div>
                         <div>
-                            <p class="team-category-kicker">Starter-dependent battles</p>
                             <h2>Rivals</h2>
-                            <p>Zenno, Zinnia and Luka, including the three possible starter paths.</p>
+                            <p>Zenno, Zinnia and Luka. Pick your starter to see the matching teams.</p>
                         </div>
-                        <a class="team-category-cta" href="rivals.html">View Rival teams →</a>
+                        <a class="team-category-cta" href="rivals.html">View teams →</a>
                     </div>
                     <div class="team-category-card" role="link" tabindex="0" data-category-href="magma.html" aria-label="Open Team Magma teams">
                         <div class="team-category-art team-category-art-compact">
@@ -126,11 +119,10 @@
                             <a class="team-category-sprite-link" href="magma.html#magnus" aria-label="Open Magnus's team"><img src="images/teams/trainers/magma_leader_maxie.png" alt="Team Magma boss Magnus" width="64" height="64"></a>
                         </div>
                         <div>
-                            <p class="team-category-kicker">Administrators and boss</p>
                             <h2>Team Magma</h2>
-                            <p>Study the important Magma administrator and boss battles.</p>
+                            <p>Magnus and the Team Magma Admins.</p>
                         </div>
-                        <a class="team-category-cta" href="magma.html">View Team Magma →</a>
+                        <a class="team-category-cta" href="magma.html">View teams →</a>
                     </div>
                     <div class="team-category-card" role="link" tabindex="0" data-category-href="aqua.html" aria-label="Open Team Aqua teams">
                         <div class="team-category-art team-category-art-compact">
@@ -140,11 +132,10 @@
                             <a class="team-category-sprite-link" href="aqua.html#inae" aria-label="Open Inae's team"><img src="images/teams/trainers/aqua_leader_archie.png" alt="Team Aqua boss Inae" width="64" height="64"></a>
                         </div>
                         <div>
-                            <p class="team-category-kicker">Administrators and boss</p>
                             <h2>Team Aqua</h2>
-                            <p>Study the important Aqua administrator and boss battles.</p>
+                            <p>Inae and the Team Aqua Admins.</p>
                         </div>
-                        <a class="team-category-cta" href="aqua.html">View Team Aqua →</a>
+                        <a class="team-category-cta" href="aqua.html">View teams →</a>
                     </div>
                 </div>
             </div>
@@ -156,12 +147,13 @@
             <a href="https://www.behance.net/rafaelsanna" target="_blank" rel="noopener noreferrer" class="footer-logo-link">
                 <img src="images/rs-logo.png" alt="RS - Rafael Sanna Graphics" class="footer-logo">
             </a>
+            <a class="footer-faq" href="quality-of-life.html#faq">Frequently asked questions</a>
             <p>Pokémon: Hoenn's Last Wish - A Pokémon ROM Hack</p>
             <p>This is a non-profit fan project. Pokémon is © Nintendo/Creatures Inc./GAME FREAK Inc.</p>
             <a href="https://docs.google.com/document/d/1K_1i6doDUI3dhyyjtoNYlCZQZiFuHJBfjhZC-yJ3x-s/edit?usp=sharing" class="credits-btn" target="_blank" rel="noopener noreferrer">View Credits</a>
         </div>
     </footer>
 
-    <script src="script.js?v=teams-category-1"></script>
+    <script src="script.js?v=guide-1"></script>
 </body>
 </html>

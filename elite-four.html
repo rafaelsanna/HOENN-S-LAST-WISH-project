@@ -6,51 +6,52 @@
     <title>Elite Four Teams - Pokémon: Hoenn's Last Wish</title>
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
     <link rel="icon" type="image/png" href="images/favicon.png">
-    <link rel="stylesheet" href="style.css?v=teams-navigation-1">
+    <link rel="stylesheet" href="style.css?v=guide-1">
     <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;700&family=Tiny5&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
     <header>
-        <nav>
+        <nav aria-label="Main">
             <a href="index.html" class="logo-link">
                 <img src="images/logo.png" alt="Pokémon: Hoenn's Last Wish" class="logo-img">
             </a>
             <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-controls="nav-links" aria-expanded="false">
                 <i class="fas fa-bars"></i>
             </button>
+
             <div class="nav-menu" id="nav-links">
                 <ul class="nav-links nav-links-left">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="index.html#screenshots">Screenshots</a></li>
+                    <li><a href="quality-of-life.html#faq">FAQ</a></li>
                     <li><a href="credits.html">Credits</a></li>
                     <li><a href="https://docs.google.com/spreadsheets/d/1m-Odz6r7YLsyuA7sznMbcbzC6AvCG2SNT5GG7vP1MRg/edit?gid=1605379588#gid=1605379588" target="_blank" rel="noopener noreferrer">Documentation</a></li>
                 </ul>
+
                 <a href="index.html" class="header-animated" aria-label="Back to Home">
-                    <img src="images/jirachi-celebi00.png" alt="Jirachi &amp; Celebi" class="animated-header-img" data-normal="images/jirachi-celebi00.png" data-hover="images/jirachi-celebi01.png">
+                    <img src="images/jirachi-celebi00.png" alt="Jirachi &amp; Celebi" class="animated-header-img"
+                         data-normal="images/jirachi-celebi00.png" data-hover="images/jirachi-celebi01.png">
                 </a>
+
                 <ul class="nav-links nav-links-right">
                     <li><a href="index.html#applypatch">Download</a></li>
                     <li><a href="wishdex.html">WishDex</a></li>
-                    <li><a href="teams.html" class="active">Trainer Teams</a></li>
+                    <li><a href="teams.html" class="active" aria-current="true">Trainer Teams</a></li>
                     <li><a href="quality-of-life.html">Quality of Life</a></li>
                     <li><a href="buffs.html">Buffs</a></li>
                 </ul>
             </div>
+            <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to light mode"><i class="fas fa-sun" aria-hidden="true"></i></button>
         </nav>
     </header>
 
     <main>
-        <section class="teams-header">
-            <div class="container">
-                <a href="index.html" class="wishdex-logo-link">
-                    <img src="images/logo.png" alt="Hoenn's Last Wish" class="wishdex-logo">
-                </a>
-                <a href="teams.html" class="teams-back-link">← Trainer Teams</a>
-                <h1>Elite Four Teams</h1>
-                <p>Study the teams of Hoenn's Elite Four and Champion. In Hard mode, every Elite Four battle has a 50/50 chance of being Singles or Doubles, so both possibilities are shown with their moves and held items. Species Clause and Item Clause are enforced: no duplicate Pokémon species or held items are allowed.</p>
-            </div>
-        </section>
+        <div class="page-heading">
+            <a href="teams.html" class="teams-back-link">← Trainer Teams</a>
+            <h1>Elite Four Teams</h1>
+            <p>In Hard mode, each Elite Four battle has a 50% chance of being a Double Battle. You can’t bring two of the same Pokémon or use the same held item twice.</p>
+        </div>
 
         <section class="leader-teams-section">
             <div class="container">
@@ -62,10 +63,10 @@
                         <div>
                             <h2>Tsubaki</h2>
                             <p>Ever Grande City · Elite Four</p>
-                            <span class="leader-team-badge-label">Elite Four · Bug specialist</span>
+                            <span class="leader-team-badge-label"><span class="type-name" data-type="bug">Bug</span> specialist</span>
                         </div>
                     </div>
-                    <span class="leader-team-card-cta">Open battle teams · Casual / Hard</span>
+                    <span class="leader-team-card-cta">View teams</span>
                 </button>
                 <button type="button" class="leader-team-card" data-leader-id="stark" data-types="ice" aria-label="View Stark's team">
                     <div class="leader-team-header">
@@ -73,10 +74,10 @@
                         <div>
                             <h2>Stark</h2>
                             <p>Ever Grande City · Elite Four</p>
-                            <span class="leader-team-badge-label">Elite Four · Ice specialist</span>
+                            <span class="leader-team-badge-label"><span class="type-name" data-type="ice">Ice</span> specialist</span>
                         </div>
                     </div>
-                    <span class="leader-team-card-cta">Open battle teams · Casual / Hard</span>
+                    <span class="leader-team-card-cta">View teams</span>
                 </button>
                 <button type="button" class="leader-team-card" data-leader-id="phoebe" data-types="ghost" aria-label="View Phoebe's team">
                     <div class="leader-team-header">
@@ -84,10 +85,10 @@
                         <div>
                             <h2>Phoebe</h2>
                             <p>Ever Grande City · Elite Four</p>
-                            <span class="leader-team-badge-label">Elite Four · Ghost specialist</span>
+                            <span class="leader-team-badge-label"><span class="type-name" data-type="ghost">Ghost</span> specialist</span>
                         </div>
                     </div>
-                    <span class="leader-team-card-cta">Open battle teams · Casual / Hard</span>
+                    <span class="leader-team-card-cta">View teams</span>
                 </button>
                 <button type="button" class="leader-team-card" data-leader-id="daemon" data-types="dragon" aria-label="View Daemon's team">
                     <div class="leader-team-header">
@@ -95,10 +96,10 @@
                         <div>
                             <h2>Daemon</h2>
                             <p>Ever Grande City · Elite Four</p>
-                            <span class="leader-team-badge-label">Elite Four · Dragon specialist</span>
+                            <span class="leader-team-badge-label"><span class="type-name" data-type="dragon">Dragon</span> specialist</span>
                         </div>
                     </div>
-                    <span class="leader-team-card-cta">Open battle teams · Casual / Hard</span>
+                    <span class="leader-team-card-cta">View teams</span>
                 </button>
                 <div class="team-section-divider">Champion</div>
                 <button type="button" class="leader-team-card" data-leader-id="stella" data-types="steel" aria-label="View Stella's team">
@@ -107,10 +108,10 @@
                         <div>
                             <h2>Stella</h2>
                             <p>Ever Grande City · Champion</p>
-                            <span class="leader-team-badge-label">Champion · Steel specialist</span>
+                            <span class="leader-team-badge-label"><span class="type-name" data-type="steel">Steel</span> specialist</span>
                         </div>
                     </div>
-                    <span class="leader-team-card-cta">Open battle teams · Casual / Hard</span>
+                    <span class="leader-team-card-cta">View teams</span>
                 </button>
                 <!-- END GENERATED TEAMS -->
                 </div>
@@ -149,14 +150,15 @@
             <a href="https://www.behance.net/rafaelsanna" target="_blank" rel="noopener noreferrer" class="footer-logo-link">
                 <img src="images/rs-logo.png" alt="RS - Rafael Sanna Graphics" class="footer-logo">
             </a>
+            <a class="footer-faq" href="quality-of-life.html#faq">Frequently asked questions</a>
             <p>Pokémon: Hoenn's Last Wish - A Pokémon ROM Hack</p>
             <p>This is a non-profit fan project. Pokémon is © Nintendo/Creatures Inc./GAME FREAK Inc.</p>
             <a href="https://docs.google.com/document/d/1K_1i6doDUI3dhyyjtoNYlCZQZiFuHJBfjhZC-yJ3x-s/edit?usp=sharing" class="credits-btn" target="_blank" rel="noopener noreferrer">View Credits</a>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=guide-1"></script>
     <script src="elite-four-data.js?v=b68e76103bab"></script>
-    <script src="teams.js?v=teams-navigation-1"></script>
+    <script src="teams.js?v=guide-1"></script>
 </body>
 </html>

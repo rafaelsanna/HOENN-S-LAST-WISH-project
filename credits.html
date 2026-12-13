@@ -6,14 +6,14 @@
     <title>Credits - Pokémon: Hoenn's Last Wish</title>
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
     <link rel="icon" type="image/png" href="images/favicon.png">
-    <link rel="stylesheet" href="style.css?v=shared-header-fix-1">
+    <link rel="stylesheet" href="style.css?v=guide-1">
     <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;700&family=Tiny5&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
     <header>
-        <nav>
-            <a href="index.html" class="logo-link" aria-label="Pokémon: Hoenn's Last Wish - Home">
+        <nav aria-label="Main">
+            <a href="index.html" class="logo-link">
                 <img src="images/logo.png" alt="Pokémon: Hoenn's Last Wish" class="logo-img">
             </a>
             <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-controls="nav-links" aria-expanded="false">
@@ -24,7 +24,8 @@
                 <ul class="nav-links nav-links-left">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="index.html#screenshots">Screenshots</a></li>
-                    <li><a href="credits.html" class="active">Credits</a></li>
+                    <li><a href="quality-of-life.html#faq">FAQ</a></li>
+                    <li><a href="credits.html" class="active" aria-current="page">Credits</a></li>
                     <li><a href="https://docs.google.com/spreadsheets/d/1m-Odz6r7YLsyuA7sznMbcbzC6AvCG2SNT5GG7vP1MRg/edit?gid=1605379588#gid=1605379588" target="_blank" rel="noopener noreferrer">Documentation</a></li>
                 </ul>
 
@@ -41,17 +42,15 @@
                     <li><a href="buffs.html">Buffs</a></li>
                 </ul>
             </div>
+            <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to light mode"><i class="fas fa-sun" aria-hidden="true"></i></button>
         </nav>
     </header>
 
     <main class="credits-page">
-        <section class="credits-header">
-            <a href="index.html" class="wishdex-logo-link">
-                <img src="images/logo.png" alt="Hoenn's Last Wish" class="wishdex-logo">
-            </a>
+        <div class="page-heading">
             <h1>Credits</h1>
-            <p>Everyone who helped build, test, draw, compose and support Pokémon: Hoenn's Last Wish.</p>
-        </section>
+            <p>Thanks to everyone who helped make Hoenn’s Last Wish.</p>
+        </div>
 
         <div class="credits-video">
             <video class="credits-video-player" controls preload="metadata" playsinline>
@@ -262,11 +261,12 @@
             <a href="https://www.behance.net/rafaelsanna" target="_blank" rel="noopener noreferrer" class="footer-logo-link">
                 <img src="images/rs-logo.png" alt="RS - Rafael Sanna Graphics" class="footer-logo">
             </a>
+            <a class="footer-faq" href="quality-of-life.html#faq">Frequently asked questions</a>
             <p>Pokémon: Hoenn's Last Wish - A Pokémon ROM Hack</p>
             <p>This is a non-profit fan project. Pokémon is © Nintendo/Creatures Inc./GAME FREAK Inc.</p>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=guide-1"></script>
 </body>
 </html>

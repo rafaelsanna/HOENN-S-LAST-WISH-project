@@ -13,6 +13,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
         navMenu.classList.remove('active');
         hamburger.setAttribute('aria-expanded', 'false');
+        hamburger.setAttribute('aria-label', 'Open navigation menu');
 
         const icon = hamburger.querySelector('i');
         if (icon) {
@@ -25,11 +26,19 @@ document.addEventListener('DOMContentLoaded', function () {
         hamburger.addEventListener('click', function () {
             const isOpen = navMenu.classList.toggle('active');
             hamburger.setAttribute('aria-expanded', String(isOpen));
+            hamburger.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
 
             const icon = hamburger.querySelector('i');
             if (icon) {
                 icon.classList.toggle('fa-bars', !isOpen);
                 icon.classList.toggle('fa-times', isOpen);
+            }
+        });
+
+        document.addEventListener('keydown', event => {
+            if (event.key === 'Escape' && navMenu.classList.contains('active')) {
+                closeNavigation();
+                hamburger.focus();
             }
         });
 
@@ -48,24 +57,35 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    /* =====================================================
-       SMOOTH SCROLL FOR LOCAL ANCHORS
-       ===================================================== */
-    document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
-        anchor.addEventListener('click', function (event) {
-            const targetId = anchor.getAttribute('href');
-
-            if (!targetId || targetId === '#') return;
-
-            const target = document.querySelector(targetId);
-            if (!target) return;
-
-            event.preventDefault();
-            target.scrollIntoView({
-                behavior: 'smooth',
-                block: 'start'
+    // Keep native fragment navigation so links can be shared and revisited.
+    function updateSection() {
+        const guide = document.getElementById('installation-guide');
+        if (guide && location.hash === '#installation-guide') guide.open = true;
+        if (document.getElementById('home')) {
+            const current = ['#screenshots', '#applypatch'].includes(location.hash) ? location.hash
+                : ['#download', '#installation-guide'].includes(location.hash) ? '#applypatch' : '#home';
+            document.querySelectorAll('.nav-links a[href^="#"]').forEach(link => {
+                const active = link.hash === current;
+                link.classList.toggle('active', active);
+                if (active) link.setAttribute('aria-current', 'location');
+                else link.removeAttribute('aria-current');
             });
+        }
+        if (!document.getElementById('faq')) return;
+        const question = document.getElementById(location.hash.slice(1));
+        if (question?.matches('#faq details')) question.open = true;
+        const current = location.hash.startsWith('#faq') ? 'quality-of-life.html#faq' : 'quality-of-life.html';
+        document.querySelectorAll('.nav-menu a[href^="quality-of-life"]').forEach(link => {
+            const active = link.getAttribute('href') === current;
+            link.classList.toggle('active', active);
+            if (active) link.setAttribute('aria-current', 'location');
+            else link.removeAttribute('aria-current');
         });
+    }
+    updateSection();
+    window.addEventListener('hashchange', updateSection);
+    document.getElementById('how-to-apply-btn')?.addEventListener('click', () => {
+        document.getElementById('installation-guide').open = true;
     });
 
     /* =====================================================
@@ -92,15 +112,17 @@ document.addEventListener('DOMContentLoaded', function () {
        LIGHT / DARK MODE
        ===================================================== */
     const themeToggle = document.getElementById('themeToggle');
-    const savedTheme = localStorage.getItem('hlw-theme');
+    let savedTheme;
+    try { savedTheme = localStorage.getItem('hlw-theme'); } catch { /* Storage disabled. */ }
 
     function updateThemeButton() {
         if (!themeToggle) return;
 
         const lightMode = document.body.classList.contains('light-mode');
-        themeToggle.innerHTML = lightMode
-            ? '<i class="fas fa-moon"></i> Dark Mode'
-            : '<i class="fas fa-sun"></i> Light Mode';
+        const label = lightMode ? 'Switch to dark mode' : 'Switch to light mode';
+        themeToggle.setAttribute('aria-label', label);
+        themeToggle.title = label;
+        themeToggle.querySelector('i').className = lightMode ? 'fas fa-moon' : 'fas fa-sun';
     }
 
     if (savedTheme === 'light') {
@@ -112,7 +134,7 @@ document.addEventListener('DOMContentLoaded', function () {
     if (themeToggle) {
         themeToggle.addEventListener('click', function () {
             const lightMode = document.body.classList.toggle('light-mode');
-            localStorage.setItem('hlw-theme', lightMode ? 'light' : 'dark');
+            try { localStorage.setItem('hlw-theme', lightMode ? 'light' : 'dark'); } catch { /* Session only. */ }
             updateThemeButton();
         });
     }
@@ -131,6 +153,7 @@ document.addEventListener('DOMContentLoaded', function () {
         });
 
         card.addEventListener('keydown', function (event) {
+            if (event.target.closest('a')) return;
             if (event.key !== 'Enter' && event.key !== ' ') return;
             event.preventDefault();
             openCategory();
@@ -140,11 +163,6 @@ document.addEventListener('DOMContentLoaded', function () {
     /* =====================================================
        SCREENSHOT SLIDESHOW
        =====================================================
-
-       IMPORTANT:
-       GitHub Pages is case-sensitive.
-       These names match the current files:
-         Pokemon_HLW-0.png ... Pokemon_HLW-18.png
 
        Only ONE autoplay timeout exists at a time.
        Manual navigation cancels/resets it, so rapid clicks
@@ -156,7 +174,8 @@ document.addEventListener('DOMContentLoaded', function () {
     const slideshowContainer = document.querySelector('.slideshow-container');
 
     if (slideshowImage && previousButton && nextButton) {
-        const TOTAL_SCREENSHOTS = 19;
+        const screenshots = [0, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+            .map(number => 'images/screenshots/Pokemon_HLW-' + number + '.png');
         const AUTOPLAY_DELAY = 6500;
         const CLICK_GUARD_MS = 160;
 
@@ -164,13 +183,6 @@ document.addEventListener('DOMContentLoaded', function () {
         // forces a fresh screenshot set after a new deploy,
         // but still lets the browser cache images during this visit.
         const cacheToken = Date.now().toString(36);
-
-        const screenshots = Array.from(
-            { length: TOTAL_SCREENSHOTS },
-            function (_, index) {
-                return 'images/screenshots/Pokemon_HLW-' + index + '.png';
-            }
-        );
 
         let currentSlide = 0;
         let autoplayTimer = null;
@@ -243,7 +255,7 @@ document.addEventListener('DOMContentLoaded', function () {
         function scheduleAutoplay() {
             stopAutoplay();
 
-            if (document.hidden || slideshowHovered) return;
+            if (document.hidden || slideshowHovered || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
             autoplayTimer = window.setTimeout(function () {
                 renderSlide(currentSlide + 1);

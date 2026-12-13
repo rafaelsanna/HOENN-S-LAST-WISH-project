@@ -1,994 +1,1299 @@
-// Data for the Buffs page. Keep this list close to the changes in the ROM.
-(function () {
-    'use strict';
-
-    window.HLW_BUFFS = {
+// Changes are [label, old value, new value] or [label, addition]. Level 0 means evolution.
+window.HLW_BUFFS = {
     "featured": [
         {
             "move": "Hidden Power",
-            "tags": [
-                "rework"
-            ],
-            "eyebrow": "Adaptive category + visual QoL",
-            "summary": "Hidden Power now chooses Physical or Special damage from the user's offensive stats, giving physical attackers IV-based coverage too.",
-            "changes": [
+            "tags": ["rework"],
+            "summary": "IVs set the type. If Attack is higher than Sp. Atk, Hidden Power is physical. Otherwise, it’s special.",
+            "details": [
+                "How it works",
                 "60 power · 100% accuracy · 15 PP",
-                "Physical when Attack > Sp. Atk; Special when Sp. Atk is higher or tied.",
-                "IVs determine the type. Category uses stats with IVs, EVs and Nature, ignoring stat stages, held items and Abilities. Damage bonuses still work normally.",
-                "Does not make contact. Technician still boosts its 60 power.",
-                "Visual QoL: the orbiting and scattering orbs, plus the user's flash, match the actual type: green for Grass, orange for Fire, blue for Water and yellow for Electric, with distinct palettes for all 16 Hidden Power types.",
-                "The effective type and category appear in the summary, battle and teaching previews, so you can check before teaching."
-            ]
+                "You can preview the type and category before teaching it. The animation matches the type.",
+                "Compare the stats on the Summary screen. Items, Abilities and stat changes in battle don’t change the category. Technician still boosts damage."
+            ],
+            "changes": []
         },
         {
             "move": "Cut",
-            "tags": [
-                "power",
-                "type",
-                "accuracy"
-            ],
-            "eyebrow": "HM rework",
-            "summary": "Cut is now a reliable physical Bug-type attack instead of a forgettable Normal-type utility move.",
+            "tags": ["power", "type", "accuracy"],
+            "type": "bug",
+            "category": "physical",
             "changes": [
-                "Power 50 → 70",
-                "Type Normal → Bug",
-                "Accuracy 95% → 100%"
+                ["Power", "50", "70"],
+                ["Type", "Normal", "Bug"],
+                ["Accuracy", "95%", "100%"]
             ]
         },
         {
             "move": "Covet",
-            "tags": [
-                "type"
-            ],
-            "eyebrow": "Item utility",
-            "summary": "Covet keeps its item-stealing identity while joining the Fairy type.",
+            "tags": ["type"],
+            "type": "fairy",
+            "category": "physical",
+            "summary": "Steals the target’s held item if the user isn’t holding one.",
             "changes": [
-                "Type Normal → Fairy",
-                "Still steals the target's held item"
+                ["Type", "Normal", "Fairy"]
             ]
         },
         {
             "move": "Rock Smash",
-            "tags": [
-                "rework",
-                "power"
-            ],
-            "eyebrow": "HM utility",
-            "summary": "The early HM finally feels worth carrying: Rock Smash is a dependable Fighting-type attack with a useful Defense drop.",
+            "tags": ["rework", "power"],
+            "type": "fighting",
+            "category": "physical",
+            "summary": "Has a 50% chance to lower the target’s Defense by one stage.",
             "changes": [
-                "Power 20 → 40",
-                "100% accuracy",
-                "50% chance to lower Defense"
+                ["Power", "20", "40"]
             ]
         },
         {
             "move": "Flash",
-            "tags": [
-                "rework"
-            ],
-            "eyebrow": "Field rework",
-            "summary": "Flash now lights the battlefield for every Pokémon instead of lowering one target's accuracy.",
-            "changes": [
-                "Field effect shared by all battlers",
-                "Most moves bypass accuracy checks for 5 turns; one-hit-KO moves are excluded",
-                "No target selection required"
-            ]
+            "tags": ["rework"],
+            "type": "normal",
+            "category": "status",
+            "summary": "For five turns, moves on both sides always hit. One-hit KO moves are the exception.",
+            "changes": []
         },
         {
             "move": "Meditate",
-            "tags": [
-                "rework"
-            ],
-            "eyebrow": "Stat buff",
-            "summary": "Meditate becomes a compact offensive and defensive setup option.",
-            "changes": [
-                "Raises Attack",
-                "Raises Special Defense"
-            ]
+            "tags": ["rework"],
+            "type": "psychic",
+            "category": "status",
+            "summary": "Raises Attack and Sp. Def by one stage each.",
+            "changes": []
         },
         {
             "move": "Constrict",
-            "tags": [
-                "power",
-                "rework"
-            ],
-            "eyebrow": "Early-game buff",
-            "summary": "Constrict is no longer a weak gamble: every hit now reliably slows the target.",
+            "tags": ["power", "rework"],
+            "type": "normal",
+            "category": "physical",
+            "summary": "Lowers the target’s Speed by one stage.",
             "changes": [
-                "Power 10 → 40",
-                "Speed -1 chance 10% → 100%"
+                ["Power", "10", "40"],
+                ["Chance to lower Speed", "10%", "100%"]
             ]
         },
         {
             "move": "Odor Sleuth",
-            "tags": [
-                "rework"
-            ],
-            "eyebrow": "Battle information",
-            "summary": "Odor Sleuth keeps its anti-evasion and Ghost-busting effect while revealing the target's held item.",
-            "changes": [
-                "Reveals the target's held item",
-                "Still ignores evasion",
-                "Still lets Normal- and Fighting-type moves hit Ghosts"
-            ]
+            "tags": ["rework"],
+            "type": "normal",
+            "category": "status",
+            "summary": "Reveals the target’s held item. Still ignores evasion boosts and lets Normal- and Fighting-type moves hit Ghost types.",
+            "changes": []
         },
         {
             "move": "Foresight",
-            "tags": [
-                "rework"
-            ],
-            "eyebrow": "Battle information",
-            "summary": "Foresight keeps its anti-evasion and Ghost-busting effect while revealing the target's Ability.",
-            "changes": [
-                "Reveals the target's Ability",
-                "Still ignores evasion",
-                "Still lets Normal- and Fighting-type moves hit Ghosts"
-            ]
+            "tags": ["rework"],
+            "type": "normal",
+            "category": "status",
+            "summary": "Reveals the target’s Ability. Still ignores evasion boosts and lets Normal- and Fighting-type moves hit Ghost types.",
+            "changes": []
         },
         {
             "move": "Attract",
-            "tags": [
-                "rework",
-                "type"
-            ],
-            "eyebrow": "Infatuation rework",
-            "summary": "Attract now works regardless of the target's gender, so same-gender Pokémon can fall in love too.",
+            "tags": ["rework", "type"],
+            "type": "fairy",
+            "category": "status",
+            "summary": "Can now infatuate Pokémon of the same gender. Genderless Pokémon are still immune.",
             "changes": [
-                "Type Normal → Fairy",
-                "Infatuates targets regardless of gender",
-                "Genderless Pokémon remain unaffected"
+                ["Type", "Normal", "Fairy"]
             ]
         },
         {
             "move": "Temper Flare",
-            "tags": [
-                "rework",
-                "power",
-                "pp"
-            ],
-            "eyebrow": "Desperation attack",
-            "summary": "Temper Flare is stronger and more reliable while keeping its double-power payoff after a failed move.",
+            "tags": ["rework", "power", "pp"],
+            "type": "fire",
+            "category": "physical",
+            "summary": "Power doubles if the user’s last move failed.",
             "changes": [
-                "Power 75 → 80",
-                "PP 10 → 20",
-                "Power still doubles if the last move failed"
+                ["Power", "75", "80"],
+                ["PP", "10", "20"]
             ]
         },
         {
             "move": "Spite",
-            "tags": [
-                "rework",
-                "pp"
-            ],
-            "eyebrow": "Double-battle buff",
-            "summary": "Spite now applies to both opposing Pokémon, making its PP denial useful in doubles.",
-            "changes": [
-                "Targets both opposing Pokémon",
-                "Reduces each foe's last move PP"
-            ]
+            "tags": ["rework", "pp"],
+            "type": "ghost",
+            "category": "status",
+            "summary": "Takes 4 PP from the last move each opponent used. Hits both opponents in Double Battles.",
+            "changes": []
         },
         {
             "move": "Grudge",
-            "tags": [
-                "rework",
-                "pp"
-            ],
-            "eyebrow": "Last stand",
-            "summary": "When the user faints after being hit, the attacking Pokémon loses all four move PP. It can still switch out normally.",
-            "changes": [
-                "Zeros all PP of the attacker",
-                "The affected Pokémon uses Struggle if it stays in",
-                "Only the attacker that caused the faint is affected"
-            ]
+            "tags": ["rework", "pp"],
+            "type": "ghost",
+            "category": "status",
+            "summary": "If an attack knocks the user out, the attacker loses all PP for every move. It can switch out or use Struggle.",
+            "changes": []
         }
     ],
     "pokemon": [
         {
             "name": "Butterfree",
             "sprite": "images/teams/pokemon/butterfree.png",
-            "tags": ["moves", "ability"],
+            "order": 12,
             "changes": [
-                "Second Ability: Swarm → Shield Dust"
+                ["Ability 2", "Swarm", "Shield Dust"]
+            ],
+            "moves": [
+                [38, "Psychic"],
+                [55, "Spore"]
             ]
         },
         {
             "name": "Beedrill",
             "sprite": "images/teams/pokemon/beedrill.png",
-            "tags": ["moves", "ability"],
+            "order": 15,
             "changes": [
-                "Adaptability added as an Ability"
+                ["Hidden Ability", "Adaptability"]
+            ],
+            "moves": [
+                [55, "First Impression"]
             ]
         },
         {
             "name": "Fearow",
             "sprite": "images/teams/pokemon/fearow.png",
-            "tags": ["stats", "ability"],
+            "order": 22,
             "changes": [
-                "Attack 90 → 100",
-                "Second Ability: None → Sniper",
-                "Hidden Ability: Sniper → Reckless"
+                ["Attack", "90", "100"],
+                ["Ability 2", "Sniper"],
+                ["Hidden Ability", "Sniper", "Reckless"]
+            ],
+            "moves": [
+                [50, "Double-Edge"],
+                [60, "Brave Bird"]
             ]
         },
         {
             "name": "Arbok",
             "sprite": "images/teams/pokemon/arbok.png",
-            "tags": ["ability"],
+            "order": 24,
             "changes": [
-                "Hidden Ability: Unnerve → Strong Jaw"
+                ["Hidden Ability", "Unnerve", "Strong Jaw"]
+            ],
+            "moves": [
+                [24, "Poison Fang"],
+                [46, "Psychic Fangs"],
+                [53, "Jaw Lock"]
             ]
         },
         {
             "name": "Raichu",
             "sprite": "images/teams/pokemon/raichu.png",
-            "tags": ["ability"],
+            "order": 26,
             "changes": [
-                "Second Ability: None → Lightning Rod",
-                "Hidden Ability: Lightning Rod → Electric Surge"
+                ["Ability 2", "Lightning Rod"],
+                ["Hidden Ability", "Lightning Rod", "Electric Surge"]
+            ],
+            "moves": [
+                [30, "Nasty Plot"],
+                [50, "Thunder"]
             ]
         },
         {
             "name": "Sandslash",
             "sprite": "images/teams/pokemon/sandslash.png",
-            "tags": ["stats", "ability"],
+            "order": 28,
             "changes": [
-                "Speed 65 → 75",
-                "Second Ability: None → Sand Rush",
-                "Hidden Ability: Sand Rush → Tough Claws"
+                ["Speed", "65", "75"],
+                ["Ability 2", "Sand Rush"],
+                ["Hidden Ability", "Sand Rush", "Tough Claws"]
+            ],
+            "moves": [
+                [0, "Spikes"]
             ]
         },
         {
             "name": "Victreebel",
             "sprite": "images/teams/pokemon/victreebel.png",
-            "tags": ["ability"],
+            "order": 71,
             "changes": [
-                "Second Ability: None → Innards Out"
+                ["Ability 2", "Innards Out"]
+            ],
+            "moves": [
+                [35, "Snap Trap"],
+                [42, "Sludge Bomb"],
+                [46, "Strength Sap"],
+                [55, "Sludge Wave"]
             ]
         },
         {
             "name": "Dewgong",
             "sprite": "images/teams/pokemon/dewgong.png",
-            "tags": ["stats"],
+            "order": 87,
             "changes": [
-                "Attack 70 → 50",
-                "Special Attack 70 → 100"
+                ["Attack", "70", "50"],
+                ["Sp. Atk", "70", "100"]
+            ],
+            "moves": [
+                [33, "Scald"],
+                [39, "Freeze-Dry"],
+                [43, "Slack Off"],
+                [45, "Aurora Veil"]
             ]
         },
         {
             "name": "Kingler",
             "sprite": "images/teams/pokemon/kingler.png",
-            "tags": ["stats"],
+            "order": 99,
             "changes": [
-                "HP 55 → 75"
+                ["HP", "55", "75"]
+            ],
+            "moves": [
+                [24, "Aqua Jet"],
+                [45, "Hammer Arm"],
+                [51, "Liquidation"],
+                [57, "Close Combat"]
             ]
         },
         {
             "name": "Electabuzz",
             "sprite": "images/teams/pokemon/electabuzz.png",
-            "tags": ["ability"],
+            "order": 125,
             "changes": [
-                "Second Ability: None → Minus"
+                ["Ability 2", "Minus"]
             ]
         },
         {
             "name": "Magmar",
             "sprite": "images/teams/pokemon/magmar.png",
-            "tags": ["ability"],
+            "order": 126,
             "changes": [
-                "Second Ability: None → Flash Fire"
+                ["Ability 2", "Flash Fire"]
             ]
         },
         {
             "name": "Magmortar",
             "sprite": "images/teams/pokemon/magmortar.png",
-            "tags": ["ability"],
+            "order": 126.1,
             "changes": [
-                "Second Ability: None → Mega Launcher"
+                ["Ability 2", "Mega Launcher"]
             ]
         },
         {
             "name": "Electivire",
             "sprite": "images/teams/pokemon/electivire.png",
-            "tags": ["ability"],
+            "order": 125.1,
             "changes": [
-                "Second Ability: None → Reckless"
+                ["Ability 2", "Reckless"]
             ]
         },
         {
             "name": "Noctowl",
             "sprite": "images/teams/pokemon/noctowl.png",
-            "tags": ["type", "stats"],
+            "order": 164,
             "typesBefore": ["normal", "flying"],
             "typesAfter": ["dark", "flying"],
             "changes": [
-                "Type Normal / Flying → Dark / Flying",
-                "Defense 50 → 65",
-                "Special Attack 86 → 100"
+                ["Defense", "50", "65"],
+                ["Sp. Atk", "86", "100"]
+            ],
+            "moves": [
+                [35, "Dark Pulse"],
+                [40, "Parting Shot"],
+                [55, "Foul Play"],
+                [65, "Nasty Plot"]
             ]
         },
         {
             "name": "Vaporeon",
             "sprite": "images/teams/pokemon/vaporeon.png",
-            "tags": ["stats", "moves", "ability"],
+            "order": 134,
             "changes": [
-                "Attack 65 → 40",
-                "Special Defense 95 → 110",
-                "Speed 65 → 75",
-                "Rain Dish added as a second Ability; Water Absorb and Hydration remain unchanged"
+                ["Attack", "65", "40"],
+                ["Sp. Def", "95", "110"],
+                ["Speed", "65", "75"],
+                ["Ability 2", "Rain Dish"]
+            ],
+            "moves": [
+                [45, "Scald"],
+                [48, "Flip Turn"],
+                [60, "Wish"],
+                [65, "Calm Mind"]
             ]
         },
         {
             "name": "Jolteon",
             "sprite": "images/teams/pokemon/jolteon.png",
-            "tags": ["moves", "ability"],
+            "order": 134.1,
             "changes": [
-                "Lightning Rod added as a second Ability; Volt Absorb remains primary",
-                "Quick Feet replaced by Galvanize as the Hidden Ability"
+                ["Ability 2", "Lightning Rod"],
+                ["Hidden Ability", "Quick Feet", "Galvanize"]
+            ],
+            "moves": [
+                [34, "Charge Beam"],
+                [38, "Volt Switch"],
+                [48, "Hyper Voice"],
+                [60, "Rising Voltage"]
             ]
         },
         {
             "name": "Flareon",
             "sprite": "images/teams/pokemon/flareon.png",
-            "tags": ["stats", "moves", "ability"],
+            "order": 134.2,
             "changes": [
-                "Speed 65 → 85",
-                "Special Attack 95 → 75",
-                "Solar Power added as a second Ability; Flash Fire and Guts remain unchanged"
+                ["Speed", "65", "85"],
+                ["Sp. Atk", "95", "75"],
+                ["Ability 2", "Solar Power"]
+            ],
+            "moves": [
+                [25, "Flame Charge"],
+                [40, "Temper Flare"],
+                [60, "Play Rough"],
+                [65, "Morning Sun"]
             ]
         },
         {
             "name": "Espeon",
             "sprite": "images/teams/pokemon/espeon.png",
-            "tags": ["moves", "ability"],
+            "order": 134.3,
             "changes": [
-                "Telepathy added as a second Ability; Synchronize and Magic Bounce remain unchanged"
+                ["Ability 2", "Telepathy"]
+            ],
+            "moves": [
+                [45, "Psychic Noise"],
+                [60, "Wish"],
+                [65, "Calm Mind"],
+                [70, "Stored Power"]
             ]
         },
         {
             "name": "Umbreon",
             "sprite": "images/teams/pokemon/umbreon.png",
-            "tags": ["moves", "ability"],
+            "order": 134.4,
             "changes": [
-                "Inner Focus moved to the second Ability slot; Synchronize remains primary",
-                "Magic Guard added as the Hidden Ability"
+                ["Ability 2", "Inner Focus"],
+                ["Hidden Ability", "Inner Focus", "Magic Guard"]
+            ],
+            "moves": [
+                [45, "Foul Play"],
+                [52, "Parting Shot"],
+                [58, "Yawn"],
+                [60, "Wish"]
             ]
         },
         {
             "name": "Glaceon",
             "sprite": "images/teams/pokemon/glaceon.png",
-            "tags": ["stats", "moves", "ability"],
+            "order": 134.6,
             "changes": [
-                "HP 65 → 75",
-                "Attack 60 → 40",
-                "Speed 65 → 75",
-                "Ice Body moved to the second Ability slot; Snow Cloak remains primary",
-                "Slush Rush added as the Hidden Ability"
+                ["HP", "65", "75"],
+                ["Attack", "60", "40"],
+                ["Speed", "65", "75"],
+                ["Ability 2", "Ice Body"],
+                ["Hidden Ability", "Ice Body", "Slush Rush"]
+            ],
+            "moves": [
+                [48, "Aurora Veil"],
+                [60, "Wish"],
+                [65, "Calm Mind"],
+                [70, "Sheer Cold"]
             ]
         },
         {
             "name": "Leafeon",
             "sprite": "images/teams/pokemon/leafeon.png",
-            "tags": ["moves", "ability"],
+            "order": 134.5,
             "changes": [
-                "Chlorophyll moved to the second Ability slot; Leaf Guard remains primary",
-                "Sharpness added as the Hidden Ability"
+                ["Ability 2", "Chlorophyll"],
+                ["Hidden Ability", "Chlorophyll", "Sharpness"]
+            ],
+            "moves": [
+                [38, "Seed Bomb"],
+                [52, "Grassy Glide"],
+                [65, "Swords Dance"],
+                [70, "Solar Blade"]
             ]
         },
         {
             "name": "Sylveon",
             "sprite": "images/teams/pokemon/sylveon.png",
-            "tags": ["moves", "ability"],
+            "order": 134.7,
             "changes": [
-                "Healer added as a second Ability; Cute Charm and Pixilate remain available"
+                ["Ability 2", "Healer"]
+            ],
+            "moves": [
+                [45, "Hyper Voice"],
+                [52, "Heal Bell"],
+                [60, "Wish"],
+                [65, "Calm Mind"]
             ]
         },
         {
             "name": "Sunflora",
             "sprite": "images/teams/pokemon/sunflora.png",
-            "tags": ["ability"],
+            "order": 192,
             "changes": [
-                "Hidden Ability: Early Bird → Fire Mane"
+                ["Hidden Ability", "Early Bird", "Fire Mane"]
+            ],
+            "moves": [
+                [0, "Fire Spin"],
+                [34, "Mystical Fire"],
+                [49, "Weather Ball"],
+                [60, "Overheat"]
             ]
         },
         {
             "name": "Kangaskhan",
             "sprite": "images/teams/pokemon/kangaskhan.png",
-            "tags": ["ability"],
+            "order": 115,
             "changes": [
-                "First Ability: Early Bird → Inner Focus",
-                "Hidden Ability: Inner Focus → Parental Bond"
+                ["Ability 1", "Early Bird", "Inner Focus"],
+                ["Hidden Ability", "Inner Focus", "Parental Bond"]
+            ],
+            "moves": [
+                [42, "Body Slam"],
+                [58, "Hammer Arm"],
+                [65, "Double-Edge"]
             ]
         },
         {
             "name": "Seaking",
             "sprite": "images/teams/pokemon/seaking.png",
-            "tags": ["stats"],
+            "order": 119,
             "changes": [
-                "Special Attack 65 → 92"
+                ["Sp. Atk", "65", "92"]
+            ],
+            "moves": [
+                [20, "Aqua Jet"],
+                [37, "Drill Run"],
+                [44, "Swords Dance"],
+                [48, "Liquidation"]
             ]
         },
         {
             "name": "Ampharos",
             "sprite": "images/teams/pokemon/ampharos.png",
-            "tags": ["stats", "ability"],
+            "order": 181,
             "changes": [
-                "Attack 75 → 65",
-                "Special Attack 115 → 125",
-                "Second Ability: None → Plus",
-                "Hidden Ability: Plus → Mold Breaker"
+                ["Attack", "75", "65"],
+                ["Sp. Atk", "115", "125"],
+                ["Ability 2", "Plus"],
+                ["Hidden Ability", "Plus", "Mold Breaker"]
+            ],
+            "moves": [
+                [51, "Dazzling Gleam"],
+                [65, "Parabolic Charge"],
+                [70, "Rising Voltage"],
+                [80, "Tail Glow"]
             ]
         },
         {
             "name": "Wailord",
             "sprite": "images/teams/pokemon/wailord.png",
-            "tags": ["stats", "ability"],
+            "order": 321,
             "changes": [
-                "Attack 90 → 60",
-                "Defense 45 → 60",
-                "Special Defense 45 → 60",
-                "Second Ability: Oblivious → Thick Fat"
+                ["Attack", "90", "60"],
+                ["Defense", "45", "60"],
+                ["Sp. Def", "45", "60"],
+                ["Ability 2", "Oblivious", "Thick Fat"]
+            ],
+            "moves": [
+                [35, "Scald"],
+                [46, "Body Press"],
+                [60, "Slack Off"],
+                [65, "Wave Crash"]
             ]
         },
         {
             "name": "Sudowoodo",
             "sprite": "images/teams/pokemon/sudowoodo.png",
-            "tags": ["type", "stats"],
-            "typesBefore": ["rock"],
+            "order": 185,
+            "typesBefore": [
+                "rock"
+            ],
             "typesAfter": ["rock", "grass"],
             "changes": [
-                "HP 70 → 90",
-                "Type Rock → Rock / Grass"
+                ["HP", "70", "90"]
+            ],
+            "moves": [
+                [45, "Wood Hammer"],
+                [50, "Hammer Arm"],
+                [50, "Head Smash"],
+                [60, "Stone Edge"]
             ]
         },
         {
             "name": "Sableye",
             "sprite": "images/teams/pokemon/sableye.png",
-            "tags": ["stats"],
+            "order": 302,
             "changes": [
-                "HP 50 → 60",
-                "Defense 75 → 85",
-                "Special Defense 65 → 75"
+                ["HP", "50", "60"],
+                ["Defense", "75", "85"],
+                ["Sp. Def", "65", "75"]
             ]
         },
         {
             "name": "Tropius",
             "sprite": "images/teams/pokemon/tropius.png",
-            "tags": ["stats", "ability"],
+            "order": 357,
             "changes": [
-                "Special Attack 72 → 92",
-                "First Ability: Chlorophyll → Thick Fat"
+                ["Sp. Atk", "72", "92"],
+                ["Ability 1", "Chlorophyll", "Thick Fat"]
+            ],
+            "moves": [
+                [60, "Leaf Storm"]
             ]
         },
         {
             "name": "Scyther",
             "sprite": "images/teams/pokemon/scyther.png",
-            "tags": ["ability"],
+            "order": 123,
             "changes": [
-                "Swarm → Sharpness"
+                ["Ability 1", "Swarm", "Sharpness"]
+            ],
+            "moves": [
+                [34, "Bug Bite"],
+                [50, "Dual Wingbeat"],
+                [60, "Lunge"]
             ]
         },
         {
             "name": "Golduck",
             "sprite": "images/teams/pokemon/golduck.png",
-            "tags": ["type", "stats"],
-            "typesBefore": ["water"],
+            "order": 55,
+            "typesBefore": [
+                "water"
+            ],
             "typesAfter": ["water", "psychic"],
             "changes": [
-                "Type Water → Water / Psychic",
-                "Attack 82 → 95",
-                "Speed 85 → 95"
+                ["Attack", "82", "95"],
+                ["Speed", "85", "95"]
+            ],
+            "moves": [
+                [34, "Psychic"],
+                [38, "Flip Turn"],
+                [47, "Nasty Plot"],
+                [50, "Focus Blast"]
             ]
         },
         {
             "name": "Parasect",
             "sprite": "images/teams/pokemon/parasect.png",
-            "tags": ["stats"],
+            "order": 47,
             "changes": [
-                "HP 60 → 80"
+                ["HP", "60", "80"]
+            ],
+            "moves": [
+                [29, "Leech Life"],
+                [33, "Leech Seed"],
+                [44, "Seed Bomb"],
+                [55, "Strength Sap"]
             ]
         },
         {
             "name": "Houndoom",
             "sprite": "images/teams/pokemon/houndoom.png",
-            "tags": ["ability"],
+            "order": 229,
             "changes": [
-                "Early Bird → Unnerve",
-                "Hidden Ability: Unnerve → Solar Power"
+                ["Ability 1", "Early Bird", "Unnerve"],
+                ["Hidden Ability", "Unnerve", "Solar Power"]
+            ],
+            "moves": [
+                [43, "Scorching Sands"],
+                [48, "Dark Pulse"],
+                [52, "Nasty Plot"],
+                [72, "Overheat"]
             ]
         },
         {
             "name": "Exploud",
             "sprite": "images/teams/pokemon/exploud.png",
-            "tags": ["ability"],
+            "order": 295,
             "changes": [
-                "Second Ability: None → Scrappy",
-                "Hidden Ability: Scrappy → Punk Rock"
+                ["Ability 2", "Scrappy"],
+                ["Hidden Ability", "Scrappy", "Punk Rock"]
+            ],
+            "moves": [
+                [42, "Parting Shot"],
+                [49, "Psychic Noise"],
+                [58, "Overdrive"],
+                [67, "Alluring Voice"]
             ]
         },
         {
             "name": "Mawile",
             "sprite": "images/teams/pokemon/mawile.png",
-            "tags": ["ability"],
+            "order": 303,
             "changes": [
-                "Hyper Cutter → Huge Power"
+                ["Ability 1", "Hyper Cutter", "Huge Power"]
             ]
         },
         {
             "name": "Manectric",
             "sprite": "images/teams/pokemon/manectric.png",
-            "tags": ["ability"],
+            "order": 310,
             "changes": [
-                "Hidden Ability: Minus → Intimidate"
+                ["Hidden Ability", "Minus", "Intimidate"]
+            ],
+            "moves": [
+                [0, "Volt Switch"],
+                [18, "Electroweb"],
+                [28, "Snarl"],
+                [70, "Rising Voltage"]
             ]
         },
         {
             "name": "Grumpig",
             "sprite": "images/teams/pokemon/grumpig.png",
-            "tags": ["ability"],
+            "order": 326,
             "changes": [
-                "Hidden Ability: Gluttony → Psychic Surge"
+                ["Hidden Ability", "Gluttony", "Psychic Surge"]
+            ],
+            "moves": [
+                [39, "Psychic Noise"],
+                [49, "Calm Mind"],
+                [56, "Alluring Voice"],
+                [70, "Expanding Force"]
             ]
         },
         {
             "name": "Hypno",
             "sprite": "images/teams/pokemon/hypno.png",
-            "tags": ["ability"],
+            "order": 97,
             "changes": [
-                "Hidden Ability: Inner Focus → Psychic Surge"
+                ["Hidden Ability", "Inner Focus", "Psychic Surge"]
+            ],
+            "moves": [
+                [35, "Psychic Noise"],
+                [45, "Calm Mind"],
+                [60, "Dazzling Gleam"],
+                [70, "Expanding Force"]
             ]
         },
         {
             "name": "Mantine",
             "sprite": "images/teams/pokemon/mantine.png",
-            "tags": ["stats", "ability"],
+            "order": 226,
             "changes": [
-                "Defense 70 → 90",
-                "Water Veil → Water Bubble"
+                ["Defense", "70", "90"],
+                ["Hidden Ability", "Water Veil", "Water Bubble"]
+            ],
+            "moves": [
+                [30, "Flip Turn"],
+                [38, "Scald"],
+                [46, "Haze"],
+                [65, "Hurricane"]
             ]
         },
         {
             "name": "Delibird",
             "sprite": "images/teams/pokemon/delibird.png",
-            "tags": ["stats", "ability"],
+            "order": 225,
             "changes": [
-                "Attack 55 → 85",
-                "Hidden Ability: Insomnia → Technician"
+                ["Attack", "55", "85"],
+                ["Hidden Ability", "Insomnia", "Technician"]
+            ],
+            "moves": [
+                [22, "Fake Out"],
+                [52, "Chilly Reception"],
+                [55, "Triple Axel"],
+                [60, "Brave Bird"]
             ]
         },
         {
             "name": "Donphan",
             "sprite": "images/teams/pokemon/donphan.png",
-            "tags": ["ability"],
+            "order": 232,
             "changes": [
-                "Second Ability: None → Sand Veil",
-                "Hidden Ability: Sand Veil → Stamina"
+                ["Ability 2", "Sand Veil"],
+                ["Hidden Ability", "Sand Veil", "Stamina"]
             ]
         },
         {
             "name": "Octillery",
             "sprite": "images/teams/pokemon/octillery.png",
-            "tags": ["ability"],
+            "order": 224,
             "changes": [
-                "Hidden Ability: Moody → Mega Launcher"
+                ["Hidden Ability", "Moody", "Mega Launcher"]
+            ],
+            "moves": [
+                [33, "Dark Pulse"],
+                [39, "Flash Cannon"],
+                [51, "Dragon Pulse"],
+                [60, "Snipe Shot"]
             ]
         },
         {
             "name": "Kecleon",
             "sprite": "images/teams/pokemon/kecleon.png",
-            "tags": ["stats", "ability"],
+            "order": 352,
             "changes": [
-                "HP 60 → 75",
-                "Attack 90 → 100",
-                "Special Attack 60 → 50",
-                "Protean uses its Gen 6 behavior and can change type before every compatible move",
-                "Color Change changes type before incoming damage is calculated"
-            ]
+                ["HP", "60", "75"],
+                ["Attack", "90", "100"],
+                ["Sp. Atk", "60", "50"]
+            ],
+            "summary": "Protean works on every move. Color Change now takes effect before the hit."
         },
         {
             "name": "Spinda",
             "sprite": "images/teams/pokemon/spinda.png",
-            "tags": ["stats"],
+            "order": 327,
             "changes": [
-                "Base Stat Total 360 → 420",
-                "All six base stats 60 → 70"
+                ["All six base stats", "60", "70"]
+            ],
+            "moves": [
+                [33, "Follow Me"],
+                [44, "Baton Pass"],
+                [58, "Wish"],
+                [65, "Superpower"]
             ]
         },
         {
             "name": "Castform",
             "sprite": "images/teams/pokemon/castform.png",
-            "tags": ["stats"],
+            "order": 351,
+            "details": ["Base stats by form", "Normal has 75 in every stat. The other forms keep 75 HP, with 45 Attack and 105 Sp. Atk.", "Sunny has 105 Speed and 45 Defense. Rainy has 105 Sp. Def and 45 Defense. Snowy has 105 Defense and 45 Sp. Def. All other stats are 75."],
             "changes": [
-                "Weather forms redistribute stats while preserving the 420 BST",
-                "Sunny: HP 70 → 40, Attack 70 → 100, Speed 70 → 40, Special Attack 70 → 100",
-                "Rainy: Attack 70 → 40, Defense 70 → 40, Speed 70 → 100, Special Defense 70 → 100",
-                "Snowy: Attack 70 → 40, Defense 70 → 40, Speed 70 → 100, Special Attack 70 → 100"
-            ]
+                ["Base stat total", "420", "450"]
+            ],
+            "summary": "In clear weather, Forecast now changes Castform’s form when it uses a Fire-, Water- or Ice-type move."
         },
         {
             "name": "Lunatone",
             "sprite": "images/teams/pokemon/lunatone.png",
-            "tags": ["stats"],
+            "order": 337,
             "changes": [
-                "Attack 55 → 45",
-                "Special Attack 95 → 105"
+                ["Attack", "55", "45"],
+                ["Sp. Atk", "95", "105"]
+            ],
+            "moves": [
+                [38, "Trick Room"],
+                [56, "Stored Power"],
+                [60, "Healing Wish"],
+                [70, "Meteor Beam"]
             ]
         },
         {
             "name": "Solrock",
             "sprite": "images/teams/pokemon/solrock.png",
-            "tags": ["stats"],
+            "order": 338,
             "changes": [
-                "Attack 95 → 105",
-                "Special Attack 55 → 45"
+                ["Attack", "95", "105"],
+                ["Sp. Atk", "55", "45"]
+            ],
+            "moves": [
+                [38, "Sunny Day"],
+                [44, "Will-O-Wisp"],
+                [52, "Solar Blade"],
+                [70, "Head Smash"]
             ]
         },
         {
             "name": "Claydol",
             "sprite": "images/teams/pokemon/claydol.png",
-            "tags": ["stats"],
+            "order": 344,
             "changes": [
-                "Attack 70 → 40",
-                "Special Attack 70 → 100"
+                ["Attack", "70", "40"],
+                ["Sp. Atk", "70", "100"]
+            ],
+            "moves": [
+                [53, "Psychic Noise"],
+                [55, "Shore Up"],
+                [70, "Calm Mind"],
+                [75, "Stored Power"]
             ]
         },
         {
             "name": "Armaldo",
             "sprite": "images/teams/pokemon/armaldo.png",
-            "tags": ["stats", "ability"],
+            "order": 348,
             "changes": [
-                "Speed 45 → 65",
-                "Special Attack 70 → 50",
-                "Second Ability: None → Swift Swim",
-                "Hidden Ability: Swift Swim → Tough Claws"
+                ["Speed", "45", "65"],
+                ["Sp. Atk", "70", "50"],
+                ["Ability 2", "Swift Swim"],
+                ["Hidden Ability", "Swift Swim", "Tough Claws"]
+            ],
+            "moves": [
+                [18, "Aqua Jet"],
+                [45, "Wide Guard"],
+                [65, "Wave Crash"],
+                [75, "Head Smash"]
             ]
         },
         {
             "name": "Rapidash",
             "sprite": "images/teams/pokemon/rapidash.png",
-            "tags": ["stats"],
+            "order": 78,
             "changes": [
-                "Speed 105 → 115",
-                "Special Defense 80 → 70",
-                "Stat redistribution; total BST unchanged"
+                ["Speed", "105", "115"],
+                ["Sp. Def", "80", "70"]
+            ],
+            "moves": [
+                [40, "Temper Flare"],
+                [45, "High Horsepower"],
+                [52, "Megahorn"],
+                [60, "Jump Kick"]
             ]
         },
         {
             "name": "Farfetch'd",
             "sprite": "images/teams/pokemon/farfetchd.png",
-            "tags": ["stats"],
+            "order": 83,
             "changes": [
-                "Speed 60 → 80"
+                ["Speed", "60", "80"]
+            ],
+            "moves": [
+                [63, "Sacred Sword"],
+                [70, "Ceaseless Edge"]
             ]
         },
         {
             "name": "Dudunsparce",
             "sprite": "images/teams/pokemon/dudunsparce.png",
-            "tags": ["type"],
-            "typesBefore": ["normal"],
+            "order": 206,
+            "typesBefore": [
+                "normal"
+            ],
             "typesAfter": ["ground", "flying"],
-            "changes": [
-                "Type Normal → Ground / Flying"
+            "changes": [],
+            "moves": [
+                [26, "Spikes"],
+                [34, "Air Slash"],
+                [38, "Scorching Sands"],
+                [46, "Earth Power"]
             ]
         },
         {
             "name": "Altaria",
             "sprite": "images/teams/pokemon/altaria.png",
-            "tags": ["type", "ability"],
+            "order": 334,
             "typesBefore": ["dragon", "flying"],
             "typesAfter": ["dragon", "fairy"],
             "changes": [
-                "Type Dragon / Flying → Dragon / Fairy",
-                "Pixilate added to the Swablu line"
+                ["Ability 2", "Pixilate"]
+            ],
+            "moves": [
+                [30, "Heal Bell"],
+                [35, "Roost"],
+                [60, "Hyper Voice"],
+                [75, "Dragon Dance"]
             ]
         },
         {
             "name": "Zangoose",
             "sprite": "images/teams/pokemon/zangoose.png",
-            "tags": ["ability"],
+            "order": 335,
             "changes": [
-                "Tough Claws added as an Ability",
-                "Toxic Boost featured on the Champion's set"
+                ["Ability 2", "Tough Claws"]
+            ],
+            "moves": [
+                [22, "Fake Out"],
+                [60, "Double-Edge"],
+                [65, "Facade"],
+                [70, "Swords Dance"]
             ]
         },
         {
             "name": "Banette",
             "sprite": "images/teams/pokemon/banette.png",
-            "tags": ["type", "stats", "moves", "ability"],
-            "typesBefore": ["ghost"],
+            "order": 354,
+            "typesBefore": [
+                "ghost"
+            ],
             "typesAfter": ["ghost", "normal"],
             "changes": [
-                "Type Ghost → Ghost / Normal",
-                "HP 64 → 87",
-                "Attack 115 → 125",
-                "Special Attack 83 → 50 (physical redistribution)",
-                "Second Ability: Frisk → Prankster",
-                "Prankster gives priority to Encore",
-                "Body Slam, Retaliate and Double-Edge gain Normal-type STAB"
+                ["HP", "64", "87"],
+                ["Attack", "115", "125"],
+                ["Sp. Atk", "83", "50"],
+                ["Ability 2", "Frisk", "Prankster"]
+            ],
+            "moves": [
+                [44, "Body Slam"],
+                [51, "Retaliate"],
+                [66, "Double-Edge"]
             ]
         },
         {
             "name": "Absol",
             "sprite": "images/teams/pokemon/absol.png",
-            "tags": ["stats", "ability"],
+            "order": 359,
             "changes": [
-                "Speed 75 → 95",
-                "Super Luck → Magic Bounce"
+                ["Speed", "75", "95"],
+                ["Ability 2", "Super Luck", "Magic Bounce"]
+            ],
+            "moves": [
+                [27, "Psycho Cut"],
+                [34, "Will-O-Wisp"],
+                [36, "Moonblast"],
+                [45, "Play Rough"]
             ]
         },
         {
             "name": "Glalie",
             "sprite": "images/teams/pokemon/glalie.png",
-            "tags": ["moves", "ability"],
+            "order": 362,
             "changes": [
-                "Inner Focus → Refrigerate",
-                "Normal moves such as Body Slam, Hyper Voice, Double-Edge and Explosion become Ice-type STAB"
+                ["Ability 1", "Inner Focus", "Refrigerate"]
+            ],
+            "summary": "Refrigerate turns Normal-type moves into Ice-type moves.",
+            "moves": [
+                [44, "Body Slam"],
+                [48, "Hyper Voice"],
+                [60, "Double-Edge"],
+                [75, "Explosion"]
             ]
         },
         {
             "name": "Froslass",
             "sprite": "images/teams/pokemon/froslass.png",
-            "tags": ["stats", "moves", "ability"],
+            "order": 362.1,
             "changes": [
-                "Attack 80 → 60",
-                "Special Attack 80 → 100",
-                "Second Ability: None → Cursed Body",
-                "Hidden Ability: Cursed Body → Snow Warning"
+                ["Attack", "80", "60"],
+                ["Sp. Atk", "80", "100"],
+                ["Ability 2", "Cursed Body"],
+                ["Hidden Ability", "Cursed Body", "Snow Warning"]
+            ],
+            "moves": [
+                [40, "Aurora Veil"],
+                [50, "Freeze-Dry"],
+                [54, "Nasty Plot"],
+                [58, "Moonblast"]
             ]
         },
         {
             "name": "Xatu",
             "sprite": "images/teams/pokemon/xatu.png",
-            "tags": ["stats", "moves", "ability"],
-            "designNote": "Xatu's offensive stats were swapped to give it a physical identity alongside HLW's Pidgeot, which focuses on special attacks. Tough Claws powers its contact moves, while Magic Bounce remains an alternative.",
+            "order": 178,
             "changes": [
-                "Attack 75 → 95",
-                "Special Attack 95 → 75",
-                "Second Ability: Early Bird → Tough Claws",
-                "Tough Claws strengthens Knock Off, Psychic Fangs, Shadow Claw and Brave Bird",
-                "Magic Bounce retained as the Hidden Ability",
-                "Stat redistribution; total BST remains 470"
+                ["Attack", "75", "95"],
+                ["Sp. Atk", "95", "75"],
+                ["Ability 2", "Early Bird", "Tough Claws"]
+            ],
+            "moves": [
+                [52, "Knock Off"],
+                [58, "Psychic Fangs"],
+                [65, "Shadow Claw"],
+                [70, "Brave Bird"]
             ]
         },
         {
             "name": "Golem",
             "sprite": "images/teams/pokemon/golem.png",
-            "tags": ["moves", "ability"],
+            "order": 76,
             "changes": [
-                "Hidden Ability: Sand Veil → Solid Rock",
-                "Solid Rock reduces damage from super-effective attacks",
-                "Head Smash gains recoil immunity when used with Rock Head",
-                "130 base Defense and Iron Defense support Body Press"
+                ["Hidden Ability", "Sand Veil", "Solid Rock"]
+            ],
+            "moves": [
+                [70, "Head Smash"]
             ]
         },
         {
             "name": "Lanturn",
             "sprite": "images/teams/pokemon/lanturn.png",
-            "tags": ["stats", "moves", "ability"],
+            "order": 171,
             "changes": [
-                "Attack 58 → 38",
-                "Special Attack 76 → 96",
-                "Illuminate activates Flash on entry",
-                "Flash lets most moves bypass accuracy checks for 5 turns on both sides",
-                "Hydro Pump and Zap Cannon benefit from the Flash field",
-                "Parabolic Charge and Life Dew add recovery options",
-                "Illuminate also prevents Accuracy drops and ignores the target's evasion boosts"
+                ["Attack", "58", "38"],
+                ["Sp. Atk", "76", "96"]
+            ],
+            "summary": "Illuminate activates Flash when Lanturn enters battle.",
+            "moves": [
+                [48, "Parabolic Charge"],
+                [54, "Hydro Pump"],
+                [58, "Life Dew"],
+                [70, "Zap Cannon"]
             ]
         },
         {
             "name": "Plusle",
             "sprite": "images/teams/pokemon/plusle.png",
-            "tags": ["stats", "moves", "ability"],
+            "order": 311,
             "changes": [
-                "Special Attack 85 → 95",
-                "Special Defense 75 → 65",
-                "Second Ability: None → Lightning Rod",
-                "Hidden Ability: Lightning Rod → Transistor",
-                "Transistor strengthens Electric attacks",
-                "Electric Terrain supports Rising Voltage; Parabolic Charge adds recovery"
+                ["Sp. Atk", "85", "95"],
+                ["Sp. Def", "75", "65"],
+                ["Ability 2", "Lightning Rod"],
+                ["Hidden Ability", "Lightning Rod", "Transistor"]
+            ],
+            "moves": [
+                [28, "Parabolic Charge"],
+                [45, "Dazzling Gleam"],
+                [55, "Rising Voltage"],
+                [58, "Magnet Rise"]
             ]
         },
         {
             "name": "Minun",
             "sprite": "images/teams/pokemon/minun.png",
-            "tags": ["stats", "moves", "ability"],
+            "order": 312,
             "changes": [
-                "Special Attack 75 → 65",
-                "Special Defense 85 → 95",
-                "Second Ability: None → Volt Absorb",
-                "Hidden Ability: Volt Absorb → Battery",
-                "Battery strengthens allies' special attacks in doubles",
-                "Follow Me redirects attacks; Life Dew and Heal Pulse provide team healing"
+                ["Sp. Atk", "75", "65"],
+                ["Sp. Def", "85", "95"],
+                ["Ability 2", "Volt Absorb"],
+                ["Hidden Ability", "Volt Absorb", "Battery"]
+            ],
+            "moves": [
+                [28, "Eerie Impulse"],
+                [30, "Follow Me"],
+                [45, "Life Dew"],
+                [55, "Heal Pulse"]
             ]
         },
         {
             "name": "Barboach",
             "sprite": "images/teams/pokemon/barboach.png",
-            "tags": ["moves"],
-            "changes": [
-                "Acid Armor adds strong physical setup",
-                "Aqua Jet provides Water-type priority",
-                "Yawn pressures opponents to switch or fall asleep",
-                "Stockpile raises both defenses and supports Swallow or Spit Up"
+            "order": 339,
+            "changes": [],
+            "moves": [
+                [7, "Acid Armor"],
+                [16, "Aqua Jet"],
+                [28, "Yawn"],
+                [35, "Stockpile"]
             ]
         },
         {
             "name": "Whiscash",
             "sprite": "images/teams/pokemon/whiscash.png",
-            "tags": ["moves", "ability"],
-            "includeLevelOneBuffs": true,
+            "order": 340,
             "changes": [
-                "Hidden Ability: Hydration → Simple",
-                "Acid Armor: +4 Defense with Simple",
-                "Amnesia: +4 Special Defense with Simple",
-                "Work Up: +2 Attack and Special Attack with Simple",
-                "Body Press turns the boosted Defense into offensive pressure"
+                ["Hidden Ability", "Hydration", "Simple"]
+            ],
+            "summary": "With Simple, Amnesia raises Sp. Def by four stages and Work Up raises both attacking stats by two.",
+            "moves": [
+                [1, "Acid Armor"],
+                [18, "Amnesia"],
+                [55, "Work Up"],
+                [60, "Body Press"]
             ]
         },
         {
             "name": "Lileep",
             "sprite": "images/teams/pokemon/lileep.png",
-            "tags": ["moves", "ability"],
+            "order": 345,
             "changes": [
-                "Second Ability: None → Regenerator",
-                "Regenerator adds recovery when switching out",
-                "Synthesis adds reliable recovery; Acid Spray supports special offense"
+                ["Ability 2", "Regenerator"]
+            ],
+            "moves": [
+                [10, "Infestation"],
+                [22, "Acid Spray"],
+                [26, "Synthesis"],
+                [34, "Power Gem"]
             ]
         },
         {
             "name": "Cradily",
             "sprite": "images/teams/pokemon/cradily.png",
-            "tags": ["stats", "moves", "ability"],
+            "order": 346,
             "changes": [
-                "Attack 81 → 61",
-                "Special Attack 81 → 101",
-                "Stat redistribution; total BST unchanged",
-                "Second Ability: None → Regenerator",
-                "Regenerator and Strength Sap provide recovery options",
-                "Power Gem supplies special Rock-type STAB; Body Press uses Defense for damage"
+                ["Attack", "81", "61"],
+                ["Sp. Atk", "81", "101"],
+                ["Ability 2", "Regenerator"]
+            ],
+            "moves": [
+                [22, "Acid Spray"],
+                [34, "Power Gem"],
+                [58, "Strength Sap"],
+                [62, "Body Press"]
             ]
         },
         {
             "name": "Murkrow",
             "sprite": "images/teams/pokemon/murkrow.png",
-            "tags": ["moves", "ability"],
-            "changes": [
-                "Tailwind available at level 28 and Parting Shot added at level 30",
-                "Prankster gives both support moves priority",
-                "Tailwind boosts the team's Speed; Parting Shot weakens the target and pivots to a teammate"
+            "order": 198,
+            "changes": [],
+            "summary": "Prankster gives Tailwind and Parting Shot priority.",
+            "moves": [
+                [28, "Tailwind"],
+                [30, "Parting Shot"]
             ]
         },
         {
             "name": "Honchkrow",
             "sprite": "images/teams/pokemon/honchkrow.png",
-            "tags": ["stats", "moves"],
+            "order": 198.1,
             "changes": [
-                "Defense 52 → 62",
-                "Special Defense 52 → 62",
-                "Speed 71 → 81",
-                "Special Attack 105 → 75",
-                "Stat redistribution; total BST unchanged"
+                ["Defense", "52", "62"],
+                ["Sp. Def", "52", "62"],
+                ["Speed", "71", "81"],
+                ["Sp. Atk", "105", "75"]
+            ],
+            "moves": [
+                [28, "Tailwind"],
+                [30, "Parting Shot"],
+                [50, "Knock Off"],
+                [58, "Throat Chop"]
             ]
         },
         {
             "name": "Misdreavus",
             "sprite": "images/teams/pokemon/misdreavus.png",
-            "tags": ["moves", "ability"],
+            "order": 200,
             "changes": [
-                "Second Ability: None → Magician",
-                "Hidden Ability: None → Perish Body"
+                ["Ability 2", "Magician"],
+                ["Hidden Ability", "Perish Body"]
+            ],
+            "moves": [
+                [12, "Disable"],
+                [30, "Snatch"],
+                [48, "Alluring Voice"],
+                [65, "Moonblast"]
             ]
         },
         {
             "name": "Mismagius",
             "sprite": "images/teams/pokemon/mismagius.png",
-            "tags": ["moves", "ability"],
+            "order": 200.1,
             "changes": [
-                "Second Ability: None → Magician",
-                "Hidden Ability: None → Perish Body"
+                ["Ability 2", "Magician"],
+                ["Hidden Ability", "Perish Body"]
+            ],
+            "moves": [
+                [12, "Disable"],
+                [34, "Snatch"],
+                [52, "Alluring Voice"],
+                [69, "Moonblast"]
             ]
         },
         {
             "name": "Ambipom",
             "sprite": "images/teams/pokemon/ambipom.png",
-            "tags": ["stats", "moves"],
+            "order": 190.1,
             "changes": [
-                "Attack 100 → 105",
-                "Special Attack 60 → 55",
-                "Expanded multi-hit coverage for Technician or Skill Link"
+                ["Attack", "100", "105"],
+                ["Sp. Atk", "60", "55"]
+            ],
+            "moves": [
+                [20, "Arm Thrust"],
+                [34, "Bullet Seed"],
+                [40, "Rock Blast"],
+                [44, "Tail Slap"]
             ]
         },
         {
             "name": "Lickilicky",
             "sprite": "images/teams/pokemon/lickilicky.png",
-            "tags": ["moves", "ability"],
+            "order": 108.1,
             "changes": [
-                "Hidden Ability: Cloud Nine → Simple",
-                "Coil: +2 Attack, Defense and Accuracy with Simple",
-                "Amnesia: +4 Special Defense with Simple",
-                "Stockpile: +2 Defense and Special Defense per use with Simple",
-                "Work Up: +2 Attack and Special Attack with Simple"
+                ["Hidden Ability", "Cloud Nine", "Simple"]
+            ],
+            "summary": "With Simple, Coil raises Attack, Defense and accuracy by two stages each.",
+            "moves": [
+                [38, "Stockpile"],
+                [62, "Amnesia"],
+                [65, "Work Up"],
+                [75, "Coil"]
             ]
         },
         {
             "name": "Dusclops",
             "sprite": "images/teams/pokemon/dusclops.png",
-            "tags": ["moves", "ability"],
+            "order": 356,
             "changes": [
-                "Second Ability: None → Frisk",
-                "Hidden Ability: Frisk → Perish Body"
+                ["Ability 2", "Frisk"],
+                ["Hidden Ability", "Frisk", "Perish Body"]
+            ],
+            "moves": [
+                [35, "Pain Split"],
+                [50, "Trick Room"],
+                [60, "Perish Song"],
+                [65, "Body Press"]
             ]
         },
         {
             "name": "Dusknoir",
             "sprite": "images/teams/pokemon/dusknoir.png",
-            "tags": ["stats", "moves", "ability"],
+            "order": 356.1,
             "changes": [
-                "HP 45 → 65",
-                "Special Attack 65 → 45",
-                "Second Ability: None → Frisk",
-                "Hidden Ability: Frisk → Iron Fist"
+                ["HP", "45", "65"],
+                ["Sp. Atk", "65", "45"],
+                ["Ability 2", "Frisk"],
+                ["Hidden Ability", "Frisk", "Iron Fist"]
+            ],
+            "moves": [
+                [0, "Focus Punch"],
+                [46, "Drain Punch"],
+                [52, "Sucker Punch"],
+                [65, "Poltergeist"]
             ]
         },
         {
             "name": "Ariados",
             "sprite": "images/teams/pokemon/ariados.png",
-            "tags": ["stats", "ability"],
+            "order": 168,
             "changes": [
-                "HP 70 → 80",
-                "Attack 90 → 100",
-                "Special Attack 60 → 40",
-                "Insomnia → Intimidate",
-                "Sniper → Toxic Debris"
+                ["HP", "70", "80"],
+                ["Attack", "90", "100"],
+                ["Sp. Atk", "60", "40"],
+                ["Ability 2", "Insomnia", "Intimidate"],
+                ["Hidden Ability", "Sniper", "Toxic Debris"]
+            ],
+            "moves": [
+                [33, "Toxic Spikes"],
+                [39, "Swords Dance"],
+                [65, "First Impression"],
+                [70, "Megahorn"]
             ]
         },
         {
             "name": "Ledian",
             "sprite": "images/teams/pokemon/ledian.png",
-            "tags": ["type", "stats", "ability"],
+            "order": 166,
             "typesBefore": ["bug", "flying"],
             "typesAfter": ["bug", "fighting"],
             "changes": [
-                "Type Bug / Flying → Bug / Fighting",
-                "Attack 35 → 110",
-                "Early Bird → Guts"
+                ["Attack", "35", "110"],
+                ["Ability 2", "Early Bird", "Guts"]
+            ],
+            "moves": [
+                [24, "Drain Punch"],
+                [31, "U-turn"],
+                [55, "Close Combat"],
+                [65, "First Impression"]
             ]
         },
         {
             "name": "Aggron",
             "sprite": "images/teams/pokemon/aggron.png",
-            "tags": ["type", "stats", "ability"],
+            "order": 306,
             "typesBefore": ["steel", "rock"],
-            "typesAfter": ["steel"],
+            "typesAfter": [
+                "steel"
+            ],
             "changes": [
-                "Type Steel / Rock → Steel",
-                "Special Defense 60 → 80",
-                "Second Ability: Rock Head → Heavy Metal",
-                "Hidden Ability: Heavy Metal → Filter"
+                ["Sp. Def", "60", "80"],
+                ["Ability 2", "Rock Head", "Heavy Metal"],
+                ["Hidden Ability", "Heavy Metal", "Filter"]
+            ],
+            "moves": [
+                [60, "Body Press"],
+                [68, "Head Smash"],
+                [85, "Hard Press"]
             ]
         },
         {
             "name": "Volbeat",
             "sprite": "images/teams/pokemon/volbeat.png",
-            "tags": ["type", "stats", "moves", "ability"],
-            "typesBefore": ["bug"],
+            "order": 313,
+            "typesBefore": [
+                "bug"
+            ],
             "typesAfter": ["bug", "electric"],
             "changes": [
-                "Type Bug → Bug / Electric",
-                "Special Attack 47 → 90",
-                "Tail Glow moved to level 75",
-                "Illuminate → Volt Absorb"
+                ["Sp. Atk", "47", "90"],
+                ["Ability 1", "Illuminate", "Volt Absorb"]
+            ],
+            "moves": [
+                [17, "Electroweb"],
+                [45, "Discharge"],
+                [60, "Rising Voltage"],
+                [75, "Tail Glow"]
             ]
         },
         {
             "name": "Illumise",
             "sprite": "images/teams/pokemon/illumise.png",
-            "tags": ["type", "stats", "moves", "ability"],
-            "typesBefore": ["bug"],
+            "order": 314,
+            "typesBefore": [
+                "bug"
+            ],
             "typesAfter": ["bug", "fairy"],
             "changes": [
-                "Type Bug → Bug / Fairy",
-                "Special Attack 73 → 90",
-                "Quiver Dance added at level 75",
-                "Oblivious → Sweet Veil"
+                ["Sp. Atk", "73", "90"],
+                ["Ability 1", "Oblivious", "Sweet Veil"]
+            ],
+            "moves": [
+                [17, "Draining Kiss"],
+                [45, "Dazzling Gleam"],
+                [60, "Moonblast"],
+                [75, "Quiver Dance"]
             ]
         }
     ],
@@ -996,836 +1301,579 @@
         {
             "name": "Forecast",
             "kind": "rework",
-            "tags": ["rework", "buff", "global"],
-            "eyebrow": "Castform ability rework",
-            "affected": "Castform",
-            "summary": "Forecast changes Castform's form based on active weather effects and, when no weather effect is active, on the type of the move Castform is about to use.",
-            "changes": [
-                "Weather still determines Castform's form",
-                "When no weather effect is active, a Fire-, Water- or Ice-type move changes Castform before it attacks",
-                "The reworked forms receive +5 to every base stat (450 BST)"
-            ]
+            "summary": "Castform changes form in sun, rain, hail or snow. In clear weather, it changes form just before using a Fire-, Water- or Ice-type move.",
+            "affected": "Castform"
         },
         {
             "name": "Parental Bond",
             "kind": "nerf",
-            "tags": ["nerf", "global"],
-            "eyebrow": "Damage nerf",
-            "affected": "Kangaskhan",
-            "summary": "Parental Bond keeps its second hit, but the follow-up is intentionally less overwhelming.",
-            "changes": [
-                "Second-hit damage 25% → 20%",
-                "The ability still gives damaging moves a second hit"
-            ]
+            "summary": "The second hit now deals 20% of the first hit’s damage, down from 25%.",
+            "affected": "Kangaskhan"
         },
         {
             "name": "Toxic Boost",
             "kind": "buff",
-            "tags": ["buff", "pokemon"],
-            "eyebrow": "Pokémon Champions-inspired buff",
-            "affected": "Zangoose",
-            "summary": "Toxic Boost receives the stronger physical-damage multiplier implemented in Hoenn's Last Wish, inspired by Pokémon Champions.",
-            "changes": [
-                "Physical damage dealt while poisoned: 1.5× → 2×"
-            ]
+            "summary": "Doubles Attack while poisoned, up from a 50% boost.",
+            "affected": "Zangoose"
         },
         {
             "name": "Mega Launcher",
             "kind": "buff",
-            "tags": ["buff", "global"],
-            "eyebrow": "Pulse move coverage",
-            "affected": "Octillery",
-            "summary": "Mega Launcher keeps its 1.5× pulse-move boost while gaining four additional moves in the HLW move data.",
-            "changes": [
-                "Now also boosts Octazooka, Zap Cannon, Hydro Cannon and Snipe Shot",
-                "Pulse moves still receive a 1.5× power multiplier"
-            ]
+            "summary": "Now boosts Octazooka, Zap Cannon, Hydro Cannon and Snipe Shot by 50%, just like pulse moves.",
+            "affected": "Octillery"
         },
         {
             "name": "Sharpness",
             "kind": "buff",
-            "tags": ["buff", "global"],
-            "eyebrow": "Slicing move coverage",
-            "affected": "Scyther and other Sharpness users",
-            "summary": "Sharpness applies its 1.5× power boost to the expanded slicing-move group recognized by HLW.",
-            "changes": [
-                "Boosts Cut, Razor Leaf, Slash, Fury Cutter, Air Cutter, Aerial Ace, Leaf Blade, Night Slash, Air Slash, X-Scissor, Psycho Cut, Cross Poison and Sacred Sword",
-                "Also covers Razor Shell, Secret Sword, Solar Blade, Behemoth Blade, Stone Axe, Ceaseless Edge, Population Bomb, Kowtow Cleave, Bitter Blade, Aqua Cutter, Psyblade, Mighty Cleave and Tachyon Cutter"
-            ]
+            "summary": "Boosts the power of slicing moves by 50%.",
+            "details": ["Which moves?", "Cut, Razor Leaf, Slash, Fury Cutter, Air Cutter, Aerial Ace, Leaf Blade, Night Slash, Air Slash, X-Scissor, Psycho Cut, Cross Poison, Sacred Sword, Razor Shell, Secret Sword, Solar Blade, Behemoth Blade, Stone Axe, Ceaseless Edge, Population Bomb, Kowtow Cleave, Bitter Blade, Aqua Cutter, Psyblade, Mighty Cleave and Tachyon Cutter."]
         },
         {
             "name": "Forewarn",
             "kind": "rework",
-            "tags": ["rework", "global"],
-            "eyebrow": "Switch-in information",
-            "affected": "Forewarn users",
-            "summary": "Forewarn now reveals the complete moveset currently known for every active opposing Pokémon.",
-            "changes": [
-                "Reveals all moves of the opposing active Pokémon",
-                "In double battles, reveals the moves of both opposing Pokémon"
-            ]
+            "summary": "Reveals every move the opponent knows. In Double Battles, you see both opponents’ moves."
         },
         {
             "name": "Color Change",
             "kind": "rework",
-            "tags": ["rework", "global"],
-            "eyebrow": "Defensive type rework",
-            "affected": "Color Change users",
-            "summary": "Color Change changes the user's type before the incoming damaging move calculates its effectiveness.",
-            "changes": [
-                "Changes type before taking a damaging move",
-                "The new type applies to that hit's damage calculation",
-                "Status, Struggle, Stellar and Mystery moves do not trigger the change"
-            ]
+            "summary": "Changes to the incoming move’s type before taking damage, so the new type counts for that hit.",
+            "details": ["Exceptions", "Status moves, Struggle, Stellar-type moves and ???-type moves don’t trigger Color Change."]
         },
         {
-            "name": "Protean",
+            "name": "Protean & Libero",
             "kind": "rework",
-            "tags": ["rework", "buff", "global"],
-            "eyebrow": "Gen 6 behavior rework",
-            "affected": "Protean and Libero users",
-            "summary": "Protean and Libero now change the user's type before each compatible move, with no once-per-battle activation limit.",
-            "changes": [
-                "Changes the user's type to the move's type before the move is used",
-                "Can activate repeatedly during the same battle",
-                "Does not activate for Struggle"
-            ]
+            "summary": "Changes the user’s type to match each move it uses, even if it’s already changed types this battle. Struggle doesn’t count."
         },
         {
             "name": "Super Luck",
             "kind": "buff",
-            "tags": ["buff", "global"],
-            "eyebrow": "Out-of-battle shiny buff",
-            "affected": "Super Luck users",
-            "summary": "Super Luck keeps its critical-hit effect and raises shiny odds by 10% when the user leads the party outside battle.",
-            "changes": [
-                "Critical-hit effect retained",
-                "The lead Pokémon raises wild-encounter shiny odds by 10%"
-            ]
+            "summary": "Put this Pokémon first in your party for a 10% boost to your chances of finding a wild Shiny. It still lands critical hits more often."
         },
         {
             "name": "Healer",
             "kind": "buff",
-            "tags": ["buff", "global"],
-            "eyebrow": "Out-of-battle status buff",
-            "affected": "Healer users",
-            "summary": "Healer keeps its battle effect and may cure a party member's status when the user leads the party.",
-            "changes": [
-                "Battle effect retained",
-                "Every 50 steps, the lead rolls a 30% chance to cure one party member's status",
-                "The lead Pokémon is not selected as the out-of-battle target"
-            ]
+            "summary": "If this Pokémon leads your party, every 50 steps it has a 30% chance to cure another party member’s status."
         },
         {
             "name": "Harvest",
             "kind": "buff",
-            "tags": ["buff", "global"],
-            "eyebrow": "Berry harvest buff",
-            "affected": "Harvest users",
-            "summary": "Harvest keeps its battle effect and gives the lead Pokémon a 20% chance to receive one extra Berry when harvesting a Berry tree.",
-            "changes": [
-                "Battle effect retained",
-                "Lead Pokémon: 20% chance to receive one additional Berry during harvest"
-            ]
+            "summary": "With this Pokémon in front, you have a 20% chance to pick an extra Berry from a tree."
         },
         {
             "name": "Keen Eye",
             "kind": "buff",
-            "tags": ["buff", "global"],
-            "eyebrow": "Accuracy buff",
-            "affected": "Keen Eye users",
-            "summary": "Keen Eye prevents accuracy-stage reductions, ignores the target's evasion stages, and increases the user's move accuracy by 30%.",
-            "changes": [
-                "Accuracy cannot be lowered",
-                "Ignores the target's evasion stages",
-                "Move accuracy: 1× → 1.3×"
-            ]
+            "summary": "Boosts accuracy by 30%. Other Pokémon can’t lower its accuracy or dodge its moves by raising their evasion."
         },
         {
             "name": "Vital Spirit",
             "kind": "buff",
-            "tags": ["buff", "global"],
-            "eyebrow": "Status and stat buff",
-            "affected": "Vital Spirit users",
-            "summary": "Vital Spirit prevents the user from falling asleep and prevents Speed-stage reductions.",
-            "changes": [
-                "Immune to sleep",
-                "Speed cannot be lowered"
-            ]
+            "summary": "Prevents sleep. Opponents can’t lower this Pokémon’s Speed."
         },
         {
             "name": "Insomnia",
             "kind": "buff",
-            "tags": ["buff", "global"],
-            "eyebrow": "Status and stat buff",
-            "affected": "Insomnia users",
-            "summary": "Insomnia prevents the user from falling asleep and prevents Special Attack-stage reductions.",
-            "changes": [
-                "Immune to sleep",
-                "Special Attack cannot be lowered"
-            ]
+            "summary": "Prevents sleep. Opponents can’t lower this Pokémon’s Sp. Atk."
         },
         {
             "name": "Limber",
             "kind": "buff",
-            "tags": ["buff", "global"],
-            "eyebrow": "Stat immunity buff",
-            "affected": "Limber users",
-            "summary": "Limber prevents paralysis and prevents Speed-stage reductions.",
-            "changes": [
-                "Immune to paralysis",
-                "Speed cannot be lowered"
-            ]
+            "summary": "Prevents paralysis. Opponents can’t lower this Pokémon’s Speed."
         },
         {
             "name": "Illuminate",
             "kind": "rework",
-            "tags": ["rework", "buff", "global"],
-            "eyebrow": "Flash field rework",
-            "affected": "Illuminate users",
-            "summary": "Illuminate uses Flash when the user enters battle and passively lights caves when the user leads the party.",
-            "changes": [
-                "Uses Flash on switch-in",
-                "Plays Flash's normal move animation",
-                "The lead Pokémon activates Flash in caves",
-                "Most moves bypass accuracy checks for 5 turns; one-hit-KO moves are excluded",
-                "The effect applies to every Pokémon on the field"
-            ]
+            "summary": "Uses Flash when it enters battle. Put it first in your party and it lights up dark caves, too.",
+            "details": ["How does Flash work?", "For five turns, moves on both sides always hit, except one-hit KO moves. Illuminate also prevents accuracy drops."]
         },
         {
             "name": "Stench",
             "kind": "rework",
-            "tags": ["rework", "buff", "global"],
-            "eyebrow": "Contact move rework",
-            "affected": "Stench users",
-            "summary": "Stench keeps its 10% flinch chance and now uses Corrosive Gas when a physical contact move hits the user.",
-            "changes": [
-                "Retains the original 10% flinch chance",
-                "Physical contact hits trigger Corrosive Gas",
-                "Corrosive Gas uses its normal move animation and item-removal rules",
-                "Sticky Hold and Suction Cups can still protect the item"
-            ]
+            "summary": "Uses Corrosive Gas when hit by a physical move that makes contact. Its attacks still have a 10% chance to make the target flinch.",
+            "details": ["What protects the item?", "Sticky Hold and Suction Cups both block Corrosive Gas."]
         },
         {
             "name": "Water Veil",
             "kind": "buff",
-            "tags": ["buff", "global"],
-            "eyebrow": "Fire resistance buff",
-            "affected": "Water Veil users",
-            "summary": "Water Veil prevents burns and reduces damage from Fire-type moves by 30%.",
-            "changes": [
-                "Fire damage: 1× → 0.7×",
-                "Still prevents burns",
-                "Lead Pokémon halves wild encounter rate while Surfing"
-            ]
+            "summary": "Prevents burns and cuts damage from Fire-type moves by 30%. If it leads your party, you’ll find half as many wild Pokémon while surfing."
         },
         {
             "name": "Rock Head",
             "kind": "buff",
-            "tags": ["buff", "global"],
-            "eyebrow": "Headbutt field buff",
-            "affected": "Rock Head users",
-            "summary": "Rock Head keeps recoil immunity and doubles the Pokémon and item odds when its user Headbutts a tree.",
-            "changes": [
-                "Recoil immunity retained",
-                "Headbutt tree Pokémon chance doubled",
-                "Headbutt tree item chance doubled"
-            ]
+            "summary": "Prevents recoil damage. When this Pokémon uses Headbutt on a tree, it’s twice as likely to find a Pokémon or an item."
         },
         {
             "name": "Swift Swim",
             "kind": "buff",
-            "tags": ["buff", "global"],
-            "eyebrow": "Surf movement buff",
-            "affected": "Swift Swim users",
-            "summary": "Swift Swim keeps its battle effect and makes Surf 20% faster when the Swift Swim Pokémon is the one being used to Surf.",
-            "changes": [
-                "Battle effect retained",
-                "Surf movement speed: 1× → 1.2× for the user"
-            ]
+            "summary": "Surf 20% faster when you ride this Pokémon. Its Speed still doubles in rain."
         },
         {
             "name": "Light Metal",
             "kind": "buff",
-            "tags": ["buff", "global"],
-            "eyebrow": "Speed buff",
-            "affected": "Light Metal users",
-            "summary": "Light Metal keeps its weight reduction and now increases the user's Speed by 20%.",
-            "changes": [
-                "Speed: 1× → 1.2×",
-                "Still halves weight"
-            ]
+            "summary": "Halves this Pokémon’s weight and boosts its Speed by 20%."
         },
         {
             "name": "Run Away",
             "kind": "buff",
-            "tags": ["buff", "global"],
-            "eyebrow": "Escape and Repel buff",
-            "affected": "Run Away users",
-            "summary": "Run Away boosts pivot damage and doubles Repel duration when the user leads the party.",
-            "changes": [
-                "Pivot move damage: 1× → 1.3×",
-                "Applies to U-turn, Volt Switch, Flip Turn and similar moves",
-                "Lead doubles Repel duration in steps",
-                "The original escape effect is retained"
-            ]
+            "summary": "Moves that switch you out, like U-turn, Volt Switch and Flip Turn, deal 30% more damage. With this Pokémon in front, Repels last twice as long.",
+            "details": ["Escaping battles", "You can still run from wild Pokémon."]
         },
         {
             "name": "Leaf Guard",
             "kind": "buff",
-            "tags": ["buff", "global"],
-            "eyebrow": "Sun status buff",
-            "affected": "Leaf Guard users",
-            "summary": "In sunlight, Leaf Guard blocks major status conditions and cures an existing one at the end of the turn.",
-            "changes": [
-                "Prevents sleep, burn, poison, paralysis and freeze in sun",
-                "Cures an existing major status in sun"
-            ]
+            "summary": "In sunlight, prevents status conditions and cures any you already have at the end of the turn."
         },
         {
             "name": "Rain Dish",
             "kind": "buff",
-            "tags": ["buff", "global"],
-            "eyebrow": "Weather recovery buff",
-            "affected": "Rain Dish users",
-            "summary": "Rain Dish keeps its battle recovery and restores 1 HP to the lead Pokémon after each step in overworld rain.",
-            "changes": [
-                "Battle recovery retained",
-                "Lead Pokémon: +1 HP per step in rain"
-            ]
+            "summary": "If this Pokémon leads your party, it also recovers 1 HP with every step you take in the rain."
         },
         {
             "name": "Ice Body",
             "kind": "buff",
-            "tags": ["buff", "global"],
-            "eyebrow": "Weather recovery buff",
-            "affected": "Ice Body users",
-            "summary": "Ice Body keeps its battle recovery and restores 1 HP to the lead Pokémon after each step in overworld snow.",
-            "changes": [
-                "Battle recovery retained",
-                "Lead Pokémon: +1 HP per step in snow"
-            ]
+            "summary": "If this Pokémon leads your party, it also recovers 1 HP with every step you take in the snow."
         },
         {
             "name": "Sand Veil",
             "kind": "buff",
-            "tags": ["buff", "global"],
-            "eyebrow": "Sandstorm encounter buff",
-            "affected": "Sand Veil users",
-            "summary": "Sand Veil keeps its evasion effect and halves wild encounter frequency when the user leads during a sandstorm.",
-            "changes": [
-                "Evasion effect retained",
-                "Lead Pokémon halves wild encounter rate in sandstorms"
-            ]
+            "summary": "If this Pokémon leads your party in a sandstorm, you’ll run into half as many wild Pokémon."
         },
         {
             "name": "Speed Boost",
             "kind": "buff",
-            "tags": ["buff", "global"],
-            "eyebrow": "Movement speed buff",
-            "affected": "Speed Boost users",
-            "summary": "Speed Boost keeps its battle effect and makes the lead Pokémon 10% faster with Running Shoes and bicycles.",
-            "changes": [
-                "Battle effect retained",
-                "Running Shoes and bicycle movement: 1× → 1.1× for the lead"
-            ]
+            "summary": "Put this Pokémon first in your party to run and ride your bike 10% faster."
         },
         {
             "name": "Anticipation",
             "kind": "buff",
-            "tags": ["buff", "global"],
-            "eyebrow": "Switch-in information",
-            "affected": "Anticipation users",
-            "summary": "Anticipation reveals the opponent's strongest super-effective move by base power on entry.",
-            "changes": [
-                "Reveals the strongest super-effective move",
-                "Selects the move by base power"
-            ]
+            "summary": "When it enters battle, it reveals the opposing Pokémon’s strongest super effective move by base power."
         },
         {
             "name": "Frisk",
             "kind": "buff",
-            "tags": ["buff", "global"],
-            "eyebrow": "Switch-in information",
-            "affected": "Frisk users",
-            "summary": "Frisk reveals the target's held item and Ability on entry.",
-            "changes": [
-                "Reveals held item",
-                "Reveals Ability",
-                "Works even when the target has no held item"
-            ]
+            "summary": "Reveals the opponent’s Ability and held item on entry. You’ll see the Ability even if the opponent isn’t holding anything."
         },
         {
             "name": "Early Bird",
             "kind": "buff",
-            "tags": ["buff", "global"],
-            "eyebrow": "Sleep recovery buff",
-            "affected": "Early Bird users",
-            "summary": "Early Bird still halves sleep duration and restores 1/8 of the user's maximum HP when it wakes naturally.",
-            "changes": [
-                "Natural wake-up restores 1/8 max HP",
-                "Still wakes twice as fast"
-            ]
+            "summary": "Wakes up twice as fast and recovers ⅛ of its max HP when it wakes up on its own."
         },
         {
             "name": "Heavy Metal",
             "kind": "rework",
-            "tags": ["rework", "buff", "global"],
-            "eyebrow": "Anti-phazing rework",
-            "affected": "Heavy Metal users",
-            "summary": "Heavy Metal now anchors the Pokémon to the field against forced-switch effects.",
-            "changes": [
-                "Prevents Roar and Whirlwind",
-                "Prevents Dragon Tail, Circle Throw and Red Card phazing"
-            ]
+            "summary": "Doubles this Pokémon’s weight and stops it from being forced out by moves like Roar or items like Red Card."
         },
         {
             "name": "Suction Cups",
             "kind": "rework",
-            "tags": ["rework", "buff", "global"],
-            "eyebrow": "Anchored item rework",
-            "affected": "Suction Cups users",
-            "summary": "Suction Cups keeps the user anchored and now also protects its held item from opposing removal effects.",
-            "changes": [
-                "Still prevents forced switching",
-                "Prevents Knock Off, Thief, Covet, Trick and Switcheroo from removing or exchanging the held item",
-                "Also blocks Corrosive Gas and berry removal from Bug Bite or Pluck"
-            ]
+            "summary": "Stops opponents from forcing this Pokémon out or taking, swapping or removing its held item.",
+            "details": ["Which moves?", "Blocks item loss from Knock Off, Thief, Covet, Trick, Switcheroo, Corrosive Gas, Bug Bite and Pluck."]
         },
         {
             "name": "Pickup",
             "kind": "rework",
-            "tags": ["rework", "buff", "global"],
-            "eyebrow": "Item recovery rework",
-            "affected": "Pickup users",
-            "summary": "Pickup can recover the user's own consumed held item once per battle when the Pokémon has no held item.",
-            "changes": [
-                "Recovers the user's own consumed item",
-                "Activates only when the Pokémon has no held item",
-                "Works in trainer battles as well as wild battles",
-                "Can activate only once per battle for that Pokémon"
-            ]
+            "summary": "Once per battle, this Pokémon can recover an item it used up if it isn’t holding anything. This works in Trainer battles, too."
         }
     ],
     "tuning": [
         {
             "move": "Bide",
-            "tags": [
-                "rework",
-                "power"
-            ],
-            "eyebrow": "Variable retaliation",
-            "summary": "Bide now charges for one or two turns, rewarding the longer charge with a stronger release.",
-            "changes": [
-                "1 charge turn: 2× damage received",
-                "2 charge turns: 3× damage received"
-            ]
+            "tags": ["rework", "power"],
+            "type": "normal",
+            "category": "physical",
+            "summary": "Stores damage for one or two turns. Deals twice the damage taken after one turn, or three times as much after two.",
+            "changes": []
         },
         {
             "move": "Mega Punch",
-            "tags": [
-                "power",
-                "accuracy"
-            ],
+            "tags": ["power", "accuracy"],
+            "type": "normal",
+            "category": "physical",
             "changes": [
-                "Power 80 → 100",
-                "Accuracy 85% → 95%"
+                ["Power", "80", "100"],
+                ["Accuracy", "85%", "95%"]
             ]
         },
         {
             "move": "Fly",
-            "tags": [
-                "accuracy"
-            ],
+            "tags": ["accuracy"],
+            "type": "flying",
+            "category": "physical",
             "changes": [
-                "Accuracy 95% → 100%"
+                ["Accuracy", "95%", "100%"]
             ]
         },
         {
             "move": "Slam",
-            "tags": [
-                "accuracy"
-            ],
+            "tags": ["accuracy"],
+            "type": "normal",
+            "category": "physical",
             "changes": [
-                "Accuracy 75% → 95%"
+                ["Accuracy", "75%", "95%"]
             ]
         },
         {
             "move": "Mega Kick",
-            "tags": [
-                "accuracy"
-            ],
+            "tags": ["accuracy"],
+            "type": "normal",
+            "category": "physical",
             "changes": [
-                "Accuracy 75% → 85%"
+                ["Accuracy", "75%", "85%"]
             ]
         },
         {
             "move": "Take Down",
-            "tags": [
-                "accuracy"
-            ],
+            "tags": ["accuracy"],
+            "type": "normal",
+            "category": "physical",
             "changes": [
-                "Accuracy 85% → 100%"
+                ["Accuracy", "85%", "100%"]
             ]
         },
         {
             "move": "Poison Sting",
-            "tags": [
-                "power"
-            ],
+            "tags": ["power"],
+            "type": "poison",
+            "category": "physical",
             "changes": [
-                "Power 15 → 25"
+                ["Power", "15", "25"]
             ]
         },
         {
             "move": "Sonic Boom",
-            "tags": [
-                "accuracy"
-            ],
+            "tags": ["accuracy"],
+            "type": "normal",
+            "category": "special",
             "changes": [
-                "Accuracy 90% → 100%"
+                ["Accuracy", "90%", "100%"]
             ]
         },
         {
             "move": "Hydro Pump",
-            "tags": [
-                "accuracy",
-                "pp"
-            ],
+            "tags": ["accuracy", "pp"],
+            "type": "water",
+            "category": "special",
             "changes": [
-                "Accuracy 80% → 85%",
-                "PP 5 → 15"
+                ["Accuracy", "80%", "85%"],
+                ["PP", "5", "15"]
             ]
         },
         {
             "move": "Blizzard",
-            "tags": [
-                "accuracy",
-                "pp"
-            ],
+            "tags": ["accuracy", "pp"],
+            "type": "ice",
+            "category": "special",
             "changes": [
-                "Accuracy 70% → 85%",
-                "PP 5 → 15"
+                ["Accuracy", "70%", "85%"],
+                ["PP", "5", "15"]
             ]
         },
         {
             "move": "Hyper Beam",
-            "tags": [
-                "accuracy"
-            ],
+            "tags": ["accuracy"],
+            "type": "normal",
+            "category": "special",
             "changes": [
-                "Accuracy 90% → 100%"
+                ["Accuracy", "90%", "100%"]
             ]
         },
         {
             "move": "Absorb",
-            "tags": [
-                "power"
-            ],
+            "tags": ["power"],
+            "type": "grass",
+            "category": "special",
             "changes": [
-                "Power 20 → 30"
+                ["Power", "20", "30"]
             ]
         },
         {
             "move": "Mega Drain",
-            "tags": [
-                "power"
-            ],
+            "tags": ["power"],
+            "type": "grass",
+            "category": "special",
             "changes": [
-                "Power 40 → 50"
+                ["Power", "40", "50"]
             ]
         },
         {
             "move": "Razor Leaf",
-            "tags": [
-                "accuracy"
-            ],
+            "tags": ["accuracy"],
+            "type": "grass",
+            "category": "physical",
             "changes": [
-                "Accuracy 95% → 100%"
+                ["Accuracy", "95%", "100%"]
             ]
         },
         {
             "move": "String Shot",
-            "tags": [
-                "accuracy"
-            ],
+            "tags": ["accuracy"],
+            "type": "bug",
+            "category": "status",
             "changes": [
-                "Accuracy 95% → 100%"
+                ["Accuracy", "95%", "100%"]
             ]
         },
         {
             "move": "Thunder",
-            "tags": [
-                "accuracy",
-                "pp"
-            ],
+            "tags": ["accuracy", "pp"],
+            "type": "electric",
+            "category": "special",
             "changes": [
-                "Accuracy 70% → 85%",
-                "PP 10 → 20"
+                ["Accuracy", "70%", "85%"],
+                ["PP", "10", "20"]
             ]
         },
         {
             "move": "Rock Throw",
-            "tags": [
-                "accuracy"
-            ],
+            "tags": ["accuracy"],
+            "type": "rock",
+            "category": "physical",
             "changes": [
-                "Accuracy 90% → 95%"
+                ["Accuracy", "90%", "95%"]
             ]
         },
         {
             "move": "Egg Bomb",
-            "tags": [
-                "accuracy"
-            ],
+            "tags": ["accuracy"],
+            "type": "normal",
+            "category": "physical",
             "changes": [
-                "Accuracy 75% → 95%"
+                ["Accuracy", "75%", "95%"]
             ]
         },
         {
             "move": "Smog",
-            "tags": [
-                "accuracy"
-            ],
+            "tags": ["accuracy"],
+            "type": "poison",
+            "category": "special",
             "changes": [
-                "Accuracy 70% → 90%"
+                ["Accuracy", "70%", "90%"]
             ]
         },
         {
             "move": "Bone Club",
-            "tags": [
-                "accuracy"
-            ],
+            "tags": ["accuracy"],
+            "type": "ground",
+            "category": "physical",
             "changes": [
-                "Accuracy 85% → 100%"
+                ["Accuracy", "85%", "100%"]
             ]
         },
         {
             "move": "Swift",
-            "tags": [
-                "power",
-                "type"
-            ],
+            "tags": ["power", "type"],
+            "type": "fairy",
+            "category": "special",
+            "summary": "Always hits.",
             "changes": [
-                "Power 60 → 70",
-                "Type Normal → Fairy",
-                "Always hits"
+                ["Power", "60", "70"],
+                ["Type", "Normal", "Fairy"]
             ]
         },
         {
             "move": "Dream Eater",
-            "tags": [
-                "power"
-            ],
+            "tags": ["power"],
+            "type": "psychic",
+            "category": "special",
             "changes": [
-                "Power 100 → 110"
+                ["Power", "100", "110"]
             ]
         },
         {
             "move": "Sky Attack",
-            "tags": [
-                "accuracy"
-            ],
+            "tags": ["accuracy"],
+            "type": "flying",
+            "category": "physical",
             "changes": [
-                "Accuracy 90% → 100%"
+                ["Accuracy", "90%", "100%"]
             ]
         },
         {
             "move": "Bonemerang",
-            "tags": [
-                "accuracy"
-            ],
+            "tags": ["accuracy"],
+            "type": "ground",
+            "category": "physical",
             "changes": [
-                "Accuracy 90% → 100%"
+                ["Accuracy", "90%", "100%"]
             ]
         },
         {
             "move": "Hyper Fang",
-            "tags": [
-                "accuracy"
-            ],
+            "tags": ["accuracy"],
+            "type": "normal",
+            "category": "physical",
             "changes": [
-                "Accuracy 90% → 95%"
+                ["Accuracy", "90%", "95%"]
             ]
         },
         {
             "move": "Submission",
-            "tags": [
-                "power",
-                "accuracy"
-            ],
+            "tags": ["power", "accuracy"],
+            "type": "fighting",
+            "category": "physical",
             "changes": [
-                "Power 80 → 90",
-                "Accuracy 80% → 100%"
+                ["Power", "80", "90"],
+                ["Accuracy", "80%", "100%"]
             ]
         },
         {
             "move": "Rock Slide",
-            "tags": [
-                "accuracy",
-                "pp"
-            ],
+            "tags": ["accuracy", "pp"],
+            "type": "rock",
+            "category": "physical",
             "changes": [
-                "Accuracy 90% → 100%",
-                "PP 10 → 20"
+                ["Accuracy", "90%", "100%"],
+                ["PP", "10", "20"]
             ]
         },
         {
             "move": "Zap Cannon",
-            "tags": [
-                "accuracy",
-                "pp"
-            ],
+            "tags": ["accuracy", "pp"],
+            "type": "electric",
+            "category": "special",
             "changes": [
-                "Accuracy 50% → 70%",
-                "PP 5 → 15"
+                ["Accuracy", "50%", "70%"],
+                ["PP", "5", "15"]
             ]
         },
         {
             "move": "Dynamic Punch",
-            "tags": [
-                "accuracy",
-                "pp"
-            ],
+            "tags": ["accuracy", "pp"],
+            "type": "fighting",
+            "category": "physical",
             "changes": [
-                "Accuracy 50% → 70%",
-                "PP 5 → 15"
+                ["Accuracy", "50%", "70%"],
+                ["PP", "5", "15"]
             ]
         },
         {
             "move": "Overheat",
-            "tags": [
-                "accuracy",
-                "pp"
-            ],
+            "tags": ["accuracy", "pp"],
+            "type": "fire",
+            "category": "special",
             "changes": [
-                "Accuracy 90% → 100%",
-                "PP 5 → 15"
+                ["Accuracy", "90%", "100%"],
+                ["PP", "5", "15"]
             ]
         },
         {
             "move": "Focus Blast",
-            "tags": [
-                "accuracy",
-                "pp"
-            ],
+            "tags": ["accuracy", "pp"],
+            "type": "fighting",
+            "category": "special",
             "changes": [
-                "Accuracy 70% → 80%",
-                "PP 5 → 15"
+                ["Accuracy", "70%", "80%"],
+                ["PP", "5", "15"]
             ]
         },
         {
             "move": "Draco Meteor",
-            "tags": [
-                "accuracy",
-                "pp"
-            ],
+            "tags": ["accuracy", "pp"],
+            "type": "dragon",
+            "category": "special",
             "changes": [
-                "Accuracy 90% → 100%",
-                "PP 5 → 15"
+                ["Accuracy", "90%", "100%"],
+                ["PP", "5", "15"]
             ]
         },
         {
             "move": "Thunder Wave",
-            "tags": [
-                "accuracy"
-            ],
+            "tags": ["accuracy"],
+            "type": "electric",
+            "category": "status",
             "changes": [
-                "Accuracy 90% → 100%"
+                ["Accuracy", "90%", "100%"]
             ]
         },
         {
             "move": "Wild Charge",
-            "tags": [
-                "power"
-            ],
+            "tags": ["power"],
+            "type": "electric",
+            "category": "physical",
             "changes": [
-                "Power 90 → 100"
+                ["Power", "90", "100"]
             ]
         },
         {
             "move": "Hurricane",
-            "tags": [
-                "accuracy"
-            ],
+            "tags": ["accuracy"],
+            "type": "flying",
+            "category": "special",
             "changes": [
-                "Accuracy 70% → 80%"
+                ["Accuracy", "70%", "80%"]
             ]
         },
         {
             "move": "Strength",
-            "tags": [
-                "type"
-            ],
+            "tags": ["type"],
+            "type": "fighting",
+            "category": "physical",
             "changes": [
-                "Type Normal → Fighting"
+                ["Type", "Normal", "Fighting"]
             ]
         },
         {
             "move": "Slash",
-            "tags": [
-                "type"
-            ],
+            "tags": ["type"],
+            "type": "steel",
+            "category": "physical",
             "changes": [
-                "Type Normal → Steel"
+                ["Type", "Normal", "Steel"]
             ]
         },
         {
             "move": "Comet Punch",
-            "tags": [
-                "power",
-                "type",
-                "accuracy"
-            ],
+            "tags": ["power", "type", "accuracy"],
+            "type": "fairy",
+            "category": "physical",
             "changes": [
-                "Power 18 → 20",
-                "Type Normal → Fairy",
-                "Accuracy 85% → 90%"
+                ["Power", "18", "20"],
+                ["Type", "Normal", "Fairy"],
+                ["Accuracy", "85%", "90%"]
             ]
         },
         {
             "move": "Toxic",
-            "tags": [
-                "pp"
-            ],
+            "tags": ["pp"],
+            "type": "poison",
+            "category": "status",
             "changes": [
-                "PP 10 → 20"
+                ["PP", "10", "20"]
             ]
         },
         {
             "move": "Recover",
-            "tags": [
-                "pp"
-            ],
+            "tags": ["pp"],
+            "type": "normal",
+            "category": "status",
             "changes": [
-                "PP increased for more reliable recovery"
+                ["PP", "5", "15"]
             ]
         },
         {
             "move": "Protect",
-            "tags": [
-                "pp"
-            ],
+            "tags": ["pp"],
+            "type": "normal",
+            "category": "status",
             "changes": [
-                "PP 10 → 20"
+                ["PP", "10", "20"]
             ]
         },
         {
             "move": "Sunny Day",
-            "tags": [
-                "pp"
-            ],
+            "tags": ["pp"],
+            "type": "fire",
+            "category": "status",
             "changes": [
-                "PP 5 → 15"
+                ["PP", "5", "15"]
             ]
         },
         {
             "move": "Rain Dance",
-            "tags": [
-                "pp"
-            ],
+            "tags": ["pp"],
+            "type": "water",
+            "category": "status",
             "changes": [
-                "PP 5 → 15"
+                ["PP", "5", "15"]
             ]
         }
     ],
@@ -2360,4 +2408,3 @@
         "ZING_ZAP"
     ]
 };
-}());

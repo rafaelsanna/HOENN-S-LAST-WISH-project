@@ -6,51 +6,52 @@
     <title>Gym Leader Teams - Pokémon: Hoenn's Last Wish</title>
     <link rel="icon" type="image/x-icon" href="images/favicon.ico">
     <link rel="icon" type="image/png" href="images/favicon.png">
-    <link rel="stylesheet" href="style.css?v=teams-tips-3">
+    <link rel="stylesheet" href="style.css?v=guide-1">
     <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;700&family=Tiny5&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
     <header>
-        <nav>
+        <nav aria-label="Main">
             <a href="index.html" class="logo-link">
                 <img src="images/logo.png" alt="Pokémon: Hoenn's Last Wish" class="logo-img">
             </a>
             <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-controls="nav-links" aria-expanded="false">
                 <i class="fas fa-bars"></i>
             </button>
+
             <div class="nav-menu" id="nav-links">
                 <ul class="nav-links nav-links-left">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="index.html#screenshots">Screenshots</a></li>
+                    <li><a href="quality-of-life.html#faq">FAQ</a></li>
                     <li><a href="credits.html">Credits</a></li>
                     <li><a href="https://docs.google.com/spreadsheets/d/1m-Odz6r7YLsyuA7sznMbcbzC6AvCG2SNT5GG7vP1MRg/edit?gid=1605379588#gid=1605379588" target="_blank" rel="noopener noreferrer">Documentation</a></li>
                 </ul>
+
                 <a href="index.html" class="header-animated" aria-label="Back to Home">
-                    <img src="images/jirachi-celebi00.png" alt="Jirachi &amp; Celebi" class="animated-header-img" data-normal="images/jirachi-celebi00.png" data-hover="images/jirachi-celebi01.png">
+                    <img src="images/jirachi-celebi00.png" alt="Jirachi &amp; Celebi" class="animated-header-img"
+                         data-normal="images/jirachi-celebi00.png" data-hover="images/jirachi-celebi01.png">
                 </a>
+
                 <ul class="nav-links nav-links-right">
                     <li><a href="index.html#applypatch">Download</a></li>
                     <li><a href="wishdex.html">WishDex</a></li>
-                    <li><a href="teams.html" class="active">Trainer Teams</a></li>
+                    <li><a href="teams.html" class="active" aria-current="true">Trainer Teams</a></li>
                     <li><a href="quality-of-life.html">Quality of Life</a></li>
                     <li><a href="buffs.html">Buffs</a></li>
                 </ul>
             </div>
+            <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to light mode"><i class="fas fa-sun" aria-hidden="true"></i></button>
         </nav>
     </header>
 
     <main>
-        <section class="teams-header">
-            <div class="container">
-                <a href="index.html" class="wishdex-logo-link">
-                    <img src="images/logo.png" alt="Hoenn's Last Wish" class="wishdex-logo">
-                </a>
-                <a href="teams.html" class="teams-back-link">← Trainer Teams</a>
-                <h1>Gym Leader Teams</h1>
-                <p>Prepare for every Gym challenge by exploring the teams of Hoenn's eight leaders. Compare Casual and Hard battles, including whether each encounter is Singles or Doubles, and inspect every Pokémon's level, ability, moves and held item.</p>
-            </div>
-        </section>
+        <div class="page-heading">
+            <a href="teams.html" class="teams-back-link">← Trainer Teams</a>
+            <h1>Gym Leader Teams</h1>
+            <p>Pick a Gym Leader to see their team, battle format and tips for the fight.</p>
+        </div>
 
         <section class="leader-teams-section">
             <div class="container">
@@ -62,11 +63,11 @@
                         <img src="images/teams/trainers/leader_roxanne.png?v=8594feaffc70" alt="Terra" class="leader-team-sprite" width="64" height="64">
                         <div>
                             <h2>Terra</h2>
-                            <p>Rustboro Gym · Stone Badge</p>
+                            <p>Rustboro Gym · <span class="type-name" data-type="rock">Rock</span></p>
                             <span class="leader-team-badge-label"><img src="images/teams/badges/stone.png?v=afbf2c938ac7" alt="" class="leader-team-badge" width="16" height="16">Stone Badge</span>
                         </div>
                     </div>
-                    <span class="leader-team-card-cta">Open battle teams · Casual / Hard</span>
+                    <span class="leader-team-card-cta">View teams</span>
                     </button>
                 </article>
                 <article class="leader-team-card" data-types="fighting">
@@ -75,11 +76,11 @@
                         <img src="images/teams/trainers/leader_brawly.png?v=67fab6c3cc57" alt="Renton" class="leader-team-sprite" width="64" height="64">
                         <div>
                             <h2>Renton</h2>
-                            <p>Dewford Gym · Knuckle Badge</p>
+                            <p>Dewford Gym · <span class="type-name" data-type="fighting">Fighting</span></p>
                             <span class="leader-team-badge-label"><img src="images/teams/badges/knuckle.png?v=317ad588d095" alt="" class="leader-team-badge" width="16" height="16">Knuckle Badge</span>
                         </div>
                     </div>
-                    <span class="leader-team-card-cta">Open battle teams · Casual / Hard</span>
+                    <span class="leader-team-card-cta">View teams</span>
                     </button>
                 </article>
                 <article class="leader-team-card" data-types="electric">
@@ -88,11 +89,11 @@
                         <img src="images/teams/trainers/leader_wattson.png?v=a98311c3c868" alt="Den" class="leader-team-sprite" width="64" height="64">
                         <div>
                             <h2>Den</h2>
-                            <p>Mauville Gym · Dynamo Badge</p>
+                            <p>Mauville Gym · <span class="type-name" data-type="electric">Electric</span></p>
                             <span class="leader-team-badge-label"><img src="images/teams/badges/dynamo.png?v=1722f8da5985" alt="" class="leader-team-badge" width="16" height="16">Dynamo Badge</span>
                         </div>
                     </div>
-                    <span class="leader-team-card-cta">Open battle teams · Casual / Hard</span>
+                    <span class="leader-team-card-cta">View teams</span>
                     </button>
                 </article>
                 <article class="leader-team-card" data-types="fire">
@@ -101,11 +102,11 @@
                         <img src="images/teams/trainers/leader_flannery.png?v=8e2cf2531d7e" alt="Amaterasu" class="leader-team-sprite" width="64" height="64">
                         <div>
                             <h2>Amaterasu</h2>
-                            <p>Lavaridge Gym · Heat Badge</p>
+                            <p>Lavaridge Gym · <span class="type-name" data-type="fire">Fire</span></p>
                             <span class="leader-team-badge-label"><img src="images/teams/badges/heat.png?v=b13964268265" alt="" class="leader-team-badge" width="16" height="16">Heat Badge</span>
                         </div>
                     </div>
-                    <span class="leader-team-card-cta">Open battle teams · Casual / Hard</span>
+                    <span class="leader-team-card-cta">View teams</span>
                     </button>
                 </article>
                 <article class="leader-team-card" data-types="normal">
@@ -114,11 +115,11 @@
                         <img src="images/teams/trainers/leader_norman.png?v=15afd91d807c" alt="Calendula" class="leader-team-sprite" width="64" height="64">
                         <div>
                             <h2>Calendula</h2>
-                            <p>Petalburg Gym · Balance Badge</p>
+                            <p>Petalburg Gym · <span class="type-name" data-type="normal">Normal</span></p>
                             <span class="leader-team-badge-label"><img src="images/teams/badges/balance.png?v=8c7986646ec3" alt="" class="leader-team-badge" width="16" height="16">Balance Badge</span>
                         </div>
                     </div>
-                    <span class="leader-team-card-cta">Open battle teams · Casual / Hard</span>
+                    <span class="leader-team-card-cta">View teams</span>
                     </button>
                 </article>
                 <article class="leader-team-card" data-types="flying">
@@ -127,11 +128,11 @@
                         <img src="images/teams/trainers/leader_winona.png?v=9a66e38c87b9" alt="Taka" class="leader-team-sprite" width="64" height="64">
                         <div>
                             <h2>Taka</h2>
-                            <p>Fortree Gym · Feather Badge</p>
+                            <p>Fortree Gym · <span class="type-name" data-type="flying">Flying</span></p>
                             <span class="leader-team-badge-label"><img src="images/teams/badges/feather.png?v=aabb226430bc" alt="" class="leader-team-badge" width="16" height="16">Feather Badge</span>
                         </div>
                     </div>
-                    <span class="leader-team-card-cta">Open battle teams · Casual / Hard</span>
+                    <span class="leader-team-card-cta">View teams</span>
                     </button>
                 </article>
                 <article class="leader-team-card" data-types="fairy dark">
@@ -140,11 +141,11 @@
                         <img src="images/soulluna.png?v=910f4f849f33" alt="Soul &amp; Luna" class="leader-team-sprite" width="64" height="64">
                         <div>
                             <h2>Soul &amp; Luna</h2>
-                            <p>Mossdeep Gym · Mind Badge</p>
+                            <p>Mossdeep Gym · <span class="type-name" data-type="fairy">Fairy</span> &amp; <span class="type-name" data-type="dark">Dark</span></p>
                             <span class="leader-team-badge-label"><img src="images/teams/badges/mind.png?v=30d0589d9896" alt="" class="leader-team-badge" width="16" height="16">Mind Badge</span>
                         </div>
                     </div>
-                    <span class="leader-team-card-cta">Open battle teams · Casual / Hard</span>
+                    <span class="leader-team-card-cta">View teams</span>
                     </button>
                 </article>
                 <article class="leader-team-card" data-types="water">
@@ -153,11 +154,11 @@
                         <img src="images/teams/trainers/leader_juan.png?v=f6c3d55848f3" alt="Rio" class="leader-team-sprite" width="64" height="64">
                         <div>
                             <h2>Rio</h2>
-                            <p>Sootopolis Gym · Rain Badge</p>
+                            <p>Sootopolis Gym · <span class="type-name" data-type="water">Water</span></p>
                             <span class="leader-team-badge-label"><img src="images/teams/badges/rain.png?v=b8770df1979c" alt="" class="leader-team-badge" width="16" height="16">Rain Badge</span>
                         </div>
                     </div>
-                    <span class="leader-team-card-cta">Open battle teams · Casual / Hard</span>
+                    <span class="leader-team-card-cta">View teams</span>
                     </button>
                 </article>
                 <!-- END GENERATED TEAMS -->
@@ -197,14 +198,15 @@
             <a href="https://www.behance.net/rafaelsanna" target="_blank" rel="noopener noreferrer" class="footer-logo-link">
                 <img src="images/rs-logo.png" alt="RS - Rafael Sanna Graphics" class="footer-logo">
             </a>
+            <a class="footer-faq" href="quality-of-life.html#faq">Frequently asked questions</a>
             <p>Pokémon: Hoenn's Last Wish - A Pokémon ROM Hack</p>
             <p>This is a non-profit fan project. Pokémon is © Nintendo/Creatures Inc./GAME FREAK Inc.</p>
             <a href="https://docs.google.com/document/d/1K_1i6doDUI3dhyyjtoNYlCZQZiFuHJBfjhZC-yJ3x-s/edit?usp=sharing" class="credits-btn" target="_blank" rel="noopener noreferrer">View Credits</a>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=guide-1"></script>
     <script src="teams-data.js?v=9249f8b3091a"></script>
-    <script src="teams.js?v=teams-navigation-1"></script>
+    <script src="teams.js?v=guide-1"></script>
 </body>
 </html>

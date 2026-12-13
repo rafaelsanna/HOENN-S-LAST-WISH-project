@@ -23,7 +23,7 @@
     <meta name="twitter:card" content="summary_large_image">
     
     <!-- Fonts & CSS -->
-    <link rel="stylesheet" href="style.css?v=home-qol-buffs-1">
+    <link rel="stylesheet" href="style.css?v=guide-1">
     <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;700&family=Roboto:wght@300;400;500&family=Tiny5&family=Pixelify+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link type="text/css" rel="stylesheet" href="./rom-patcher-js/style.css" media="all" />
@@ -31,35 +31,26 @@
 <body>
     <!-- Header -->
     <header>
-        <nav>
-            <a href="index.html" class="logo-link" aria-label="Pokémon: Hoenn's Last Wish - Home">
+        <nav aria-label="Main">
+            <a href="#home" class="logo-link">
                 <img src="images/logo.png" alt="Pokémon: Hoenn's Last Wish" class="logo-img">
             </a>
-
-            <button class="hamburger" id="hamburger"
-                    aria-label="Open navigation menu"
-                    aria-controls="nav-links"
-                    aria-expanded="false">
+            <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-controls="nav-links" aria-expanded="false">
                 <i class="fas fa-bars"></i>
             </button>
 
             <div class="nav-menu" id="nav-links">
                 <ul class="nav-links nav-links-left">
-                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#home" class="active" aria-current="page">Home</a></li>
                     <li><a href="#screenshots">Screenshots</a></li>
+                    <li><a href="quality-of-life.html#faq">FAQ</a></li>
                     <li><a href="credits.html">Credits</a></li>
-                    <li>
-                        <a href="https://docs.google.com/spreadsheets/d/1m-Odz6r7YLsyuA7sznMbcbzC6AvCG2SNT5GG7vP1MRg/edit?gid=1605379588#gid=1605379588"
-                           target="_blank" rel="noopener noreferrer">Documentation</a>
-                    </li>
+                    <li><a href="https://docs.google.com/spreadsheets/d/1m-Odz6r7YLsyuA7sznMbcbzC6AvCG2SNT5GG7vP1MRg/edit?gid=1605379588#gid=1605379588" target="_blank" rel="noopener noreferrer">Documentation</a></li>
                 </ul>
 
                 <a href="#home" class="header-animated" aria-label="Back to Home">
-                    <img src="images/jirachi-celebi00.png"
-                         alt="Jirachi & Celebi"
-                         class="animated-header-img"
-                         data-normal="images/jirachi-celebi00.png"
-                         data-hover="images/jirachi-celebi01.png">
+                    <img src="images/jirachi-celebi00.png" alt="Jirachi &amp; Celebi" class="animated-header-img"
+                         data-normal="images/jirachi-celebi00.png" data-hover="images/jirachi-celebi01.png">
                 </a>
 
                 <ul class="nav-links nav-links-right">
@@ -70,16 +61,13 @@
                     <li><a href="buffs.html">Buffs</a></li>
                 </ul>
             </div>
+            <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to light mode"><i class="fas fa-sun" aria-hidden="true"></i></button>
         </nav>
     </header>
 
-    <!-- Theme Toggle -->
-    <button class="theme-toggle" id="themeToggle">
-        <i class="fas fa-sun"></i> Light Mode
-    </button>
-    
     <!-- Hero Section -->
     <section id="home" class="hero">
+        <h1 class="sr-only">Pokémon: Hoenn’s Last Wish</h1>
         <div class="hero-with-banner">
             <div class="banner-container">
                 <img src="images/banner.png" alt="Pokémon: Hoenn's Last Wish" class="hero-banner">
@@ -100,7 +88,7 @@
                         <i class="fab fa-discord"></i> Join Discord
                     </a>
                     <a href="https://www.youtube.com/@hoennslastwish" class="youtube-button" target="_blank">
-                        <i class="fab fa-youtube"></i> YouTube Channel
+                        <i class="fab fa-youtube"></i> YouTube
                     </a>
                     <a href="wishdex.html" class="wishdex-button">
                         <i class="fas fa-meteor"></i> WishDex
@@ -133,7 +121,7 @@
     <!-- Video Section -->
     <section class="video-main">
         <div class="container">
-            <video class="main-video" controls autoplay muted loop>
+            <video class="main-video" controls autoplay muted loop playsinline width="1920" height="1080" poster="images/screenshots/main-screenshot.png">
                 <source src="images/video00.mp4" type="video/mp4">
                 Your browser does not support the video tag.
             </video>
@@ -150,19 +138,9 @@
         <div class="container">
             <h2>The Story</h2>
             <div class="story-content">
-                <p>A parallel universe where Rayquaza failed to stop Groudon and Kyogre, which caused a natural collapse in Hoenn.</p>
-
-                <p>After long years of natural destruction, the entire Hoenn region was practically devastated, the era of trainers / pokeballs ended, the pokémons became wild animals, and the nomadic people trying to survive.</p>
-
-                <p>After years the plot is the millennium comet (Jirachi) and Celebi (time traveler), giving the player an opportunity to go back in time and prevent this disaster from happening.</p>
-
-                <p>With the return in time, some things from Hoenn destroyed for many years affect the "normal" Hoenn of the past, generating new forms of pokémon, new characters, new villains, gym leaders, and more.</p>
-
-                <p>Play as Zinnia or Zenno, uncovering the past events that led to Hoenn's destruction, and then travel back in time to experience a parallel reality where you can avert the tragedy.</p>
-
-                <p>Expect captivating, individually crafted characters with depth and personality, including a secondary rival: Luka, who plays an active role in the story, and villains driven by genuine, greed-fueled commercial ambitions. With other supporting characters also boasting greater depth, do not expect the same Hoenn story you already know; things have changed completely.</p>
-
-                <p>Modern, fully customizable quality-of-life features to enhance the experience; clean, unique menus and UIs; increased difficulty with options for both casual and competitive players; built-in Nuzlocke and randomizer modes; plus various other features seen in top-tier projects, alongside unique ones we created specifically for this game.</p>
+                <p>Rayquaza never stopped Groudon and Kyogre. Years later, the people of Hoenn move from place to place to survive. Nobody carries Poké Balls anymore.</p>
+                <p>Then the Millennium Comet returns. As Zinnia or Zenno, you’ll travel back in time with Jirachi and Celebi to stop the disaster.</p>
+                <p>The Hoenn you return to has changed, too. You’ll meet a new rival named Luka, face different Gym Leaders and find Pokémon with unfamiliar forms.</p>
             </div>
         </div>
     </section>
@@ -170,9 +148,9 @@
     <!-- Quality of Life Section -->
     <section id="quality-of-life" class="qol-teaser">
         <div class="container">
-            <h2><a href="quality-of-life.html">Modern Quality of Life Features</a></h2>
-            <p>Explore the modern systems, controls, accessibility options, difficulty features and special tools that make Hoenn's Last Wish a smoother experience.</p>
-            <a href="quality-of-life.html" class="qol-teaser-link">See the complete and detailed QOL list <i class="fas fa-arrow-right"></i></a>
+            <h2><a href="quality-of-life.html">Quality of Life</a></h2>
+            <p>Relearn a move, check IVs or open the PC right from your party.</p>
+            <a href="quality-of-life.html" class="qol-teaser-link">Controls and settings <i class="fas fa-arrow-right"></i></a>
         </div>
     </section>
 
@@ -180,8 +158,8 @@
     <section id="buffs" class="buffs-teaser">
         <div class="container">
             <h2><a href="buffs.html">Buffs</a></h2>
-            <p>Explore the move reworks and obtainable Pokémon buffs that make Hoenn's Last Wish more enjoyable, especially for weaker and less-used options.</p>
-            <a href="buffs.html" class="qol-teaser-link">Browse the complete Buffs list <i class="fas fa-arrow-right"></i></a>
+            <p>Golduck is now a <span class="type-name" data-type="water">Water</span>/<span class="type-name" data-type="psychic">Psychic</span> type. See what changed for the rest of your team.</p>
+            <a href="buffs.html" class="qol-teaser-link">Pokémon, moves and Abilities <i class="fas fa-arrow-right"></i></a>
         </div>
     </section>
 
@@ -191,7 +169,7 @@
             <h2>Screenshots</h2>
             <div class="slideshow-container">
                 <div class="simple-slideshow">
-                    <img id="slideshow-image" src="images/screenshots/Pokemon_HLW-0.png" alt="In-Game Screenshot 1 of 19">
+                    <img id="slideshow-image" src="images/screenshots/Pokemon_HLW-0.png" alt="In-Game Screenshot 1 of 17">
                 </div>
                 <div class="slideshow-nav">
                     <button id="prev-slide" type="button" aria-label="Previous screenshot"><i class="fas fa-chevron-left"></i></button>
@@ -207,11 +185,11 @@
             <h2>Apply Patch</h2>
             <div class="download-info">
                 <p class="patch-section-intro">
-                    Patch your clean Pokémon Emerald ROM directly in the browser. Your ROM stays on your device.
+                    Choose a clean Pokémon Emerald (USA/Europe) ROM. Patching happens on your device.
                 </p>
 
                 <div class="patch-panel">
-                    <div class="patch-panel-title">Patch Application</div>
+                    <div class="patch-panel-title">Hoenn’s Last Wish</div>
                     <div class="patch-panel-body">
                         <div id="rom-patcher-container">
                             <div class="rom-patcher-row margin-bottom" id="rom-patcher-row-file-rom">
@@ -286,7 +264,7 @@
 
             <h2>Download</h2>
             <div class="download-info">
-                <h3>Choose how you want to patch</h3>
+                <h3>Patch options</h3>
                 <p>
                     Apply the latest patch directly on this site, download the BPS from Google Drive,
                     or use HackDex.
@@ -302,7 +280,7 @@
                     </a>
 
                     <a href="#installation-guide" class="download-btn secondary" id="how-to-apply-btn">
-                        How to Apply Patch
+                        Installation guide
                     </a>
 
                     <a href="https://www.hackdex.app/hack/hoenns-last-wish" class="download-btn hackdex-download" target="_blank">
@@ -310,34 +288,35 @@
                     </a>
                 </div>
 
+                <a class="footer-faq" href="quality-of-life.html#faq">Questions about patching or saves? Read the FAQ</a>
                 <details class="installation-accordion" id="installation-guide">
                     <summary>Installation Guide</summary>
                     <div class="installation-guide-content">
                         <div class="installation-option">
-                            <h4>Option 1 — Patch directly on this site</h4>
+                            <h4>On this site</h4>
                             <ol>
                                 <li>Go to the <a href="#applypatch">Apply Patch</a> section above.</li>
                                 <li>Select a clean Pokémon Emerald (USA/Europe) ROM.</li>
                                 <li>The latest Hoenn's Last Wish BPS patch is selected automatically.</li>
-                                <li>Click <strong>Apply patch</strong> and save the generated .gba file.</li>
+                                <li>Click <strong>Apply patch</strong> and save the new .gba file.</li>
                             </ol>
                         </div>
 
                         <div class="installation-option">
-                            <h4>Option 2 — HackDex</h4>
-                            <p>Open the Hoenn's Last Wish page on HackDex and use the download/patch options available there.</p>
+                            <h4>On HackDex</h4>
+                            <p>You can also apply the patch on HackDex.</p>
                             <a href="https://www.hackdex.app/hack/hoenns-last-wish" class="guide-link" target="_blank">
                                 Open Hoenn's Last Wish on HackDex
                             </a>
                         </div>
 
                         <div class="installation-option">
-                            <h4>Option 3 — Google Drive / manual BPS patch</h4>
+                            <h4>Using a BPS file</h4>
                             <ol>
                                 <li>Download the latest .bps patch from Google Drive.</li>
                                 <li>Use a clean Pokémon Emerald (USA/Europe) ROM.</li>
                                 <li>Apply the .bps with FLIPS or another compatible BPS patcher.</li>
-                                <li>Save the patched ROM and enjoy your adventure.</li>
+                                <li>Open the patched .gba file in your GBA emulator.</li>
                             </ol>
                         </div>
                     </div>
@@ -349,7 +328,7 @@
     <!-- Team Section -->
     <section class="team-section">
         <div class="container">
-            <h2>OUR TEAM</h2>
+            <h2>Our Team</h2>
             
             <div class="team-row team-lead-row">
                 <a href="https://ko-fi.com/rafaelsanna" target="_blank" rel="noopener noreferrer" class="team-card-link">
@@ -371,7 +350,7 @@
                 <a href="#" data-no-link="true" class="team-card-link" onclick="return false;">
                     <div class="team-member">
                         <h3>coffeelover42</h3>
-                        <p>Mapper / Scriptor</p>
+                        <p>Mapper / Scripter</p>
                     </div>
                 </a>
 
@@ -385,7 +364,7 @@
                 <a href="#" data-no-link="true" class="team-card-link" onclick="return false;">
                     <div class="team-member">
                         <h3>Kirb</h3>
-                        <p>OST / Musics / Ideas / Play Test</p>
+                        <p>Music / Ideas / Playtesting</p>
                     </div>
                 </a>
             </div>
@@ -428,9 +407,10 @@
             <a href="https://www.behance.net/rafaelsanna" target="_blank" class="footer-logo-link">
                 <img src="images/rs-logo.png" alt="RS - Rafael Sanna Graphics" class="footer-logo">
             </a>
+            <a class="footer-faq" href="quality-of-life.html#faq">Frequently asked questions</a>
             
             <div class="footer-credits">
-                <p>Made by: Rafael Sanna</p>
+                <p>Made by Rafael Sanna</p>
                 <a href="https://docs.google.com/document/d/1K_1i6doDUI3dhyyjtoNYlCZQZiFuHJBfjhZC-yJ3x-s/edit?usp=sharing" class="credits-btn" target="_blank">
                     View Credits
                 </a>
@@ -443,7 +423,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script src="script.js?v=20261207-download-counter-3"></script>
+    <script src="script.js?v=guide-1"></script>
     <script type="text/javascript" src="rom-patcher-js/RomPatcher.webapp.js"></script>
     <script type="text/javascript">
         window.addEventListener('load', async function () {
@@ -567,7 +547,7 @@
                     name: patchName,
                     inputCrc32: 0x1f1c08fb,
                     inputMd5: '605b89b67018abcea91e693a4dd25be3',
-                    description: 'Last Updated Patch for Pokemon Hoenn Last Wish.',
+                    description: 'Pokémon Emerald (USA/Europe) · Hoenn’s Last Wish',
                     outputName: patchName + ' (Patched).gba'
                 });
 
@@ -587,33 +567,14 @@
         });
     </script>
 
-    <script type="text/javascript">
-        document.addEventListener('DOMContentLoaded', function () {
-            const howToApplyButton = document.getElementById('how-to-apply-btn');
-            const installationGuide = document.getElementById('installation-guide');
-
-            if (howToApplyButton && installationGuide) {
-                howToApplyButton.addEventListener('click', function (event) {
-                    event.preventDefault();
-                    installationGuide.open = true;
-
-                    requestAnimationFrame(function () {
-                        installationGuide.scrollIntoView({
-                            behavior: 'smooth',
-                            block: 'start'
-                        });
-                    });
-                });
-            }
-        });
-    </script>
-
     <!-- Ko-fi Floating Button -->
     <div id="kofi-floating-btn"></div>
     <script type='text/javascript' src='https://storage.ko-fi.com/cdn/widget/Widget_2.js'></script>
     <script type='text/javascript'>
-        kofiwidget2.init('Support me on Ko-fi', '#72a4f2', 'K1U827MYHT');
-        document.getElementById('kofi-floating-btn').innerHTML = kofiwidget2.getHTML();
+        if (window.kofiwidget2) {
+            kofiwidget2.init('Support me on Ko-fi', '#72a4f2', 'K1U827MYHT');
+            document.getElementById('kofi-floating-btn').innerHTML = kofiwidget2.getHTML();
+        }
     </script>
 </body>
 </html>
