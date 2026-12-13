@@ -28,12 +28,13 @@
             const order = JSON.parse(localStorage.getItem('hlw.tiers.' + group));
             if (!order) return original;
             for (const rank of Object.keys(original)) {
-                list[rank] = order[rank].map(name => {
+                list[rank] = [];
+                for (const name of order[rank]) {
                     const pick = roster.get(name);
+                    if (!pick) continue; // Keep the rest of a saved list when a Pokémon leaves the roster.
+                    list[rank].push(pick);
                     roster.delete(name);
-                    return pick;
-                });
-                if (list[rank].includes(undefined)) return original;
+                }
             }
         } catch {
             return original;
@@ -235,7 +236,7 @@
         edit.querySelector('i').className = editing ? 'fas fa-arrow-left' : 'fas fa-pen';
         document.querySelector('.tier-footnote').textContent = (wish
             ? 'We left out Legendary Pokémon and pre-evolutions, except for Golbat with Eviolite. '
-            : 'Includes the Pokémon listed under Buffs. ') + 'There’s no ranking within a tier.';
+            : 'See Buffs for each Pokémon’s changes. ') + 'There’s no ranking within a tier.';
         search.value = '';
         render();
     }

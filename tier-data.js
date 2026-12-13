@@ -156,7 +156,6 @@ window.HLW_TIERS = {
             {"name": "Lileep", "types": ["Rock", "Grass"], "sprite": "images/teams/pokemon/lileep.png", "note": "Eviolite and Recover let it stay in against special attackers. Storm Drain gives it a job in doubles even before it evolves."},
             {"name": "Electabuzz", "types": ["Electric"], "sprite": "images/teams/pokemon/electabuzz.png", "note": "With Eviolite and 105 Speed it can usually get Light Screen up early. Thunder Wave helps slower teammates move first."},
             {"name": "Magmar", "types": ["Fire"], "sprite": "images/teams/pokemon/magmar.png", "note": "Eviolite gives it a chance to take a hit and erase boosts with Clear Smog. Flame Body can punish contact moves along the way."},
-            {"name": "Barboach", "types": ["Water", "Ground"], "sprite": "images/teams/pokemon/barboach.png", "note": "Yawn and Bulldoze help the rest of the team while you’re training it. Once it evolves, Whiscash gets much more out of Acid Armor."},
             {"name": "Delibird", "types": ["Ice", "Flying"], "sprite": "images/teams/pokemon/delibird.png", "note": "Fake Out only stops one foe in doubles. With base 45 HP, Defense and Sp. Defense, Delibird might not survive the turn to set up Tailwind. Its 4× weakness to Rock means Stealth Rock takes half its HP on entry."}
         ],
     },
