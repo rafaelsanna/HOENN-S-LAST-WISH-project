@@ -21,8 +21,49 @@
 body {
     font-family: 'Roboto', sans-serif;
     line-height: 1.6;
-    background-color: #242424 !important; 
-    color: #e0e0e0 !important;
+    --page: #231f2d;
+    --surface: #312c3c;
+    --raised: #3d354d;
+    --edge: #574b69;
+    --ink: #f8f5ff;
+    --subtle: #cec5df;
+    --heading: #eee1ff;
+    --accent: #deb1ff;
+    --tint: #503966;
+    --positive: #8cdcb1;
+    --negative: #ffa398;
+    --arrow: #f2c862;
+    --rule: rgb(211 184 255 / 16%);
+    --bar: rgb(40 34 57 / 85%);
+    --dusk: #393155;
+    --periwinkle: rgb(101 123 240 / 24%);
+    --lilac: rgb(209 121 240 / 21%);
+    color: var(--ink);
+    background:
+        radial-gradient(ellipse 55% 30rem at 8% 4rem, var(--periwinkle), transparent),
+        radial-gradient(ellipse 55% 30rem at 92% 4rem, var(--lilac), transparent),
+        linear-gradient(var(--dusk), transparent 38rem),
+        var(--page);
+}
+
+body.light-mode {
+    --page: #f6f3fc;
+    --surface: #fff;
+    --raised: #f4edff;
+    --edge: #d9cce9;
+    --ink: #2c233a;
+    --subtle: #5b506e;
+    --heading: #492c70;
+    --accent: #713593;
+    --tint: #ead9fc;
+    --positive: #146941;
+    --negative: #ac332b;
+    --arrow: #965800;
+    --rule: rgb(81 45 117 / 14%);
+    --bar: rgb(250 246 255 / 91%);
+    --dusk: #efe6ff;
+    --periwinkle: rgb(148 159 253 / 26%);
+    --lilac: rgb(232 150 239 / 24%);
 }
 
 #kofi-floating-btn {
@@ -94,10 +135,10 @@ header {
     height: 100px;
     display: flex;
     align-items: center;
-    background: rgba(44, 62, 80, 0.3) !important;
+    background: var(--bar);
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid var(--rule);
 }
 
 header nav {
@@ -469,7 +510,7 @@ header nav {
 /* ===== VIDEO SECTION ===== */
 .video-main {
     padding: 3rem 0;
-    background: #2d2d2d;
+    background: var(--surface);
     text-align: center;
 }
 
@@ -485,7 +526,7 @@ header nav {
 /* ===== STORY SECTION ===== */
 .story {
     padding: 5rem 0;
-    background: #2d2d2d !important;
+    background: var(--surface) !important;
     color: #e0e0e0 !important;
 }
 
@@ -542,7 +583,7 @@ header nav {
 /* ===== QUALITY OF LIFE TEASER ===== */
 .qol-teaser {
     padding: 4rem 0;
-    background: #292929 !important;
+    background: var(--page) !important;
     color: #e0e0e0 !important;
     text-align: center;
 }
@@ -556,10 +597,6 @@ header nav {
     color: #ffffff;
     text-decoration: none;
     transition: color 0.2s ease;
-}
-
-.qol-teaser h2 a:hover {
-    color: #c486dc;
 }
 
 .qol-teaser p {
@@ -588,7 +625,7 @@ header nav {
 /* ===== SCREENSHOTS SECTION ===== */
 .screenshots {
     padding: 5rem 0;
-    background: #2d2d2d !important;
+    background: var(--surface) !important;
 }
 
 .screenshots h2 {
@@ -604,7 +641,7 @@ header nav {
 }
 
 .simple-slideshow {
-    background: #363636 !important;
+    background: var(--raised) !important;
     border-radius: 15px;
     padding: 1rem;
     box-shadow: 0 8px 25px rgba(0,0,0,0.3) !important;
@@ -926,7 +963,7 @@ header nav {
 /* ===== TEAM SECTION ===== */
 .team-section {
     padding: 4rem 0;
-    background: #2d2d2d;
+    background: var(--page);
     text-align: center;
 }
 
@@ -959,9 +996,9 @@ header nav {
     width: 100%;
     max-width: 400px;
     padding: 2.5rem 2rem;
-    background: #363636;
+    background: var(--raised);
     border-radius: 10px;
-    border: 2px solid #404040;
+    border: 2px solid var(--edge);
     transition: transform 0.3s ease, border-color 0.3s ease;
     text-align: center;
     margin: 0 auto;
@@ -973,7 +1010,7 @@ header nav {
 }
 
 .team-member.large h3 {
-    color: var(--pokemon-purple) !important;
+    color: var(--accent) !important;
     font-size: 1.8rem;
     margin-bottom: 1rem;
     font-weight: 600;
@@ -1007,10 +1044,10 @@ header nav {
 }
 
 .team-member {
-    background: #363636;
+    background: var(--raised);
     padding: 2rem 1.5rem;
     border-radius: 10px;
-    border: 2px solid #404040;
+    border: 2px solid var(--edge);
     transition: transform 0.3s ease, border-color 0.3s ease;
     width: 100%;
     height: 100%;
@@ -1026,7 +1063,7 @@ header nav {
 }
 
 .team-member h3 {
-    color: var(--pokemon-purple) !important;
+    color: var(--accent) !important;
     font-size: 1.3rem;
     margin-bottom: 0.8rem;
     font-weight: 600;
@@ -1061,7 +1098,7 @@ header nav {
 
 /* ===== FOOTER ===== */
 footer {
-    background: #1a1a1a !important;
+    background: #1e192a;
     color: white;
     text-align: center;
     padding: 2rem 0;
@@ -1120,16 +1157,6 @@ footer p {
 }
 
 /* ===== LIGHT MODE ===== */
-body.light-mode {
-    background: #f8f9fa !important;
-    color: #2c3e50 !important;
-}
-
-body.light-mode header {
-    background: rgba(255, 255, 255, 0.3) !important;
-    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
-}
-
 body.light-mode .nav-links a {
     color: #2c3e50;
     text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.5);
@@ -1140,7 +1167,6 @@ body.light-mode .nav-links a:hover {
 }
 
 body.light-mode .story {
-    background: #ffffff !important;
     color: #2c3e50 !important;
 }
 
@@ -1149,17 +1175,11 @@ body.light-mode .story-content li {
     color: #2c3e50 !important;
 }
 
-body.light-mode .main-chars-section,
-body.light-mode .video-main {
-    background: #ffffff !important;
-}
-
-body.light-mode .screenshots {
+body.light-mode .main-chars-section {
     background: #ffffff !important;
 }
 
 body.light-mode .qol-teaser {
-    background: #f4f4f4 !important;
     color: #2c3e50 !important;
 }
 
@@ -1198,24 +1218,11 @@ body.light-mode .installation-accordion > summary {
     background: rgba(255, 255, 255, 0.08);
 }
 
-body.light-mode .team-section {
-    background: #f8f9fa;
-}
-
-body.light-mode .team-section h2 {
-    color: var(--pokemon-dark) !important;
-}
-
 body.light-mode .team-member,
 body.light-mode .team-member.large {
     background: #ffffff;
     border: 2px solid #e9ecef;
     box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-}
-
-body.light-mode .team-member h3,
-body.light-mode .team-member.large h3 {
-    color: var(--pokemon-purple) !important;
 }
 
 body.light-mode .team-member p,
@@ -1226,10 +1233,6 @@ body.light-mode .team-member.large p {
 body.light-mode .team-card-link:hover .team-member,
 body.light-mode .team-card-link:hover .team-member.large {
     border-color: var(--pokemon-purple);
-}
-
-body.light-mode footer {
-    background: #2c3e50 !important;
 }
 
 body.light-mode .download-btn.hackdex-download {
@@ -1275,7 +1278,6 @@ body.light-mode .download-btn.hackdex-download {
 @media (max-width: 768px) {
     header {
         height: 70px !important;
-        background: rgba(44, 62, 80, 0.4) !important;
         backdrop-filter: blur(5px);
     }
     
@@ -1643,15 +1645,6 @@ body.light-mode .wishdex-grid .pokemon-card-hidden:hover {
     transition: opacity 0.2s ease;
 }
 
-body.light-mode .wishdex-grid {
-    background: #f8f9fa;
-}
-
-body.light-mode .pokemon-card {
-    background: #ffffff;
-    border: 2px solid #e9ecef;
-}
-
 body.light-mode .pokemon-card:hover {
     border-color: var(--pokemon-purple);
 }
@@ -2000,7 +1993,7 @@ body.light-mode .pokemon-details {
 }
 
 .modal-content {
-    background: #2d2d2d;
+    background: var(--surface);
     border-radius: 20px;
     max-width: 700px;
     width: 90%;
@@ -2246,7 +2239,7 @@ body.light-mode .modal .pokemon-title h2 {
 .team-category-card:focus-visible {
     transform: translateY(-4px);
     border-color: var(--pokemon-purple);
-    background: linear-gradient(135deg, rgba(137, 77, 168, 0.42), #303030 72%);
+    background: linear-gradient(135deg, rgba(137, 77, 168, 0.42), var(--surface) 72%);
     outline: none;
 }
 
@@ -2373,85 +2366,85 @@ body.light-mode .modal .pokemon-title h2 {
 
 .leader-team-card[data-types~="rock"]:hover,
 .leader-team-card[data-types~="rock"]:focus-visible {
-    background: linear-gradient(135deg, rgba(142, 121, 49, 0.58), #303030 72%);
+    background: linear-gradient(135deg, rgba(142, 121, 49, 0.58), var(--surface) 72%);
     border-color: #b79d48;
 }
 
 .leader-team-card[data-types~="fighting"]:hover,
 .leader-team-card[data-types~="fighting"]:focus-visible {
-    background: linear-gradient(135deg, rgba(179, 59, 53, 0.58), #303030 72%);
+    background: linear-gradient(135deg, rgba(179, 59, 53, 0.58), var(--surface) 72%);
     border-color: #d56a63;
 }
 
 .leader-team-card[data-types~="electric"]:hover,
 .leader-team-card[data-types~="electric"]:focus-visible {
-    background: linear-gradient(135deg, rgba(147, 117, 0, 0.62), #303030 72%);
+    background: linear-gradient(135deg, rgba(147, 117, 0, 0.62), var(--surface) 72%);
     border-color: #d1af18;
 }
 
 .leader-team-card[data-types~="fire"]:hover,
 .leader-team-card[data-types~="fire"]:focus-visible {
-    background: linear-gradient(135deg, rgba(230, 126, 34, 0.58), #303030 72%);
+    background: linear-gradient(135deg, rgba(230, 126, 34, 0.58), var(--surface) 72%);
     border-color: #f0a052;
 }
 
 .leader-team-card[data-types~="normal"]:hover,
 .leader-team-card[data-types~="normal"]:focus-visible {
-    background: linear-gradient(135deg, rgba(119, 118, 92, 0.58), #303030 72%);
+    background: linear-gradient(135deg, rgba(119, 118, 92, 0.58), var(--surface) 72%);
     border-color: #a5a37f;
 }
 
 .leader-team-card[data-types~="flying"]:hover,
 .leader-team-card[data-types~="flying"]:focus-visible {
-    background: linear-gradient(135deg, rgba(52, 144, 219, 0.58), #303030 72%);
+    background: linear-gradient(135deg, rgba(52, 144, 219, 0.58), var(--surface) 72%);
     border-color: #7cc2f0;
 }
 
 .leader-team-card[data-types~="psychic"]:hover,
 .leader-team-card[data-types~="psychic"]:focus-visible {
-    background: linear-gradient(135deg, rgba(183, 45, 96, 0.58), #303030 72%);
+    background: linear-gradient(135deg, rgba(183, 45, 96, 0.58), var(--surface) 72%);
     border-color: #df6d9b;
 }
 
 .leader-team-card[data-types~="water"]:hover,
 .leader-team-card[data-types~="water"]:focus-visible {
-    background: linear-gradient(135deg, rgba(74, 144, 226, 0.58), #303030 72%);
+    background: linear-gradient(135deg, rgba(74, 144, 226, 0.58), var(--surface) 72%);
     border-color: #8fc5ff;
 }
 
 .leader-team-card[data-types~="bug"]:hover,
 .leader-team-card[data-types~="bug"]:focus-visible {
-    background: linear-gradient(135deg, rgba(116, 151, 47, 0.58), #303030 72%);
+    background: linear-gradient(135deg, rgba(116, 151, 47, 0.58), var(--surface) 72%);
     border-color: #a9c95d;
 }
 
 .leader-team-card[data-types~="ghost"]:hover,
 .leader-team-card[data-types~="ghost"]:focus-visible {
-    background: linear-gradient(135deg, rgba(110, 89, 148, 0.58), #303030 72%);
+    background: linear-gradient(135deg, rgba(110, 89, 148, 0.58), var(--surface) 72%);
     border-color: #ae91d6;
 }
 
 .leader-team-card[data-types~="ice"]:hover,
 .leader-team-card[data-types~="ice"]:focus-visible {
-    background: linear-gradient(135deg, rgba(93, 177, 190, 0.58), #303030 72%);
+    background: linear-gradient(135deg, rgba(93, 177, 190, 0.58), var(--surface) 72%);
     border-color: #91e2eb;
 }
 
 .leader-team-card[data-types~="dragon"]:hover,
 .leader-team-card[data-types~="dragon"]:focus-visible {
-    background: linear-gradient(135deg, rgba(92, 67, 170, 0.58), #303030 72%);
+    background: linear-gradient(135deg, rgba(92, 67, 170, 0.58), var(--surface) 72%);
     border-color: #9e88f0;
 }
 
 .leader-team-card[data-types~="steel"]:hover,
 .leader-team-card[data-types~="steel"]:focus-visible {
-    background: linear-gradient(135deg, rgba(107, 125, 143, 0.58), #303030 72%);
+    background: linear-gradient(135deg, rgba(107, 125, 143, 0.58), var(--surface) 72%);
     border-color: #a9c0d3;
 }
 
 .leader-team-card[data-types~="rival"]:hover,
 .leader-team-card[data-types~="rival"]:focus-visible {
-    background: linear-gradient(135deg, rgba(155, 89, 182, 0.58), #303030 72%);
+    background: linear-gradient(135deg, rgba(155, 89, 182, 0.58), var(--surface) 72%);
     border-color: #c486dc;
 }
 
@@ -2908,9 +2901,9 @@ body.light-mode .modal .pokemon-title h2 {
 
 .team-member-card {
     padding: 1rem;
-    border: 1px solid #494949;
+    border: 1px solid var(--edge);
     border-radius: 14px;
-    background: #363636;
+    background: var(--raised);
 }
 
 .team-member-heading {
@@ -2919,7 +2912,7 @@ body.light-mode .modal .pokemon-title h2 {
     gap: 0.65rem;
     min-height: 76px;
     padding-bottom: 0.75rem;
-    border-bottom: 1px solid #4a4a4a;
+    border-bottom: 1px solid var(--edge);
 }
 
 .team-member-sprite {
@@ -3561,10 +3554,6 @@ header nav {
         margin-top: 0.2rem !important;
     }
 
-    body.light-mode .nav-menu {
-        background: #f8f9fa;
-    }
-
     body.light-mode .nav-menu .nav-links a {
         color: #2c3e50;
     }
@@ -3886,7 +3875,7 @@ header nav {
 
 .buffs-teaser {
     padding: 3.2rem 0;
-    background: #292929 !important;
+    background: var(--page) !important;
     text-align: center;
 }
 
@@ -3897,10 +3886,6 @@ header nav {
 .buffs-teaser h2 a {
     color: #ffffff;
     text-decoration: none;
-}
-
-.buffs-teaser h2 a:hover {
-    color: #d3a7e2;
 }
 
 .buffs-teaser p {
@@ -3915,10 +3900,6 @@ header nav {
 
 .buffs-teaser .qol-teaser-link:hover {
     color: #ffffff;
-}
-
-body.light-mode .buffs-teaser {
-    background: #f4f4f4 !important;
 }
 
 body.light-mode .buffs-teaser p {
@@ -3964,32 +3945,6 @@ body.light-mode .buffs-teaser p {
 }
 
 /* Shared guide layout */
-body {
-    --surface: #2e2e32;
-    --edge: #45454b;
-    --ink: #f5f4f8;
-    --subtle: #bcbcc8;
-    --accent: #d6aff6;
-    --tint: #463955;
-    --positive: #8cdcb1;
-    --negative: #ffa398;
-    --arrow: #f2c862;
-    --rule: rgb(255 255 255 / 10%);
-    --bar: rgb(33 33 40 / 95%);
-}
-body.light-mode {
-    --surface: #fff;
-    --edge: #d6d9e1;
-    --ink: #222637;
-    --subtle: #52596b;
-    --accent: #743da0;
-    --tint: #eee4fa;
-    --positive: #146941;
-    --negative: #ac332b;
-    --arrow: #965800;
-    --rule: rgb(38 44 66 / 12%);
-    --bar: rgb(255 255 255 / 96%);
-}
 html {
     --header-height: 80px;
     scroll-padding-top: calc(var(--header-height) + 18px);
@@ -4001,10 +3956,7 @@ html {
     outline: 3px solid var(--accent);
     outline-offset: 3px;
 }
-header, body.light-mode header {
-    height: var(--header-height);
-    background: var(--bar) !important;
-}
+header { height: var(--header-height); }
 header nav { max-width: 1360px; }
 .nav-menu { grid-template-columns: auto 100px auto; }
 .nav-menu .header-animated { width: 100px; }
@@ -4030,14 +3982,14 @@ header .theme-toggle {
     height: 40px;
     margin: 0;
     padding: 0;
-    color: var(--ink);
+    color: var(--accent);
     font-size: 1rem;
-    background: transparent;
+    background: var(--tint);
     border: 1px solid var(--edge);
     border-radius: 50%;
     box-shadow: none;
 }
-header .theme-toggle:hover { background: var(--tint); }
+header .theme-toggle:hover { border-color: var(--accent); }
 header .theme-toggle i { margin: 0; }
 @media (min-width: 901px) and (max-width: 1230px) {
     header nav { padding-inline: 14px; gap: 10px; }
@@ -4059,7 +4011,7 @@ header .theme-toggle i { margin: 0; }
         height: calc(100dvh - var(--header-height));
         visibility: hidden;
         transition: none;
-        background: #212128;
+        background: var(--page);
         padding-block: .5rem;
     }
     .nav-menu.active { visibility: visible; }
@@ -4081,7 +4033,8 @@ header .theme-toggle i { margin: 0; }
     font-size: clamp(2.25rem, 4.2vw, 3.1rem);
     line-height: 1.1;
     margin: 0;
-    color: var(--ink) !important;
+    color: var(--heading) !important;
+    text-shadow: 0 3px var(--tint);
 }
 .page-heading p {
     margin: .65rem auto 0;
@@ -4123,7 +4076,11 @@ header .theme-toggle i { margin: 0; }
     scroll-margin-top: 180px;
 }
 .guide-tabs span { font: 500 .85rem 'Roboto', sans-serif; }
-.guide-tabs a:hover, .guide-tabs [aria-current] { color: var(--accent); border-color: currentColor; }
+.guide-tabs a:hover, .guide-tabs [aria-current] {
+    color: var(--accent);
+    border-color: currentColor;
+    background: linear-gradient(transparent, var(--tint));
+}
 .sr-only {
     position: absolute;
     width: 1px;
@@ -4152,7 +4109,7 @@ header .theme-toggle i { margin: 0; }
     left: .9rem;
     top: 50%;
     transform: translateY(-50%);
-    color: var(--subtle);
+    color: var(--accent);
 }
 .buff-search input, #pokemon-sort, .buff-filters button, .buff-empty button {
     font: 500 .92rem 'Roboto', sans-serif;
@@ -4179,7 +4136,7 @@ header .theme-toggle i { margin: 0; }
     border-color: transparent;
 }
 .buff-filters button:hover, .buff-empty button:hover { color: var(--accent); }
-.buff-filters [aria-pressed="true"] { background: var(--tint); color: var(--accent); }
+.buff-filters button[aria-pressed="true"] { background: var(--accent); color: var(--page); }
 .buff-results:not(:empty) { color: var(--subtle); margin: -.6rem 0 .9rem; font-size: .9rem; }
 .buff-empty { text-align: center; padding: 3rem 0; }
 .buff-empty button { margin-top: 1rem; }
@@ -4212,7 +4169,7 @@ header .theme-toggle i { margin: 0; }
 .guide-content h2 {
     font-size: 1.4rem;
     line-height: 1.2;
-    color: var(--ink) !important;
+    color: var(--heading) !important;
 }
 .species-card .buff-heading {
     justify-content: start;
@@ -4363,14 +4320,10 @@ header .theme-toggle i { margin: 0; }
     border-bottom-width: 3px;
     border-radius: 5px;
     padding: .25rem .4rem;
-    background: var(--ink);
-    color: var(--surface);
+    background: var(--heading);
+    color: var(--page);
     text-align: center;
     font: 400 .94rem/1 'Tiny5', monospace;
-}
-.save-note {
-    border-left: 3px solid var(--arrow);
-    padding-inline-start: .8rem;
 }
 .guide-content summary {
     display: flex;
@@ -4425,8 +4378,10 @@ header .theme-toggle i { margin: 0; }
 .team-category-card { min-height: 0; }
 .teams-back-link { margin-bottom: .65rem; }
 .leader-team-badge-label { flex-wrap: wrap; }
-.light-mode :is(.team-category-card, .leader-team-card, .credits-content, .story, .screenshots, .modal) :is(h2,h3,h4),
-.light-mode :is(.qol-teaser, .buffs-teaser) h2 a { color: var(--ink) !important; }
+:is(.team-category-card, .leader-team-card, .credits-content, .story, .screenshots, .team-section) h2,
+:is(.qol-teaser, .buffs-teaser) h2 a { color: var(--heading) !important; }
+:is(.qol-teaser, .buffs-teaser) h2 a:hover { color: var(--accent) !important; }
+.light-mode :is(.credits-content, .modal) :is(h2,h3,h4) { color: var(--ink) !important; }
 .light-mode :is(.credits-list, .credits-section p, .leader-team-badge-label, .spoiler-question,
     .tips-modal-description, .team-badge, .team-selection-label, .team-mode-button) { color: var(--subtle); }
 .light-mode :is(.leader-team-card-cta, .team-category-cta, .leader-team-reward, .credits-section a,
