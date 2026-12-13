@@ -64,7 +64,7 @@ window.HLW_TIERS = {
             {"name": "Probopass", "types": ["Steel", "Psychic"], "sprite": "images/wishdex/45.png?v=a3ed228154d4", "note": "It can take a special hit, set Stealth Rock and bring a teammate in safely with a slow Volt Switch. It rarely wins a damage race on its own."},
             {"name": "Swalot", "types": ["Fire"], "sprite": "images/wishdex/47.png?v=d8b636cf52e6", "note": "Yawn can force a switch and give it a free Fiery Dance. It needs a little time to get going, especially against faster special attackers."},
             {"name": "Magcargo", "types": ["Poison", "Rock"], "sprite": "images/wishdex/54.png?v=67cf31a4915c", "note": "Earth Eater turns a Ground attack into free healing. Even after Shell Smash, base 30 Speed means it still needs help against fast teams."},
-            {"name": "Luvdisc", "types": ["Water", "Dark"], "sprite": "images/wishdex/91.png?v=ce4f2fb48fbe", "note": "Prankster lets it use Nasty Plot before taking a hit. Bring it in on a move it resists, because 43 HP leaves very little room for error."}
+            {"name": "Luvdisc", "types": ["Water", "Dark"], "sprite": "images/wishdex/91.png?v=ce4f2fb48fbe", "note": "Prankster gives Taunt and Swagger priority. Use Taunt to stop faster foes from setting up. Against a special attacker, try Swagger to confuse it, then turn the Attack boost against it with Foul Play."}
         ],
     },
     'buffed': {
