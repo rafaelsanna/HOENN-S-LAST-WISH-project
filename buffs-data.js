@@ -927,6 +927,7 @@ window.HLW_BUFFS = {
             ],
             "summary": "Refrigerate turns Normal-type moves into Ice-type moves.",
             "moves": [
+                [43, "Rapid Spin"],
                 [44, "Body Slam"],
                 [48, "Hyper Voice"],
                 [60, "Double-Edge"],

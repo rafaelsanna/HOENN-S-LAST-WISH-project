@@ -6502,6 +6502,10 @@ window.WISHDEX_DATA = [
         "move": "Pound"
       },
       {
+        "level": 1,
+        "move": "Helping Hand"
+      },
+      {
         "level": 4,
         "move": "Astonish"
       },
@@ -6518,8 +6522,16 @@ window.WISHDEX_DATA = [
         "move": "Snarl"
       },
       {
+        "level": 15,
+        "move": "Work Up"
+      },
+      {
         "level": 16,
         "move": "Ice Ball"
+      },
+      {
+        "level": 18,
+        "move": "Headbutt"
       },
       {
         "level": 19,
@@ -6530,8 +6542,16 @@ window.WISHDEX_DATA = [
         "move": "Fake Tears"
       },
       {
+        "level": 24,
+        "move": "Round"
+      },
+      {
         "level": 26,
         "move": "Ice Punch"
+      },
+      {
+        "level": 28,
+        "move": "Dizzy Punch"
       },
       {
         "level": 30,
@@ -6606,6 +6626,10 @@ window.WISHDEX_DATA = [
         "move": "Ice Hammer"
       },
       {
+        "level": 0,
+        "move": "Fake Out"
+      },
+      {
         "level": 1,
         "move": "Powder Snow"
       },
@@ -6626,6 +6650,14 @@ window.WISHDEX_DATA = [
         "move": "Icy Wind"
       },
       {
+        "level": 1,
+        "move": "Helping Hand"
+      },
+      {
+        "level": 1,
+        "move": "Pursuit"
+      },
+      {
         "level": 10,
         "move": "Mist"
       },
@@ -6634,8 +6666,16 @@ window.WISHDEX_DATA = [
         "move": "Snarl"
       },
       {
+        "level": 15,
+        "move": "Work Up"
+      },
+      {
         "level": 16,
         "move": "Ice Ball"
+      },
+      {
+        "level": 18,
+        "move": "Headbutt"
       },
       {
         "level": 19,
@@ -6646,24 +6686,52 @@ window.WISHDEX_DATA = [
         "move": "Fake Tears"
       },
       {
+        "level": 24,
+        "move": "Round"
+      },
+      {
         "level": 26,
         "move": "Ice Punch"
+      },
+      {
+        "level": 28,
+        "move": "Dizzy Punch"
       },
       {
         "level": 30,
         "move": "Hail"
       },
       {
+        "level": 33,
+        "move": "Body Slam"
+      },
+      {
         "level": 35,
         "move": "Knock Off"
+      },
+      {
+        "level": 37,
+        "move": "Follow Me"
       },
       {
         "level": 38,
         "move": "Avalanche"
       },
       {
+        "level": 41,
+        "move": "Hyper Voice"
+      },
+      {
+        "level": 43,
+        "move": "Rapid Spin"
+      },
+      {
         "level": 44,
         "move": "Taunt"
+      },
+      {
+        "level": 47,
+        "move": "Double-Edge"
       },
       {
         "level": 49,
@@ -6678,8 +6746,8 @@ window.WISHDEX_DATA = [
         "move": "Icicle Crash"
       },
       {
-        "level": 58,
-        "move": "Destiny Bond"
+        "level": 56,
+        "move": "Self-Destruct"
       },
       {
         "level": 58,
@@ -6690,8 +6758,16 @@ window.WISHDEX_DATA = [
         "move": "Ice Beam"
       },
       {
+        "level": 62,
+        "move": "Belly Drum"
+      },
+      {
         "level": 65,
         "move": "Blizzard"
+      },
+      {
+        "level": 75,
+        "move": "Explosion"
       }
     ],
     "hp": 85,
