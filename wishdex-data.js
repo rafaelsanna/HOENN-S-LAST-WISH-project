@@ -2894,10 +2894,10 @@ window.WISHDEX_DATA = [
       }
     ],
     "hp": 85,
-    "attack": 90,
+    "attack": 115,
     "defense": 80,
-    "speed": 130,
-    "spAttack": 70,
+    "speed": 115,
+    "spAttack": 60,
     "spDefense": 80
   },
   {
