@@ -197,6 +197,7 @@
         render();
         search.focus();
     });
+    categories['pokemon-buffs'].query = new URLSearchParams(location.search).get('pokemon') || '';
     window.addEventListener('hashchange', selectCategory);
     selectCategory();
 }());

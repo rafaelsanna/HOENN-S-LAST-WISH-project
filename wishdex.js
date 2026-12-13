@@ -176,6 +176,11 @@
             card.addEventListener('focus', showFrame);
             card.addEventListener('blur', showNormal);
         });
+        const selected = pokemonByName.get(new URLSearchParams(location.search).get('pokemon'));
+        if (selected) {
+            const card = document.querySelector('.pokemon-card[data-pokemon-id="' + selected.id + '"]');
+            openModal(selected.id, card);
+        }
         previousButton.addEventListener('click', function () { navigate(-1); });
         nextButton.addEventListener('click', function () { navigate(1); });
         modalBody.addEventListener('click', function (event) {

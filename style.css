@@ -3751,6 +3751,7 @@ header nav {
 }
 
 .buffs-teaser .qol-teaser-link {
+    margin-inline: .75rem;
     color: #d3a7e2;
 }
 
@@ -3813,8 +3814,8 @@ html {
     outline-offset: 3px;
 }
 header { height: var(--header-height); }
-header nav { max-width: 1360px; }
-@media (min-width: 1011px) {
+header nav { max-width: 1400px; }
+@media (min-width: 1101px) {
     /* Equal outer tracks keep Jirachi and Celebi aligned with the page title. */
     header nav {
         display: grid;
@@ -3831,7 +3832,8 @@ header nav { max-width: 1360px; }
 }
 .nav-menu .header-animated { width: 100px; }
 .nav-menu .animated-header-img { height: 88px; }
-.nav-menu .nav-links { gap: clamp(12px, 8vw - 85px, 24px); }
+.nav-menu .nav-links { gap: 22px; }
+.nav-menu .nav-links-left { gap: 16px; }
 .nav-menu .nav-links a {
     letter-spacing: .01em;
     text-shadow: none;
@@ -3859,22 +3861,23 @@ header .theme-toggle {
 }
 header .theme-toggle:hover { border-color: var(--accent); }
 header .theme-toggle i { margin: 0; }
-@media (min-width: 901px) and (max-width: 1230px) {
+@media (min-width: 901px) and (max-width: 1379px) {
     header nav {
         padding-inline: 14px;
         gap: 10px;
         grid-template-columns: 84px minmax(0, 1fr) 84px;
     }
-    .nav-menu { gap: 8px; }
+    .nav-menu { gap: 10px; }
     .nav-menu .header-animated { width: 72px; }
     .nav-menu .animated-header-img { height: 74px; }
-    .nav-menu .nav-links { gap: 12px; }
-    .nav-menu .nav-links a { font-size: .91rem; }
+    .nav-menu .nav-links { gap: clamp(12px, 2vw - 11px, 16px); }
+    .nav-menu .nav-links a { font-size: clamp(.91rem, 1.24vw, 1rem); }
     .logo-img { height: 46px; }
 }
-@media (max-width: 1010px) and (min-width: 901px) {
-    .nav-menu { grid-template-columns: auto auto; gap: 12px; }
+@media (max-width: 1100px) and (min-width: 901px) {
+    .nav-menu { grid-template-columns: auto auto; gap: 12px; justify-content: center; }
     .nav-menu .header-animated { display: none; }
+    .nav-menu .nav-links { gap: clamp(9px, 5vw - 36px, 12px); }
     .nav-menu .nav-links a { font-size: .85rem; }
 }
 @media (max-width: 900px) {
@@ -3897,7 +3900,7 @@ header .theme-toggle i { margin: 0; }
     padding-bottom: 4rem;
     background: none;
 }
-.guide-page:has(.buff-grid) {
+.guide-page:has(.buff-grid), .tier-page {
     background:
         radial-gradient(ellipse 30% 23rem at 12% 7rem, rgb(74 144 226 / 14%), transparent),
         radial-gradient(ellipse 30% 23rem at 88% 7rem, rgb(196 134 220 / 11%), transparent);

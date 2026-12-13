@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tier List - Pokémon: Hoenn's Last Wish</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="style.css?v=tiers-1">
+    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;600;700&family=Tiny5&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="tier-list.css?v=1">
+    <meta name="description" content="Our Hard Mode tier lists for Wish Forms and buffed Pokémon in Hoenn’s Last Wish.">
+</head>
+<body>
+    <header>
+        <nav aria-label="Main">
+            <a href="index.html" class="logo-link">
+                <img src="images/logo.png" alt="Pokémon: Hoenn's Last Wish" class="logo-img">
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-controls="nav-links" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <div class="nav-menu" id="nav-links">
+                <ul class="nav-links nav-links-left">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#screenshots">Screenshots</a></li>
+                    <li><a href="quality-of-life.html#faq">FAQ</a></li>
+                    <li><a href="credits.html">Credits</a></li>
+                    <li><a href="https://docs.google.com/spreadsheets/d/1m-Odz6r7YLsyuA7sznMbcbzC6AvCG2SNT5GG7vP1MRg/edit?gid=1605379588#gid=1605379588" target="_blank" rel="noopener noreferrer">Documentation</a></li>
+                    <li><a href="index.html#applypatch">Download</a></li>
+                </ul>
+
+                <a href="index.html" class="header-animated" aria-label="Back to Home">
+                    <img src="images/jirachi-celebi00.png" alt="Jirachi &amp; Celebi" class="animated-header-img"
+                         data-normal="images/jirachi-celebi00.png" data-hover="images/jirachi-celebi01.png">
+                </a>
+
+                <ul class="nav-links nav-links-right">
+                    <li><a href="wishdex.html">WishDex</a></li>
+                    <li><a href="teams.html">Trainer Teams</a></li>
+                    <li><a href="quality-of-life.html">Quality of Life</a></li>
+                    <li><a href="buffs.html">Buffs</a></li>
+                    <li><a href="tier-list.html" class="active" aria-current="page">Tier List</a></li>
+                </ul>
+            </div>
+            <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to light mode"><i class="fas fa-sun" aria-hidden="true"></i></button>
+        </nav>
+    </header>
+
+    <main class="guide-page tier-page">
+        <div class="page-heading">
+            <h1>Tier List</h1>
+            <p class="team-intro">We rank Pokémon solely on how they perform in <strong>Hard Mode</strong> singles and doubles.</p>
+            <p class="wish-note">We love all our Wish Forms equally, and our artists nailed every sprite. We balanced every form to be viable on Hard, including those in C tier. In <strong>Casual Mode</strong>, you can comfortably win any battle with any Wish Form.</p>
+            <p class="edit-intro" hidden>Drag a Pokémon to a tier or tap it to choose one. Save your PNG and post it in <a href="https://discord.gg/QQCzYaaBpk" target="_blank" rel="noopener noreferrer"><i class="fab fa-discord" aria-hidden="true"></i> #tier-list on Discord</a>.</p>
+        </div>
+
+        <div class="guide-content">
+            <div class="tier-tools">
+                <nav class="guide-tabs" aria-label="Tier lists">
+                    <a id="wish-forms" href="#wish-forms">Wish Forms</a>
+                    <a id="buffed" href="#buffed">Buffed Pokémon</a>
+                </nav>
+                <label class="buff-search">
+                    <i class="fas fa-search" aria-hidden="true"></i>
+                    <input id="tier-search" type="search" placeholder="Name or type" aria-label="Find a Pokémon by name or type" autocomplete="off">
+                </label>
+                <div class="tier-actions">
+                    <button class="edit-list" type="button"><i class="fas fa-pen" aria-hidden="true"></i> <span>Make your own</span></button>
+                    <button class="save-list" type="button" title="Save the full list as a PNG"><i class="fas fa-download" aria-hidden="true"></i> Save PNG</button>
+                </div>
+            </div>
+            <p class="tier-hint">Select a Pokémon to see why we placed it here.</p>
+            <div class="edit-options" hidden>
+                <span class="draft-status">Changes are saved in this browser.</span>
+                <button class="undo-edit" type="button" disabled>Undo</button>
+                <button class="reset-list" type="button">Reset list</button>
+            </div>
+            <p class="tier-feedback" role="status"></p>
+            <div class="tier-board"></div>
+            <p class="tier-footnote"></p>
+            <noscript>Turn on JavaScript to view the tier lists.</noscript>
+        </div>
+    </main>
+
+    <dialog id="tier-details" aria-labelledby="pick-name" aria-describedby="pick-note">
+        <button type="button" class="close-pick" aria-label="Close" autofocus>&times;</button>
+        <div class="pick-heading">
+            <img alt="" width="96" height="96">
+            <div>
+                <span class="pick-rank"></span>
+                <h2 id="pick-name"></h2>
+                <p class="pick-types"></p>
+            </div>
+        </div>
+        <p id="pick-note"></p>
+        <a class="pick-link"></a>
+        <div class="tier-choices" role="group" aria-label="Move to tier" hidden></div>
+    </dialog>
+
+    <footer>
+        <div class="container">
+            <a href="https://www.behance.net/rafaelsanna" target="_blank" rel="noopener noreferrer" class="footer-logo-link">
+                <img src="images/rs-logo.png" alt="RS - Rafael Sanna Graphics" class="footer-logo">
+            </a>
+            <p>Made by Rafael Sanna</p>
+            <nav class="footer-links" aria-label="Footer">
+                <a class="footer-faq" href="quality-of-life.html#faq">FAQ</a>
+                <a href="credits.html">Credits</a>
+            </nav>
+            <p class="footer-copyright">This is a non-profit fan project. Pokémon is © Nintendo/Creatures Inc./GAME FREAK Inc.</p>
+        </div>
+    </footer>
+
+    <script src="script.js?v=guide-1"></script>
+    <script src="tier-data.js?v=1"></script>
+    <script src="tier-list.js?v=1"></script>
+</body>
+</html>
