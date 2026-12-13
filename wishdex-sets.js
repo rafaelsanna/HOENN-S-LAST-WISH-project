@@ -26,7 +26,7 @@ window.WISHDEX_SETS = {
         Bellossom: ["Quiver Dance", "Sludge Bomb", "Moonblast", "Giga Drain"],
         Zubat: ["Poison Fang", "Metal Claw", "Astonish", "Supersonic"],
         Golbat: ["Poison Fang", "Steel Wing", "Wing Attack", "Screech"],
-        Crobat: ["Poison Jab", "Slash", "U-turn", "Taunt"],
+        Crobat: ["Poison Jab", "Iron Head", "U-turn", "Taunt"],
         Hoppip: ["Fairy Wind", "Covet", "Double Hit", "Tail Whip"],
         Skiploom: ["Ice Punch", "Ice Shard", "Acrobatics", "Fairy Wind"],
         Jumpluff: ["Play Rough", "Icicle Crash", "Ice Shard", "U-turn"],

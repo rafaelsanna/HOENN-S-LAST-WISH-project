@@ -2608,6 +2608,10 @@ window.WISHDEX_DATA = [
         "move": "Mean Look"
       },
       {
+        "level": 12,
+        "move": "Metal Sound"
+      },
+      {
         "level": 15,
         "move": "Poison Fang"
       },
@@ -2626,6 +2630,10 @@ window.WISHDEX_DATA = [
       {
         "level": 25,
         "move": "Air Cutter"
+      },
+      {
+        "level": 28,
+        "move": "Iron Defense"
       },
       {
         "level": 30,
@@ -2725,6 +2733,10 @@ window.WISHDEX_DATA = [
         "move": "Mean Look"
       },
       {
+        "level": 12,
+        "move": "Metal Sound"
+      },
+      {
         "level": 15,
         "move": "Poison Fang"
       },
@@ -2743,6 +2755,10 @@ window.WISHDEX_DATA = [
       {
         "level": 27,
         "move": "Air Cutter"
+      },
+      {
+        "level": 31,
+        "move": "Iron Defense"
       },
       {
         "level": 34,
@@ -2782,10 +2798,10 @@ window.WISHDEX_DATA = [
       }
     ],
     "hp": 75,
-    "attack": 80,
-    "defense": 70,
-    "speed": 90,
-    "spAttack": 65,
+    "attack": 100,
+    "defense": 80,
+    "speed": 75,
+    "spAttack": 50,
     "spDefense": 75
   },
   {
@@ -2822,6 +2838,10 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 1,
+        "move": "Steel Wing"
+      },
+      {
+        "level": 1,
         "move": "Tailwind"
       },
       {
@@ -2849,8 +2869,16 @@ window.WISHDEX_DATA = [
         "move": "Mean Look"
       },
       {
+        "level": 12,
+        "move": "Metal Sound"
+      },
+      {
         "level": 15,
         "move": "Poison Fang"
+      },
+      {
+        "level": 17,
+        "move": "Metal Claw"
       },
       {
         "level": 20,
@@ -2865,6 +2893,10 @@ window.WISHDEX_DATA = [
         "move": "Air Cutter"
       },
       {
+        "level": 31,
+        "move": "Iron Defense"
+      },
+      {
         "level": 34,
         "move": "Bite"
       },
@@ -2873,8 +2905,16 @@ window.WISHDEX_DATA = [
         "move": "Haze"
       },
       {
+        "level": 43,
+        "move": "Iron Head"
+      },
+      {
         "level": 48,
         "move": "Venoshock"
+      },
+      {
+        "level": 50,
+        "move": "Iron Tail"
       },
       {
         "level": 55,
