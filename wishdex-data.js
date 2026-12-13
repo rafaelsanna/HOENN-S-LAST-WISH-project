@@ -2661,7 +2661,7 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 40,
-        "move": "Venoshock"
+        "move": "Anchor Shot"
       },
       {
         "level": 43,
@@ -2802,7 +2802,7 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 48,
-        "move": "Venoshock"
+        "move": "Anchor Shot"
       },
       {
         "level": 50,
@@ -2860,10 +2860,6 @@ window.WISHDEX_DATA = [
     "description": "Its four steel wings let it fly silently through caverns and moonlit skies. It hunts at incredible speed, striking foes with poison-coated steel fangs.",
     "evolutions": [],
     "moveset": [
-      {
-        "level": 0,
-        "move": "Anchor Shot"
-      },
       {
         "level": 0,
         "move": "Cross Poison"
@@ -2962,7 +2958,7 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 48,
-        "move": "Venoshock"
+        "move": "Anchor Shot"
       },
       {
         "level": 50,
