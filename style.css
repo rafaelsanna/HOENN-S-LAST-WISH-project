@@ -21,49 +21,43 @@
 body {
     font-family: 'Roboto', sans-serif;
     line-height: 1.6;
-    --page: #231f2d;
-    --surface: #312c3c;
-    --raised: #3d354d;
-    --edge: #574b69;
-    --ink: #f8f5ff;
-    --subtle: #cec5df;
-    --heading: #eee1ff;
-    --accent: #deb1ff;
-    --tint: #503966;
+    --page: #242424;
+    --surface: #303030;
+    --raised: #363636;
+    --edge: #4b4b4b;
+    --ink: #ededed;
+    --subtle: #c5c5c8;
+    --heading: #fff;
+    --accent: #d3a7e2;
+    --accent-edge: #c486dc;
+    --tint: rgb(196 134 220 / 13%);
     --positive: #8cdcb1;
     --negative: #ffa398;
     --arrow: #f2c862;
-    --rule: rgb(211 184 255 / 16%);
-    --bar: rgb(40 34 57 / 85%);
-    --dusk: #393155;
-    --periwinkle: rgb(101 123 240 / 24%);
-    --lilac: rgb(209 121 240 / 21%);
+    --rule: rgb(255 255 255 / 11%);
+    --bar: rgb(33 37 45 / 87%);
+    --shade: rgb(42 30 55 / 72%);
     color: var(--ink);
-    background:
-        radial-gradient(ellipse 55% 30rem at 8% 4rem, var(--periwinkle), transparent),
-        radial-gradient(ellipse 55% 30rem at 92% 4rem, var(--lilac), transparent),
-        linear-gradient(var(--dusk), transparent 38rem),
-        var(--page);
+    background: linear-gradient(var(--shade), transparent 26rem), var(--page);
 }
 
 body.light-mode {
-    --page: #f6f3fc;
+    --page: #f8f9fa;
     --surface: #fff;
-    --raised: #f4edff;
-    --edge: #d9cce9;
-    --ink: #2c233a;
-    --subtle: #5b506e;
-    --heading: #492c70;
-    --accent: #713593;
-    --tint: #ead9fc;
+    --raised: #f4f5f7;
+    --edge: #d9dce2;
+    --ink: #252a35;
+    --subtle: #545a67;
+    --heading: #202532;
+    --accent: #753f94;
+    --accent-edge: #9b59b6;
+    --tint: rgb(155 89 182 / 9%);
     --positive: #146941;
     --negative: #ac332b;
     --arrow: #965800;
-    --rule: rgb(81 45 117 / 14%);
-    --bar: rgb(250 246 255 / 91%);
-    --dusk: #efe6ff;
-    --periwinkle: rgb(148 159 253 / 26%);
-    --lilac: rgb(232 150 239 / 24%);
+    --rule: rgb(38 44 66 / 12%);
+    --bar: rgb(255 255 255 / 92%);
+    --shade: rgb(155 89 182 / 6%);
 }
 
 #kofi-floating-btn {
@@ -73,7 +67,17 @@ body.light-mode {
     z-index: 900;
 }
 
+a {
+    font-weight: 700;
+    text-decoration: none;
+}
+.team-card-link, .team-category-card { font-weight: inherit; }
+
 /* ===== ROM PATCHER (DARK THEME OVERRIDE) ===== */
+#applypatch #rom-patcher-powered a {
+    text-decoration: none;
+    opacity: 1;
+}
 #rom-patcher-container {
     background-color: #2d2d2d !important;
     color: #e0e0e0 !important;
@@ -951,10 +955,6 @@ header nav {
     margin-bottom: 0.5rem;
 }
 
-.installation-guide-content a {
-    color: #7ec8e3;
-}
-
 .guide-link {
     display: inline-block;
     margin-top: 0.35rem;
@@ -969,191 +969,93 @@ header nav {
 
 .team-section h2 {
     font-size: 2.5rem;
-    margin-bottom: 3rem;
-    color: #ffffff !important;
+    margin: 0 0 .75rem;
 }
 
+.team-section .container {
+    display: grid;
+    gap: 1.5rem;
+    max-width: 1040px;
+}
 .team-row {
-    width: 100%;
-    margin: 0 auto 3rem;
-}
-
-.team-lead-row {
     display: grid;
+    gap: inherit;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 2rem;
-    max-width: 900px;
 }
-
-.team-row.grid-3 {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 2rem;
-    max-width: 900px;
-}
-
-.team-member.large {
-    width: 100%;
-    max-width: 400px;
-    padding: 2.5rem 2rem;
-    background: var(--raised);
-    border-radius: 10px;
-    border: 2px solid var(--edge);
-    transition: transform 0.3s ease, border-color 0.3s ease;
-    text-align: center;
-    margin: 0 auto;
-}
-
-.team-member.large:hover {
-    transform: translateY(-5px);
-    border-color: var(--pokemon-purple);
-}
-
-.team-member.large h3 {
-    color: var(--accent) !important;
-    font-size: 1.8rem;
-    margin-bottom: 1rem;
-    font-weight: 600;
-    text-align: center;
-}
-
-.team-member.large p {
-    color: #cccccc !important;
-    font-size: 1.1rem;
-    line-height: 1.5;
-    margin: 0;
-    text-align: center;
-}
-
-.team-row.grid-4 {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 2rem;
-    max-width: 1000px;
-    margin: 0 auto 3rem auto;
-}
-
-.team-row.grid-4:last-child {
-    margin-bottom: 0;
-}
-
-.team-lead-row .team-card-link,
-.team-row.grid-3 .team-card-link,
-.team-row.grid-4 .team-card-link {
-    min-width: 0;
-}
-
+.team-row.grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.team-row.grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .team-member {
-    background: var(--raised);
-    padding: 2rem 1.5rem;
-    border-radius: 10px;
-    border: 2px solid var(--edge);
-    transition: transform 0.3s ease, border-color 0.3s ease;
-    width: 100%;
+    display: grid;
+    align-content: start;
+    gap: .6rem;
+    padding: 1.8rem 1rem;
     height: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    text-align: center;
+    background: var(--surface);
+    border: 1px solid var(--edge);
+    border-radius: 12px;
+    overflow-wrap: anywhere;
 }
-
-.team-member:hover {
-    transform: translateY(-5px);
-    border-color: var(--pokemon-purple);
-}
-
+.team-member.large { padding: 2rem 1rem; }
 .team-member h3 {
     color: var(--accent) !important;
     font-size: 1.3rem;
-    margin-bottom: 0.8rem;
-    font-weight: 600;
-    text-align: center;
+    line-height: 1.2;
 }
-
+.team-member.large h3 { font-size: 1.65rem; }
 .team-member p {
-    color: #cccccc !important;
-    font-size: 0.95rem;
+    color: var(--subtle);
+    font-size: .95rem;
     line-height: 1.5;
-    margin: 0;
-    text-align: center;
 }
-
-.team-card-link {
-    text-decoration: none;
-    display: block;
-    width: 100%;
-    height: 100%;
-    cursor: pointer;
-}
-
-.team-card-link[data-no-link="true"] {
-    cursor: default;
-}
-
-.team-card-link:hover .team-member,
-.team-card-link:hover .team-member.large {
-    transform: translateY(-5px);
-    border-color: var(--pokemon-purple);
+.team-card-link:is(:hover, :focus-visible) .team-member {
+    border-color: var(--accent-edge);
 }
 
 /* ===== FOOTER ===== */
 footer {
-    background: #1e192a;
-    color: white;
+    background: #1a1a1a;
     text-align: center;
     padding: 2rem 0;
     border-top: 1px solid #333;
+    font-size: .9rem;
 }
-
-.footer-logo-link {
-    display: inline-block;
-    margin-bottom: 1rem;
-    transition: transform 0.3s ease;
+footer .container {
+    display: grid;
+    justify-items: center;
+    gap: .6rem;
 }
-
-.footer-logo-link:hover {
-    transform: scale(1.05);
-}
-
 .footer-logo {
+    display: block;
     height: 60px;
     width: auto;
-    border-radius: 5px;
 }
-
-footer p {
-    color: #cccccc !important;
-    margin-bottom: 1rem;
-    font-size: 0.9rem;
+.footer-logo-link:hover { filter: brightness(1.2); }
+.footer-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    position: relative;
 }
-
-.footer-credits {
-    display: flex;
-    flex-direction: column;
+.footer-links::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 30%;
+    height: 40%;
+    width: 1px;
+    background: #555;
+}
+.footer-links a {
+    display: grid;
     align-items: center;
-    gap: 0.5rem;
-    margin: 1rem 0;
+    min-height: 44px;
+    padding-inline: 1.1rem;
+    color: #d3a7e2;
 }
-
-.footer-credits .credits-btn {
-    display: inline-block;
-    padding: 8px 20px;
-    background: var(--pokemon-green) !important;
-    color: white;
-    text-decoration: none;
-    border-radius: 5px;
-    transition: background 0.3s;
-    font-size: 0.9rem;
-}
-
-.footer-credits .credits-btn:hover {
-    background: #219653 !important;
-}
-
+.footer-links a:hover { color: white; }
 .footer-copyright {
-    font-size: 0.8rem;
-    opacity: 0.8;
-    margin-top: 1rem;
+    font-size: .82rem;
+    color: #b7b7b7;
+    text-wrap: balance;
 }
 
 /* ===== LIGHT MODE ===== */
@@ -1216,23 +1118,6 @@ body.light-mode .patch-panel-title,
 body.light-mode .installation-accordion > summary {
     color: #ffffff;
     background: rgba(255, 255, 255, 0.08);
-}
-
-body.light-mode .team-member,
-body.light-mode .team-member.large {
-    background: #ffffff;
-    border: 2px solid #e9ecef;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-}
-
-body.light-mode .team-member p,
-body.light-mode .team-member.large p {
-    color: #2c3e50 !important;
-}
-
-body.light-mode .team-card-link:hover .team-member,
-body.light-mode .team-card-link:hover .team-member.large {
-    border-color: var(--pokemon-purple);
 }
 
 body.light-mode .download-btn.hackdex-download {
@@ -1402,42 +1287,7 @@ body.light-mode .download-btn.hackdex-download {
         padding: 3rem 0;
     }
     
-    .team-section h2 {
-        font-size: 2rem;
-        margin-bottom: 2rem;
-    }
-    
-    .team-founder {
-        margin-bottom: 2rem;
-    }
-    
-    .team-member.large {
-        max-width: 300px;
-        padding: 1.8rem 1.2rem;
-    }
-    
-    .team-member.large h3 {
-        font-size: 1.4rem;
-    }
-    
-    .team-row.grid-4 {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 1rem;
-        padding: 0 0.5rem;
-        margin-bottom: 1rem;
-    }
-    
-    .team-member {
-        padding: 1.2rem 0.8rem;
-    }
-    
-    .team-member h3 {
-        font-size: 1.1rem;
-    }
-    
-    .team-member p {
-        font-size: 0.85rem;
-    }
+    .team-section h2 { font-size: 2rem; }
     
     .story, .qol-teaser, .screenshots, .download {
         padding: 2.5rem 0 !important;
@@ -1541,15 +1391,6 @@ body.light-mode .download-btn.hackdex-download {
     
     .download-btn, .download-btn.hackdex-download img {
         max-width: 220px;
-    }
-    
-    .team-row.grid-4 {
-        grid-template-columns: 1fr;
-        gap: 0.8rem;
-    }
-    
-    .team-member.large {
-        max-width: 280px;
     }
     
     body > section h2 {
@@ -3730,16 +3571,6 @@ header nav {
     margin-bottom: 1.25rem;
 }
 
-.credits-meta a,
-.credits-section a {
-    color: #c486dc;
-}
-
-.credits-meta a:hover,
-.credits-section a:hover {
-    color: #ffffff;
-}
-
 .credits-list {
     display: grid;
     gap: 0.45rem 1.5rem;
@@ -3782,38 +3613,18 @@ header nav {
 }
 
 @media (max-width: 900px) {
-    .team-lead-row,
-    .team-row.grid-3,
-    .team-row.grid-4 {
-        width: calc(100% - 2rem);
-    }
+    .team-section .container { gap: 1rem; }
+    .team-row.grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .team-member, .team-member.large { padding: 1.25rem .75rem; }
+    .team-member h3 { font-size: 1.18rem; }
+    .team-member.large h3 { font-size: 1.4rem; }
 }
-
-@media (max-width: 768px) {
-    .team-lead-row {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 1rem;
-    }
-
-    .team-row.grid-3,
-    .team-row.grid-4 {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 1rem;
-        margin-bottom: 1rem;
-    }
-
-    .team-member.large {
-        max-width: none;
-        padding: 2rem 1rem;
-    }
+@media (max-width: 640px) {
+    .team-row.grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .team-row.grid-3 > :last-child { grid-column: 1 / -1; }
 }
-
 @media (max-width: 480px) {
-    .team-lead-row,
-    .team-row.grid-3,
-    .team-row.grid-4 {
-        grid-template-columns: 1fr;
-    }
+    .team-row, .team-row.grid-3, .team-row.grid-4 { grid-template-columns: 1fr; }
 }
 
 /* Buffs home entry */
@@ -3958,10 +3769,24 @@ html {
 }
 header { height: var(--header-height); }
 header nav { max-width: 1360px; }
-.nav-menu { grid-template-columns: auto 100px auto; }
+@media (min-width: 1011px) {
+    /* Equal outer tracks keep Jirachi and Celebi aligned with the page title. */
+    header nav {
+        display: grid;
+        grid-template-columns: 110px minmax(0, 1fr) 110px;
+        grid-template-rows: minmax(0, 1fr);
+    }
+    header .theme-toggle { justify-self: end; }
+    .nav-menu {
+        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+        grid-template-rows: minmax(0, 1fr);
+    }
+    .nav-menu .nav-links { width: max-content; }
+    .nav-links-left { justify-self: end; }
+}
 .nav-menu .header-animated { width: 100px; }
 .nav-menu .animated-header-img { height: 88px; }
-.nav-menu .nav-links { gap: clamp(12px, 1.5vw, 24px); }
+.nav-menu .nav-links { gap: clamp(12px, 8vw - 85px, 24px); }
 .nav-menu .nav-links a {
     letter-spacing: .01em;
     text-shadow: none;
@@ -3969,9 +3794,7 @@ header nav { max-width: 1360px; }
 .nav-menu .nav-links a:is(.active, :hover),
 body.light-mode .nav-menu .nav-links a:is(.active, :hover) {
     color: var(--accent);
-    text-decoration: underline;
-    text-underline-offset: 7px;
-    text-decoration-thickness: 2px;
+    font-weight: 700;
 }
 header .theme-toggle {
     position: static;
@@ -3992,8 +3815,12 @@ header .theme-toggle {
 header .theme-toggle:hover { border-color: var(--accent); }
 header .theme-toggle i { margin: 0; }
 @media (min-width: 901px) and (max-width: 1230px) {
-    header nav { padding-inline: 14px; gap: 10px; }
-    .nav-menu { grid-template-columns: auto 72px auto; gap: 8px; }
+    header nav {
+        padding-inline: 14px;
+        gap: 10px;
+        grid-template-columns: 84px minmax(0, 1fr) 84px;
+    }
+    .nav-menu { gap: 8px; }
     .nav-menu .header-animated { width: 72px; }
     .nav-menu .animated-header-img { height: 74px; }
     .nav-menu .nav-links { gap: 12px; }
@@ -4025,6 +3852,11 @@ header .theme-toggle i { margin: 0; }
     padding-bottom: 4rem;
     background: none;
 }
+.guide-page:has(.buff-grid) {
+    background:
+        radial-gradient(ellipse 30% 23rem at 12% 7rem, rgb(74 144 226 / 14%), transparent),
+        radial-gradient(ellipse 30% 23rem at 88% 7rem, rgb(196 134 220 / 11%), transparent);
+}
 .page-heading {
     padding: calc(var(--header-height) + 2.3rem) 1rem 1.8rem;
     text-align: center;
@@ -4034,20 +3866,23 @@ header .theme-toggle i { margin: 0; }
     line-height: 1.1;
     margin: 0;
     color: var(--heading) !important;
-    text-shadow: 0 3px var(--tint);
 }
 .page-heading p {
+    text-wrap: balance;
     margin: .65rem auto 0;
     max-width: 65ch;
     color: var(--subtle);
     font-size: 1rem;
     line-height: 1.5;
 }
-.page-heading a, .guide-content a:not(.guide-tabs a), .footer-faq {
+.page-heading a, .guide-content a:not(.guide-tabs a), .credits-section a {
     color: var(--accent);
-    text-underline-offset: 3px;
 }
-.footer-faq { display: inline-block; margin: 0 .75rem 1rem; color: #dbb7fa; }
+.page-heading a:hover, .guide-content a:not(.guide-tabs a):hover, .credits-section a:hover {
+    color: var(--heading);
+}
+.download-info :is(p, .installation-guide-content) a { color: #dbb7fa; }
+.download-info :is(p, .installation-guide-content) a:hover { color: #fff; }
 .guide-content {
     width: min(1160px, 100% - 2.5rem);
     margin-inline: auto;
@@ -4136,7 +3971,11 @@ header .theme-toggle i { margin: 0; }
     border-color: transparent;
 }
 .buff-filters button:hover, .buff-empty button:hover { color: var(--accent); }
-.buff-filters button[aria-pressed="true"] { background: var(--accent); color: var(--page); }
+.buff-filters button[aria-pressed="true"] {
+    background: var(--tint);
+    color: var(--accent);
+    border-color: var(--accent-edge);
+}
 .buff-results:not(:empty) { color: var(--subtle); margin: -.6rem 0 .9rem; font-size: .9rem; }
 .buff-empty { text-align: center; padding: 3rem 0; }
 .buff-empty button { margin-top: 1rem; }
@@ -4155,11 +3994,25 @@ header .theme-toggle i { margin: 0; }
     line-height: 1.55;
 }
 .buff-card {
+    position: relative;
     display: grid;
     gap: .85rem;
     align-content: start;
     font-variant-numeric: tabular-nums;
 }
+/* Keep category colors on the top edge of the card. */
+.move-card { --stripe: #4a90e2, #c486dc; }
+.species-card { --stripe: #27ae60, #4a90e2; }
+.ability-card { --stripe: #e0b54b, #c486dc; }
+.buff-card::before {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    background: linear-gradient(90deg, var(--stripe)) top / 100% 2px no-repeat;
+    pointer-events: none;
+}
+.buff-card:focus-within, .buff-card:hover { border-color: var(--accent-edge); }
 .buff-heading {
     display: flex;
     align-items: center;
@@ -4301,7 +4154,6 @@ header .theme-toggle i { margin: 0; }
 .qol-section li::marker { color: var(--accent); }
 .qol-section li + li, .qol-section p + ul, .qol-section p + p { margin-top: .7rem; }
 .qol-section :is(p, ul) + details { margin-top: 1rem; }
-.qol-section a:hover, .page-heading a:hover { text-decoration-thickness: 2px; }
 #controls { margin-top: 1.4rem; }
 .shortcuts > div {
     display: flex;
@@ -4316,12 +4168,12 @@ header .theme-toggle i { margin: 0; }
 .qol-section kbd {
     display: inline-block;
     min-width: 1.65rem;
-    border: 1px solid var(--edge);
+    border: 1px solid var(--accent-edge);
     border-bottom-width: 3px;
     border-radius: 5px;
     padding: .25rem .4rem;
-    background: var(--heading);
-    color: var(--page);
+    background: var(--page);
+    color: var(--heading);
     text-align: center;
     font: 400 .94rem/1 'Tiny5', monospace;
 }
@@ -4384,8 +4236,8 @@ header .theme-toggle i { margin: 0; }
 .light-mode :is(.credits-content, .modal) :is(h2,h3,h4) { color: var(--ink) !important; }
 .light-mode :is(.credits-list, .credits-section p, .leader-team-badge-label, .spoiler-question,
     .tips-modal-description, .team-badge, .team-selection-label, .team-mode-button) { color: var(--subtle); }
-.light-mode :is(.leader-team-card-cta, .team-category-cta, .leader-team-reward, .credits-section a,
-    .credits-meta a, .qol-teaser-link, .buffs-teaser .qol-teaser-link, .leader-tip-note) { color: var(--accent) !important; }
+.light-mode :is(.leader-team-card-cta, .team-category-cta, .leader-team-reward,
+    .qol-teaser-link, .buffs-teaser .qol-teaser-link, .leader-tip-note) { color: var(--accent) !important; }
 .light-mode .team-encounter-button:not(:hover, :focus-visible) { color: var(--accent); }
 body.light-mode :is(.team-mode-button, .team-selection-button):is(:hover, .active, :focus-visible) {
     background: var(--accent);
