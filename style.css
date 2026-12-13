@@ -2711,9 +2711,32 @@ body.light-mode .modal .pokemon-title h2 {
 .team-section-divider {
     grid-column: 1 / -1;
     margin: 1rem 0 -0.4rem;
-    color: #c486dc;
+    color: var(--accent);
     font-family: 'Tiny5', 'Oxanium', cursive;
     font-size: 1.6rem;
+}
+
+[data-team-page="elite-four"] .team-section-divider,
+[data-leader-id="stella"] .leader-team-card-cta {
+    text-align: center;
+}
+
+[data-leader-id="stella"] .leader-team-header {
+    justify-content: center;
+}
+
+@media (min-width: 769px) {
+    [data-team-page="elite-four"] {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    [data-team-page="elite-four"] .leader-team-card {
+        grid-column: span 2;
+    }
+
+    [data-team-page="elite-four"] [data-leader-id="stella"] {
+        grid-column: 2 / span 2;
+    }
 }
 
 .team-members-grid {
