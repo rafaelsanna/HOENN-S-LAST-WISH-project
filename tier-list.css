@@ -212,4 +212,6 @@ body:has(#tier-details[open]) { overflow: hidden; }
     .tier-actions button { flex: 1; }
 }
 
-.tier-picks.last-pair .tier-pick:nth-last-child(-n+2) { flex-basis: 49%; }
+.tier-picks.last-pair .tier-pick:nth-last-child(-n+2) {
+    flex-basis: calc(100% / (var(--columns) - 1) - .1px);
+}

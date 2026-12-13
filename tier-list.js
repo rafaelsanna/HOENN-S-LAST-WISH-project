@@ -183,7 +183,7 @@
             const count = list.childElementCount;
             const columns = columnsFor(count, limit);
             list.style.setProperty('--columns', columns);
-            list.classList.toggle('last-pair', columns === 3 && count > 3 && count % 3 === 1);
+            list.classList.toggle('last-pair', columns >= 3 && count > columns && count % columns === 1);
         }
     }
 
