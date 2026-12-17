@@ -7,7 +7,7 @@ window.TEAMS_DATA = [
     "type": "Bug",
     "location": "Ever Grande City · Elite Four",
     "hardSummary": "Singles / Doubles 50/50",
-    "hardNote": "Hard battles use a 50/50 roll between Singles and Doubles. Both possible teams are shown because the format cannot be predicted before the battle. Species Clause and Item Clause are enforced, so there are no duplicate species or held items.",
+    "hardNote": "Singles and Doubles are equally likely. Prepare for both formats. You can’t bring two Pokémon of the same species or give two Pokémon the same held item.",
     "tipsDescription": "Good options to bring include Salamence with Intimidate to soften physical pressure, and Breloom with Mach Punch and Rock Tomb for priority and coverage. Tsubaki's Hard team is built around repeated setup: Ninjask uses Protect, Substitute, Speed Boost and Swords Dance, then tries to pass its boosts to a sweeper with Baton Pass. Delcatty, Kleavor and Gallade can all stack Swords Dance, while Kleavor's Sharpness boosts its Stone Axe and Gallade's X-Scissor. In Singles, remove Ninjask before it can pass boosts; in Doubles, pressure both Pokémon immediately. Stealth Rock or other chip is valuable for breaking Focus Sashes, and you also need a reliable answer to Shedinja's Wonder Guard and Weavile's priority.",
     "tips": [
       {
@@ -164,7 +164,7 @@ window.TEAMS_DATA = [
     "casualBattleType": "Singles",
     "hard": [
       {
-        "label": "Hard Singles",
+        "label": "Hard mode",
         "battleType": "Singles",
         "members": [
           {
@@ -290,7 +290,7 @@ window.TEAMS_DATA = [
         ]
       },
       {
-        "label": "Hard Doubles",
+        "label": "Hard mode",
         "battleType": "Doubles",
         "members": [
           {
@@ -427,7 +427,7 @@ window.TEAMS_DATA = [
     "type": "Ice",
     "location": "Ever Grande City · Elite Four",
     "hardSummary": "Singles / Doubles 50/50",
-    "hardNote": "Hard battles use a 50/50 roll between Singles and Doubles. Both possible teams are shown because the format cannot be predicted before the battle. Species Clause and Item Clause are enforced, so there are no duplicate species or held items.",
+    "hardNote": "Singles and Doubles are equally likely. Prepare for both formats. You can’t bring two Pokémon of the same species or give two Pokémon the same held item.",
     "tipsDescription": "Skarmory, Salamence with Levitate, Delcatty with Sharpness, Aggron, Crobat and Probopass are options worth considering for this battle, while Scizor offers useful Steel pressure. Stark's Hard variants build around Snow Warning and weather control: Torkoal sets snow with Icy Rock and can create Aurora Veil, Jumpluff can use Huge Power and Belly Drum, and Cloyster can turn White Herb and Shell Smash into a sweep. Froslass adds Spikes, Will-O-Wisp, Destiny Bond and Perish Song, while Lapras and Mamoswine punish teams that give the snow turns to build momentum. Bring ways to stop setup, break defensive screens and control the weather before the Ice attackers become too fast or too bulky to handle.",
     "tips": [
       {
@@ -651,7 +651,7 @@ window.TEAMS_DATA = [
     "casualBattleType": "Singles",
     "hard": [
       {
-        "label": "Hard Singles",
+        "label": "Hard mode",
         "battleType": "Singles",
         "members": [
           {
@@ -775,7 +775,7 @@ window.TEAMS_DATA = [
         ]
       },
       {
-        "label": "Hard Doubles",
+        "label": "Hard mode",
         "battleType": "Doubles",
         "members": [
           {
@@ -910,7 +910,7 @@ window.TEAMS_DATA = [
     "type": "Ghost",
     "location": "Ever Grande City · Elite Four",
     "hardSummary": "Singles / Doubles 50/50",
-    "hardNote": "Hard battles use a 50/50 roll between Singles and Doubles. Both possible teams are shown because the format cannot be predicted before the battle. Species Clause and Item Clause are enforced, so there are no duplicate species or held items.",
+    "hardNote": "Singles and Doubles are equally likely. Prepare for both formats. You can’t bring two Pokémon of the same species or give two Pokémon the same held item.",
     "tipsDescription": "In Hard Singles, watch for Persian’s Nasty Plot, Chimecho’s Shadow Tag and Xatu’s Calm Mind. In Hard Doubles, Persian can use Fake Out while Chimecho sets Trick Room. Xatu’s Dazzling protects its side from priority moves, so plan a regular attack to take it down. Avoid burning Ursaluna or lowering Annihilape’s stats. Bring a Dark type for Ghost attacks and a physical attacker to target Xatu’s low Defense.",
     "tips": [
       {
@@ -1147,7 +1147,7 @@ window.TEAMS_DATA = [
     "casualBattleType": "Doubles",
     "hard": [
       {
-        "label": "Hard Singles",
+        "label": "Hard mode",
         "battleType": "Singles",
         "members": [
           {
@@ -1272,7 +1272,7 @@ window.TEAMS_DATA = [
         ]
       },
       {
-        "label": "Hard Doubles",
+        "label": "Hard mode",
         "battleType": "Doubles",
         "members": [
           {
@@ -1408,7 +1408,7 @@ window.TEAMS_DATA = [
     "type": "Dragon",
     "location": "Ever Grande City · Elite Four",
     "hardSummary": "Singles / Doubles 50/50",
-    "hardNote": "Hard battles use a 50/50 roll between Singles and Doubles. Both possible teams are shown because the format cannot be predicted before the battle. Species Clause and Item Clause are enforced, so there are no duplicate species or held items.",
+    "hardNote": "Singles and Doubles are equally likely. Prepare for both formats. You can’t bring two Pokémon of the same species or give two Pokémon the same held item.",
     "tipsDescription": "Mawile, Jumpluff, Charizard, Altaria, Salamence, Torkoal and Flygon are options to consider for Daemon's battle. His Hard variants combine Dragon pressure with unusual coverage and speed control. Kingdra can use Focus Energy with Sniper and Scope Lens in Singles, or Icy Wind and Muddy Water in Doubles; Charizard can lead Tailwind or spread Heat Wave, while Dragonite can use Dragon Dance or trigger Weakness Policy. Dragonami can also set up, and Flygon's Levitate makes Ground-based answers less reliable. In Doubles, respect the combination of Tailwind, Icy Wind and spread attacks, and in Singles do not give Dragonite or Kingdra the free turn they need to snowball.",
     "tips": [
       {
@@ -1635,7 +1635,7 @@ window.TEAMS_DATA = [
     "casualBattleType": "Singles",
     "hard": [
       {
-        "label": "Hard Singles",
+        "label": "Hard mode",
         "battleType": "Singles",
         "members": [
           {
@@ -1762,7 +1762,7 @@ window.TEAMS_DATA = [
         ]
       },
       {
-        "label": "Hard Doubles",
+        "label": "Hard mode",
         "battleType": "Doubles",
         "members": [
           {
@@ -1901,7 +1901,7 @@ window.TEAMS_DATA = [
     "location": "Ever Grande City · Champion",
     "hardSummary": "Multiple Hard variants",
     "hardNote": "Champion Hard has multiple prepared battle variants. Each available format and team is listed below.",
-    "tipsDescription": "Stella has three difficult Hard variants, so the right preparation depends on which plan you meet. HO (Hyper Offensive) Tailwind is a Singles team where Crobat sets Tailwind, Scizor and Skarmory can use Swords Dance, Mawile has Huge Power, Metagross can activate Weakness Policy, and Salamence can use Dragon Dance. Balance Hazzards uses Forretress to place Spikes and Toxic Spikes, Magnezone can trap Steel Pokémon with Magnet Pull, Shiftry carries broad special coverage, and Steelix can become stronger with Curse. Trick Room Doubles uses Probopass to set Trick Room and Wide Guard, then lets Mawile, Aggron, Steelix and Metagross exploit the slower speed order while Salamence applies spread damage. Study all three possibilities, prepare hazard control and answers for both Tailwind and Trick Room. Salamence was designed to feel like a final boss, combining a pseudo-legendary stat profile with Dragon/Steel typing, so it demands specific preparation. In Hard, every Salamence has Levitate, so Ground moves normally miss. Mold Breaker users or Gravity can remove that protection and make Ground attacks viable, while Gravity can also allow Dugtrio's Arena Trap to work. Magnezone with Magnet Pull is the most consistent Salamence check: in the Balance Hazzards variant, it traps Salamence, its Air Balloon keeps it safe from Earthquake, and Body Press deals massive damage. Granbull's Intimidate and Close Combat can also deal heavy damage, while Skarmory resists both of Salamence's STAB types and can punish it with High Jump Kick. Dugtrio becomes one of the best revenge killers once Levitate has been bypassed, because Arena Trap can keep Salamence from escaping. Chimecho can help against physical versions with Will-O-Wisp, and Sableye can do the same with Prankster. Sharpedo, Swampert, Steelix and Gliscor add further pressure as well.",
+    "tipsDescription": "Stella has three difficult Hard variants, so the right preparation depends on which plan you meet. HO (Hyper Offensive) Tailwind is a Singles team where Crobat sets Tailwind, Scizor and Skarmory can use Swords Dance, Mawile has Huge Power, Metagross can activate Weakness Policy, and Salamence can use Dragon Dance. Balance Hazards uses Forretress to place Spikes and Toxic Spikes, Magnezone can trap Steel Pokémon with Magnet Pull, Shiftry carries broad special coverage, and Steelix can become stronger with Curse. Trick Room Doubles uses Probopass to set Trick Room and Wide Guard, then lets Mawile, Aggron, Steelix and Metagross exploit the slower speed order while Salamence applies spread damage. Study all three possibilities, prepare hazard control and answers for both Tailwind and Trick Room. Salamence was designed to feel like a final boss, combining a pseudo-legendary stat profile with Dragon/Steel typing, so it demands specific preparation. In Hard, every Salamence has Levitate, so Ground moves normally miss. Mold Breaker users or Gravity can remove that protection and make Ground attacks viable, while Gravity can also allow Dugtrio's Arena Trap to work. Magnezone with Magnet Pull is the most consistent Salamence check: in the Balance Hazards variant, it traps Salamence, its Air Balloon keeps it safe from Earthquake, and Body Press deals massive damage. Granbull's Intimidate and Close Combat can also deal heavy damage, while Skarmory resists both of Salamence's STAB types and can punish it with High Jump Kick. Dugtrio becomes one of the best revenge killers once Levitate has been bypassed, because Arena Trap can keep Salamence from escaping. Chimecho can help against physical versions with Will-O-Wisp, and Sableye can do the same with Prankster. Sharpedo, Swampert, Steelix and Gliscor add further pressure as well.",
     "tips": [
       {
         "name": "Dugtrio",
@@ -2322,7 +2322,7 @@ window.TEAMS_DATA = [
         ]
       },
       {
-        "label": "Hard Singles · Balance Hazzards",
+        "label": "Hard Singles · Balance Hazards",
         "battleType": "Singles",
         "members": [
           {
