@@ -3044,23 +3044,23 @@ window.TEAMS_DATA = [
     "rematch": {
       "casual": [
         {
-          "name": "Xatu",
+          "name": "Swellow",
           "item": "Sitrus Berry",
           "level": 80,
-          "ability": "Magic Bounce",
+          "ability": "Scrappy",
           "ball": null,
           "shiny": false,
           "moves": [
-            "Air Slash",
+            "Brave Bird",
             "Tailwind",
-            "Future Sight",
-            "U-turn"
+            "Double-Edge",
+            "Quick Guard"
           ],
           "types": [
-            "Psychic",
+            "Normal",
             "Flying"
           ],
-          "sprite": "images/teams/pokemon/xatu.png?v=e0ed7639f214",
+          "sprite": "images/teams/pokemon/swellow.png?v=5c9549029ef2",
           "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
         },
         {
