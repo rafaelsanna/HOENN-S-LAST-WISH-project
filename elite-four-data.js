@@ -911,7 +911,7 @@ window.TEAMS_DATA = [
     "location": "Ever Grande City · Elite Four",
     "hardSummary": "Singles / Doubles 50/50",
     "hardNote": "Hard battles use a 50/50 roll between Singles and Doubles. Both possible teams are shown because the format cannot be predicted before the battle. Species Clause and Item Clause are enforced, so there are no duplicate species or held items.",
-    "tipsDescription": "Phoebe's Hard strategy revolves around disruption and speed control. In Doubles, Persian uses Fake Out to give Chimecho a free turn to set Trick Room, so stopping that opening can be more important than attacking randomly. Chimecho and Persian can also spread Will-O-Wisp, Taunt and Knock Off, while Gorebyss threatens Shell Smash. Annihilape's Defiant punishes Intimidate, Relicanth's Storm Drain blocks Water-based plans, and Ursaluna's Guts makes careless status effects dangerous. For your team, you can bring Huntail with its Dark/Ghost typing and Gorebyss with its Fairy/Ghost typing for useful Ghost pressure, while Snorlax and Ursaluna provide bulk. Zangoose is a particularly strong option: Toxic Orb activates Toxic Boost and makes it immune to Phoebe's Will-O-Wisp, its Normal typing is immune to Ghost moves, and Shadow Claw hits her Ghost Pokémon super effectively. Howlyena, Tyranitar and Weavile can add more offensive pressure as well.",
+    "tipsDescription": "In Hard Singles, watch for Persian’s Nasty Plot, Chimecho’s Shadow Tag and Xatu’s Calm Mind. In Hard Doubles, Persian can use Fake Out while Chimecho sets Trick Room. Xatu’s Dazzling protects its side from priority moves, so plan a regular attack to take it down. Avoid burning Ursaluna or lowering Annihilape’s stats. Bring a Dark type for Ghost attacks and a physical attacker to target Xatu’s low Defense.",
     "tips": [
       {
         "name": "Huntail",
@@ -1032,7 +1032,7 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Hex",
+          "Infernal Parade",
           "Fire Blast",
           "Memento",
           "Will-O-Wisp"
@@ -1048,14 +1048,14 @@ window.TEAMS_DATA = [
         "name": "Persian",
         "item": "Spell Tag",
         "level": 67,
-        "ability": "Limber",
+        "ability": "Infiltrator",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Shadow Claw",
+          "Infernal Parade",
           "Will-O-Wisp",
-          "Shadow Sneak",
-          "Knock Off"
+          "Memento",
+          "Destiny Bond"
         ],
         "types": [
           "Ghost"
@@ -1064,24 +1064,24 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/spell_tag.png?v=4a42d48d2ce9"
       },
       {
-        "name": "Gorebyss",
-        "item": "Fairy Feather",
-        "level": 67,
-        "ability": "Cursed Body",
+        "name": "Xatu",
+        "item": "Twisted Spoon",
+        "level": 66,
+        "ability": "Levitate",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Shadow Ball",
+          "Infernal Parade",
           "Dazzling Gleam",
-          "Hex",
-          "Will-O-Wisp"
+          "Esper Wing",
+          "Healing Wish"
         ],
         "types": [
-          "Fairy",
-          "Ghost"
+          "Psychic",
+          "Flying"
         ],
-        "sprite": "images/teams/pokemon/gorebyss.png?v=5224442e9231",
-        "itemSprite": "images/teams/items/fairy_feather.png?v=ac31231c4253"
+        "sprite": "images/teams/pokemon/xatu.png?v=e0ed7639f214",
+        "itemSprite": "images/teams/items/twisted_spoon.png?v=a090849ccab4"
       },
       {
         "name": "Annihilape",
@@ -1112,7 +1112,7 @@ window.TEAMS_DATA = [
         "shiny": false,
         "moves": [
           "Will-O-Wisp",
-          "Hex",
+          "Infernal Parade",
           "Power Gem",
           "Shadow Ball"
         ],
@@ -1151,15 +1151,34 @@ window.TEAMS_DATA = [
         "battleType": "Singles",
         "members": [
           {
-            "name": "Chimecho",
-            "item": "Focus Sash",
+            "name": "Persian",
+            "item": "Covert Cloak",
             "level": 70,
             "ability": "Levitate",
             "ball": null,
             "shiny": false,
             "moves": [
-              "Flamethrower",
-              "Shadow Ball",
+              "Aura Sphere",
+              "Will-O-Wisp",
+              "Nasty Plot",
+              "Infernal Parade"
+            ],
+            "types": [
+              "Ghost"
+            ],
+            "sprite": "images/teams/pokemon/persian.png?v=8f85181ea837",
+            "itemSprite": "images/teams/items/covert_cloak.png?v=98b0dee0e8a9"
+          },
+          {
+            "name": "Chimecho",
+            "item": "Focus Sash",
+            "level": 70,
+            "ability": "Shadow Tag",
+            "ball": null,
+            "shiny": false,
+            "moves": [
+              "Torch Song",
+              "Infernal Parade",
               "Destiny Bond",
               "Will-O-Wisp"
             ],
@@ -1171,43 +1190,24 @@ window.TEAMS_DATA = [
             "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
           },
           {
-            "name": "Persian",
-            "item": "Focus Sash",
+            "name": "Xatu",
+            "item": "Life Orb",
             "level": 70,
-            "ability": "Limber",
+            "ability": "Mind's Eye",
             "ball": null,
             "shiny": false,
             "moves": [
-              "Taunt",
-              "Will-O-Wisp",
-              "Poltergeist",
-              "Knock Off"
+              "Focus Blast",
+              "Esper Wing",
+              "Infernal Parade",
+              "Calm Mind"
             ],
             "types": [
-              "Ghost"
+              "Psychic",
+              "Flying"
             ],
-            "sprite": "images/teams/pokemon/persian.png?v=8f85181ea837",
-            "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
-          },
-          {
-            "name": "Gorebyss",
-            "item": "White Herb",
-            "level": 70,
-            "ability": "Cursed Body",
-            "ball": null,
-            "shiny": false,
-            "moves": [
-              "Shadow Ball",
-              "Moonblast",
-              "Shell Smash",
-              "Hex"
-            ],
-            "types": [
-              "Fairy",
-              "Ghost"
-            ],
-            "sprite": "images/teams/pokemon/gorebyss.png?v=5224442e9231",
-            "itemSprite": "images/teams/items/white_herb.png?v=5ec8cdd9006d"
+            "sprite": "images/teams/pokemon/xatu.png?v=e0ed7639f214",
+            "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
           },
           {
             "name": "Annihilape",
@@ -1239,7 +1239,7 @@ window.TEAMS_DATA = [
             "moves": [
               "Will-O-Wisp",
               "Power Gem",
-              "Hex",
+              "Infernal Parade",
               "Destiny Bond"
             ],
             "types": [
@@ -1297,42 +1297,42 @@ window.TEAMS_DATA = [
           },
           {
             "name": "Persian",
-            "item": "Focus Sash",
+            "item": "Covert Cloak",
             "level": 70,
-            "ability": "Limber",
+            "ability": "Levitate",
             "ball": null,
             "shiny": false,
             "moves": [
-              "Protect",
+              "Parting Shot",
               "Will-O-Wisp",
               "Fake Out",
-              "Knock Off"
+              "Infernal Parade"
             ],
             "types": [
               "Ghost"
             ],
             "sprite": "images/teams/pokemon/persian.png?v=8f85181ea837",
-            "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
+            "itemSprite": "images/teams/items/covert_cloak.png?v=98b0dee0e8a9"
           },
           {
-            "name": "Gorebyss",
-            "item": "Life Orb",
+            "name": "Xatu",
+            "item": "Ability Shield",
             "level": 70,
-            "ability": "Cursed Body",
+            "ability": "Dazzling",
             "ball": null,
             "shiny": false,
             "moves": [
-              "Shadow Ball",
+              "Eerie Spell",
               "Dazzling Gleam",
-              "Hex",
-              "Will-O-Wisp"
+              "Infernal Parade",
+              "Healing Wish"
             ],
             "types": [
-              "Fairy",
-              "Ghost"
+              "Psychic",
+              "Flying"
             ],
-            "sprite": "images/teams/pokemon/gorebyss.png?v=5224442e9231",
-            "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+            "sprite": "images/teams/pokemon/xatu.png?v=e0ed7639f214",
+            "itemSprite": "images/teams/items/ability_shield.png?v=65bbc3799d80"
           },
           {
             "name": "Annihilape",
@@ -1356,15 +1356,15 @@ window.TEAMS_DATA = [
           },
           {
             "name": "Relicanth",
-            "item": "Life Orb",
+            "item": "Power Herb",
             "level": 70,
             "ability": "Storm Drain",
             "ball": null,
             "shiny": false,
             "moves": [
               "Will-O-Wisp",
-              "Power Gem",
-              "Hex",
+              "Meteor Beam",
+              "Infernal Parade",
               "Protect"
             ],
             "types": [
@@ -1372,7 +1372,7 @@ window.TEAMS_DATA = [
               "Rock"
             ],
             "sprite": "images/teams/pokemon/relicanth.png?v=4c7fd562cfd7",
-            "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+            "itemSprite": "images/teams/items/power_herb.png?v=13e123a37f8c"
           },
           {
             "name": "Ursaluna",

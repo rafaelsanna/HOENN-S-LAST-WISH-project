@@ -255,7 +255,7 @@
             spoilerModal.style.display = 'none';
             spoilerModal.setAttribute('aria-hidden', 'true');
             document.body.style.overflow = spoilerPreviousOverflow;
-            if (!allow && window.location.hash === '#stella') {
+            if (!allow && (window.location.hash === '#stella' || entriesById.get(window.location.hash.slice(1))?.spoilerTitle)) {
                 window.history.replaceState(null, '', window.location.pathname + window.location.search);
             }
             if (spoilerPreviousFocus) spoilerPreviousFocus.focus();
@@ -263,23 +263,21 @@
         }
 
         function requestSpoilerConfirmation(id, card, encounter) {
+            const customTitle = entriesById.get(id)?.spoilerTitle;
+            const title = customTitle || (encounter === 'rematch' ? 'Special Rematch' : 'Champion Battle');
+            const question = customTitle ? 'Reveal the teams for this battle?'
+                : encounter === 'rematch' ? 'This is a special Gym Leader rematch. Do you want to continue?'
+                : 'This is the Champion battle. Do you want to continue?';
             if (!spoilerModal || !spoilerNo || !spoilerYes) {
-                const message = encounter === 'rematch'
-                    ? 'SPOILER: this is a special Gym Leader rematch. Do you want to continue?'
-                    : 'SPOILER: this is the Champion battle. Do you want to continue?';
-                if (window.confirm(message)) {
+                if (window.confirm('SPOILER · ' + title + '\n' + question)) {
                     openTeam(id, card, encounter, true);
                 }
                 return;
             }
             const spoilerTitle = document.getElementById('spoiler-modal-title');
-            const spoilerQuestion = document.querySelector('.spoiler-question');
-            if (spoilerTitle) spoilerTitle.textContent = encounter === 'rematch' ? 'Special Rematch' : 'Champion Battle';
-            if (spoilerQuestion) {
-                spoilerQuestion.textContent = encounter === 'rematch'
-                    ? 'This is a special Gym Leader rematch. Do you want to continue?'
-                    : 'This is the Champion battle. Do you want to continue?';
-            }
+            const spoilerQuestion = spoilerModal.querySelector('.spoiler-question');
+            if (spoilerTitle) spoilerTitle.textContent = title;
+            if (spoilerQuestion) spoilerQuestion.textContent = question;
             spoilerPreviousFocus = document.activeElement;
             spoilerPreviousOverflow = document.body.style.overflow;
             spoilerDecision = function (allow) {
@@ -294,7 +292,7 @@
         function openTeam(id, card, encounter, skipSpoiler) {
             const entry = entriesById.get(String(id));
             if (!entry) return;
-            if ((entry.role === 'Champion' || encounter === 'rematch') && !skipSpoiler) {
+            if ((entry.spoilerTitle || entry.role === 'Champion' || encounter === 'rematch') && !skipSpoiler) {
                 requestSpoilerConfirmation(id, card, encounter);
                 return;
             }

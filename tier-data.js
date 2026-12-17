@@ -5,7 +5,7 @@ window.HLW_TIERS = {
             {"name": "???", "hidden": true, "sprite": "images/wishdex/hidden-1.png?v=2673d9699d4e"}
         ],
         'S': [
-            {"name": "Gorebyss", "types": ["Fairy", "Ghost"], "sprite": "images/wishdex/88.png?v=c77a1ed3a0c9", "note": "Gorebyss learns Shell Smash at Lv. 70. Give it one free turn and that 125 Sp. Atk can turn Dazzling Gleam into a double knockout."},
+            {"name": "Gorebyss", "types": ["Fairy", "Ghost"], "sprite": "images/wishdex/88.png?v=c77a1ed3a0c9", "note": "Gorebyss learns Shell Smash at Lv. 80. Give it one free turn and that 125 Sp. Atk can turn Dazzling Gleam into a double knockout."},
             {"name": "Ursaluna", "types": ["Ghost", "Normal"], "sprite": "images/wishdex/76.png?v=7a5137da4314", "note": "Three immunities, one weakness, 130 HP and 140 Attack. Switch in on a Fighting move and let Guts do the rest. Under Trick Room, even its low Speed works in your favor."},
             {"name": "Dragonami", "types": ["Dragon", "Water"], "sprite": "images/wishdex/69.png?v=d1243ea4e6ee", "note": "Multiscale lets it take a big hit at full HP. Slack Off brings it back to full, and very few Pokémon want to switch into Freeze-Dry and Scald."},
             {"name": "Huntail", "types": ["Dark", "Ghost"], "sprite": "images/wishdex/89.png?v=ab154e18ad19", "note": "Intimidate makes it easier to use Shell Smash against physical attackers. With 130 Attack before the boost and just one weakness, it’s hard to stop once it gets going."},
@@ -13,7 +13,7 @@ window.HLW_TIERS = {
             {"name": "Politoed", "types": ["Water", "Electric"], "sprite": "images/wishdex/42.png?v=6d8ebc9b56a4", "note": "Drizzle powers up Scald and makes Thunder a safe bet. Volt Switch brings in a Swift Swim teammate while the rain is still up."},
             {"name": "Cursola", "types": ["Water", "Fairy"], "sprite": "images/wishdex/73.png?v=6f0bf55d8b88", "note": "Queenly Majesty protects both Pokémon from priority moves in doubles. That buys its partner time while Cursola fires off Moonblast with 145 Sp. Atk."},
             {"name": "Crobat", "types": ["Poison", "Steel"], "sprite": "images/wishdex/26.png?v=e6254f66cd1f", "note": "Levitate lets Crobat switch in on Earthquake. With 115 Attack and 115 Speed, it can go for a flinch with Iron Head or trap a foe with Anchor Shot. Taunt keeps the trapped Pokémon from using Recover."},
-            {"name": "Pidgeot", "types": ["Flying", "Psychic"], "sprite": "images/wishdex/12.png?v=912989b49a00", "note": "No Guard takes the gamble out of Hurricane and Focus Blast. Focus Blast also covers the Rock and Steel types that resist Hurricane."}
+            {"name": "Pidgeot", "types": ["Flying", "Psychic"], "sprite": "images/wishdex/12.png?v=912989b49a00", "note": "No Guard makes Hurricane reliable even outside rain. Tailwind lets Pidgeot speed up its teammates, and Esper Wing can raise its own Speed."}
         ],
         'A': [
             {"name": "Feraligatr", "types": ["Fire", "Dragon"], "sprite": "images/wishdex/06.png?v=1b8ae8ad8f3b", "note": "Sheer Force boosts Flamethrower, Earth Power and Scald on top of 130 Sp. Atk. A little help with Speed goes a long way."},
@@ -39,6 +39,7 @@ window.HLW_TIERS = {
             {"name": "Skarmory", "types": ["Steel", "Fighting"], "sprite": "images/wishdex/92.png?v=e080eea268f8", "note": "At full HP, Sturdy can buy a turn for Swords Dance. With 115 Speed, it can often land a boosted Close Combat before the next hit."}
         ],
         'B': [
+            {"name": "Xatu", "types": ["Psychic", "Flying"], "sprite": "images/wishdex/118.png?v=b41681a530b9", "note": "Dazzling blocks priority moves aimed at Xatu or its partner. With 125 Sp. Atk and 120 Sp. Def, Xatu can set up Calm Mind against special attackers. Watch out for physical hits."},
             {"name": "Golbat", "types": ["Poison", "Steel"], "sprite": "images/wishdex/25.png?v=b63acf637480", "note": "Eviolite helps Golbat take a hit from a faster foe and strike back with Metal Burst. With Levitate, it can switch in on Earthquake for free."},
             {"name": "Delcatty", "types": ["Normal", "Steel"], "sprite": "images/wishdex/31.png?v=20f7a81e5053", "note": "Sharpness boosts Slash, which is a Steel move here. Ceaseless Edge sets Spikes while attacking, but Delcatty can’t afford to take a Fighting move."},
             {"name": "Poliwrath", "types": ["Electric", "Fighting"], "sprite": "images/wishdex/41.png?v=540b9196e27a", "note": "Electric Surge gives Thunder Punch some extra bite. Ice Punch is handy against Ground types, though faster attackers can get to it first."},
@@ -136,7 +137,6 @@ window.HLW_TIERS = {
             {"name": "Rapidash", "types": ["Fire"], "sprite": "images/teams/pokemon/rapidash.png", "note": "At 115 Speed it can finish off a lot of foes with Flare Blitz. Flash Fire gives it a safe way in if you can predict a Fire attack."},
             {"name": "Dudunsparce", "types": ["Ground", "Flying"], "sprite": "images/teams/pokemon/dudunsparce.png", "note": "Glare slows opponents down so Serene Grace Air Slash can make them flinch. Roost gives it plenty of chances to try."},
             {"name": "Absol", "types": ["Dark"], "sprite": "images/teams/pokemon/absol.png", "note": "Magic Bounce punishes a predicted status move. With 130 Attack and Sucker Punch, Absol can also pick off faster foes that go straight for damage."},
-            {"name": "Xatu", "types": ["Psychic", "Flying"], "sprite": "images/teams/pokemon/xatu.png", "note": "Magic Bounce keeps hazards off your side if you time the switch well. Tough Claws is the better pick for a Brave Bird set."},
             {"name": "Golem", "types": ["Rock", "Ground"], "sprite": "images/teams/pokemon/golem.png", "note": "Rock Head lets it use Head Smash without recoil. It needs a safe way in and a teammate ready to take Water or Grass moves."},
             {"name": "Plusle", "types": ["Electric"], "sprite": "images/teams/pokemon/plusle.png", "note": "Transistor packs a lot of power into its Electric moves. Bring a teammate that can deal with Ground types and give it a turn for Nasty Plot."},
             {"name": "Minun", "types": ["Electric"], "sprite": "images/teams/pokemon/minun.png", "note": "Battery boosts its partner’s special attacks without using a turn. Heal Pulse keeps that partner going, so Minun is at its best in doubles."},

@@ -3060,7 +3060,7 @@ window.TEAMS_DATA = [
             "Psychic",
             "Flying"
           ],
-          "sprite": "images/teams/pokemon/xatu.png?v=3b3b7c6704d0",
+          "sprite": "images/teams/pokemon/xatu.png?v=e0ed7639f214",
           "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
         },
         {

@@ -952,22 +952,6 @@ window.HLW_BUFFS = {
             ]
         },
         {
-            "name": "Xatu",
-            "sprite": "images/teams/pokemon/xatu.png",
-            "order": 178,
-            "changes": [
-                ["Attack", "75", "95"],
-                ["Sp. Atk", "95", "75"],
-                ["Ability 2", "Early Bird", "Tough Claws"]
-            ],
-            "moves": [
-                [52, "Knock Off"],
-                [58, "Psychic Fangs"],
-                [65, "Shadow Claw"],
-                [70, "Brave Bird"]
-            ]
-        },
-        {
             "name": "Golem",
             "sprite": "images/teams/pokemon/golem.png",
             "order": 76,

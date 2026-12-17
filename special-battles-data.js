@@ -144,42 +144,43 @@ window.TEAMS_DATA = [
     "type": "Psychic",
     "casual": [
       {
-        "name": "Koffing",
+        "name": "Staryu",
         "item": null,
         "level": 22,
-        "ability": "Levitate",
+        "ability": "Natural Cure",
         "ball": null,
         "shiny": false,
         "moves": [
           "Flash",
-          "Self-Destruct",
-          "Clear Smog",
-          "Assurance"
-        ],
-        "trainer": "Aurora",
-        "types": [
-          "Poison"
-        ],
-        "sprite": "images/teams/pokemon/koffing.png?v=78424cf3529d"
-      },
-      {
-        "name": "Kadabra",
-        "item": null,
-        "level": 23,
-        "ability": "Synchronize",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Flash",
-          "Recover",
+          "Water Gun",
           "Confusion",
           "Swift"
         ],
         "trainer": "Aurora",
         "types": [
-          "Psychic"
+          "Water"
         ],
-        "sprite": "images/teams/pokemon/kadabra.png?v=84850c2b9ee1"
+        "sprite": "images/teams/pokemon/staryu.png?v=e4b73a7da581"
+      },
+      {
+        "name": "Bayleef",
+        "item": null,
+        "level": 23,
+        "ability": "Magic Guard",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Sleep Powder",
+          "Protect",
+          "Confusion",
+          "Fairy Wind"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Psychic",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/bayleef.png?v=50fba3689faa"
       },
       {
         "name": "Chinchou",
@@ -202,78 +203,79 @@ window.TEAMS_DATA = [
         "sprite": "images/teams/pokemon/chinchou.png?v=ff73e30042ee"
       },
       {
-        "name": "Nuzleaf",
+        "name": "Kirlia",
         "item": null,
         "level": 23,
-        "ability": "Aftermath",
+        "ability": "Shed Skin",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Flash",
-          "Self-Destruct",
-          "Magnet Bomb",
-          "Flame Wheel"
+          "Sleep Powder",
+          "Struggle Bug",
+          "Dig",
+          "String Shot"
         ],
         "trainer": "Aurora",
         "types": [
-          "Fire",
-          "Steel"
+          "Bug",
+          "Ground"
         ],
-        "sprite": "images/teams/pokemon/nuzleaf.png?v=d41d19ffc585"
+        "sprite": "images/teams/pokemon/kirlia.png?v=ab87f6e53640"
       }
     ],
-    "casualBattleType": "Singles",
+    "casualBattleType": "Doubles",
     "hard": [
       {
-        "name": "Koffing",
+        "name": "Staryu",
         "item": null,
-        "level": 22,
-        "ability": "Levitate",
+        "level": 25,
+        "ability": "Illuminate",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Flash",
-          "Self-Destruct",
-          "Clear Smog",
-          "Assurance"
+          "Water Gun",
+          "Psybeam",
+          "Swift",
+          "Protect"
         ],
         "trainer": "Aurora",
         "types": [
-          "Poison"
+          "Water"
         ],
-        "sprite": "images/teams/pokemon/koffing.png?v=78424cf3529d"
+        "sprite": "images/teams/pokemon/staryu.png?v=e4b73a7da581"
       },
       {
-        "name": "Kadabra",
+        "name": "Bayleef",
         "item": null,
-        "level": 23,
-        "ability": "Synchronize",
+        "level": 25,
+        "ability": "Magic Guard",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Flash",
-          "Recover",
+          "Sleep Powder",
+          "Safeguard",
           "Confusion",
           "Swift"
         ],
         "trainer": "Aurora",
         "types": [
-          "Psychic"
+          "Psychic",
+          "Fairy"
         ],
-        "sprite": "images/teams/pokemon/kadabra.png?v=84850c2b9ee1"
+        "sprite": "images/teams/pokemon/bayleef.png?v=50fba3689faa"
       },
       {
         "name": "Chinchou",
         "item": null,
-        "level": 22,
-        "ability": "Volt Absorb",
+        "level": 25,
+        "ability": "Illuminate",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Flash",
           "Thunder Wave",
           "Spark",
-          "Water Gun"
+          "Water Pulse",
+          "Confuse Ray"
         ],
         "trainer": "Aurora",
         "types": [
@@ -283,27 +285,27 @@ window.TEAMS_DATA = [
         "sprite": "images/teams/pokemon/chinchou.png?v=ff73e30042ee"
       },
       {
-        "name": "Nuzleaf",
+        "name": "Kirlia",
         "item": null,
-        "level": 23,
-        "ability": "Aftermath",
+        "level": 25,
+        "ability": "Shed Skin",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Flash",
-          "Self-Destruct",
-          "Magnet Bomb",
-          "Flame Wheel"
+          "Sleep Powder",
+          "Struggle Bug",
+          "Dig",
+          "Protect"
         ],
         "trainer": "Aurora",
         "types": [
-          "Fire",
-          "Steel"
+          "Bug",
+          "Ground"
         ],
-        "sprite": "images/teams/pokemon/nuzleaf.png?v=d41d19ffc585"
+        "sprite": "images/teams/pokemon/kirlia.png?v=ab87f6e53640"
       }
     ],
-    "hardBattleType": "Singles",
+    "hardBattleType": "Doubles",
     "trainerSprites": [
       "images/teams/trainers/aurora.png?v=467792154f7c"
     ]
@@ -316,36 +318,57 @@ window.TEAMS_DATA = [
     "type": "Psychic",
     "casual": [
       {
-        "name": "Weezing",
+        "name": "Starmie",
         "item": null,
         "level": 45,
-        "ability": "Levitate",
+        "ability": "Natural Cure",
         "ball": null,
         "shiny": false,
         "moves": [
           "Flash",
-          "Self-Destruct",
-          "Heat Wave",
-          "Sludge Bomb"
+          "Psybeam",
+          "Brine",
+          "Swift"
         ],
         "trainer": "Aurora",
         "types": [
-          "Poison"
+          "Water",
+          "Psychic"
         ],
-        "sprite": "images/teams/pokemon/weezing.png?v=4a4e1afe564d"
+        "sprite": "images/teams/pokemon/starmie.png?v=8bb49517d60f"
+      },
+      {
+        "name": "Meganium",
+        "item": null,
+        "level": 45,
+        "ability": "Psychic Surge",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Sing",
+          "Psybeam",
+          "Dazzling Gleam",
+          "Protect"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Psychic",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/meganium.png?v=42a22feffb9c"
       },
       {
         "name": "Alakazam",
         "item": null,
         "level": 45,
-        "ability": "Synchronize",
+        "ability": "Magic Guard",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Flash",
           "Psyshock",
+          "Focus Blast",
           "Shadow Ball",
-          "Swift"
+          "Recover"
         ],
         "trainer": "Aurora",
         "types": [
@@ -354,43 +377,24 @@ window.TEAMS_DATA = [
         "sprite": "images/teams/pokemon/alakazam.png?v=9638349faded"
       },
       {
-        "name": "Clefable",
+        "name": "Medicham",
         "item": null,
         "level": 45,
-        "ability": "Cute Charm",
+        "ability": "Pure Power",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Flash",
-          "Moonblast",
-          "Mystical Fire",
-          "Wish"
+          "Zen Headbutt",
+          "High Jump Kick",
+          "Endure",
+          "Detect"
         ],
         "trainer": "Aurora",
         "types": [
-          "Fairy"
+          "Fighting",
+          "Psychic"
         ],
-        "sprite": "images/teams/pokemon/clefable.png?v=0eb99c6f3288"
-      },
-      {
-        "name": "Sableye",
-        "item": null,
-        "level": 45,
-        "ability": "Keen Eye",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Flash",
-          "Knock Off",
-          "Will-O-Wisp",
-          "Shadow Sneak"
-        ],
-        "trainer": "Aurora",
-        "types": [
-          "Dark",
-          "Ghost"
-        ],
-        "sprite": "images/teams/pokemon/sableye.png?v=0be168134c92"
+        "sprite": "images/teams/pokemon/medicham.png?v=01cc434bcf6b"
       },
       {
         "name": "Lanturn",
@@ -403,7 +407,7 @@ window.TEAMS_DATA = [
           "Flash",
           "Thunder Wave",
           "Thunderbolt",
-          "Surf"
+          "Water Pulse"
         ],
         "trainer": "Aurora",
         "types": [
@@ -413,121 +417,123 @@ window.TEAMS_DATA = [
         "sprite": "images/teams/pokemon/lanturn.png?v=d225a4cadab1"
       },
       {
-        "name": "Shiftry",
+        "name": "Gardevoir",
         "item": null,
         "level": 45,
-        "ability": "Aftermath",
+        "ability": "Tinted Lens",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Flash",
-          "Mind Blown",
-          "Flash Cannon",
-          "Dark Pulse"
+          "Sleep Powder",
+          "Signal Beam",
+          "Dazzling Gleam",
+          "Wish"
         ],
         "trainer": "Aurora",
         "types": [
-          "Fire",
-          "Steel"
+          "Bug",
+          "Fairy"
         ],
-        "sprite": "images/teams/pokemon/shiftry.png?v=624e32ad2475"
+        "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df"
       }
     ],
-    "casualBattleType": "Singles",
+    "casualBattleType": "Doubles",
     "hard": [
       {
-        "name": "Weezing",
-        "item": "Black Sludge",
+        "name": "Starmie",
+        "item": "Mystic Water",
         "level": 45,
-        "ability": "Levitate",
+        "ability": "Illuminate",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Flash",
-          "Explosion",
-          "Toxic",
-          "Sludge Bomb"
+          "Expanding Force",
+          "Hydro Pump",
+          "Blizzard",
+          "Protect"
         ],
         "trainer": "Aurora",
         "types": [
-          "Poison"
+          "Water",
+          "Psychic"
         ],
-        "sprite": "images/teams/pokemon/weezing.png?v=4a4e1afe564d",
-        "itemSprite": "images/teams/items/black_sludge.png?v=bd804748aef8"
+        "sprite": "images/teams/pokemon/starmie.png?v=8bb49517d60f",
+        "itemSprite": "images/teams/items/mystic_water.png?v=fc112e6c7f00"
       },
       {
-        "name": "Sableye",
-        "item": "Mental Herb",
+        "name": "Meganium",
+        "item": "Terrain Extender",
         "level": 45,
-        "ability": "Prankster",
+        "ability": "Psychic Surge",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Flash",
-          "Knock Off",
-          "Will-O-Wisp",
-          "Taunt"
+          "Sing",
+          "Psybeam",
+          "Dazzling Gleam",
+          "Protect"
         ],
         "trainer": "Aurora",
         "types": [
-          "Dark",
-          "Ghost"
+          "Psychic",
+          "Fairy"
         ],
-        "sprite": "images/teams/pokemon/sableye.png?v=0be168134c92",
-        "itemSprite": "images/teams/items/mental_herb.png?v=5ec8cdd9006d"
+        "sprite": "images/teams/pokemon/meganium.png?v=42a22feffb9c",
+        "itemSprite": "images/teams/items/terrain_extender.png?v=0997b24e42eb"
       },
       {
         "name": "Alakazam",
-        "item": "Focus Sash",
+        "item": "Life Orb",
         "level": 45,
         "ability": "Magic Guard",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Flash",
-          "Psyshock",
+          "Expanding Force",
+          "Focus Blast",
           "Shadow Ball",
-          "Swift"
+          "Protect"
         ],
         "trainer": "Aurora",
         "types": [
           "Psychic"
         ],
         "sprite": "images/teams/pokemon/alakazam.png?v=9638349faded",
-        "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
+        "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
       },
       {
-        "name": "Clefable",
-        "item": "Leftovers",
+        "name": "Medicham",
+        "item": "Expert Belt",
         "level": 45,
-        "ability": "Magic Guard",
+        "ability": "Pure Power",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Flash",
-          "Moonblast",
-          "Heat Wave",
-          "Wish"
+          "High Jump Kick",
+          "Zen Headbutt",
+          "Rock Slide",
+          "Protect"
         ],
         "trainer": "Aurora",
         "types": [
-          "Fairy"
+          "Fighting",
+          "Psychic"
         ],
-        "sprite": "images/teams/pokemon/clefable.png?v=0eb99c6f3288",
-        "itemSprite": "images/teams/items/leftovers.png?v=e6f6ab9c500d"
+        "sprite": "images/teams/pokemon/medicham.png?v=01cc434bcf6b",
+        "itemSprite": "images/teams/items/expert_belt.png?v=3ccf6a09b9dc"
       },
       {
         "name": "Lanturn",
-        "item": "Air Balloon",
+        "item": "Sitrus Berry",
         "level": 45,
-        "ability": "Volt Absorb",
+        "ability": "Illuminate",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Flash",
-          "Thunder Wave",
-          "Discharge",
-          "Surf"
+          "Thunder",
+          "Water Pulse",
+          "Volt Switch",
+          "Thunder Wave"
         ],
         "trainer": "Aurora",
         "types": [
@@ -535,28 +541,28 @@ window.TEAMS_DATA = [
           "Electric"
         ],
         "sprite": "images/teams/pokemon/lanturn.png?v=d225a4cadab1",
-        "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       },
       {
-        "name": "Shiftry",
-        "item": "Charcoal",
+        "name": "Gardevoir",
+        "item": "Lum Berry",
         "level": 45,
-        "ability": "Mega Launcher",
+        "ability": "Tinted Lens",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Flash",
-          "Mind Blown",
-          "Flash Cannon",
-          "Dark Pulse"
+          "Sleep Powder",
+          "Calm Mind",
+          "Dazzling Gleam",
+          "Signal Beam"
         ],
         "trainer": "Aurora",
         "types": [
-          "Fire",
-          "Steel"
+          "Bug",
+          "Fairy"
         ],
-        "sprite": "images/teams/pokemon/shiftry.png?v=624e32ad2475",
-        "itemSprite": "images/teams/items/charcoal.png?v=f1fa2e76e165"
+        "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df",
+        "itemSprite": "images/teams/items/lum_berry.png?v=2aa76ed0d398"
       }
     ],
     "hardBattleType": "Doubles",
@@ -5263,5 +5269,274 @@ window.TEAMS_DATA = [
     "trainerSprites": [
       "images/teams/trainers/fisherman.png?v=ced0bb33d713"
     ]
+  },
+  {
+    "id": "aurora-grove",
+    "name": "Aurora",
+    "location": "Aurora Grove · Final battle",
+    "role": "Special Battle",
+    "type": "Psychic",
+    "casual": [
+      {
+        "name": "Starmie",
+        "item": "Mystic Water",
+        "level": 80,
+        "ability": "Natural Cure",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Flash",
+          "Expanding Force",
+          "Hydro Pump",
+          "Protect"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Water",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/starmie.png?v=8bb49517d60f",
+        "itemSprite": "images/teams/items/mystic_water.png?v=fc112e6c7f00"
+      },
+      {
+        "name": "Meganium",
+        "item": "Sitrus Berry",
+        "level": 80,
+        "ability": "Psychic Surge",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Sing",
+          "Expanding Force",
+          "Dazzling Gleam",
+          "Reflect"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Psychic",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/meganium.png?v=42a22feffb9c",
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+      },
+      {
+        "name": "Xatu",
+        "item": "Twisted Spoon",
+        "level": 80,
+        "ability": "Mind's Eye",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Expanding Force",
+          "Focus Blast",
+          "Tailwind",
+          "Protect"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Psychic",
+          "Flying"
+        ],
+        "sprite": "images/teams/pokemon/xatu.png?v=e0ed7639f214",
+        "itemSprite": "images/teams/items/twisted_spoon.png?v=a090849ccab4"
+      },
+      {
+        "name": "Farigiraf",
+        "item": "Leftovers",
+        "level": 80,
+        "ability": "Armor Tail",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Twin Beam",
+          "Dazzling Gleam",
+          "Light Screen",
+          "Protect"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Normal",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/farigiraf.png?v=bebf99fd50ef",
+        "itemSprite": "images/teams/items/leftovers.png?v=e6f6ab9c500d"
+      },
+      {
+        "name": "Lanturn",
+        "item": "Air Balloon",
+        "level": 80,
+        "ability": "Volt Absorb",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Flash",
+          "Zap Cannon",
+          "Hydro Pump",
+          "Volt Switch"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Water",
+          "Electric"
+        ],
+        "sprite": "images/teams/pokemon/lanturn.png?v=d225a4cadab1",
+        "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"
+      },
+      {
+        "name": "Gardevoir",
+        "item": "Lum Berry",
+        "level": 80,
+        "ability": "Tinted Lens",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Sleep Powder",
+          "Quiver Dance",
+          "Dazzling Gleam",
+          "Bug Buzz"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Bug",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df",
+        "itemSprite": "images/teams/items/lum_berry.png?v=2aa76ed0d398"
+      }
+    ],
+    "casualBattleType": "Doubles",
+    "hard": [
+      {
+        "name": "Starmie",
+        "item": "Focus Sash",
+        "level": 80,
+        "ability": "Illuminate",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Expanding Force",
+          "Hydro Pump",
+          "Blizzard",
+          "Protect"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Water",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/starmie.png?v=8bb49517d60f",
+        "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
+      },
+      {
+        "name": "Meganium",
+        "item": "Terrain Extender",
+        "level": 80,
+        "ability": "Psychic Surge",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Sing",
+          "Expanding Force",
+          "Moonblast",
+          "Protect"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Psychic",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/meganium.png?v=42a22feffb9c",
+        "itemSprite": "images/teams/items/terrain_extender.png?v=0997b24e42eb"
+      },
+      {
+        "name": "Xatu",
+        "item": "Life Orb",
+        "level": 80,
+        "ability": "Mind's Eye",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Expanding Force",
+          "Focus Blast",
+          "Tailwind",
+          "Protect"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Psychic",
+          "Flying"
+        ],
+        "sprite": "images/teams/pokemon/xatu.png?v=e0ed7639f214",
+        "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+      },
+      {
+        "name": "Farigiraf",
+        "item": "Sitrus Berry",
+        "level": 80,
+        "ability": "Armor Tail",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Twin Beam",
+          "Dazzling Gleam",
+          "Expanding Force",
+          "Protect"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Normal",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/farigiraf.png?v=bebf99fd50ef",
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+      },
+      {
+        "name": "Lanturn",
+        "item": "Assault Vest",
+        "level": 80,
+        "ability": "Illuminate",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Zap Cannon",
+          "Hydro Pump",
+          "Blizzard",
+          "Volt Switch"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Water",
+          "Electric"
+        ],
+        "sprite": "images/teams/pokemon/lanturn.png?v=d225a4cadab1",
+        "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
+      },
+      {
+        "name": "Gardevoir",
+        "item": "Lum Berry",
+        "level": 80,
+        "ability": "Tinted Lens",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Sleep Powder",
+          "Quiver Dance",
+          "Dazzling Gleam",
+          "Bug Buzz"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Bug",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df",
+        "itemSprite": "images/teams/items/lum_berry.png?v=2aa76ed0d398"
+      }
+    ],
+    "hardBattleType": "Doubles",
+    "trainerSprites": [
+      "images/teams/trainers/aurora.png?v=467792154f7c"
+    ],
+    "spoilerTitle": "Aurora’s Final Battle"
   }
 ];
