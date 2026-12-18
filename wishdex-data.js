@@ -5536,6 +5536,26 @@ window.WISHDEX_DATA = [
       {
         "level": 56,
         "move": "Play Rough"
+      },
+      {
+        "level": 62,
+        "move": "Super Fang"
+      },
+      {
+        "level": 66,
+        "move": "Lash Out"
+      },
+      {
+        "level": 70,
+        "move": "Double-Edge"
+      },
+      {
+        "level": 75,
+        "move": "Knock Off"
+      },
+      {
+        "level": 80,
+        "move": "Psychic Fangs"
       }
     ],
     "hp": 100,
@@ -9151,6 +9171,26 @@ window.WISHDEX_DATA = [
       {
         "level": 56,
         "move": "Double-Edge"
+      },
+      {
+        "level": 62,
+        "move": "Facade"
+      },
+      {
+        "level": 66,
+        "move": "Knock Off"
+      },
+      {
+        "level": 70,
+        "move": "Ice Punch"
+      },
+      {
+        "level": 75,
+        "move": "Close Combat"
+      },
+      {
+        "level": 80,
+        "move": "Extreme Speed"
       }
     ],
     "hp": 90,
