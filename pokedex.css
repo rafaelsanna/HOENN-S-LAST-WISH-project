@@ -142,7 +142,7 @@ body:has(#pokemon-modal[open]) { overflow: hidden; }
 .dex-card:is(:hover, :focus-visible) .dex-art:has(.dex-frame) > :first-child { visibility: hidden; }
 .dex-card:is(:hover, :focus-visible) .dex-frame { visibility: visible; }
 .dex-tile.dex-frame { background-image: url("images/dex-frames.png"); }
-.dex-shiny { background-image: url("images/dex-shiny.png"); }
+.dex-tile.dex-shiny { background-image: url("images/dex-shiny.png"); }
 @media (max-width: 520px) {
     #pokemon-modal .dex-name-row { justify-content: center; }
     #pokemon-modal .pokemon-sprite-large .dex-tile { transform: scale(1.7); }
