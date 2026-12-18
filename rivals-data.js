@@ -2138,10 +2138,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Take Down",
-                  "Scary Face",
-                  "Counter",
-                  "Cross Chop"
+                  "Fling",
+                  "Hone Claws",
+                  "Flail",
+                  "Double-Edge"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -2237,10 +2237,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Take Down",
-                  "Scary Face",
-                  "Counter",
-                  "Cross Chop"
+                  "Fling",
+                  "Hone Claws",
+                  "Flail",
+                  "Double-Edge"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -2528,10 +2528,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Take Down",
-                  "Scary Face",
-                  "Counter",
-                  "Cross Chop"
+                  "Fling",
+                  "Hone Claws",
+                  "Flail",
+                  "Double-Edge"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -2627,10 +2627,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Take Down",
-                  "Scary Face",
-                  "Counter",
-                  "Cross Chop"
+                  "Fling",
+                  "Hone Claws",
+                  "Flail",
+                  "Double-Edge"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -3404,10 +3404,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Scary Face",
-                  "Counter",
-                  "Cross Chop",
-                  "Taunt"
+                  "Hone Claws",
+                  "Flail",
+                  "Double-Edge",
+                  "Retaliate"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -3503,10 +3503,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Scary Face",
-                  "Counter",
-                  "Cross Chop",
-                  "Taunt"
+                  "Hone Claws",
+                  "Flail",
+                  "Double-Edge",
+                  "Retaliate"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -3608,10 +3608,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Scary Face",
-                  "Counter",
-                  "Cross Chop",
-                  "Taunt"
+                  "Hone Claws",
+                  "Flail",
+                  "Double-Edge",
+                  "Retaliate"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -3707,10 +3707,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Scary Face",
-                  "Counter",
-                  "Cross Chop",
-                  "Taunt"
+                  "Hone Claws",
+                  "Flail",
+                  "Double-Edge",
+                  "Retaliate"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -3812,10 +3812,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Scary Face",
-                  "Counter",
-                  "Cross Chop",
-                  "Taunt"
+                  "Hone Claws",
+                  "Flail",
+                  "Double-Edge",
+                  "Retaliate"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -3911,10 +3911,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Scary Face",
-                  "Counter",
-                  "Cross Chop",
-                  "Taunt"
+                  "Hone Claws",
+                  "Flail",
+                  "Double-Edge",
+                  "Retaliate"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -4686,10 +4686,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Cross Chop",
-                  "Taunt",
-                  "Double-Edge",
-                  "Facade"
+                  "Retaliate",
+                  "Shadow Claw",
+                  "Night Slash",
+                  "Quick Guard"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -4805,10 +4805,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Cross Chop",
-                  "Taunt",
-                  "Double-Edge",
-                  "Facade"
+                  "Retaliate",
+                  "Shadow Claw",
+                  "Night Slash",
+                  "Quick Guard"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -4930,10 +4930,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Cross Chop",
-                  "Taunt",
-                  "Double-Edge",
-                  "Facade"
+                  "Retaliate",
+                  "Shadow Claw",
+                  "Night Slash",
+                  "Quick Guard"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -5049,10 +5049,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Cross Chop",
-                  "Taunt",
-                  "Double-Edge",
-                  "Facade"
+                  "Retaliate",
+                  "Shadow Claw",
+                  "Night Slash",
+                  "Quick Guard"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -5174,10 +5174,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Cross Chop",
-                  "Taunt",
-                  "Double-Edge",
-                  "Facade"
+                  "Retaliate",
+                  "Shadow Claw",
+                  "Night Slash",
+                  "Quick Guard"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -5293,10 +5293,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Cross Chop",
-                  "Taunt",
-                  "Double-Edge",
-                  "Facade"
+                  "Retaliate",
+                  "Shadow Claw",
+                  "Night Slash",
+                  "Quick Guard"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -7102,10 +7102,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Take Down",
-          "Scary Face",
-          "Counter",
-          "Cross Chop"
+          "Fling",
+          "Hone Claws",
+          "Flail",
+          "Double-Edge"
         ],
         "trainer": "Zenno",
         "types": [
@@ -7201,10 +7201,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Take Down",
-          "Scary Face",
-          "Counter",
-          "Cross Chop"
+          "Fling",
+          "Hone Claws",
+          "Flail",
+          "Double-Edge"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -7480,10 +7480,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Take Down",
-          "Scary Face",
-          "Counter",
-          "Cross Chop"
+          "Fling",
+          "Hone Claws",
+          "Flail",
+          "Double-Edge"
         ],
         "trainer": "Zenno",
         "types": [
@@ -7579,10 +7579,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Take Down",
-          "Scary Face",
-          "Counter",
-          "Cross Chop"
+          "Fling",
+          "Hone Claws",
+          "Flail",
+          "Double-Edge"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -7698,10 +7698,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Scary Face",
-          "Counter",
-          "Cross Chop",
-          "Taunt"
+          "Hone Claws",
+          "Flail",
+          "Double-Edge",
+          "Retaliate"
         ],
         "trainer": "Zenno",
         "types": [
@@ -7797,10 +7797,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Scary Face",
-          "Counter",
-          "Cross Chop",
-          "Taunt"
+          "Hone Claws",
+          "Flail",
+          "Double-Edge",
+          "Retaliate"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -7896,10 +7896,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Scary Face",
-          "Counter",
-          "Cross Chop",
-          "Taunt"
+          "Hone Claws",
+          "Flail",
+          "Double-Edge",
+          "Retaliate"
         ],
         "trainer": "Zenno",
         "types": [
@@ -7995,10 +7995,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Scary Face",
-          "Counter",
-          "Cross Chop",
-          "Taunt"
+          "Hone Claws",
+          "Flail",
+          "Double-Edge",
+          "Retaliate"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8094,10 +8094,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Scary Face",
-          "Counter",
-          "Cross Chop",
-          "Taunt"
+          "Hone Claws",
+          "Flail",
+          "Double-Edge",
+          "Retaliate"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8193,10 +8193,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Scary Face",
-          "Counter",
-          "Cross Chop",
-          "Taunt"
+          "Hone Claws",
+          "Flail",
+          "Double-Edge",
+          "Retaliate"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8312,10 +8312,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Cross Chop",
-          "Taunt",
-          "Double-Edge",
-          "Facade"
+          "Retaliate",
+          "Shadow Claw",
+          "Night Slash",
+          "Quick Guard"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8431,10 +8431,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Cross Chop",
-          "Taunt",
-          "Double-Edge",
-          "Facade"
+          "Retaliate",
+          "Shadow Claw",
+          "Night Slash",
+          "Quick Guard"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8550,10 +8550,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Cross Chop",
-          "Taunt",
-          "Double-Edge",
-          "Facade"
+          "Retaliate",
+          "Shadow Claw",
+          "Night Slash",
+          "Quick Guard"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8669,10 +8669,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Cross Chop",
-          "Taunt",
-          "Double-Edge",
-          "Facade"
+          "Retaliate",
+          "Shadow Claw",
+          "Night Slash",
+          "Quick Guard"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8788,10 +8788,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Cross Chop",
-          "Taunt",
-          "Double-Edge",
-          "Facade"
+          "Retaliate",
+          "Shadow Claw",
+          "Night Slash",
+          "Quick Guard"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8907,10 +8907,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Cross Chop",
-          "Taunt",
-          "Double-Edge",
-          "Facade"
+          "Retaliate",
+          "Shadow Claw",
+          "Night Slash",
+          "Quick Guard"
         ],
         "trainer": "Zinnia",
         "types": [

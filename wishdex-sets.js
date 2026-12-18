@@ -66,7 +66,7 @@ window.WISHDEX_SETS = {
         Ninetales: ["Nasty Plot", "Flamethrower", "Moonblast", "Shadow Ball"],
         Snubbull: ["Flame Wheel", "Flame Charge", "Bite", "Headbutt"],
         Granbull: ["Flare Blitz", "Close Combat", "Play Rough", "Thunder Punch"],
-        Obstagoon: ["Double-Edge", "Knock Off", "Cross Chop", "Ice Punch"],
+        Obstagoon: ["Double-Edge", "Knock Off", "Extreme Speed", "Ice Punch"],
         Pinsir: ["Swords Dance", "X-Scissor", "Sucker Punch", "Earthquake"],
         Dragonami: ["Scald", "Dragon Pulse", "Freeze-Dry", "Slack Off"],
         Ratybara: ["Leech Seed", "Wood Hammer", "Waterfall", "Knock Off"],

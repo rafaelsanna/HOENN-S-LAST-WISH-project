@@ -9086,19 +9086,11 @@ window.WISHDEX_DATA = [
     "moveset": [
       {
         "level": 0,
-        "move": "Obstruct"
+        "move": "Extreme Speed"
       },
       {
         "level": 1,
-        "move": "Obstruct"
-      },
-      {
-        "level": 1,
-        "move": "Submission"
-      },
-      {
-        "level": 1,
-        "move": "Night Slash"
+        "move": "Slash"
       },
       {
         "level": 1,
@@ -9118,7 +9110,7 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 1,
-        "move": "Leer"
+        "move": "Growl"
       },
       {
         "level": 1,
@@ -9126,19 +9118,19 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 1,
-        "move": "Lick"
+        "move": "Tail Whip"
+      },
+      {
+        "level": 1,
+        "move": "Quick Attack"
       },
       {
         "level": 9,
-        "move": "Snarl"
+        "move": "Covet"
       },
       {
         "level": 12,
         "move": "Headbutt"
-      },
-      {
-        "level": 15,
-        "move": "Hone Claws"
       },
       {
         "level": 18,
@@ -9153,44 +9145,64 @@ window.WISHDEX_DATA = [
         "move": "Take Down"
       },
       {
+        "level": 33,
+        "move": "Fling"
+      },
+      {
         "level": 35,
-        "move": "Scary Face"
+        "move": "Hone Claws"
       },
       {
-        "level": 42,
-        "move": "Counter"
+        "level": 38,
+        "move": "Flail"
       },
       {
-        "level": 45,
-        "move": "Cross Chop"
-      },
-      {
-        "level": 49,
-        "move": "Taunt"
-      },
-      {
-        "level": 56,
+        "level": 48,
         "move": "Double-Edge"
       },
       {
-        "level": 62,
-        "move": "Facade"
+        "level": 50,
+        "move": "Retaliate"
       },
       {
-        "level": 66,
-        "move": "Knock Off"
+        "level": 53,
+        "move": "Shadow Claw"
+      },
+      {
+        "level": 56,
+        "move": "Night Slash"
+      },
+      {
+        "level": 60,
+        "move": "Quick Guard"
+      },
+      {
+        "level": 65,
+        "move": "Agility"
+      },
+      {
+        "level": 68,
+        "move": "Sucker Punch"
       },
       {
         "level": 70,
-        "move": "Ice Punch"
+        "move": "Giga Impact"
       },
       {
-        "level": 75,
-        "move": "Close Combat"
+        "level": 72,
+        "move": "Head Smash"
+      },
+      {
+        "level": 74,
+        "move": "Headlong Rush"
+      },
+      {
+        "level": 76,
+        "move": "Belly Drum"
       },
       {
         "level": 80,
-        "move": "Extreme Speed"
+        "move": "Head Charge"
       }
     ],
     "hp": 90,

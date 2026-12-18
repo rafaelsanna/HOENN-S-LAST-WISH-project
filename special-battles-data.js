@@ -4373,10 +4373,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Scary Face",
-          "Counter",
-          "Cross Chop",
-          "Taunt"
+          "Hone Claws",
+          "Flail",
+          "Double-Edge",
+          "Retaliate"
         ],
         "trainer": "Ren",
         "types": [
