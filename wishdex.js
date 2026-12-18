@@ -15,6 +15,20 @@ window.renderDexProfile = function (pokemon, pokemonByName) {
             escapeHtml(targetPokemon.name) + '">' + escapeHtml(target) + '</button>';
     }
 
+    function moveHtml(move) {
+        const type = window.WISHDEX_SETS?.moves[move]?.[0];
+        if (!type) return escapeHtml(move);
+        if (move === 'Hidden Power') {
+            return '<span class="type-name" data-type="variable" title="Type depends on IVs">' +
+                '<span class="variable-type" aria-label="Variable type">VAR</span>Hidden Power</span>';
+        }
+        const icon = type === 'fighting' ? 'fight' : type;
+        const hint = move === 'Weather Ball' ? 'Normal outside weather. Type changes with the weather.' : type;
+        return '<span class="type-name" data-type="' + escapeHtml(type) + '">' +
+            '<img src="images/move-types/' + escapeHtml(icon) + '.png" alt="' + escapeHtml(type) +
+            '" title="' + escapeHtml(hint) + '" width="32" height="16">' + escapeHtml(move) + '</span>';
+    }
+
     function buffsHtml(buff) {
         if (!buff) return '';
         const changes = [...buff.changes];
@@ -28,7 +42,7 @@ window.renderDexProfile = function (pokemon, pokemonByName) {
                 '<strong>' + escapeHtml(second || first) + '</strong></dd></div>';
         }).join('');
         const moves = (buff.moves || []).map(([level, move]) =>
-            '<li>' + escapeHtml(move) + '<small>' + (level ? 'Lv. ' + level : 'On evolution') + '</small></li>'
+            '<li>' + moveHtml(move) + '<small>' + (level ? 'Lv. ' + level : 'On evolution') + '</small></li>'
         ).join('');
         return '<section class="pokemon-moveset buff-summary"><h3>HLW Buffs</h3>' +
             (buff.summary ? '<p>' + escapeHtml(buff.summary) + '</p>' : '') +
@@ -44,14 +58,11 @@ window.renderDexProfile = function (pokemon, pokemonByName) {
         if (!set) return '';
 
         const moves = set.map(function (move) {
-            const [type, sourceHint] = recommendations.moves[move];
-            const icon = type === 'fighting' ? 'fight' : type;
+            const sourceHint = recommendations.moves[move]?.[1];
             const learned = pokemon.moveset.find(entry => entry.move === move);
             const source = learned ? (learned.level === 0 ? 'On evolution' : 'Lv. ' + learned.level)
                 : sourceHint;
-            return '<li class="type-name" data-type="' + escapeHtml(type) + '" title="' + escapeHtml(source || 'Recommended move') + '">' +
-                '<img src="images/move-types/' + escapeHtml(icon) + '.png" alt="' + escapeHtml(type) +
-                '" width="32" height="16">' + escapeHtml(move) + '</li>';
+            return '<li title="' + escapeHtml(source || 'Recommended move') + '">' + moveHtml(move) + '</li>';
         }).join('');
         return '<section class="pokemon-moveset"><h3>Recommended Set</h3>' +
             '<ul class="recommended-moves">' + moves + '</ul></section>';
@@ -78,7 +89,7 @@ window.renderDexProfile = function (pokemon, pokemonByName) {
     const movesHtml = pokemon.moveset.map(function (move) {
         const level = move.level === 0 ? 'On evolution' : 'Lv. ' + move.level;
         return '<div class="move-item"><span class="move-level">' + escapeHtml(level) +
-            '</span><span class="move-name">' + escapeHtml(move.move) + '</span></div>';
+            '</span>' + moveHtml(move.move) + '</div>';
     }).join('');
     const typesHtml = pokemon.types.map(function (type) {
         return '<span class="type type-' + escapeHtml(type.toLowerCase()) + '">' + escapeHtml(type) + '</span>';

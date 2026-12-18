@@ -117,8 +117,26 @@ body:has(#pokemon-modal[open]) { overflow: hidden; }
 #pokemon-modal .pokemon-details .detail-item:last-child { grid-column: 1 / -1; }
 #pokemon-modal .buff-summary p { margin: .6rem 0; }
 #pokemon-modal .buff-summary .change-list { margin-block: .75rem; }
-#pokemon-modal .buff-summary .learnset { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: .5rem 1rem; }
-#pokemon-modal .move-name { text-align: right; }
+#pokemon-modal .buff-summary .learnset,
+#pokemon-modal .moveset-grid {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: .5rem 1rem;
+}
+#pokemon-modal .moveset-grid { max-height: min(20rem, 45vh); }
+#pokemon-modal .move-item { justify-content: flex-start; font-size: .9rem; }
+#pokemon-modal .move-level { flex: 0 0 6rem; color: var(--accent); }
+#pokemon-modal .type-name img { display: block; flex: none; }
+#pokemon-modal .learnset small { flex-shrink: 0; }
+#pokemon-modal .variable-type {
+    width: 32px;
+    text-align: center;
+    font: 700 11px/16px monospace;
+    border-radius: 3px;
+    background: var(--rule);
+}
+@media (max-width: 410px) {
+    #pokemon-modal .recommended-moves { grid-template-columns: 1fr; }
+}
 .dex-card .dex-art > * { grid-area: 1 / 1; }
 .dex-card .dex-frame { visibility: hidden; }
 .dex-card:is(:hover, :focus-visible) .dex-art:has(.dex-frame) > :first-child { visibility: hidden; }
