@@ -1,0 +1,141 @@
+.dex-page {
+    background: radial-gradient(ellipse 45% 24rem at 15% 0, #4a90e221, transparent),
+                radial-gradient(ellipse 40% 25rem at 90% 2rem, #c486dc1c, transparent);
+}
+.dex-page .page-heading p { max-width: 76ch; }
+.dex-tools, .dex-status, .dex-caption, .dex-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: .75rem;
+}
+.dex-tools { margin-top: 1.4rem; }
+.dex-tools svg { position: absolute; left: .85rem; top: 12px; color: var(--accent); }
+.dex-tools select {
+    height: 44px;
+    min-width: 0;
+    border-radius: 8px;
+    padding: 0 .7rem;
+    font: 500 .95rem Roboto, sans-serif;
+    background: var(--surface);
+    color: var(--ink);
+    border: 1px solid var(--edge);
+    cursor: pointer;
+}
+.dex-status { min-height: 3.25rem; font-size: .9rem; color: var(--subtle); }
+.dex-status button {
+    cursor: pointer;
+    font: 600 .9rem Roboto, sans-serif;
+    color: var(--accent);
+    background: none;
+    border: none;
+    padding-block: .65rem;
+    white-space: nowrap;
+}
+.dex-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(165px, 1fr));
+    gap: .9rem;
+}
+.dex-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: .85rem .85rem 1rem;
+    border: 1px solid var(--edge);
+    border-radius: 14px;
+    background: linear-gradient(150deg, var(--raised), var(--surface));
+    color: var(--heading);
+    cursor: pointer;
+    gap: .35rem;
+    font: 500 1rem/1.3 Roboto, sans-serif;
+}
+.dex-card:disabled { cursor: default; }
+.dex-card:enabled:hover, .dex-card:focus-visible {
+    background: linear-gradient(var(--tint), transparent), var(--surface);
+    border-color: var(--accent-edge);
+}
+.dex-caption { width: 100%; font-size: .78rem; color: var(--subtle); }
+.dex-number { font: 600 .8rem Oxanium, monospace; }
+.dex-tag { font-weight: 700; }
+[data-kind="Wish"] .dex-tag { color: var(--accent); }
+[data-kind="Buffed"] .dex-tag { color: var(--positive); }
+.dex-card strong { font: 700 1.12rem/1.4 Oxanium, sans-serif; }
+.dex-art {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 96px;
+    height: 96px;
+    margin-inline: auto;
+    isolation: isolate;
+}
+.dex-art::before {
+    content: "";
+    position: absolute;
+    inset: 7%;
+    border-radius: 50%;
+    background: radial-gradient(circle, var(--surface) 0 11%, transparent 12% 19%, var(--surface) 20% 25%, transparent 26%),
+                linear-gradient(transparent 46%, var(--surface) 46% 54%, transparent 54%), var(--rule);
+    transform: rotate(-24deg);
+    z-index: -1;
+}
+.dex-art img, .dex-tile {
+    display: block;
+    width: 64px;
+    height: 64px;
+    image-rendering: pixelated;
+    transform: scale(1.5);
+}
+.dex-tile { background: url("images/pokedex.png") no-repeat; }
+.dex-types { display: flex; gap: .28rem; justify-content: center; }
+.dex-types .type { padding: .2rem .56rem; font: 600 .76rem/1.3 Roboto, sans-serif; }
+.dex-types :is(.type-ground,.type-fire,.type-water,.type-flying,.type-grass) { color: #111823; }
+body:has(dialog[open]) { overflow: hidden; }
+dialog {
+    margin: auto;
+    width: min(410px, 94vw);
+    max-height: 92dvh;
+    border-radius: 18px;
+    border: 1px solid var(--edge);
+    color: var(--ink);
+    background: linear-gradient(var(--tint), transparent 50%), var(--surface);
+    text-align: center;
+}
+dialog::backdrop { background: rgb(12 9 20 / 75%); }
+dialog form { position: absolute; top: .55rem; right: .55rem; z-index: 1; }
+dialog button {
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    font-size: 1.7rem;
+    color: var(--ink);
+    background: transparent;
+    cursor: pointer;
+}
+dialog button:hover { background: var(--rule); }
+.dex-profile { padding: 1.6rem; }
+.dex-profile h2 { font: 700 1.7rem Oxanium, sans-serif; color: var(--heading); margin: .5rem 0; }
+.dex-abilities { margin-top: .75rem; color: var(--subtle); font-size: .93rem; }
+.dex-total { margin: 1rem 0 .65rem; padding-top: .8rem; border-top: 1px solid var(--rule); }
+.dex-total span { font-weight: 700; color: var(--accent); }
+.dex-stats { display: grid; grid-template-columns: auto 1fr; gap: .35rem .75rem; text-align: left; font-size: .9rem; }
+.dex-stats dd { display: grid; grid-template-columns: 3ch 1fr; align-items: center; text-align: right; gap: 1rem; font-variant-numeric: tabular-nums; }
+.dex-track, .dex-track span { display: block; height: 8px; background: var(--rule); border-radius: 10px; }
+.dex-track span { background: var(--accent-edge); }
+.dex-stats dd:nth-of-type(even) .dex-track span { background: var(--positive); }
+.dex-more { display: block; margin-top: 1.2rem; color: var(--accent); background: var(--tint); border-radius: 8px; padding: .65rem; }
+.dex-more:hover { text-decoration: underline; }
+@media (max-width: 650px) {
+    .dex-page .guide-content { width: calc(100% - 1.5rem); }
+    .dex-page .guide-tabs { gap: 0; }
+    .dex-page .guide-tabs a { flex: 1; flex-direction: column; gap: .25rem; padding: .65rem 0; font-size: clamp(.9rem, 4.1vw, 1.1rem); }
+    .dex-tools { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; margin-top: 1rem; }
+    .dex-tools .buff-search { grid-column: 1 / -1; }
+    .dex-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; }
+    .dex-card { padding: .65rem .35rem .85rem; }
+    .dex-card strong { font-size: 1rem; }
+    .dex-types .type { padding-inline: .42rem; font-size: .72rem; }
+    .dex-caption { padding-inline: .2rem; font-size: .72rem; gap: .2rem; }
+}
