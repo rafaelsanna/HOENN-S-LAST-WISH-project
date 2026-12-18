@@ -146,7 +146,7 @@ window.HLW_BUFFS = {
                 ["Hidden Ability", "Adaptability"]
             ],
             "moves": [
-                [55, "First Impression"]
+                [70, "First Impression"]
             ]
         },
         {
@@ -239,9 +239,9 @@ window.HLW_BUFFS = {
                 ["HP", "55", "75"]
             ],
             "moves": [
-                [24, "Aqua Jet"],
+                [14, "Aqua Jet"],
+                [42, "Liquidation"],
                 [45, "Hammer Arm"],
-                [51, "Liquidation"],
                 [57, "Close Combat"]
             ]
         },
@@ -322,8 +322,8 @@ window.HLW_BUFFS = {
             "moves": [
                 [34, "Charge Beam"],
                 [38, "Volt Switch"],
-                [48, "Hyper Voice"],
-                [60, "Rising Voltage"]
+                [60, "Rising Voltage"],
+                [72, "Hyper Voice"]
             ]
         },
         {
@@ -880,7 +880,7 @@ window.HLW_BUFFS = {
                 [22, "Fake Out"],
                 [60, "Double-Edge"],
                 [65, "Facade"],
-                [70, "Swords Dance"]
+                [80, "Swords Dance"]
             ]
         },
         {
@@ -1093,7 +1093,7 @@ window.HLW_BUFFS = {
             "moves": [
                 [28, "Tailwind"],
                 [30, "Parting Shot"],
-                [50, "Knock Off"],
+                [51, "Knock Off"],
                 [58, "Throat Chop"]
             ]
         },
@@ -1122,9 +1122,9 @@ window.HLW_BUFFS = {
             ],
             "moves": [
                 [12, "Disable"],
-                [34, "Snatch"],
-                [52, "Alluring Voice"],
-                [69, "Moonblast"]
+                [30, "Snatch"],
+                [48, "Alluring Voice"],
+                [65, "Moonblast"]
             ]
         },
         {
@@ -1240,7 +1240,7 @@ window.HLW_BUFFS = {
             "moves": [
                 [60, "Body Press"],
                 [68, "Head Smash"],
-                [85, "Hard Press"]
+                [76, "Hard Press"]
             ]
         },
         {
