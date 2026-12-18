@@ -4686,10 +4686,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Counter",
                   "Cross Chop",
                   "Taunt",
-                  "Double-Edge"
+                  "Double-Edge",
+                  "Facade"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -4805,10 +4805,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Counter",
                   "Cross Chop",
                   "Taunt",
-                  "Double-Edge"
+                  "Double-Edge",
+                  "Facade"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -4930,10 +4930,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Counter",
                   "Cross Chop",
                   "Taunt",
-                  "Double-Edge"
+                  "Double-Edge",
+                  "Facade"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -5049,10 +5049,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Counter",
                   "Cross Chop",
                   "Taunt",
-                  "Double-Edge"
+                  "Double-Edge",
+                  "Facade"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -5174,10 +5174,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Counter",
                   "Cross Chop",
                   "Taunt",
-                  "Double-Edge"
+                  "Double-Edge",
+                  "Facade"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -5293,10 +5293,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Counter",
                   "Cross Chop",
                   "Taunt",
-                  "Double-Edge"
+                  "Double-Edge",
+                  "Facade"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -8312,10 +8312,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Counter",
           "Cross Chop",
           "Taunt",
-          "Double-Edge"
+          "Double-Edge",
+          "Facade"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8431,10 +8431,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Counter",
           "Cross Chop",
           "Taunt",
-          "Double-Edge"
+          "Double-Edge",
+          "Facade"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8550,10 +8550,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Counter",
           "Cross Chop",
           "Taunt",
-          "Double-Edge"
+          "Double-Edge",
+          "Facade"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8669,10 +8669,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Counter",
           "Cross Chop",
           "Taunt",
-          "Double-Edge"
+          "Double-Edge",
+          "Facade"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8788,10 +8788,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Counter",
           "Cross Chop",
           "Taunt",
-          "Double-Edge"
+          "Double-Edge",
+          "Facade"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8907,10 +8907,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Counter",
           "Cross Chop",
           "Taunt",
-          "Double-Edge"
+          "Double-Edge",
+          "Facade"
         ],
         "trainer": "Zinnia",
         "types": [
