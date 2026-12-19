@@ -50,7 +50,7 @@
     <main class="guide-page">
         <div class="page-heading">
             <h1>Quality of Life</h1>
-            <p>Controls and settings for patch&nbsp;0.4.7 · <a href="https://docs.google.com/spreadsheets/d/1m-Odz6r7YLsyuA7sznMbcbzC6AvCG2SNT5GG7vP1MRg/edit?gid=1605379588#gid=1605379588" target="_blank" rel="noopener noreferrer">Full documentation</a></p>
+            <p>Controls and settings for patch&nbsp;0.9.1 · <a href="https://docs.google.com/spreadsheets/d/1m-Odz6r7YLsyuA7sznMbcbzC6AvCG2SNT5GG7vP1MRg/edit?gid=1605379588#gid=1605379588" target="_blank" rel="noopener noreferrer">Full documentation</a></p>
         </div>
 
         <div class="guide-content">
@@ -132,34 +132,71 @@
                 </section>
                 <section id="wish-menu" class="qol-section">
                     <h2>Wish Menu</h2>
-                    <p>The Wish Menu is the player debug menu. Turn it on in <strong>Configuration</strong>, then choose <strong>Wish Menu</strong> from the Start menu.</p>
+                    <p>The Wish Menu is an optional, built-in sandbox tool designed to let players experiment without relying on external cheat codes. It is disabled by default. Enable it in <strong>Configuration</strong>, then select <strong>Wish Menu</strong> from the Start menu.</p>
+                    <p><strong>Important:</strong> HLW is balanced to be played without this menu. Treat it as a tool outside normal progression, ideal for experimenting, speeding up replays or having fun in the post-game.</p>
+                    <p><strong>Warning:</strong> Indiscriminate use can cause crashes, glitches, broken quests or permanent save problems. Back up your in-game save before experimenting. Opening the menu permanently records its use in your save, even if you disable it later. The menu cannot be opened during the Elite Four challenge.</p>
                     <details>
                         <summary>Utilities</summary>
-                        <p>Use <strong>Info Items</strong> to find items you missed on the current map. <strong>Encounter Info</strong> shows which Pokémon you can find here, their levels and how often they appear.</p>
-                        <p>Choose <strong>Last Heal Point</strong> to return to where you last healed. You can also change the weather, set the time or speed up battles to 10×.</p>
+                        <p>Fly to map, Encounter Info (species, levels and encounter rates), Info Items (map item collection status), Full Battle Info, Set Mon to Lv Cap, Last Heal Point, 10× Battle Speed, weather controls and Sprite Visualizer.</p>
+                        <p>Time Functions lets you inspect the clock and change time of day or weekday when supported. You can also select title screens, view achievements, manage berry growth, create or remove NPC followers and toggle Infinity Time Gear.</p>
+                    </details>
+                    <details>
+                        <summary>Chaos randomizers</summary>
+                        <p>Full Chaos Random randomizes wild Pokémon and starters across generations, including Legendary Pokémon, while preserving encounter levels and excluding filler species and special forms. Chaos Random Trainers randomizes Trainer species while preserving team sizes, levels and held items; replacement Pokémon use level-up moves.</p>
+                        <p>Both options are unavailable in Hard mode and permanently mark your Trainer ID when enabled. Use a separate save.</p>
                     </details>
                     <details>
                         <summary>PC/Bag</summary>
-                        <p>Open the PC or fill a Bag pocket. Back up your save before using <strong>Clear Bag</strong> or <strong>Clear Storage Boxes</strong>.</p>
+                        <p>Access the PC, fill item, Poké Ball, TM/HM, Berry or Key Item pockets, or clear the Bag or storage boxes.</p>
+                        <p>Clearing storage or the Bag is destructive. Filling Key Items may interfere with progression. Back up your save first.</p>
                     </details>
                     <details>
                         <summary>Party</summary>
-                        <p>Heal your team, hatch an Egg, check IVs or use the Move Reminder. You can also max out or reset friendship.</p>
+                        <p>Use the Move Reminder, hatch an Egg, heal your party, maximize or reset friendship, inflict status, set Hidden Nature, or check EVs and IVs.</p>
                     </details>
                     <details>
                         <summary>Give X</summary>
-                        <p>Give yourself items, money, Coins or Battle Points. Choose <strong>Pokémon (Complex)</strong> to pick a Pokémon’s moves, IVs and Ability.</p>
-                        <p>Pokémon created here keep their <strong>WISHED</strong> mark even after a trade.</p>
+                        <p>Give individual items, create Pokémon using Basic or Complex creation, obtain decorations, or maximize money, Coins and Battle Points. Complex creation lets you customize Pokémon, including moves, IVs and Ability.</p>
+                        <p>Pokémon created through the menu receive the WISHED mark.</p>
                     </details>
                     <details>
                         <summary>Player</summary>
-                        <p>Change your name or move at 5× or 10× speed. If your follower disappears, choose <strong>Player Speed Normal</strong> to bring it back.</p>
+                        <p>Change your name or gender, or switch between normal, 5× and 10× movement speed. Increased movement speed removes followers temporarily; return to normal speed to restore them.</p>
+                    </details>
+                    <details>
+                        <summary>Cheats</summary>
+                        <p>Complete the Pokédex, toggle access to Pokédex, DexNav, Running Shoes, Fly locations, badges and Frontier Pass; toggle collision, encounters, Trainer detection and catching; enable Control All PKM or Learn All Moves.</p>
+                        <p>These options can bypass progression and disrupt events. Completing the Pokédex cannot be undone through the player menu.</p>
+                    </details>
+                    <details>
+                        <summary>Sound and ROM Info</summary>
+                        <p>Preview sound effects and music, or check the patch number and Expansion version.</p>
                     </details>
                 </section>
             </div>
 
             <section id="faq" class="qol-section">
                 <h2>Frequently asked questions</h2>
+                    <details>
+                        <summary>What is the Wish Menu? Do I need to use it?</summary>
+                        <p>No. HLW is designed and balanced to be completed without the Wish Menu. It is an optional sandbox feature intended to replace the need for external cheat codes when experimenting, replaying the game or enjoying the post-game. It is disabled by default.</p>
+                        <p>Using it excessively can cause crashes, glitches or permanent save problems. Opening it permanently records its use in your save. Always keep a backup. See the <a href="#wish-menu">complete Wish Menu guide</a> for its functions and restrictions.</p>
+                    </details>
+                    <details>
+                        <summary>How do EVs and IVs work in HLW?</summary>
+                        <p>EV training has been removed entirely. Every Pokémon has zero EVs and cannot gain them. This is a deliberate design choice to eliminate repetitive grinding and focus on team building, exploration and strategy.</p>
+                        <p>IVs still vary naturally, but improving them is much easier. Vitamins that traditionally increase EVs now increase the corresponding IV, up to 31. Several IV-enhancing items are available throughout the game. To inspect your Pokémon’s IVs, open its Summary, go to the stats screen and press <kbd>START</kbd>.</p>
+                    </details>
+                    <details>
+                        <summary>Is patch 0.9.1 complete?</summary>
+                        <p>Patch 0.9.1 offers a complete main campaign through the Elite Four, with an estimated 20–50 hours of gameplay depending on your pace and how many of the dozens of side quests you explore.</p>
+                        <p>Post-game content is already being introduced, including rematches and additional Legendary Pokémon quests. Expanded Shadow/Evil Form content, the Battle Frontier and more are planned for version 1.0, tentatively targeted for mid-2027. This is a development target, not a guaranteed release date.</p>
+                    </details>
+                    <details>
+                        <summary>Should I play on Normal or Hard mode?</summary>
+                        <p><strong>Normal (Casual):</strong> Recommended for most players. Trainer battles are generally more challenging than vanilla Emerald, but the expanded move pools, reusable TMs, Infinite Candy, Summary-screen Move Reminder and items that change Abilities, including Hidden Abilities, give you far more flexibility. Using these tools effectively can make the experience comparable to, or even easier than, vanilla Emerald.</p>
+                        <p><strong>Hard:</strong> Designed for experienced players seeking demanding battles. Some customization options are locked, and major battles feature tailored AI and competitive strategies inspired by Smogon singles and VGC doubles. It rewards careful team building, planning and adaptation. We do not recommend it for casual players seeking a relaxed adventure.</p>
+                    </details>
                 <details>
                     <summary>Which ROM do I need?</summary>
                     <p>Use a clean copy of Pokémon Emerald (USA/Europe). Its CRC32 should be <code>1F1C08FB</code>. The <a href="index.html#applypatch">browser patcher</a> shows the checksum when you choose your file. The download only includes the patch.</p>
@@ -178,7 +215,7 @@
                 </details>
                 <details>
                     <summary>Why is a move or Ability different from the Buffs page?</summary>
-                    <p>The <a href="buffs.html">Buffs page</a> includes changes in development. For example, the new physical version of Hidden Power isn’t in the 0.4.7 download.</p>
+                    <p>The <a href="buffs.html">Buffs page</a> may include changes planned for future updates. Check your installed patch version before reporting a discrepancy.</p>
                 </details>
                 <details>
                     <summary>What are the Shiny odds?</summary>
@@ -196,7 +233,7 @@
                 <details>
                     <summary>Is there a randomizer?</summary>
                     <p>Yes. Check Configuration for wild Pokémon and Trainer randomizers. Hard mode restricts these options.</p>
-                    <p>In development builds, the Wish Menu also offers <strong>Full Chaos Random</strong> for starters and wild encounters, and <strong>Chaos Random Trainers</strong> for Trainer teams. Both permanently mark your Trainer ID. Use a separate save if you want to try them.</p>
+                    <p>The Wish Menu also offers <strong>Full Chaos Random</strong> for starters and wild encounters, and <strong>Chaos Random Trainers</strong> for Trainer teams. Both permanently mark your Trainer ID. Use a separate save if you want to try them.</p>
                 </details>
                 <details>
                     <summary>How do I switch Poké Balls in battle?</summary>
