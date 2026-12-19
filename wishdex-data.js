@@ -15802,7 +15802,7 @@ window.WISHDEX_DATA = [
     ],
     "types": [
       "Psychic",
-      "Flying"
+      "Ghost"
     ],
     "height": "1.5 m",
     "weight": "15 kg",
