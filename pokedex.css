@@ -161,3 +161,28 @@ body:has(#pokemon-modal[open]) { overflow: hidden; }
     .dex-types .type { padding-inline: .42rem; font-size: .72rem; }
     .dex-caption { padding-inline: .2rem; font-size: .72rem; gap: .2rem; }
 }
+
+#pokemon-modal .dex-machines {
+    margin-bottom: 2rem;
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: .75rem;
+    padding: 0 1rem;
+}
+#pokemon-modal .dex-machines summary {
+    cursor: pointer;
+    padding: .9rem 0;
+    font: 400 1.3rem Tiny5, sans-serif;
+    color: var(--heading);
+}
+#pokemon-modal .dex-machines summary::marker,
+#pokemon-modal .dex-machines summary:hover,
+#pokemon-modal .dex-machines summary:focus-visible { color: var(--accent); }
+#pokemon-modal .dex-machines h4 {
+    border-top: 1px solid var(--rule);
+    padding: .75rem 0;
+    color: var(--heading);
+}
+#pokemon-modal .dex-machines .moveset-grid,
+#pokemon-modal .dex-machines p { margin: 0 0 1rem; padding-left: 0; }
+#pokemon-modal .dex-machines .move-level { flex-basis: 4rem; }

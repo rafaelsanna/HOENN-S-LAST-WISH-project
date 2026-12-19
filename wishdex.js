@@ -16,7 +16,8 @@ window.renderDexProfile = function (pokemon, pokemonByName) {
     }
 
     function moveHtml(move) {
-        const type = window.WISHDEX_SETS?.moves[move]?.[0];
+        const type = window.WISHDEX_SETS?.moves[move]?.[0] ??
+            (['Frustration', 'Return', 'Secret Power'].includes(move) ? 'normal' : null);
         if (!type) return escapeHtml(move);
         if (move === 'Hidden Power') {
             return '<span class="type-name" data-type="variable" title="Type depends on IVs">' +
@@ -27,6 +28,29 @@ window.renderDexProfile = function (pokemon, pokemonByName) {
         return '<span class="type-name" data-type="' + escapeHtml(type) + '">' +
             '<img src="images/move-types/' + escapeHtml(icon) + '.png" alt="' + escapeHtml(type) +
             '" title="' + escapeHtml(hint) + '" width="32" height="16">' + escapeHtml(move) + '</span>';
+    }
+
+    function machinesHtml() {
+        const data = window.HLW_MACHINES;
+        const learned = data?.byName[pokemon.name];
+        if (!learned) return '';
+
+        function group(prefix, names, offset) {
+            const indices = learned.filter(i => i >= offset && i < offset + names.length);
+            const items = indices.map(i => {
+                const number = String(i - offset + 1).padStart(2, '0');
+                return '<li class="move-item"><span class="move-level">' + prefix + number +
+                    '</span>' + moveHtml(names[i - offset]) + '</li>';
+            }).join('');
+            return '<h4>' + prefix + 's (' + indices.length + ')</h4>' +
+                (items ? '<ul class="moveset-grid">' + items + '</ul>' : '<p>None</p>');
+        }
+
+        const content = learned.length
+            ? group('TM', data.tms, 0) + group('HM', data.hms, data.tms.length)
+            : '<p>This Pokémon cannot learn any TMs or HMs.</p>';
+        return '<details class="dex-machines"><summary>TMs &amp; HMs</summary>' +
+            content + '</details>';
     }
 
     function buffsHtml(buff) {
@@ -115,6 +139,7 @@ window.renderDexProfile = function (pokemon, pokemonByName) {
         '<div class="pokemon-stats"><h3>Base Stats <small>Total ' + pokemon.total + '</small></h3><div class="stats-grid">' + statHtml + '</div></div>' +
         buffsHtml(pokemon.buff) +
         '<div class="pokemon-moveset"><h3>Level-up Learnset</h3><div class="moveset-grid">' + movesHtml + '</div></div>' +
+        machinesHtml() +
         recommendedSetHtml(pokemon) +
         '<div class="pokemon-details">' +
         '<div class="detail-item"><h4>Height</h4><p>' + escapeHtml(pokemon.height) + '</p></div>' +
