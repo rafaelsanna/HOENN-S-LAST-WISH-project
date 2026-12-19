@@ -1,6 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
+    <!-- Redirect legacy GitHub Pages URLs -->
+    <script>
+        if (window.location.hostname === "rafaelsanna.github.io") {
+            const base = "/HOENN-S-LAST-WISH-project";
+            const path = window.location.pathname;
+
+            if (path === base || path.startsWith(base + "/")) {
+                window.location.replace(
+                    "https://hoennslastwish.pages.dev" +
+                    (path.slice(base.length) || "/") +
+                    window.location.search +
+                    window.location.hash
+                );
+            }
+        }
+    </script>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tier List - Pokémon: Hoenn's Last Wish</title>
