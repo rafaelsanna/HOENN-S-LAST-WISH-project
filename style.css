@@ -4421,3 +4421,10 @@ body.light-mode :is(.leader-team-card, .team-category-card):hover {
     filter: brightness(1.12);
 }
 
+
+/* Center the embedded YouTube trailer */
+.video-main iframe.main-video {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
