@@ -4374,3 +4374,50 @@ body.light-mode :is(.leader-team-card, .team-category-card):hover {
 @media (prefers-reduced-motion: reduce) {
     .modal-content { animation: none; }
 }
+
+/* ===== HLW HERO COLOR PALETTE ===== */
+
+.hero-content-overlay .cta-button {
+    background: #C62828;
+}
+
+.hero-content-overlay .discord-button {
+    background: #5865F2;
+}
+
+.hero-content-overlay .youtube-button {
+    background: #A83252;
+}
+
+.hero-content-overlay .wishdex-button {
+    background: #8950AC;
+}
+
+.hero-content-overlay .teams-button {
+    background: #286BA6;
+}
+
+.hero-content-overlay .sheets-button {
+    background: #27804C;
+}
+
+.hero-content-overlay .credits-button {
+    background: #98702D;
+}
+
+.hero-content-overlay .support-button {
+    background: #B34C83;
+}
+
+.hero-content-overlay .qol-button {
+    background: #167E76;
+}
+
+.hero-content-overlay .buffs-button {
+    background: #6947AC;
+}
+
+.hero-content-overlay .button-row > a:hover {
+    filter: brightness(1.12);
+}
+
