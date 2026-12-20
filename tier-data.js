@@ -251,7 +251,8 @@
         "Persian", "Obstagoon", "Ratybara", "Gallade", "Flygon", "Vesperain", "Sceptile", "Skarmory",
         "Delcatty", "Pinsir", "Mandraloom", "Swampert", "Wigglytuff", "Blastoise", "Xatu", "Golbat",
         "Poliwrath", "Electrode", "Shiftry", "Relicanth", "Camerupt", "Sharpedo", "Seviper", "Wyrdeer",
-        "Granbull", "Probopass", "Magcargo", "Cacturne", "Dustox", "Swalot", "Luvdisc", "Beautifly"
+        "Granbull", "Probopass", "Magcargo", "Cacturne", "Dustox", "Swalot", "Luvdisc", "Beautifly",
+        "Clamperl"
     ]);
 
     const buffed = new Set([

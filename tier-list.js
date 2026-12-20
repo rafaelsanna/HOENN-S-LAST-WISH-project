@@ -265,7 +265,7 @@
         edit.querySelector('span').textContent = editing ? 'Team list' : 'Make your own';
         edit.querySelector('i').className = editing ? 'fas fa-arrow-left' : 'fas fa-pen';
         const footnotes = {
-            'wish-forms': 'We left out Legendary Pokémon and pre-evolutions, except for Golbat with Eviolite. ',
+            'wish-forms': 'Legendary and Mythical Pokémon are excluded. Selected pre-evolutions include Golbat with Eviolite and Clamperl with Deep Sea Tooth. ',
             buffed: 'See Buffs for each Pokémon’s changes. ',
             'all-pokemon': 'All fully evolved Pokémon in the regional Pokédex, excluding Legendary and Mythical Pokémon, plus selected pre-evolutions with a distinct competitive role. '
         };
