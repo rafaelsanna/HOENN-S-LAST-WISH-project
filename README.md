@@ -1,7 +1,5 @@
 # Pokémon: Hoenn's Last Wish
 
-**A reimagined Hoenn. A new challenge. A last wish.**
-
 Pokémon: Hoenn's Last Wish (HLW) is a Pokémon Emerald ROM hack built using pokeemerald-expansion, featuring a reimagined Hoenn region, redesigned Pokémon, rebalanced gameplay, and challenging battles.
 
 ## Official Website
