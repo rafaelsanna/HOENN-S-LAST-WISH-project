@@ -573,6 +573,196 @@
         });
     </script>
 
+    <!-- TEMPORARY FLOATING PATCH 0.9.1 COUNTDOWN (apague este bloco inteiro quando lançar) -->
+    <div id="hlw-floating-cd" class="hlw-floating-cd" role="region" aria-label="Patch 0.9.1 countdown">
+        <button type="button" class="hlw-fcd-close" id="hlw-fcd-close" aria-label="Hide countdown">&times;</button>
+        <div class="hlw-fcd-badge"><i class="fas fa-star" aria-hidden="true"></i> Patch 0.9.1</div>
+        <div class="hlw-fcd-timer" role="timer" aria-live="polite">
+            <span id="fcd-d">00</span>d
+            <span id="fcd-h">00</span>h
+            <span id="fcd-m">00</span>m
+            <span id="fcd-s">00</span>s
+        </div>
+        <div class="hlw-fcd-sub" id="fcd-sub">until release</div>
+    </div>
+
+    <button type="button" id="hlw-fcd-reopen" class="hlw-fcd-reopen" aria-label="Show Patch 0.9.1 countdown" hidden>
+        <i class="fas fa-clock" aria-hidden="true"></i> 0.9.1
+    </button>
+
+    <style>
+        .hlw-floating-cd {
+            position: fixed;
+            top: 84px;
+            right: 16px;
+            z-index: 999;
+            min-width: 178px;
+            padding: 0.65rem 0.85rem 0.6rem;
+            background: rgba(20, 18, 28, 0.9);
+            border: 1px solid rgba(182, 148, 255, 0.4);
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(8px);
+            text-align: center;
+            color: #fff;
+            font-family: 'Oxanium', sans-serif;
+            transition: opacity 0.2s ease, transform 0.2s ease;
+        }
+        .hlw-fcd-close {
+            position: absolute;
+            top: 4px;
+            right: 6px;
+            background: none;
+            border: none;
+            color: rgba(255, 255, 255, 0.65);
+            font-size: 1rem;
+            line-height: 1;
+            cursor: pointer;
+            padding: 2px 4px;
+        }
+        .hlw-fcd-close:hover {
+            color: #fff;
+        }
+        .hlw-fcd-badge {
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: #d8b4fe;
+            margin-bottom: 0.2rem;
+        }
+        .hlw-fcd-timer {
+            font-family: 'Tiny5', sans-serif;
+            font-size: 1.25rem;
+            letter-spacing: 0.03em;
+            white-space: nowrap;
+        }
+        .hlw-fcd-sub {
+            font-family: 'Roboto', sans-serif;
+            font-size: 0.68rem;
+            color: rgba(255, 255, 255, 0.72);
+            margin-top: 0.15rem;
+        }
+        .hlw-fcd-sub a {
+            color: #d8b4fe;
+            text-decoration: underline;
+        }
+        .hlw-fcd-reopen {
+            position: fixed;
+            top: 84px;
+            right: 16px;
+            z-index: 999;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            padding: 0.38rem 0.65rem;
+            background: rgba(20, 18, 28, 0.9);
+            border: 1px solid rgba(182, 148, 255, 0.4);
+            border-radius: 999px;
+            color: #d8b4fe;
+            font-family: 'Oxanium', sans-serif;
+            font-size: 0.75rem;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+            backdrop-filter: blur(8px);
+        }
+        .hlw-fcd-reopen[hidden],
+        .hlw-floating-cd[hidden] {
+            display: none !important;
+        }
+
+        @media (max-width: 600px) {
+            .hlw-floating-cd {
+                top: 72px;
+                right: 10px;
+                min-width: auto;
+                padding: 0.38rem 0.6rem 0.38rem 0.55rem;
+                border-radius: 10px;
+                display: flex;
+                align-items: center;
+                gap: 0.45rem;
+            }
+            .hlw-fcd-badge {
+                font-size: 0.64rem;
+                margin-bottom: 0;
+            }
+            .hlw-fcd-timer {
+                font-size: 0.92rem;
+            }
+            .hlw-fcd-sub {
+                display: none;
+            }
+            .hlw-fcd-close {
+                position: static;
+                font-size: 0.95rem;
+                padding: 0 2px;
+                order: 3;
+            }
+            .hlw-fcd-reopen {
+                top: 72px;
+                right: 10px;
+                font-size: 0.68rem;
+                padding: 0.3rem 0.55rem;
+            }
+        }
+    </style>
+
+    <script>
+        (function () {
+            //
+            const targetDate = new Date("2026-12-25T18:00:00-03:00").getTime();
+
+            const card = document.getElementById("hlw-floating-cd");
+            const closeBtn = document.getElementById("hlw-fcd-close");
+            const reopenBtn = document.getElementById("hlw-fcd-reopen");
+            const dEl = document.getElementById("fcd-d");
+            const hEl = document.getElementById("fcd-h");
+            const mEl = document.getElementById("fcd-m");
+            const sEl = document.getElementById("fcd-s");
+            const subEl = document.getElementById("fcd-sub");
+
+            const pad = (n) => String(n).padStart(2, "0");
+
+            function hideCard() {
+                card.hidden = true;
+                reopenBtn.hidden = false;
+                sessionStorage.setItem("hlw_fcd_hidden", "1");
+            }
+
+            function showCard() {
+                card.hidden = false;
+                reopenBtn.hidden = true;
+                sessionStorage.removeItem("hlw_fcd_hidden");
+            }
+
+            if (sessionStorage.getItem("hlw_fcd_hidden") === "1") {
+                hideCard();
+            }
+
+            closeBtn.addEventListener("click", hideCard);
+            reopenBtn.addEventListener("click", showCard);
+
+            function tick() {
+                const diff = targetDate - Date.now();
+                if (diff <= 0) {
+                    dEl.parentElement.textContent = "LIVE NOW!";
+                    subEl.innerHTML = '<a href="#applypatch">Apply patch 0.9.1</a>';
+                    clearInterval(timer);
+                    return;
+                }
+                dEl.textContent = pad(Math.floor(diff / 86400000));
+                hEl.textContent = pad(Math.floor((diff / 3600000) % 24));
+                mEl.textContent = pad(Math.floor((diff / 60000) % 60));
+                sEl.textContent = pad(Math.floor((diff / 1000) % 60));
+            }
+
+            tick();
+            const timer = setInterval(tick, 1000);
+        })();
+    </script>
+    <!-- END TEMPORARY FLOATING PATCH 0.9.1 COUNTDOWN -->
+
     <!-- Ko-fi Floating Button -->
     <div id="kofi-floating-btn"></div>
     <script type='text/javascript' src='https://storage.ko-fi.com/cdn/widget/Widget_2.js'></script>
@@ -584,3 +774,4 @@
     </script>
 </body>
 </html>
+```[cite: 5]
