@@ -1078,7 +1078,7 @@ window.TEAMS_DATA = [
         ],
         "types": [
           "Psychic",
-          "Flying"
+          "Ghost"
         ],
         "sprite": "images/teams/pokemon/xatu.png?v=e0ed7639f214",
         "itemSprite": "images/teams/items/twisted_spoon.png?v=a090849ccab4"
@@ -1204,7 +1204,7 @@ window.TEAMS_DATA = [
             ],
             "types": [
               "Psychic",
-              "Flying"
+              "Ghost"
             ],
             "sprite": "images/teams/pokemon/xatu.png?v=e0ed7639f214",
             "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
@@ -1329,7 +1329,7 @@ window.TEAMS_DATA = [
             ],
             "types": [
               "Psychic",
-              "Flying"
+              "Ghost"
             ],
             "sprite": "images/teams/pokemon/xatu.png?v=e0ed7639f214",
             "itemSprite": "images/teams/items/ability_shield.png?v=65bbc3799d80"
