@@ -33,17 +33,24 @@
             if (!order) return original;
             for (const rank of Object.keys(original)) {
                 list[rank] = [];
-                for (const name of order[rank]) {
-                    const pick = roster.get(name);
-                    if (!pick) continue; // Keep the rest of a saved list when a Pokémon leaves the roster.
+                for (const savedKey of order[rank] ?? []) {
+                    const key = group === 'wish-forms' && savedKey === '???' ? 'hidden-1' : savedKey;
+                    const pick = roster.get(key);
+                    if (!pick) continue;
                     list[rank].push(pick);
-                    roster.delete(name);
+                    roster.delete(key);
                 }
             }
         } catch {
             return original;
         }
-        return roster.size ? original : list;
+        // Keep existing edits and place newly available entries in their official tiers.
+        for (const [rank, picks] of Object.entries(original)) {
+            for (const pick of picks) {
+                if (roster.delete(pickKey(pick))) list[rank].push(pick);
+            }
+        }
+        return list;
     }
 
     function updateDraft(next, remember = true) {
