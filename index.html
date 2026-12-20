@@ -711,7 +711,7 @@
     <script>
         (function () {
             //
-            const targetDate = new Date("2026-12-25T18:00:00-03:00").getTime();
+            const targetDate = new Date("2026-12-23T18:00:00-03:00").getTime();
 
             const card = document.getElementById("hlw-floating-cd");
             const closeBtn = document.getElementById("hlw-fcd-close");
@@ -757,8 +757,8 @@
                 sEl.textContent = pad(Math.floor((diff / 1000) % 60));
             }
 
-            tick();
             const timer = setInterval(tick, 1000);
+            tick();
         })();
     </script>
     <!-- END TEMPORARY FLOATING PATCH 0.9.1 COUNTDOWN -->
