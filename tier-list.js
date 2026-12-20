@@ -23,15 +23,28 @@
         return pick.id ?? pick.name;
     }
 
+    function newDraft() {
+        const picks = Object.values(window.HLW_TIERS[group]).flat();
+        picks.sort((a, b) => {
+            // Unrevealed Pokémon have no public name to alphabetize.
+            return Number(Boolean(a.hidden)) - Number(Boolean(b.hidden))
+                || a.name.localeCompare(b.name, 'en')
+                || pickKey(a).localeCompare(pickKey(b), 'en');
+        });
+        const list = Object.fromEntries(Object.keys(window.HLW_TIERS['all-pokemon']).map(rank => [rank, []]));
+        list.F = picks;
+        return list;
+    }
+
     // Look up the current sprite and types using the saved roster order.
     function loadDraft() {
-        const original = window.HLW_TIERS[group];
-        const roster = new Map(Object.values(original).flat().map(p => [pickKey(p), p]));
+        const initial = newDraft();
+        const roster = new Map(initial.F.map(p => [pickKey(p), p]));
         const list = {};
         try {
             const order = JSON.parse(localStorage.getItem('hlw.tiers.' + group));
-            if (!order) return original;
-            for (const rank of Object.keys(original)) {
+            if (!order) return initial;
+            for (const rank of Object.keys(initial)) {
                 list[rank] = [];
                 for (const savedKey of order[rank] ?? []) {
                     const key = group === 'wish-forms' && savedKey === '???' ? 'hidden-1' : savedKey;
@@ -42,14 +55,10 @@
                 }
             }
         } catch {
-            return original;
+            return initial;
         }
-        // Keep existing edits and place newly available entries in their official tiers.
-        for (const [rank, picks] of Object.entries(original)) {
-            for (const pick of picks) {
-                if (roster.delete(pickKey(pick))) list[rank].push(pick);
-            }
-        }
+        // Preserve the player's edits and put newly available Pokémon in F.
+        list.F.push(...roster.values());
         return list;
     }
 
@@ -281,7 +290,7 @@
     undo.addEventListener('click', () => updateDraft(drafts[group].history.pop(), false));
     document.querySelector('.reset-list').addEventListener('click', () => {
         search.value = '';
-        updateDraft(window.HLW_TIERS[group]);
+        updateDraft(newDraft());
     });
 
     board.addEventListener('dragover', event => {
