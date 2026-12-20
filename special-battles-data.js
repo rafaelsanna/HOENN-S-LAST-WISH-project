@@ -3411,7 +3411,7 @@ window.TEAMS_DATA = [
         "name": "Gengar",
         "item": null,
         "level": 50,
-        "ability": "Cursed Body",
+        "ability": "Levitate",
         "ball": null,
         "shiny": false,
         "moves": [
@@ -3472,7 +3472,7 @@ window.TEAMS_DATA = [
         "name": "Gengar",
         "item": null,
         "level": 50,
-        "ability": "Cursed Body",
+        "ability": "Levitate",
         "ball": null,
         "shiny": false,
         "moves": [
@@ -3544,7 +3544,7 @@ window.TEAMS_DATA = [
         "name": "Gengar",
         "item": "Ability Shield",
         "level": 50,
-        "ability": "Cursed Body",
+        "ability": "Levitate",
         "ball": null,
         "shiny": false,
         "moves": [
@@ -3605,7 +3605,7 @@ window.TEAMS_DATA = [
         "name": "Gengar",
         "item": "Ability Shield",
         "level": 50,
-        "ability": "Cursed Body",
+        "ability": "Levitate",
         "ball": null,
         "shiny": false,
         "moves": [
@@ -3669,7 +3669,7 @@ window.TEAMS_DATA = [
         "name": "Gengar",
         "item": "Ability Shield",
         "level": 50,
-        "ability": "Cursed Body",
+        "ability": "Levitate",
         "ball": null,
         "shiny": false,
         "moves": [
@@ -3730,7 +3730,7 @@ window.TEAMS_DATA = [
         "name": "Gengar",
         "item": "Ability Shield",
         "level": 50,
-        "ability": "Cursed Body",
+        "ability": "Levitate",
         "ball": null,
         "shiny": false,
         "moves": [

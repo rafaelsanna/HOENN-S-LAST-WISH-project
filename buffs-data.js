@@ -127,6 +127,41 @@ window.HLW_BUFFS = {
     ],
     "pokemon": [
         {
+            "name": "Gengar",
+            "sprite": "images/teams/pokemon/gengar.png?v=b2c0ddac9831",
+            "order": 94,
+            "changes": [
+                ["Ability 1", "Cursed Body", "Levitate"],
+                ["Ability 2", "Cursed Body"]
+            ],
+            "moves": [
+                [0, "Shadow Ball"],
+                [50, "Sludge Bomb"],
+                [68, "Sludge Wave"],
+                [74, "Infernal Parade"],
+                [80, "Nasty Plot"]
+            ]
+        },
+        {
+            "name": "Milotic",
+            "sprite": "images/teams/pokemon/milotic.png?v=0dca6495d9c4",
+            "order": 350,
+            "typesBefore": ["water"],
+            "typesAfter": ["water", "fairy"],
+            "changes": [],
+            "moves": [
+                [22, "Draining Kiss"],
+                [34, "Haze"],
+                [42, "Dazzling Gleam"],
+                [60, "Misty Terrain"],
+                [62, "Alluring Voice"],
+                [68, "Dragon Cheer"],
+                [70, "Calm Mind"],
+                [77, "Moonblast"],
+                [80, "Water Spout"]
+            ]
+        },
+        {
             "name": "Butterfree",
             "sprite": "images/teams/pokemon/butterfree.png",
             "order": 12,
