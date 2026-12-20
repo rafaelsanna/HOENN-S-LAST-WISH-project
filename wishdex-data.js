@@ -12630,7 +12630,7 @@ window.WISHDEX_DATA = [
     "weight": "22.6 kg",
     "abilities": [
       "Cursed Body",
-      "Intimidate",
+      "Serene Grace",
       "Infiltrator (Hidden)"
     ],
     "description": "It drifts within a mystical realm of ancient spirits, rarely seen by humans. Its blue will-o-wisp flames consume prey, leaving no trace behind.",
