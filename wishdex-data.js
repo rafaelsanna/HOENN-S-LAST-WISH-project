@@ -13596,12 +13596,24 @@ window.WISHDEX_DATA = [
         "move": "Assurance"
       },
       {
+        "level": 26,
+        "move": "Clear Smog"
+      },
+      {
         "level": 28,
         "move": "Venoshock"
       },
       {
-        "level": 31,
-        "move": "Toxic Spikes"
+        "level": 32,
+        "move": "Gastro Acid"
+      },
+      {
+        "level": 35,
+        "move": "Corrosive Gas"
+      },
+      {
+        "level": 36,
+        "move": "Dragon Breath"
       },
       {
         "level": 37,
@@ -13612,28 +13624,24 @@ window.WISHDEX_DATA = [
         "move": "Screech"
       },
       {
-        "level": 41,
-        "move": "Dragon Breath"
-      },
-      {
         "level": 43,
         "move": "Endeavor"
+      },
+      {
+        "level": 45,
+        "move": "Venom Drench"
       },
       {
         "level": 46,
         "move": "Sludge Bomb"
       },
       {
-        "level": 47,
-        "move": "Dragon Pulse"
-      },
-      {
         "level": 49,
         "move": "Toxic"
       },
       {
-        "level": 52,
-        "move": "Sludge Wave"
+        "level": 50,
+        "move": "Dragon Pulse"
       },
       {
         "level": 56,
@@ -13641,15 +13649,31 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 57,
-        "move": "Gunk Shot"
+        "move": "Belch"
       },
       {
-        "level": 60,
+        "level": 62,
+        "move": "Sludge Wave"
+      },
+      {
+        "level": 64,
         "move": "Scale Shot"
       },
       {
-        "level": 67,
-        "move": "Belch"
+        "level": 68,
+        "move": "Gunk Shot"
+      },
+      {
+        "level": 72,
+        "move": "Toxic Spikes"
+      },
+      {
+        "level": 76,
+        "move": "Coil"
+      },
+      {
+        "level": 80,
+        "move": "Dragon Dance"
       }
     ],
     "hp": 70,
