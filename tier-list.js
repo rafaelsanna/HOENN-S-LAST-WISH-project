@@ -269,7 +269,7 @@
             buffed: 'See Buffs for each Pokémon’s changes. ',
             'all-pokemon': 'All fully evolved Pokémon in the regional Pokédex, excluding Legendary and Mythical Pokémon, plus selected pre-evolutions with a distinct competitive role. '
         };
-        document.querySelector('.tier-footnote').textContent = footnotes[group] + 'There’s no ranking within a tier.';
+        document.querySelector('.tier-footnote').textContent = footnotes[group] + 'Pokémon are ordered from highest to lowest viability within each tier.';
         search.value = '';
         render();
     }
@@ -385,8 +385,8 @@
         ctx.font = '18px Roboto, sans-serif';
         ctx.fillText(personal ? 'Player ranking  ·  Share yours in #tier-list on Discord  ·  discord.gg/QQCzYaaBpk'
             : key === 'wish-forms'
-            ? 'Hard Mode viability only. Every Wish Form can win comfortably in Casual Mode.'
-            : 'Hard Mode viability in singles and doubles. Pokémon within each tier are unranked.', width / 2, height - 28);
+            ? 'Hard Mode viability, ordered within each tier. Every Wish Form is viable in Casual Mode.'
+            : 'Hard Mode singles and doubles. Each tier is ordered from highest to lowest viability.', width / 2, height - 28);
         return canvas;
     }
 
