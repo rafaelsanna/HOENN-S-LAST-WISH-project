@@ -2383,6 +2383,10 @@ window.WISHDEX_DATA = [
         "move": "Air Cutter"
       },
       {
+        "level": 35,
+        "move": "Sleep Powder"
+      },
+      {
         "level": 37,
         "move": "Protect"
       },
@@ -2759,10 +2763,6 @@ window.WISHDEX_DATA = [
         "move": "Aromatherapy"
       },
       {
-        "level": 38,
-        "move": "Giga Drain"
-      },
-      {
         "level": 42,
         "move": "Strength Sap"
       },
@@ -2801,6 +2801,10 @@ window.WISHDEX_DATA = [
       {
         "level": 73,
         "move": "Spore"
+      },
+      {
+        "level": 80,
+        "move": "Rage Powder"
       }
     ],
     "hp": 75,
@@ -3076,6 +3080,10 @@ window.WISHDEX_DATA = [
         "move": "Wing Attack"
       },
       {
+        "level": 24,
+        "move": "Corrosive Gas"
+      },
+      {
         "level": 25,
         "move": "Air Cutter"
       },
@@ -3090,6 +3098,10 @@ window.WISHDEX_DATA = [
       {
         "level": 32,
         "move": "Autotomize"
+      },
+      {
+        "level": 33,
+        "move": "Super Fang"
       },
       {
         "level": 35,
@@ -3110,6 +3122,10 @@ window.WISHDEX_DATA = [
       {
         "level": 45,
         "move": "Confuse Ray"
+      },
+      {
+        "level": 46,
+        "move": "Roost"
       },
       {
         "level": 50,
@@ -3213,6 +3229,10 @@ window.WISHDEX_DATA = [
         "move": "Wing Attack"
       },
       {
+        "level": 24,
+        "move": "Corrosive Gas"
+      },
+      {
         "level": 27,
         "move": "Air Cutter"
       },
@@ -3227,6 +3247,10 @@ window.WISHDEX_DATA = [
       {
         "level": 37,
         "move": "Autotomize"
+      },
+      {
+        "level": 38,
+        "move": "Super Fang"
       },
       {
         "level": 41,
@@ -3247,6 +3271,10 @@ window.WISHDEX_DATA = [
       {
         "level": 50,
         "move": "Iron Tail"
+      },
+      {
+        "level": 52,
+        "move": "Roost"
       },
       {
         "level": 55,
@@ -3369,6 +3397,10 @@ window.WISHDEX_DATA = [
         "move": "Wing Attack"
       },
       {
+        "level": 24,
+        "move": "Corrosive Gas"
+      },
+      {
         "level": 27,
         "move": "Air Cutter"
       },
@@ -3383,6 +3415,10 @@ window.WISHDEX_DATA = [
       {
         "level": 37,
         "move": "Autotomize"
+      },
+      {
+        "level": 38,
+        "move": "Super Fang"
       },
       {
         "level": 41,
@@ -3405,6 +3441,10 @@ window.WISHDEX_DATA = [
         "move": "Iron Tail"
       },
       {
+        "level": 52,
+        "move": "Roost"
+      },
+      {
         "level": 55,
         "move": "Confuse Ray"
       },
@@ -3423,6 +3463,14 @@ window.WISHDEX_DATA = [
       {
         "level": 69,
         "move": "Gunk Shot"
+      },
+      {
+        "level": 72,
+        "move": "Heavy Slam"
+      },
+      {
+        "level": 75,
+        "move": "Brave Bird"
       }
     ],
     "hp": 85,
@@ -3856,6 +3904,10 @@ window.WISHDEX_DATA = [
         "move": "False Swipe"
       },
       {
+        "level": 1,
+        "move": "Scratch"
+      },
+      {
         "level": 4,
         "move": "Quick Attack"
       },
@@ -3948,10 +4000,6 @@ window.WISHDEX_DATA = [
         "move": "Play Rough"
       },
       {
-        "level": 50,
-        "move": "Swords Dance"
-      },
-      {
         "level": 53,
         "move": "Sacred Sword"
       },
@@ -3962,6 +4010,10 @@ window.WISHDEX_DATA = [
       {
         "level": 56,
         "move": "Double Team"
+      },
+      {
+        "level": 60,
+        "move": "Extreme Speed"
       }
     ],
     "hp": 40,
@@ -4036,10 +4088,6 @@ window.WISHDEX_DATA = [
         "move": "Quick Attack"
       },
       {
-        "level": 8,
-        "move": "Smokescreen"
-      },
-      {
         "level": 11,
         "move": "Sing"
       },
@@ -4050,6 +4098,10 @@ window.WISHDEX_DATA = [
       {
         "level": 16,
         "move": "Attract"
+      },
+      {
+        "level": 18,
+        "move": "Detect"
       },
       {
         "level": 19,
@@ -4088,8 +4140,16 @@ window.WISHDEX_DATA = [
         "move": "Thief"
       },
       {
+        "level": 36,
+        "move": "Snatch"
+      },
+      {
         "level": 37,
         "move": "Night Slash"
+      },
+      {
+        "level": 38,
+        "move": "Crush Claw"
       },
       {
         "level": 40,
@@ -4104,12 +4164,20 @@ window.WISHDEX_DATA = [
         "move": "Covet"
       },
       {
-        "level": 43,
-        "move": "Shadow Sneak"
+        "level": 44,
+        "move": "Quick Guard"
+      },
+      {
+        "level": 45,
+        "move": "Taunt"
       },
       {
         "level": 46,
         "move": "Heal Bell"
+      },
+      {
+        "level": 48,
+        "move": "Trick"
       },
       {
         "level": 49,
@@ -4120,6 +4188,10 @@ window.WISHDEX_DATA = [
         "move": "Baby-Doll Eyes"
       },
       {
+        "level": 54,
+        "move": "Cross Poison"
+      },
+      {
         "level": 55,
         "move": "Play Rough"
       },
@@ -4128,8 +4200,8 @@ window.WISHDEX_DATA = [
         "move": "Double Team"
       },
       {
-        "level": 60,
-        "move": "Swords Dance"
+        "level": 58,
+        "move": "Psycho Cut"
       },
       {
         "level": 63,
@@ -4138,6 +4210,14 @@ window.WISHDEX_DATA = [
       {
         "level": 65,
         "move": "Ceaseless Edge"
+      },
+      {
+        "level": 70,
+        "move": "Swords Dance"
+      },
+      {
+        "level": 74,
+        "move": "Extreme Speed"
       }
     ],
     "hp": 70,
@@ -4193,6 +4273,14 @@ window.WISHDEX_DATA = [
         "move": "Defense Curl"
       },
       {
+        "level": 5,
+        "move": "Gust"
+      },
+      {
+        "level": 6,
+        "move": "Fairy Wind"
+      },
+      {
         "level": 8,
         "move": "Sweet Kiss"
       },
@@ -4207,6 +4295,10 @@ window.WISHDEX_DATA = [
       {
         "level": 16,
         "move": "Disable"
+      },
+      {
+        "level": 18,
+        "move": "Draining Kiss"
       },
       {
         "level": 20,
@@ -4226,7 +4318,7 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 28,
-        "move": "Air Slash"
+        "move": "Wish"
       },
       {
         "level": 30,
@@ -4235,6 +4327,10 @@ window.WISHDEX_DATA = [
       {
         "level": 31,
         "move": "Gyro Ball"
+      },
+      {
+        "level": 34,
+        "move": "Air Slash"
       },
       {
         "level": 35,
@@ -4319,10 +4415,6 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 1,
-        "move": "Sing"
-      },
-      {
-        "level": 1,
         "move": "Disable"
       },
       {
@@ -4332,6 +4424,10 @@ window.WISHDEX_DATA = [
       {
         "level": 4,
         "move": "Echoed Voice"
+      },
+      {
+        "level": 6,
+        "move": "Gust"
       },
       {
         "level": 8,
@@ -4358,20 +4454,28 @@ window.WISHDEX_DATA = [
         "move": "Round"
       },
       {
+        "level": 18,
+        "move": "Draining Kiss"
+      },
+      {
         "level": 20,
         "move": "Rest"
+      },
+      {
+        "level": 22,
+        "move": "Mist"
       },
       {
         "level": 24,
         "move": "Body Slam"
       },
       {
-        "level": 28,
-        "move": "Mimic"
+        "level": 26,
+        "move": "Wish"
       },
       {
-        "level": 29,
-        "move": "Air Slash"
+        "level": 28,
+        "move": "Mimic"
       },
       {
         "level": 30,
@@ -4382,8 +4486,20 @@ window.WISHDEX_DATA = [
         "move": "Gyro Ball"
       },
       {
+        "level": 34,
+        "move": "Tailwind"
+      },
+      {
+        "level": 35,
+        "move": "Air Slash"
+      },
+      {
         "level": 36,
         "move": "Hyper Voice"
+      },
+      {
+        "level": 38,
+        "move": "Feather Dance"
       },
       {
         "level": 40,
@@ -4392,6 +4508,14 @@ window.WISHDEX_DATA = [
       {
         "level": 44,
         "move": "Double-Edge"
+      },
+      {
+        "level": 46,
+        "move": "Heal Bell"
+      },
+      {
+        "level": 48,
+        "move": "Alluring Voice"
       },
       {
         "level": 50,
@@ -4552,6 +4676,26 @@ window.WISHDEX_DATA = [
       {
         "level": 65,
         "move": "Heat Wave"
+      },
+      {
+        "level": 68,
+        "move": "Heal Bell"
+      },
+      {
+        "level": 72,
+        "move": "Wish"
+      },
+      {
+        "level": 74,
+        "move": "Tailwind"
+      },
+      {
+        "level": 76,
+        "move": "Follow Me"
+      },
+      {
+        "level": 80,
+        "move": "Boomburst"
       }
     ],
     "hp": 140,
@@ -4970,8 +5114,20 @@ window.WISHDEX_DATA = [
         "move": "Thunder Shock"
       },
       {
+        "level": 8,
+        "move": "Bubble"
+      },
+      {
+        "level": 10,
+        "move": "Mud Shot"
+      },
+      {
         "level": 12,
         "move": "Thunder Wave"
+      },
+      {
+        "level": 15,
+        "move": "Aqua Jet"
       },
       {
         "level": 18,
@@ -4982,8 +5138,20 @@ window.WISHDEX_DATA = [
         "move": "Spark"
       },
       {
+        "level": 22,
+        "move": "Shock Wave"
+      },
+      {
         "level": 24,
         "move": "Rain Dance"
+      },
+      {
+        "level": 26,
+        "move": "Water Pulse"
+      },
+      {
+        "level": 28,
+        "move": "Electroweb"
       },
       {
         "level": 30,
@@ -5006,10 +5174,6 @@ window.WISHDEX_DATA = [
         "move": "Hydro Pump"
       },
       {
-        "level": 48,
-        "move": "Belly Drum"
-      },
-      {
         "level": 50,
         "move": "Thunderbolt"
       },
@@ -5020,6 +5184,10 @@ window.WISHDEX_DATA = [
       {
         "level": 60,
         "move": "Thunder"
+      },
+      {
+        "level": 80,
+        "move": "Belly Drum"
       }
     ],
     "hp": 40,
@@ -5067,6 +5235,10 @@ window.WISHDEX_DATA = [
     ],
     "moveset": [
       {
+        "level": 0,
+        "move": "Power-Up Punch"
+      },
+      {
         "level": 1,
         "move": "Water Gun"
       },
@@ -5079,12 +5251,28 @@ window.WISHDEX_DATA = [
         "move": "Charge"
       },
       {
-        "level": 6,
+        "level": 1,
+        "move": "Pound"
+      },
+      {
+        "level": 5,
         "move": "Thunder Shock"
+      },
+      {
+        "level": 8,
+        "move": "Bubble"
+      },
+      {
+        "level": 10,
+        "move": "Mud Shot"
       },
       {
         "level": 12,
         "move": "Thunder Wave"
+      },
+      {
+        "level": 15,
+        "move": "Aqua Jet"
       },
       {
         "level": 18,
@@ -5095,12 +5283,28 @@ window.WISHDEX_DATA = [
         "move": "Spark"
       },
       {
+        "level": 22,
+        "move": "Shock Wave"
+      },
+      {
         "level": 24,
         "move": "Rain Dance"
       },
       {
+        "level": 26,
+        "move": "Water Pulse"
+      },
+      {
+        "level": 28,
+        "move": "Electroweb"
+      },
+      {
         "level": 30,
         "move": "Body Slam"
+      },
+      {
+        "level": 31,
+        "move": "Thunder Punch"
       },
       {
         "level": 32,
@@ -5111,6 +5315,10 @@ window.WISHDEX_DATA = [
         "move": "Earth Power"
       },
       {
+        "level": 38,
+        "move": "Brick Break"
+      },
+      {
         "level": 40,
         "move": "Wild Charge"
       },
@@ -5119,8 +5327,12 @@ window.WISHDEX_DATA = [
         "move": "Hydro Pump"
       },
       {
-        "level": 48,
-        "move": "Belly Drum"
+        "level": 44,
+        "move": "Liquidation"
+      },
+      {
+        "level": 46,
+        "move": "Ice Punch"
       },
       {
         "level": 50,
@@ -5131,8 +5343,16 @@ window.WISHDEX_DATA = [
         "move": "Double-Edge"
       },
       {
+        "level": 56,
+        "move": "Electric Terrain"
+      },
+      {
         "level": 60,
         "move": "Thunder"
+      },
+      {
+        "level": 80,
+        "move": "Belly Drum"
       }
     ],
     "hp": 65,
@@ -5265,6 +5485,26 @@ window.WISHDEX_DATA = [
       {
         "level": 65,
         "move": "Close Combat"
+      },
+      {
+        "level": 68,
+        "move": "Drain Punch"
+      },
+      {
+        "level": 72,
+        "move": "Liquidation"
+      },
+      {
+        "level": 74,
+        "move": "Thunder Punch"
+      },
+      {
+        "level": 76,
+        "move": "Superpower"
+      },
+      {
+        "level": 80,
+        "move": "Wave Crash"
       }
     ],
     "hp": 90,
@@ -5375,6 +5615,10 @@ window.WISHDEX_DATA = [
         "move": "Earth Power"
       },
       {
+        "level": 38,
+        "move": "Parabolic Charge"
+      },
+      {
         "level": 40,
         "move": "Wild Charge"
       },
@@ -5405,6 +5649,34 @@ window.WISHDEX_DATA = [
       {
         "level": 65,
         "move": "Zap Cannon"
+      },
+      {
+        "level": 68,
+        "move": "Weather Ball"
+      },
+      {
+        "level": 70,
+        "move": "Encore"
+      },
+      {
+        "level": 72,
+        "move": "Helping Hand"
+      },
+      {
+        "level": 74,
+        "move": "Scald"
+      },
+      {
+        "level": 76,
+        "move": "Electric Terrain"
+      },
+      {
+        "level": 78,
+        "move": "Rising Voltage"
+      },
+      {
+        "level": 80,
+        "move": "Electro Ball"
       }
     ],
     "hp": 90,
@@ -5439,7 +5711,7 @@ window.WISHDEX_DATA = [
     "moveset": [
       {
         "level": 0,
-        "move": "Snarl"
+        "move": "Jaw Lock"
       },
       {
         "level": 1,
@@ -5507,11 +5779,11 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 39,
-        "move": "Jaw Lock"
+        "move": "Stomping Tantrum"
       },
       {
-        "level": 44,
-        "move": "Yawn"
+        "level": 42,
+        "move": "Snarl"
       },
       {
         "level": 45,
@@ -5547,15 +5819,27 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 70,
-        "move": "Double-Edge"
+        "move": "Foul Play"
       },
       {
-        "level": 75,
-        "move": "Knock Off"
+        "level": 72,
+        "move": "Curse"
+      },
+      {
+        "level": 74,
+        "move": "Psychic Fangs"
+      },
+      {
+        "level": 74,
+        "move": "Superpower"
+      },
+      {
+        "level": 78,
+        "move": "Parting Shot"
       },
       {
         "level": 80,
-        "move": "Psychic Fangs"
+        "move": "Outrage"
       }
     ],
     "hp": 100,
@@ -6672,12 +6956,24 @@ window.WISHDEX_DATA = [
         "move": "Rollout"
       },
       {
+        "level": 14,
+        "move": "Metal Claw"
+      },
+      {
         "level": 15,
         "move": "Flash"
       },
       {
+        "level": 16,
+        "move": "Incinerate"
+      },
+      {
         "level": 18,
         "move": "Headbutt"
+      },
+      {
+        "level": 20,
+        "move": "Flame Charge"
       },
       {
         "level": 21,
@@ -6777,16 +7073,32 @@ window.WISHDEX_DATA = [
         "move": "Rollout"
       },
       {
+        "level": 14,
+        "move": "Metal Claw"
+      },
+      {
         "level": 15,
         "move": "Flash"
+      },
+      {
+        "level": 16,
+        "move": "Incinerate"
       },
       {
         "level": 18,
         "move": "Headbutt"
       },
       {
+        "level": 20,
+        "move": "Flame Charge"
+      },
+      {
         "level": 21,
         "move": "Gyro Ball"
+      },
+      {
+        "level": 22,
+        "move": "Mirror Shot"
       },
       {
         "level": 24,
@@ -6801,8 +7113,16 @@ window.WISHDEX_DATA = [
         "move": "Self-Destruct"
       },
       {
+        "level": 28,
+        "move": "Metal Sound"
+      },
+      {
         "level": 30,
         "move": "Sucker Punch"
+      },
+      {
+        "level": 32,
+        "move": "Will-O-Wisp"
       },
       {
         "level": 34,
@@ -6818,7 +7138,7 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 40,
-        "move": "Sucker Punch"
+        "move": "Lava Plume"
       },
       {
         "level": 43,
@@ -6827,6 +7147,10 @@ window.WISHDEX_DATA = [
       {
         "level": 45,
         "move": "Mind Blown"
+      },
+      {
+        "level": 47,
+        "move": "Flash Cannon"
       },
       {
         "level": 50,
@@ -6946,7 +7270,7 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 40,
-        "move": "Sucker Punch"
+        "move": "Flame Charge"
       },
       {
         "level": 43,
@@ -6975,6 +7299,22 @@ window.WISHDEX_DATA = [
       {
         "level": 60,
         "move": "Fire Blast"
+      },
+      {
+        "level": 64,
+        "move": "Heat Wave"
+      },
+      {
+        "level": 68,
+        "move": "Steel Beam"
+      },
+      {
+        "level": 72,
+        "move": "Burn Up"
+      },
+      {
+        "level": 75,
+        "move": "Inferno"
       }
     ],
     "hp": 60,
@@ -7025,12 +7365,24 @@ window.WISHDEX_DATA = [
         "move": "Venom Drench"
       },
       {
+        "level": 5,
+        "move": "Poison Gas"
+      },
+      {
         "level": 7,
         "move": "Acid"
       },
       {
+        "level": 8,
+        "move": "Protect"
+      },
+      {
         "level": 10,
         "move": "Rock Throw"
+      },
+      {
+        "level": 12,
+        "move": "Sludge"
       },
       {
         "level": 14,
@@ -7041,16 +7393,40 @@ window.WISHDEX_DATA = [
         "move": "Acid Spray"
       },
       {
+        "level": 18,
+        "move": "Rock Tomb"
+      },
+      {
         "level": 20,
         "move": "Clear Smog"
+      },
+      {
+        "level": 21,
+        "move": "Smack Down"
       },
       {
         "level": 22,
         "move": "Ancient Power"
       },
       {
+        "level": 24,
+        "move": "Corrosive Gas"
+      },
+      {
         "level": 25,
         "move": "Acid Armor"
+      },
+      {
+        "level": 26,
+        "move": "Stockpile"
+      },
+      {
+        "level": 26,
+        "move": "Spit Up"
+      },
+      {
+        "level": 26,
+        "move": "Swallow"
       },
       {
         "level": 27,
@@ -7059,6 +7435,14 @@ window.WISHDEX_DATA = [
       {
         "level": 29,
         "move": "Rock Slide"
+      },
+      {
+        "level": 30,
+        "move": "Rock Blast"
+      },
+      {
+        "level": 32,
+        "move": "Haze"
       },
       {
         "level": 34,
@@ -7073,6 +7457,10 @@ window.WISHDEX_DATA = [
         "move": "Toxic"
       },
       {
+        "level": 38,
+        "move": "Sludge Bomb"
+      },
+      {
         "level": 40,
         "move": "Toxic Spikes"
       },
@@ -7081,8 +7469,20 @@ window.WISHDEX_DATA = [
         "move": "Body Slam"
       },
       {
+        "level": 42,
+        "move": "Gastro Acid"
+      },
+      {
         "level": 43,
         "move": "Recover"
+      },
+      {
+        "level": 44,
+        "move": "Pain Split"
+      },
+      {
+        "level": 46,
+        "move": "Recycle"
       },
       {
         "level": 48,
@@ -7091,6 +7491,14 @@ window.WISHDEX_DATA = [
       {
         "level": 50,
         "move": "Earth Power"
+      },
+      {
+        "level": 54,
+        "move": "Belch"
+      },
+      {
+        "level": 58,
+        "move": "Shore Up"
       }
     ],
     "hp": 50,
@@ -7149,6 +7557,18 @@ window.WISHDEX_DATA = [
         "move": "Venom Drench"
       },
       {
+        "level": 5,
+        "move": "Poison Gas"
+      },
+      {
+        "level": 8,
+        "move": "Protect"
+      },
+      {
+        "level": 12,
+        "move": "Sludge"
+      },
+      {
         "level": 13,
         "move": "Harden"
       },
@@ -7157,12 +7577,40 @@ window.WISHDEX_DATA = [
         "move": "Acid Spray"
       },
       {
+        "level": 18,
+        "move": "Rock Tomb"
+      },
+      {
         "level": 20,
         "move": "Clear Smog"
       },
       {
+        "level": 21,
+        "move": "Smack Down"
+      },
+      {
         "level": 22,
         "move": "Ancient Power"
+      },
+      {
+        "level": 24,
+        "move": "Corrosive Gas"
+      },
+      {
+        "level": 25,
+        "move": "Acid Armor"
+      },
+      {
+        "level": 26,
+        "move": "Stockpile"
+      },
+      {
+        "level": 26,
+        "move": "Spit Up"
+      },
+      {
+        "level": 26,
+        "move": "Swallow"
       },
       {
         "level": 27,
@@ -7173,24 +7621,60 @@ window.WISHDEX_DATA = [
         "move": "Rock Slide"
       },
       {
+        "level": 30,
+        "move": "Rock Blast"
+      },
+      {
+        "level": 31,
+        "move": "Wide Guard"
+      },
+      {
+        "level": 32,
+        "move": "Haze"
+      },
+      {
+        "level": 33,
+        "move": "Iron Defense"
+      },
+      {
         "level": 34,
         "move": "Venoshock"
+      },
+      {
+        "level": 35,
+        "move": "Toxic Spikes"
       },
       {
         "level": 36,
         "move": "Amnesia"
       },
       {
+        "level": 37,
+        "move": "Stealth Rock"
+      },
+      {
+        "level": 38,
+        "move": "Sludge Bomb"
+      },
+      {
+        "level": 40,
+        "move": "Pain Split"
+      },
+      {
         "level": 41,
         "move": "Toxic"
       },
       {
-        "level": 43,
-        "move": "Toxic Spikes"
+        "level": 42,
+        "move": "Body Slam"
       },
       {
-        "level": 43,
-        "move": "Stealth Rock"
+        "level": 44,
+        "move": "Gastro Acid"
+      },
+      {
+        "level": 46,
+        "move": "Recycle"
       },
       {
         "level": 47,
@@ -7198,19 +7682,51 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 50,
-        "move": "Earth Power"
+        "move": "Curse"
+      },
+      {
+        "level": 52,
+        "move": "Belch"
       },
       {
         "level": 54,
-        "move": "Sludge Wave"
+        "move": "Earth Power"
+      },
+      {
+        "level": 56,
+        "move": "Body Press"
       },
       {
         "level": 58,
         "move": "Rock Polish"
       },
       {
-        "level": 65,
+        "level": 60,
         "move": "Power Gem"
+      },
+      {
+        "level": 62,
+        "move": "Heavy Slam"
+      },
+      {
+        "level": 64,
+        "move": "Shore Up"
+      },
+      {
+        "level": 66,
+        "move": "Sludge Wave"
+      },
+      {
+        "level": 70,
+        "move": "Stone Edge"
+      },
+      {
+        "level": 74,
+        "move": "Gunk Shot"
+      },
+      {
+        "level": 80,
+        "move": "Meteor Beam"
       }
     ],
     "hp": 60,
@@ -7265,6 +7781,10 @@ window.WISHDEX_DATA = [
         "move": "Harden"
       },
       {
+        "level": 8,
+        "move": "Aqua Jet"
+      },
+      {
         "level": 10,
         "move": "Chilling Water"
       },
@@ -7277,8 +7797,16 @@ window.WISHDEX_DATA = [
         "move": "Rollout"
       },
       {
+        "level": 15,
+        "move": "Mud Shot"
+      },
+      {
         "level": 16,
         "move": "Dive"
+      },
+      {
+        "level": 18,
+        "move": "Water Pulse"
       },
       {
         "level": 19,
@@ -7289,12 +7817,24 @@ window.WISHDEX_DATA = [
         "move": "Stealth Rock"
       },
       {
+        "level": 21,
+        "move": "Whirlpool"
+      },
+      {
         "level": 22,
         "move": "Ancient Power"
       },
       {
         "level": 24,
         "move": "Roar"
+      },
+      {
+        "level": 26,
+        "move": "Brine"
+      },
+      {
+        "level": 27,
+        "move": "Soak"
       },
       {
         "level": 29,
@@ -7313,6 +7853,18 @@ window.WISHDEX_DATA = [
         "move": "Flip Turn"
       },
       {
+        "level": 34,
+        "move": "Haze"
+      },
+      {
+        "level": 36,
+        "move": "Dragon Tail"
+      },
+      {
+        "level": 38,
+        "move": "Muddy Water"
+      },
+      {
         "level": 40,
         "move": "Earthquake"
       },
@@ -7325,12 +7877,20 @@ window.WISHDEX_DATA = [
         "move": "Scald"
       },
       {
+        "level": 46,
+        "move": "Life Dew"
+      },
+      {
         "level": 47,
         "move": "Hydro Pump"
       },
       {
         "level": 50,
-        "move": "Rain Dance"
+        "move": "Weather Ball"
+      },
+      {
+        "level": 54,
+        "move": "Earth Power"
       }
     ],
     "hp": 60,
@@ -7378,18 +7938,6 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 1,
-        "move": "Water Gun"
-      },
-      {
-        "level": 1,
-        "move": "Dive"
-      },
-      {
-        "level": 1,
-        "move": "Ancient Power"
-      },
-      {
-        "level": 1,
         "move": "Heavy Slam"
       },
       {
@@ -7405,6 +7953,10 @@ window.WISHDEX_DATA = [
         "move": "Harden"
       },
       {
+        "level": 8,
+        "move": "Aqua Jet"
+      },
+      {
         "level": 10,
         "move": "Chilling Water"
       },
@@ -7417,12 +7969,24 @@ window.WISHDEX_DATA = [
         "move": "Rollout"
       },
       {
+        "level": 15,
+        "move": "Mud Shot"
+      },
+      {
         "level": 16,
         "move": "Dive"
       },
       {
+        "level": 18,
+        "move": "Water Pulse"
+      },
+      {
         "level": 19,
         "move": "Amnesia"
+      },
+      {
+        "level": 21,
+        "move": "Whirlpool"
       },
       {
         "level": 22,
@@ -7431,6 +7995,14 @@ window.WISHDEX_DATA = [
       {
         "level": 24,
         "move": "Roar"
+      },
+      {
+        "level": 26,
+        "move": "Brine"
+      },
+      {
+        "level": 27,
+        "move": "Soak"
       },
       {
         "level": 29,
@@ -7449,6 +8021,22 @@ window.WISHDEX_DATA = [
         "move": "Flip Turn"
       },
       {
+        "level": 34,
+        "move": "Haze"
+      },
+      {
+        "level": 36,
+        "move": "Dragon Tail"
+      },
+      {
+        "level": 37,
+        "move": "Wide Guard"
+      },
+      {
+        "level": 38,
+        "move": "Muddy Water"
+      },
+      {
         "level": 40,
         "move": "Earthquake"
       },
@@ -7461,24 +8049,56 @@ window.WISHDEX_DATA = [
         "move": "Scald"
       },
       {
+        "level": 46,
+        "move": "Life Dew"
+      },
+      {
         "level": 47,
         "move": "Hydro Pump"
+      },
+      {
+        "level": 48,
+        "move": "Jaw Lock"
       },
       {
         "level": 50,
         "move": "Smack Down"
       },
       {
+        "level": 52,
+        "move": "Weather Ball"
+      },
+      {
+        "level": 54,
+        "move": "Earth Power"
+      },
+      {
         "level": 55,
         "move": "Stone Edge"
+      },
+      {
+        "level": 58,
+        "move": "Body Press"
       },
       {
         "level": 60,
         "move": "Fissure"
       },
       {
-        "level": 60,
-        "move": "Rain Dance"
+        "level": 64,
+        "move": "Hyper Voice"
+      },
+      {
+        "level": 72,
+        "move": "Head Smash"
+      },
+      {
+        "level": 76,
+        "move": "Wave Crash"
+      },
+      {
+        "level": 80,
+        "move": "Water Spout"
       }
     ],
     "hp": 100,
@@ -8518,6 +9138,10 @@ window.WISHDEX_DATA = [
         "move": "Extrasensory"
       },
       {
+        "level": 29,
+        "move": "Draining Kiss"
+      },
+      {
         "level": 30,
         "move": "Moonlight"
       },
@@ -8658,16 +9282,16 @@ window.WISHDEX_DATA = [
         "move": "Confuse Ray"
       },
       {
-        "level": 25,
-        "move": "Nasty Plot"
-      },
-      {
         "level": 27,
         "move": "Will-O-Wisp"
       },
       {
         "level": 31,
         "move": "Extrasensory"
+      },
+      {
+        "level": 32,
+        "move": "Draining Kiss"
       },
       {
         "level": 33,
@@ -8706,12 +9330,16 @@ window.WISHDEX_DATA = [
         "move": "Inferno"
       },
       {
-        "level": 53,
-        "move": "Calm Mind"
-      },
-      {
         "level": 55,
         "move": "Fire Blast"
+      },
+      {
+        "level": 56,
+        "move": "Alluring Voice"
+      },
+      {
+        "level": 60,
+        "move": "Calm Mind"
       },
       {
         "level": 63,
@@ -8720,6 +9348,14 @@ window.WISHDEX_DATA = [
       {
         "level": 66,
         "move": "Overheat"
+      },
+      {
+        "level": 76,
+        "move": "Nasty Plot"
+      },
+      {
+        "level": 80,
+        "move": "Torch Song"
       }
     ],
     "hp": 73,
@@ -9273,6 +9909,10 @@ window.WISHDEX_DATA = [
         "move": "Bug Bite"
       },
       {
+        "level": 18,
+        "move": "Pursuit"
+      },
+      {
         "level": 20,
         "move": "Storm Throw"
       },
@@ -9295,6 +9935,10 @@ window.WISHDEX_DATA = [
       {
         "level": 32,
         "move": "X-Scissor"
+      },
+      {
+        "level": 34,
+        "move": "Circle Throw"
       },
       {
         "level": 35,
@@ -9331,6 +9975,22 @@ window.WISHDEX_DATA = [
       {
         "level": 65,
         "move": "First Impression"
+      },
+      {
+        "level": 68,
+        "move": "Close Combat"
+      },
+      {
+        "level": 72,
+        "move": "Lunge"
+      },
+      {
+        "level": 76,
+        "move": "Stomping Tantrum"
+      },
+      {
+        "level": 80,
+        "move": "Head Smash"
       }
     ],
     "hp": 80,
@@ -9528,6 +10188,10 @@ window.WISHDEX_DATA = [
     "evolutions": [],
     "moveset": [
       {
+        "level": 0,
+        "move": "Scald"
+      },
+      {
         "level": 1,
         "move": "Growl"
       },
@@ -9568,36 +10232,100 @@ window.WISHDEX_DATA = [
         "move": "Mega Drain"
       },
       {
+        "level": 16,
+        "move": "Chilling Water"
+      },
+      {
         "level": 18,
         "move": "Fury Swipes"
+      },
+      {
+        "level": 22,
+        "move": "Aqua Ring"
       },
       {
         "level": 24,
         "move": "Bubble Beam"
       },
       {
+        "level": 27,
+        "move": "Soak"
+      },
+      {
         "level": 30,
         "move": "Leech Seed"
+      },
+      {
+        "level": 33,
+        "move": "Haze"
       },
       {
         "level": 36,
         "move": "Giga Drain"
       },
       {
+        "level": 38,
+        "move": "Hyper Fang"
+      },
+      {
         "level": 40,
         "move": "Rain Dance"
+      },
+      {
+        "level": 43,
+        "move": "Curse"
+      },
+      {
+        "level": 47,
+        "move": "Super Fang"
       },
       {
         "level": 50,
         "move": "Zen Headbutt"
       },
       {
+        "level": 53,
+        "move": "Seed Bomb"
+      },
+      {
         "level": 57,
         "move": "Energy Ball"
       },
       {
+        "level": 58,
+        "move": "Grassy Terrain"
+      },
+      {
+        "level": 60,
+        "move": "Aromatherapy"
+      },
+      {
+        "level": 62,
+        "move": "Grassy Glide"
+      },
+      {
         "level": 64,
         "move": "Hydro Pump"
+      },
+      {
+        "level": 67,
+        "move": "Liquidation"
+      },
+      {
+        "level": 70,
+        "move": "Rage Powder"
+      },
+      {
+        "level": 73,
+        "move": "Power Whip"
+      },
+      {
+        "level": 76,
+        "move": "Strength Sap"
+      },
+      {
+        "level": 80,
+        "move": "Wave Crash"
       }
     ],
     "hp": 95,
@@ -9815,64 +10543,148 @@ window.WISHDEX_DATA = [
         "move": "Withdraw"
       },
       {
+        "level": 6,
+        "move": "Ice Shard"
+      },
+      {
         "level": 8,
         "move": "Rapid Spin"
+      },
+      {
+        "level": 10,
+        "move": "Icy Wind"
       },
       {
         "level": 12,
         "move": "Smokescreen"
       },
       {
+        "level": 14,
+        "move": "Mist"
+      },
+      {
+        "level": 15,
+        "move": "Yawn"
+      },
+      {
         "level": 16,
         "move": "Clear Smog"
+      },
+      {
+        "level": 18,
+        "move": "Reflect"
+      },
+      {
+        "level": 19,
+        "move": "Haze"
       },
       {
         "level": 20,
         "move": "Ice Spinner"
       },
       {
+        "level": 22,
+        "move": "Light Screen"
+      },
+      {
         "level": 24,
         "move": "Protect"
+      },
+      {
+        "level": 26,
+        "move": "Mirror Shot"
       },
       {
         "level": 28,
         "move": "Freeze-Dry"
       },
       {
+        "level": 30,
+        "move": "Wide Guard"
+      },
+      {
         "level": 32,
         "move": "Body Slam"
+      },
+      {
+        "level": 33,
+        "move": "Life Dew"
+      },
+      {
+        "level": 34,
+        "move": "Mirror Coat"
+      },
+      {
+        "level": 35,
+        "move": "Counter"
       },
       {
         "level": 36,
         "move": "Iron Defense"
       },
       {
+        "level": 38,
+        "move": "Magic Coat"
+      },
+      {
         "level": 40,
         "move": "Ice Beam"
+      },
+      {
+        "level": 42,
+        "move": "Snowscape"
       },
       {
         "level": 44,
         "move": "Curse"
       },
       {
+        "level": 46,
+        "move": "Aurora Veil"
+      },
+      {
         "level": 48,
         "move": "Frost Breath"
+      },
+      {
+        "level": 50,
+        "move": "Power Gem"
       },
       {
         "level": 52,
         "move": "Amnesia"
       },
       {
+        "level": 54,
+        "move": "Dazzling Gleam"
+      },
+      {
         "level": 56,
         "move": "Sheer Cold"
+      },
+      {
+        "level": 58,
+        "move": "Chilly Reception"
       },
       {
         "level": 60,
         "move": "Shell Smash"
       },
       {
+        "level": 62,
+        "move": "Weather Ball"
+      },
+      {
         "level": 64,
         "move": "Blizzard"
+      },
+      {
+        "level": 68,
+        "move": "Body Press"
+      },
+      {
+        "level": 74,
+        "move": "Slack Off"
       }
     ],
     "hp": 70,
@@ -11671,7 +12483,11 @@ window.WISHDEX_DATA = [
     ],
     "height": "0.4 m",
     "weight": "52.5 kg",
-    "abilities": ["Cursed Body", "Shell Armor", "Rattled (Hidden)"],
+    "abilities": [
+      "Cursed Body",
+      "Shell Armor",
+      "Rattled (Hidden)"
+    ],
     "description": "Clamperl dwells in deep underground caverns, where light never reaches. The pearls it forms are ancient spirits filled with mysterious powers.",
     "evolutions": [
       {
@@ -11812,7 +12628,11 @@ window.WISHDEX_DATA = [
     ],
     "height": "1.8 m",
     "weight": "22.6 kg",
-    "abilities": ["Cursed Body", "Intimidate", "Infiltrator (Hidden)"],
+    "abilities": [
+      "Cursed Body",
+      "Intimidate",
+      "Infiltrator (Hidden)"
+    ],
     "description": "It drifts within a mystical realm of ancient spirits, rarely seen by humans. Its blue will-o-wisp flames consume prey, leaving no trace behind.",
     "evolutions": [],
     "moveset": [
@@ -11992,7 +12812,11 @@ window.WISHDEX_DATA = [
     ],
     "height": "1.7 m",
     "weight": "27 kg",
-    "abilities": ["Cursed Body", "Intimidate", "Strong Jaw (Hidden)"],
+    "abilities": [
+      "Cursed Body",
+      "Intimidate",
+      "Strong Jaw (Hidden)"
+    ],
     "description": "It lives in the deepest parts of the ocean, feared by sailors and rarely seen. Its ghostly will-o-wisp flames light the abyss where no light exists.",
     "evolutions": [],
     "moveset": [
@@ -12286,10 +13110,6 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 1,
-        "move": "Flail"
-      },
-      {
-        "level": 1,
         "move": "Leer"
       },
       {
@@ -12305,8 +13125,16 @@ window.WISHDEX_DATA = [
         "move": "Water Gun"
       },
       {
+        "level": 5,
+        "move": "Lucky Chant"
+      },
+      {
         "level": 7,
         "move": "Agility"
+      },
+      {
+        "level": 8,
+        "move": "Feint"
       },
       {
         "level": 10,
@@ -12317,16 +13145,36 @@ window.WISHDEX_DATA = [
         "move": "Embargo"
       },
       {
+        "level": 12,
+        "move": "Disable"
+      },
+      {
         "level": 13,
         "move": "Scary Face"
+      },
+      {
+        "level": 14,
+        "move": "Encore"
       },
       {
         "level": 15,
         "move": "Confide"
       },
       {
+        "level": 16,
+        "move": "Spite"
+      },
+      {
         "level": 17,
         "move": "Water Pulse"
+      },
+      {
+        "level": 18,
+        "move": "Acupressure"
+      },
+      {
+        "level": 19,
+        "move": "Torment"
       },
       {
         "level": 20,
@@ -12335,6 +13183,10 @@ window.WISHDEX_DATA = [
       {
         "level": 20,
         "move": "Memento"
+      },
+      {
+        "level": 21,
+        "move": "Metronome"
       },
       {
         "level": 22,
@@ -12357,8 +13209,12 @@ window.WISHDEX_DATA = [
         "move": "Flail"
       },
       {
-        "level": 28,
-        "move": "Parting Shot"
+        "level": 27,
+        "move": "Fling"
+      },
+      {
+        "level": 29,
+        "move": "Snatch"
       },
       {
         "level": 30,
@@ -12369,6 +13225,10 @@ window.WISHDEX_DATA = [
         "move": "Dark Pulse"
       },
       {
+        "level": 32,
+        "move": "Quash"
+      },
+      {
         "level": 33,
         "move": "Psych Up"
       },
@@ -12377,8 +13237,12 @@ window.WISHDEX_DATA = [
         "move": "Scald"
       },
       {
-        "level": 37,
-        "move": "Taunt"
+        "level": 36,
+        "move": "Sucker Punch"
+      },
+      {
+        "level": 38,
+        "move": "Ally Switch"
       },
       {
         "level": 40,
@@ -12397,16 +13261,36 @@ window.WISHDEX_DATA = [
         "move": "Hydro Pump"
       },
       {
+        "level": 48,
+        "move": "Speed Swap"
+      },
+      {
         "level": 49,
-        "move": "Nasty Plot"
+        "move": "Trump Card"
       },
       {
         "level": 52,
         "move": "Power Trip"
       },
       {
-        "level": 60,
-        "move": "Scald"
+        "level": 56,
+        "move": "Grudge"
+      },
+      {
+        "level": 64,
+        "move": "Punishment"
+      },
+      {
+        "level": 72,
+        "move": "Destiny Bond"
+      },
+      {
+        "level": 74,
+        "move": "Nasty Plot"
+      },
+      {
+        "level": 80,
+        "move": "Parting Shot"
       }
     ],
     "hp": 43,
@@ -12618,10 +13502,6 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 1,
-        "move": "Coil"
-      },
-      {
-        "level": 1,
         "move": "Ice Fang"
       },
       {
@@ -12633,36 +13513,56 @@ window.WISHDEX_DATA = [
         "move": "Thunder Fang"
       },
       {
+        "level": 1,
+        "move": "Protect"
+      },
+      {
+        "level": 1,
+        "move": "Mean Look"
+      },
+      {
         "level": 3,
         "move": "Bind"
       },
       {
-        "level": 4,
+        "level": 5,
         "move": "Bite"
-      },
-      {
-        "level": 6,
-        "move": "Lick"
       },
       {
         "level": 7,
         "move": "Pursuit"
       },
       {
-        "level": 9,
-        "move": "Spark"
+        "level": 8,
+        "move": "Lick"
+      },
+      {
+        "level": 10,
+        "move": "Snarl"
       },
       {
         "level": 11,
         "move": "Feint"
       },
       {
-        "level": 14,
+        "level": 12,
+        "move": "Spark"
+      },
+      {
+        "level": 15,
         "move": "Screech"
       },
       {
+        "level": 16,
+        "move": "Poison Tail"
+      },
+      {
         "level": 19,
-        "move": "Glare"
+        "move": "Poison Fang"
+      },
+      {
+        "level": 20,
+        "move": "Clear Smog"
       },
       {
         "level": 21,
@@ -12670,30 +13570,34 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 22,
-        "move": "Power Trip"
+        "move": "Glare"
       },
       {
         "level": 24,
-        "move": "Thunder Fang"
+        "move": "Jaw Lock"
+      },
+      {
+        "level": 26,
+        "move": "Poison Jab"
       },
       {
         "level": 27,
-        "move": "Jaw Lock"
+        "move": "Crunch"
       },
       {
         "level": 29,
         "move": "Gastro Acid"
       },
       {
-        "level": 31,
-        "move": "Poison Fang"
-      },
-      {
-        "level": 31,
+        "level": 30,
         "move": "Dragon Tail"
       },
       {
-        "level": 34,
+        "level": 32,
+        "move": "Toxic"
+      },
+      {
+        "level": 33,
         "move": "Haze"
       },
       {
@@ -12701,23 +13605,19 @@ window.WISHDEX_DATA = [
         "move": "Iron Tail"
       },
       {
-        "level": 39,
-        "move": "Crunch"
-      },
-      {
         "level": 40,
         "move": "Psychic Fangs"
       },
       {
-        "level": 41,
-        "move": "Belch"
+        "level": 43,
+        "move": "Corrosive Gas"
       },
       {
-        "level": 44,
-        "move": "Coil"
+        "level": 45,
+        "move": "Sucker Punch"
       },
       {
-        "level": 46,
+        "level": 48,
         "move": "Wild Charge"
       },
       {
@@ -12725,15 +13625,47 @@ window.WISHDEX_DATA = [
         "move": "Earthquake"
       },
       {
+        "level": 52,
+        "move": "Parting Shot"
+      },
+      {
         "level": 55,
+        "move": "Belch"
+      },
+      {
+        "level": 56,
+        "move": "Coil"
+      },
+      {
+        "level": 58,
         "move": "Sandstorm"
+      },
+      {
+        "level": 60,
+        "move": "Gunk Shot"
+      },
+      {
+        "level": 65,
+        "move": "Power Whip"
+      },
+      {
+        "level": 68,
+        "move": "Scale Shot"
+      },
+      {
+        "level": 70,
+        "move": "Shed Tail"
+      },
+      {
+        "level": 76,
+        "move": "Power Trip"
       }
     ],
     "hp": 73,
-    "attack": 100,
+    "attack": 110,
     "defense": 80,
     "speed": 65,
-    "spAttack": 60,
+    "spAttack": 50,
     "spDefense": 80
   },
   {
@@ -13302,12 +14234,20 @@ window.WISHDEX_DATA = [
         "move": "Assurance"
       },
       {
+        "level": 19,
+        "move": "Clear Smog"
+      },
+      {
         "level": 21,
         "move": "Venoshock"
       },
       {
-        "level": 24,
-        "move": "Toxic Spikes"
+        "level": 25,
+        "move": "Gastro Acid"
+      },
+      {
+        "level": 28,
+        "move": "Corrosive Gas"
       },
       {
         "level": 30,
@@ -13320,6 +14260,10 @@ window.WISHDEX_DATA = [
       {
         "level": 36,
         "move": "Endeavor"
+      },
+      {
+        "level": 38,
+        "move": "Venom Drench"
       },
       {
         "level": 39,
@@ -13336,6 +14280,10 @@ window.WISHDEX_DATA = [
       {
         "level": 50,
         "move": "Gunk Shot"
+      },
+      {
+        "level": 54,
+        "move": "Toxic Spikes"
       },
       {
         "level": 56,
@@ -13442,12 +14390,20 @@ window.WISHDEX_DATA = [
         "move": "Assurance"
       },
       {
+        "level": 22,
+        "move": "Clear Smog"
+      },
+      {
         "level": 24,
         "move": "Venoshock"
       },
       {
-        "level": 27,
-        "move": "Toxic Spikes"
+        "level": 28,
+        "move": "Gastro Acid"
+      },
+      {
+        "level": 31,
+        "move": "Corrosive Gas"
       },
       {
         "level": 33,
@@ -13460,6 +14416,10 @@ window.WISHDEX_DATA = [
       {
         "level": 39,
         "move": "Endeavor"
+      },
+      {
+        "level": 41,
+        "move": "Venom Drench"
       },
       {
         "level": 42,
@@ -13480,6 +14440,10 @@ window.WISHDEX_DATA = [
       {
         "level": 56,
         "move": "Double Team"
+      },
+      {
+        "level": 58,
+        "move": "Toxic Spikes"
       },
       {
         "level": 63,
@@ -13719,8 +14683,20 @@ window.WISHDEX_DATA = [
         "move": "Pin Missile"
       },
       {
+        "level": 4,
+        "move": "Harden"
+      },
+      {
+        "level": 5,
+        "move": "Mud-Slap"
+      },
+      {
         "level": 6,
         "move": "Rock Smash"
+      },
+      {
+        "level": 8,
+        "move": "Helping Hand"
       },
       {
         "level": 9,
@@ -13735,20 +14711,40 @@ window.WISHDEX_DATA = [
         "move": "Protect"
       },
       {
+        "level": 14,
+        "move": "Endure"
+      },
+      {
         "level": 15,
         "move": "Thief"
+      },
+      {
+        "level": 16,
+        "move": "Yawn"
       },
       {
         "level": 18,
         "move": "Bone Rush"
       },
       {
+        "level": 20,
+        "move": "Rock Tomb"
+      },
+      {
         "level": 21,
         "move": "Rock Slide"
       },
       {
+        "level": 23,
+        "move": "Bulldoze"
+      },
+      {
         "level": 24,
         "move": "Spikes"
+      },
+      {
+        "level": 26,
+        "move": "Snarl"
       },
       {
         "level": 27,
@@ -13759,6 +14755,10 @@ window.WISHDEX_DATA = [
         "move": "Iron Defense"
       },
       {
+        "level": 29,
+        "move": "Roar"
+      },
+      {
         "level": 30,
         "move": "Crunch"
       },
@@ -13767,8 +14767,16 @@ window.WISHDEX_DATA = [
         "move": "Screech"
       },
       {
+        "level": 35,
+        "move": "Counter"
+      },
+      {
         "level": 36,
         "move": "Endeavor"
+      },
+      {
+        "level": 38,
+        "move": "Stealth Rock"
       },
       {
         "level": 40,
@@ -13779,12 +14787,24 @@ window.WISHDEX_DATA = [
         "move": "Knock Off"
       },
       {
+        "level": 44,
+        "move": "Curse"
+      },
+      {
         "level": 45,
         "move": "Earth Power"
       },
       {
+        "level": 47,
+        "move": "Sandstorm"
+      },
+      {
         "level": 49,
         "move": "Earthquake"
+      },
+      {
+        "level": 54,
+        "move": "Body Press"
       }
     ],
     "hp": 70,
@@ -13844,8 +14864,16 @@ window.WISHDEX_DATA = [
         "move": "Pin Missile"
       },
       {
-        "level": 7,
-        "move": "Pin Missile"
+        "level": 4,
+        "move": "Harden"
+      },
+      {
+        "level": 5,
+        "move": "Mud-Slap"
+      },
+      {
+        "level": 8,
+        "move": "Helping Hand"
       },
       {
         "level": 10,
@@ -13856,6 +14884,10 @@ window.WISHDEX_DATA = [
         "move": "Rock Throw"
       },
       {
+        "level": 14,
+        "move": "Endure"
+      },
+      {
         "level": 15,
         "move": "Bite"
       },
@@ -13864,20 +14896,40 @@ window.WISHDEX_DATA = [
         "move": "Protect"
       },
       {
+        "level": 17,
+        "move": "Yawn"
+      },
+      {
         "level": 19,
         "move": "Thief"
+      },
+      {
+        "level": 20,
+        "move": "Rock Tomb"
       },
       {
         "level": 22,
         "move": "Bone Rush"
       },
       {
+        "level": 24,
+        "move": "Bulldoze"
+      },
+      {
         "level": 25,
         "move": "Rock Slide"
       },
       {
+        "level": 26,
+        "move": "Snarl"
+      },
+      {
         "level": 28,
         "move": "Spikes"
+      },
+      {
+        "level": 29,
+        "move": "Roar"
       },
       {
         "level": 31,
@@ -13892,12 +14944,24 @@ window.WISHDEX_DATA = [
         "move": "Crunch"
       },
       {
+        "level": 35,
+        "move": "Counter"
+      },
+      {
         "level": 37,
         "move": "Screech"
       },
       {
+        "level": 38,
+        "move": "Stealth Rock"
+      },
+      {
         "level": 40,
         "move": "Endeavor"
+      },
+      {
+        "level": 42,
+        "move": "Wide Guard"
       },
       {
         "level": 44,
@@ -13908,12 +14972,32 @@ window.WISHDEX_DATA = [
         "move": "Knock Off"
       },
       {
+        "level": 48,
+        "move": "Curse"
+      },
+      {
         "level": 49,
         "move": "Earth Power"
       },
       {
+        "level": 51,
+        "move": "Sandstorm"
+      },
+      {
         "level": 53,
         "move": "Earthquake"
+      },
+      {
+        "level": 56,
+        "move": "Taunt"
+      },
+      {
+        "level": 58,
+        "move": "Body Press"
+      },
+      {
+        "level": 62,
+        "move": "Skull Bash"
       }
     ],
     "hp": 80,
@@ -13968,12 +15052,32 @@ window.WISHDEX_DATA = [
         "move": "Pin Missile"
       },
       {
-        "level": 7,
-        "move": "Pin Missile"
+        "level": 4,
+        "move": "Harden"
+      },
+      {
+        "level": 5,
+        "move": "Mud-Slap"
+      },
+      {
+        "level": 8,
+        "move": "Helping Hand"
+      },
+      {
+        "level": 14,
+        "move": "Endure"
+      },
+      {
+        "level": 17,
+        "move": "Yawn"
       },
       {
         "level": 19,
         "move": "Rock Smash"
+      },
+      {
+        "level": 20,
+        "move": "Rock Tomb"
       },
       {
         "level": 22,
@@ -13988,20 +15092,40 @@ window.WISHDEX_DATA = [
         "move": "Protect"
       },
       {
+        "level": 26,
+        "move": "Snarl"
+      },
+      {
         "level": 28,
         "move": "Thief"
+      },
+      {
+        "level": 29,
+        "move": "Roar"
       },
       {
         "level": 31,
         "move": "Bone Rush"
       },
       {
+        "level": 32,
+        "move": "Bulldoze"
+      },
+      {
         "level": 34,
         "move": "Rock Slide"
       },
       {
+        "level": 35,
+        "move": "Counter"
+      },
+      {
         "level": 37,
         "move": "Spikes"
+      },
+      {
+        "level": 38,
+        "move": "Stealth Rock"
       },
       {
         "level": 40,
@@ -14010,6 +15134,10 @@ window.WISHDEX_DATA = [
       {
         "level": 41,
         "move": "Iron Defense"
+      },
+      {
+        "level": 42,
+        "move": "Wide Guard"
       },
       {
         "level": 43,
@@ -14024,12 +15152,24 @@ window.WISHDEX_DATA = [
         "move": "Screech"
       },
       {
+        "level": 48,
+        "move": "Curse"
+      },
+      {
         "level": 49,
         "move": "Endeavor"
       },
       {
+        "level": 51,
+        "move": "Sandstorm"
+      },
+      {
         "level": 53,
         "move": "Spiky Shield"
+      },
+      {
+        "level": 54,
+        "move": "Taunt"
       },
       {
         "level": 55,
@@ -14040,8 +15180,20 @@ window.WISHDEX_DATA = [
         "move": "Earth Power"
       },
       {
+        "level": 60,
+        "move": "Body Press"
+      },
+      {
         "level": 62,
         "move": "Earthquake"
+      },
+      {
+        "level": 68,
+        "move": "Skull Bash"
+      },
+      {
+        "level": 74,
+        "move": "Headlong Rush"
       }
     ],
     "hp": 105,
@@ -15424,6 +16576,10 @@ window.WISHDEX_DATA = [
         "move": "Wish"
       },
       {
+        "level": 32,
+        "move": "Mystical Fire"
+      },
+      {
         "level": 35,
         "move": "Stored Power"
       },
@@ -15440,6 +16596,10 @@ window.WISHDEX_DATA = [
         "move": "Sunny Day"
       },
       {
+        "level": 42,
+        "move": "Weather Ball"
+      },
+      {
         "level": 43,
         "move": "Will-O-Wisp"
       },
@@ -15454,6 +16614,10 @@ window.WISHDEX_DATA = [
       {
         "level": 50,
         "move": "Heal Pulse"
+      },
+      {
+        "level": 52,
+        "move": "Dragon Cheer"
       },
       {
         "level": 55,
@@ -15476,6 +16640,10 @@ window.WISHDEX_DATA = [
         "move": "Flare Blitz"
       },
       {
+        "level": 68,
+        "move": "Solar Beam"
+      },
+      {
         "level": 70,
         "move": "Healing Wish"
       },
@@ -15484,12 +16652,24 @@ window.WISHDEX_DATA = [
         "move": "Dragon Dance"
       },
       {
+        "level": 78,
+        "move": "Overheat"
+      },
+      {
         "level": 80,
         "move": "Draco Meteor"
       },
       {
         "level": 85,
         "move": "Inferno"
+      },
+      {
+        "level": 88,
+        "move": "Blue Flare"
+      },
+      {
+        "level": 90,
+        "move": "Eruption"
       }
     ],
     "hp": 80,
@@ -15548,6 +16728,10 @@ window.WISHDEX_DATA = [
         "move": "Incinerate"
       },
       {
+        "level": 18,
+        "move": "Fire Spin"
+      },
+      {
         "level": 20,
         "move": "Tailwind"
       },
@@ -15562,6 +16746,10 @@ window.WISHDEX_DATA = [
       {
         "level": 30,
         "move": "Ally Switch"
+      },
+      {
+        "level": 32,
+        "move": "Mystical Fire"
       },
       {
         "level": 35,
@@ -15580,6 +16768,10 @@ window.WISHDEX_DATA = [
         "move": "Sunny Day"
       },
       {
+        "level": 42,
+        "move": "Weather Ball"
+      },
+      {
         "level": 43,
         "move": "Will-O-Wisp"
       },
@@ -15594,6 +16786,10 @@ window.WISHDEX_DATA = [
       {
         "level": 50,
         "move": "Heal Pulse"
+      },
+      {
+        "level": 52,
+        "move": "Burning Jealousy"
       },
       {
         "level": 55,
@@ -15616,6 +16812,10 @@ window.WISHDEX_DATA = [
         "move": "Flare Blitz"
       },
       {
+        "level": 68,
+        "move": "Solar Beam"
+      },
+      {
         "level": 70,
         "move": "Memento"
       },
@@ -15624,12 +16824,20 @@ window.WISHDEX_DATA = [
         "move": "Dragon Dance"
       },
       {
+        "level": 78,
+        "move": "Overheat"
+      },
+      {
         "level": 80,
         "move": "Draco Meteor"
       },
       {
         "level": 85,
         "move": "Inferno"
+      },
+      {
+        "level": 90,
+        "move": "Blue Flare"
       }
     ],
     "hp": 80,
