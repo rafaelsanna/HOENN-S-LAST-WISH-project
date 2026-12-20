@@ -19,10 +19,14 @@
         return editing ? drafts[group].list : window.HLW_TIERS[group];
     }
 
-    // Only the order of the names is stored. Look up sprites and types in the current roster.
+    function pickKey(pick) {
+        return pick.id ?? pick.name;
+    }
+
+    // Look up the current sprite and types using the saved roster order.
     function loadDraft() {
         const original = window.HLW_TIERS[group];
-        const roster = new Map(Object.values(original).flat().map(p => [p.name, p]));
+        const roster = new Map(Object.values(original).flat().map(p => [pickKey(p), p]));
         const list = {};
         try {
             const order = JSON.parse(localStorage.getItem('hlw.tiers.' + group));
@@ -46,7 +50,7 @@
         const draft = drafts[group];
         if (remember) draft.history.push(draft.list);
         draft.list = next;
-        const names = Object.entries(next).map(([rank, picks]) => [rank, picks.map(p => p.name)]);
+        const names = Object.entries(next).map(([rank, picks]) => [rank, picks.map(pickKey)]);
         try {
             localStorage.setItem('hlw.tiers.' + group, JSON.stringify(Object.fromEntries(names)));
             status.textContent = 'Saved in this browser.';
@@ -58,15 +62,15 @@
 
     // Replacing the affected rows keeps both the team list and undo history intact.
     function movePick(pick, source, destination, target) {
-        if (!editing || target === pick.name) return;
+        if (!editing || target === pickKey(pick)) return;
         const list = currentList();
         const next = { ...list, [source]: list[source].filter(p => p !== pick) };
         const line = [...next[destination]];
-        const position = target ? list[destination].findIndex(p => p.name === target) : line.length;
+        const position = target ? line.findIndex(p => pickKey(p) === target) : line.length;
         line.splice(position, 0, pick);
         next[destination] = line;
         updateDraft(next);
-        const moved = Array.from(board.querySelectorAll('button')).find(b => b.dataset.name === pick.name);
+        const moved = Array.from(board.querySelectorAll('button')).find(b => b.dataset.name === pickKey(pick));
         if (moved) moved.focus({ preventScroll: true });
     }
 
@@ -91,9 +95,28 @@
         body.append(note.slice(start));
     }
 
+    function spriteNode(pick, detail = false) {
+        const size = detail ? 96 : 64;
+        if (pick.sprite) {
+            const image = new Image(size, size);
+            image.className = 'tier-art';
+            image.src = pick.sprite;
+            image.draggable = false;
+            image.alt = pick.hidden ? 'Undiscovered Wish Form' : '';
+            if (!detail) image.loading = 'lazy';
+            return image;
+        }
+        const tile = document.createElement('span');
+        tile.className = 'tier-art tier-atlas';
+        tile.style.setProperty('--tile-x', -(pick.tile % 16));
+        tile.style.setProperty('--tile-y', -Math.floor(pick.tile / 16));
+        tile.setAttribute('aria-hidden', 'true');
+        return tile;
+    }
+
     function showPick(pick, rank) {
         dialog.dataset.rank = rank;
-        dialog.querySelector('img').src = pick.sprite;
+        dialog.querySelector('.tier-art').replaceWith(spriteNode(pick, true));
         dialog.querySelector('.pick-rank').textContent = rank + ' tier';
         dialog.querySelector('#pick-name').textContent = pick.name;
         const types = dialog.querySelector('.pick-types');
@@ -125,9 +148,12 @@
         } else {
             showNote(pick.note);
             const query = '?pokemon=' + encodeURIComponent(pick.name);
-            const wish = group === 'wish-forms';
-            link.href = wish ? 'wishdex.html' + query : 'buffs.html' + query + '#pokemon-buffs';
-            link.textContent = wish ? 'View in WishDex' : 'View buffs';
+            const destinations = {
+                'wish-forms': ['wishdex.html' + query, 'View in WishDex'],
+                buffed: ['buffs.html' + query + '#pokemon-buffs', 'View buffs'],
+                'all-pokemon': ['pokedex.html' + query + '#pokedex', 'View in Pokédex']
+            };
+            [link.href, link.textContent] = destinations[group];
         }
         dialog.showModal();
     }
@@ -136,11 +162,7 @@
         const interactive = editing || !pick.hidden;
         const entry = document.createElement(interactive ? 'button' : 'div');
         entry.className = 'tier-pick';
-        const image = new Image(64, 64);
-        image.src = pick.sprite;
-        image.draggable = false;
-        image.alt = pick.hidden ? 'Undiscovered Wish Form' : '';
-        entry.append(image, pick.name);
+        entry.append(spriteNode(pick), pick.name);
         if (pick.hidden) entry.classList.add('tier-secret');
         if (interactive) {
             entry.type = 'button';
@@ -149,11 +171,11 @@
         }
         if (editing) {
             entry.draggable = true;
-            entry.dataset.name = pick.name;
+            entry.dataset.name = pickKey(pick);
             entry.addEventListener('dragstart', event => {
                 dragging = { pick, rank };
                 event.dataTransfer.effectAllowed = 'move';
-                event.dataTransfer.setData('text/plain', pick.name);
+                event.dataTransfer.setData('text/plain', pickKey(pick));
                 entry.classList.add('dragging');
             });
             entry.addEventListener('dragend', () => {
@@ -219,7 +241,8 @@
 
     function selectList() {
         if (dialog.open) dialog.close();
-        group = location.hash === '#buffed' ? 'buffed' : 'wish-forms';
+        const requested = location.hash.slice(1);
+        group = Object.hasOwn(window.HLW_TIERS, requested) ? requested : 'wish-forms';
         for (const tab of tabs) {
             if (tab.hash === '#' + group) tab.setAttribute('aria-current', 'location');
             else tab.removeAttribute('aria-current');
@@ -234,9 +257,12 @@
         document.querySelector('.edit-options').hidden = !editing;
         edit.querySelector('span').textContent = editing ? 'Team list' : 'Make your own';
         edit.querySelector('i').className = editing ? 'fas fa-arrow-left' : 'fas fa-pen';
-        document.querySelector('.tier-footnote').textContent = (wish
-            ? 'We left out Legendary Pokémon and pre-evolutions, except for Golbat with Eviolite. '
-            : 'See Buffs for each Pokémon’s changes. ') + 'There’s no ranking within a tier.';
+        const footnotes = {
+            'wish-forms': 'We left out Legendary Pokémon and pre-evolutions, except for Golbat with Eviolite. ',
+            buffed: 'See Buffs for each Pokémon’s changes. ',
+            'all-pokemon': 'All fully evolved Pokémon in the regional Pokédex, excluding Legendary and Mythical Pokémon, plus selected pre-evolutions with a distinct competitive role. '
+        };
+        document.querySelector('.tier-footnote').textContent = footnotes[group] + 'There’s no ranking within a tier.';
         search.value = '';
         render();
     }
@@ -276,13 +302,22 @@
     // Always export the complete list, even when the search box filters the board.
     async function makePoster(key, personal) {
         const ranks = Object.entries(currentList());
+        const colors = new Map(ranks.map(([rank]) => [
+            rank, getComputedStyle(board.querySelector('[data-rank="' + rank + '"]')).getPropertyValue('--rank')
+        ]));
         const sprites = new Map();
-        for (const pick of ranks.flatMap(([, picks]) => picks)) {
+        const atlas = new Image();
+        const picks = ranks.flatMap(([, entries]) => entries);
+        const needsAtlas = picks.some(pick => !pick.sprite);
+        if (needsAtlas) atlas.src = 'images/pokedex.png';
+        for (const pick of picks) {
+            if (!pick.sprite) continue;
             const sprite = new Image();
             sprite.src = pick.sprite;
-            sprites.set(pick.name, sprite);
+            sprites.set(pickKey(pick), sprite);
         }
-        await Promise.all([document.fonts.ready, ...Array.from(sprites.values(), image => image.decode())]);
+        const images = [...sprites.values(), ...(needsAtlas ? [atlas] : [])];
+        await Promise.all([document.fonts.ready, ...images.map(image => image.decode())]);
 
         const capacity = 11;
         const lineHeight = 96;
@@ -290,10 +325,12 @@
         const width = 1200;
         const lines = picks => Math.max(1, Math.ceil(picks.length / capacity));
         const height = 120 + ranks.reduce((h, [, picks]) => h + lines(picks) * lineHeight + 20, 0) + 50;
-        canvas.width = width * 2;
-        canvas.height = height * 2;
+        // Keep large rosters within the mobile canvas dimension limit.
+        const scale = Math.min(2, 4096 / Math.max(width, height));
+        canvas.width = Math.ceil(width * scale);
+        canvas.height = Math.ceil(height * scale);
         const ctx = canvas.getContext('2d');
-        ctx.scale(2, 2);
+        ctx.scale(scale, scale);
         ctx.imageSmoothingEnabled = false;
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
@@ -304,13 +341,13 @@
         ctx.fillText('Pokémon: Hoenn’s Last Wish', width / 2, 33);
         ctx.fillStyle = '#ffffff';
         ctx.font = '42px Tiny5, sans-serif';
-        const heading = key === 'wish-forms' ? 'Wish Forms' : 'Buffed Pokémon';
+        const heading = { 'wish-forms': 'Wish Forms', buffed: 'Buffed Pokémon', 'all-pokemon': 'All Pokémon' }[key];
         ctx.fillText(heading + (personal ? '  ·  My Hard Mode Tier List' : '  ·  Hard Mode Tier List'), width / 2, 78);
         let y = 120;
         for (const [rank, picks] of ranks) {
             const columns = columnsFor(picks.length, capacity);
             const rowHeight = lines(picks) * lineHeight + 12;
-            const color = getComputedStyle(board.querySelector('[data-rank="' + rank + '"]')).getPropertyValue('--rank');
+            const color = colors.get(rank);
             ctx.fillStyle = '#303030';
             ctx.fillRect(20, y, 1160, rowHeight);
             ctx.fillStyle = color;
@@ -325,7 +362,13 @@
                 const top = y + 9 + (i / columns) * lineHeight;
                 line.forEach((pick, j) => {
                     const center = 652 + (j - (line.length - 1) / 2) * 96;
-                    ctx.drawImage(sprites.get(pick.name), center - 32, top, 64, 64);
+                    if (pick.sprite) {
+                        ctx.drawImage(sprites.get(pickKey(pick)), center - 32, top, 64, 64);
+                    } else {
+                        const x = (pick.tile % 16) * 64;
+                        const y = Math.floor(pick.tile / 16) * 64;
+                        ctx.drawImage(atlas, x, y, 64, 64, center - 32, top, 64, 64);
+                    }
                     ctx.fillText(pick.name, center, top + 79, 93);
                 });
             }

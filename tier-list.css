@@ -78,6 +78,8 @@
 [data-rank="A"] { --rank: #ffc193; }
 [data-rank="B"] { --rank: #97dfc3; }
 [data-rank="C"] { --rank: #acbcf5; }
+[data-rank="D"] { --rank: #cbb4e5; }
+[data-rank="F"] { --rank: #a4aab9; }
 .tier-row .tier-grade, .pick-rank {
     display: grid;
     place-items: center;
@@ -111,7 +113,21 @@
     font: 500 .84rem/1.2 Roboto, sans-serif;
     cursor: pointer;
 }
-.tier-pick img, .pick-heading img { image-rendering: pixelated; object-fit: contain; }
+.tier-art {
+    --art-size: 64px;
+    width: var(--art-size);
+    height: var(--art-size);
+    image-rendering: pixelated;
+    object-fit: contain;
+}
+.pick-heading .tier-art { --art-size: 96px; flex-shrink: 0; }
+.tier-atlas {
+    display: block;
+    background-image: url("images/pokedex.png");
+    background-repeat: no-repeat;
+    background-size: calc(var(--art-size) * 16) auto;
+    background-position: calc(var(--art-size) * var(--tile-x)) calc(var(--art-size) * var(--tile-y));
+}
 .tier-pick[draggable="true"] { cursor: grab; user-select: none; }
 .tier-pick.dragging { opacity: .4; }
 .tier-row.drag-over { outline: 2px solid var(--rank); }
@@ -178,7 +194,7 @@ body:has(#tier-details[open]) { overflow: hidden; }
 #pick-note { margin: 1rem 0; }
 .pick-link { color: var(--accent); font-weight: 700; text-decoration: none; }
 .pick-link:hover { color: var(--heading); }
-@media (max-width: 1020px) {
+@media (max-width: 1180px) {
     .tier-tools {
         grid-template-columns: 1fr auto;
         grid-template-areas: "tabs tabs" "search export";
@@ -190,7 +206,11 @@ body:has(#tier-details[open]) { overflow: hidden; }
 @media (max-width: 600px) {
     .tier-page .page-heading { padding-block: calc(var(--header-height) + 1.5rem) .6rem; }
     .tier-tools { gap: .8rem .6rem; }
+    .tier-tools .guide-tabs { gap: 0; }
+    .tier-tools .guide-tabs a { flex: 1; padding-inline: .2rem; }
     .tier-actions button { padding-inline: .65rem; font-size: .88rem; }
+    .tier-choices:not([hidden]) { flex-wrap: wrap; }
+    .tier-choices button { flex: 1 0 2.1rem; }
     .edit-options { margin-block: .7rem; }
     .draft-status { flex-basis: 100%; }
     .edit-options button { min-height: 40px; }
@@ -199,10 +219,10 @@ body:has(#tier-details[open]) { overflow: hidden; }
     .tier-row .tier-grade { font-size: 1.8rem; }
     .tier-picks { --slot: 76px; padding: 6px 3px; min-height: 80px; }
     .tier-pick { font-size: .75rem; }
-    .tier-pick img { width: 54px; height: 54px; }
+    .tier-pick .tier-art { --art-size: 54px; }
     #tier-details { padding: 1rem; }
     .pick-heading { gap: .65rem; }
-    .pick-heading img { width: 72px; height: 72px; }
+    .pick-heading .tier-art { --art-size: 72px; }
     #pick-name { font-size: 1.55rem; }
 }
 
