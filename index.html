@@ -429,14 +429,14 @@
     </footer>
 
     <!-- Scripts -->
-    <script src="script.js?v=guide-1"></script>
+    <script src="script.js?v=downloads-d1-1"></script>
     <script type="text/javascript" src="rom-patcher-js/RomPatcher.webapp.js"></script>
     <script type="text/javascript">
         window.addEventListener('load', async function () {
             try {
                 /*
                  * Automatic patch detection:
-                 * Reads the public GitHub repository folder and finds .bps files.
+                 * Reads the local patch manifest and finds .bps files.
                  * If there is more than one versioned patch, the highest version wins.
                  *
                  * Example:
@@ -444,18 +444,18 @@
                  *   HLW v0.4.7.bps  <- selected automatically
                  */
                 const apiUrl =
-                    'https://api.github.com/repos/rafaelsanna/HOENN-S-LAST-WISH-project/contents/rom-patcher-js?ref=main';
+                    './rom-patcher-js/patches.json';
 
                 const response = await fetch(apiUrl, {
                     cache: 'no-store',
                     headers: {
-                        'Accept': 'application/vnd.github+json'
+                        'Accept': 'application/json'
                     }
                 });
 
                 if (!response.ok) {
                     throw new Error(
-                        'Could not read rom-patcher-js folder from GitHub. HTTP ' +
+                        'Could not read local patch manifest. HTTP ' +
                         response.status
                     );
                 }
