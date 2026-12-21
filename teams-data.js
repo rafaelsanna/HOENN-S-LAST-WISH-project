@@ -2806,7 +2806,7 @@ window.TEAMS_DATA = [
         "name": "Tropius",
         "item": null,
         "level": 49,
-        "ability": "Chlorophyll",
+        "ability": "Thick Fat",
         "ball": "Quick Ball",
         "shiny": false,
         "moves": [

@@ -20,7 +20,7 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Helping Hand",
+                "Flame Charge",
                 "Agility",
                 "Fire Fang",
                 "Retaliate"
@@ -39,10 +39,10 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Fury Attack",
-                "Toxic Spikes",
                 "Poison Fang",
-                "Double Kick"
+                "Toxic Spikes",
+                "Bulldoze",
+                "Helping Hand"
               ],
               "trainer": "Trevor",
               "types": [
@@ -205,7 +205,7 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Helping Hand",
+          "Flame Charge",
           "Agility",
           "Fire Fang",
           "Retaliate"
@@ -224,10 +224,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Fury Attack",
-          "Toxic Spikes",
           "Poison Fang",
-          "Double Kick"
+          "Toxic Spikes",
+          "Bulldoze",
+          "Helping Hand"
         ],
         "trainer": "Trevor",
         "types": [
@@ -386,9 +386,9 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Confuse Ray",
                 "Will-O-Wisp",
                 "Extrasensory",
+                "Draining Kiss",
                 "Moonlight"
               ],
               "trainer": "Asuka",
@@ -406,10 +406,10 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Fury Swipes",
-                "Toxic Spikes",
                 "Poison Fang",
-                "Double Kick"
+                "Toxic Spikes",
+                "Bulldoze",
+                "Helping Hand"
               ],
               "trainer": "Asuka",
               "types": [
@@ -575,9 +575,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Confuse Ray",
           "Will-O-Wisp",
           "Extrasensory",
+          "Draining Kiss",
           "Moonlight"
         ],
         "trainer": "Asuka",
@@ -595,10 +595,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Fury Swipes",
-          "Toxic Spikes",
           "Poison Fang",
-          "Double Kick"
+          "Toxic Spikes",
+          "Bulldoze",
+          "Helping Hand"
         ],
         "trainer": "Asuka",
         "types": [
@@ -1464,9 +1464,9 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Acid Armor",
-                "Snarl",
                 "Rock Slide",
+                "Rock Blast",
+                "Haze",
                 "Venoshock"
               ],
               "trainer": "Magnus",
@@ -1502,10 +1502,10 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
+                "Stomping Tantrum",
                 "Screech",
-                "Smack Down",
                 "Crunch",
-                "Earthquake"
+                "Roar"
               ],
               "trainer": "Magnus",
               "types": [
@@ -1541,10 +1541,10 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Assurance",
-                "Knock Off",
-                "Slam",
-                "Stomping Tantrum"
+                "Stomping Tantrum",
+                "Thunder Fang",
+                "Charm",
+                "Rock Slide"
               ],
               "trainer": "Magnus",
               "types": [
@@ -1560,8 +1560,8 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Flame Wheel",
-                "Swagger",
+                "Dig",
+                "Screech",
                 "Bulldoze",
                 "Crunch"
               ],
@@ -1737,9 +1737,9 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Iron Head",
-                "Venoshock",
+                "Anchor Shot",
                 "Iron Tail",
+                "Roost",
                 "Confuse Ray"
               ],
               "trainer": "Magnus",
@@ -1757,9 +1757,9 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
+                "Flare Blitz",
                 "Jaw Lock",
-                "Heat Wave",
-                "Earth Power",
+                "Hyper Fang",
                 "Earthquake"
               ],
               "trainer": "Magnus",
@@ -1935,10 +1935,10 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Endeavor",
-                "Spiky Shield",
+                "Taunt",
                 "Knock Off",
-                "Earth Power"
+                "Earth Power",
+                "Body Press"
               ],
               "trainer": "Magnus",
               "types": [
@@ -1955,10 +1955,10 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Smack Down",
+                "Earth Power",
                 "Stone Edge",
-                "Fissure",
-                "Rain Dance"
+                "Body Press",
+                "Fissure"
               ],
               "trainer": "Magnus",
               "types": [
@@ -1975,8 +1975,8 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
+                "Hurricane",
                 "Thrash",
-                "Dragon Dance",
                 "Hyper Beam",
                 "Acrobatics"
               ],
@@ -1995,10 +1995,10 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Bite",
-                "Haze",
-                "Venoshock",
-                "Confuse Ray"
+                "Iron Tail",
+                "Roost",
+                "Confuse Ray",
+                "Poison Jab"
               ],
               "trainer": "Inae",
               "types": [
@@ -2015,10 +2015,10 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Smack Down",
+                "Earth Power",
                 "Stone Edge",
-                "Fissure",
-                "Rain Dance"
+                "Body Press",
+                "Fissure"
               ],
               "trainer": "Inae",
               "types": [
@@ -2175,10 +2175,10 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
+                "Punishment",
                 "Thrash",
-                "Sandstorm",
-                "Hyper Beam",
-                "Giga Impact"
+                "Jaw Lock",
+                "Sandstorm"
               ],
               "trainer": "Magnus",
               "types": [
@@ -2195,10 +2195,10 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Body Slam",
-                "Recover",
                 "Sludge Wave",
-                "Earth Power"
+                "Earth Power",
+                "Belch",
+                "Shore Up"
               ],
               "trainer": "Magnus",
               "types": [
@@ -2214,8 +2214,8 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Flamethrower",
-                "Dragon Pulse",
+                "Sunny Day",
+                "Heat Wave",
                 "Inferno",
                 "Fire Blast"
               ],
@@ -2234,10 +2234,10 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Future Sight",
                 "Rain Dance",
                 "Heal Pulse",
-                "Hydro Pump"
+                "Hydro Pump",
+                "Body Press"
               ],
               "trainer": "Inae",
               "types": [
@@ -2430,9 +2430,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Acid Armor",
-          "Snarl",
           "Rock Slide",
+          "Rock Blast",
+          "Haze",
           "Venoshock"
         ],
         "trainer": "Magnus",
@@ -2468,10 +2468,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Stomping Tantrum",
           "Screech",
-          "Smack Down",
           "Crunch",
-          "Earthquake"
+          "Roar"
         ],
         "trainer": "Magnus",
         "types": [
@@ -2507,10 +2507,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Assurance",
-          "Knock Off",
-          "Slam",
-          "Stomping Tantrum"
+          "Stomping Tantrum",
+          "Thunder Fang",
+          "Charm",
+          "Rock Slide"
         ],
         "trainer": "Magnus",
         "types": [
@@ -2526,8 +2526,8 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Flame Wheel",
-          "Swagger",
+          "Dig",
+          "Screech",
           "Bulldoze",
           "Crunch"
         ],
@@ -2566,9 +2566,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Iron Head",
-          "Venoshock",
+          "Anchor Shot",
           "Iron Tail",
+          "Roost",
           "Confuse Ray"
         ],
         "trainer": "Magnus",
@@ -2586,9 +2586,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Flare Blitz",
           "Jaw Lock",
-          "Heat Wave",
-          "Earth Power",
+          "Hyper Fang",
           "Earthquake"
         ],
         "trainer": "Magnus",
@@ -2626,10 +2626,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Endeavor",
-          "Spiky Shield",
+          "Taunt",
           "Knock Off",
-          "Earth Power"
+          "Earth Power",
+          "Body Press"
         ],
         "trainer": "Magnus",
         "types": [
@@ -2646,10 +2646,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Smack Down",
+          "Earth Power",
           "Stone Edge",
-          "Fissure",
-          "Rain Dance"
+          "Body Press",
+          "Fissure"
         ],
         "trainer": "Magnus",
         "types": [
@@ -2666,8 +2666,8 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Hurricane",
           "Thrash",
-          "Dragon Dance",
           "Hyper Beam",
           "Acrobatics"
         ],
@@ -2686,10 +2686,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Bite",
-          "Haze",
-          "Venoshock",
-          "Confuse Ray"
+          "Iron Tail",
+          "Roost",
+          "Confuse Ray",
+          "Poison Jab"
         ],
         "trainer": "Inae",
         "types": [
@@ -2706,10 +2706,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Smack Down",
+          "Earth Power",
           "Stone Edge",
-          "Fissure",
-          "Rain Dance"
+          "Body Press",
+          "Fissure"
         ],
         "trainer": "Inae",
         "types": [
@@ -2726,10 +2726,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Punishment",
           "Thrash",
-          "Sandstorm",
-          "Hyper Beam",
-          "Giga Impact"
+          "Jaw Lock",
+          "Sandstorm"
         ],
         "trainer": "Magnus",
         "types": [
@@ -2746,10 +2746,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Body Slam",
-          "Recover",
           "Sludge Wave",
-          "Earth Power"
+          "Earth Power",
+          "Belch",
+          "Shore Up"
         ],
         "trainer": "Magnus",
         "types": [
@@ -2765,8 +2765,8 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Flamethrower",
-          "Dragon Pulse",
+          "Sunny Day",
+          "Heat Wave",
           "Inferno",
           "Fire Blast"
         ],
@@ -2785,10 +2785,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Future Sight",
           "Rain Dance",
           "Heal Pulse",
-          "Hydro Pump"
+          "Hydro Pump",
+          "Body Press"
         ],
         "trainer": "Inae",
         "types": [

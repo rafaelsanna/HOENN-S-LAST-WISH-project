@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 
 page = Path(__file__).resolve().parent
-source = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else page.parent / 'HLW'
+source = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else page.parent / 'HOENN-S-LAST-WISH-source'
 dex = (page / 'pokedex-data.js').read_text().split('window.HLW_POKEDEX = ', 1)[1]
 rows, _ = json.JSONDecoder().raw_decode(dex)
 # Resolve game switches and custom species pointers with the ROM's preprocessor.
