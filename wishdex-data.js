@@ -11671,10 +11671,7 @@ window.WISHDEX_DATA = [
     ],
     "height": "0.4 m",
     "weight": "52.5 kg",
-    "abilities": [
-      "Shell Armor",
-      "Rattled (Hidden)"
-    ],
+    "abilities": ["Cursed Body", "Shell Armor", "Rattled (Hidden)"],
     "description": "Clamperl dwells in deep underground caverns, where light never reaches. The pearls it forms are ancient spirits filled with mysterious powers.",
     "evolutions": [
       {
@@ -11793,11 +11790,11 @@ window.WISHDEX_DATA = [
       }
     ],
     "hp": 35,
-    "attack": 64,
-    "defense": 85,
+    "attack": 74,
+    "defense": 45,
     "speed": 32,
-    "spAttack": 74,
-    "spDefense": 55
+    "spAttack": 84,
+    "spDefense": 45
   },
   {
     "id": 88,
@@ -11815,10 +11812,7 @@ window.WISHDEX_DATA = [
     ],
     "height": "1.8 m",
     "weight": "22.6 kg",
-    "abilities": [
-      "Cursed Body",
-      "Hydration (Hidden)"
-    ],
+    "abilities": ["Cursed Body", "Intimidate", "Infiltrator (Hidden)"],
     "description": "It drifts within a mystical realm of ancient spirits, rarely seen by humans. Its blue will-o-wisp flames consume prey, leaving no trace behind.",
     "evolutions": [],
     "moveset": [
@@ -11998,11 +11992,7 @@ window.WISHDEX_DATA = [
     ],
     "height": "1.7 m",
     "weight": "27 kg",
-    "abilities": [
-      "Intimidate",
-      "Strong Jaw",
-      "Water Veil (Hidden)"
-    ],
+    "abilities": ["Cursed Body", "Intimidate", "Strong Jaw (Hidden)"],
     "description": "It lives in the deepest parts of the ocean, feared by sailors and rarely seen. Its ghostly will-o-wisp flames light the abyss where no light exists.",
     "evolutions": [],
     "moveset": [
