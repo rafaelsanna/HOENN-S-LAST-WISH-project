@@ -318,9 +318,9 @@ document.addEventListener('DOMContentLoaded', function () {
     if (downloadCount) {
         // HackDex reports its own download total separately from this site's counter.
         const hackdexDownloads = 4400;
-        const localSiteCountKey = 'hlw-site-download-count';
+        const localSiteCountKey = 'hlw-d1-download-count';
         const counterUrl =
-            'https://counterapi.com/api/hoenns-last-wish/download/total';
+            '/api/downloads';
 
         function getRememberedSiteCount() {
             try {
@@ -340,19 +340,19 @@ document.addEventListener('DOMContentLoaded', function () {
         }
 
         function displayDownloadCount(value) {
-            const serverSiteCount = Number(value);
+            const serverSiteCount = Number(value.site);
 
             if (Number.isFinite(serverSiteCount) && serverSiteCount >= 0) {
                 const siteCount = Math.max(serverSiteCount, getRememberedSiteCount());
                 rememberSiteCount(siteCount);
-                const totalCount = siteCount + hackdexDownloads;
+                const totalCount = siteCount + Number(value.hackdex);
                 downloadCount.textContent = totalCount.toLocaleString('en-US');
                 downloadCount.removeAttribute('title');
             }
         }
 
         function refreshDownloadCount() {
-            return fetch(counterUrl + '?readOnly=true&_=' + Date.now(), {
+            return fetch(counterUrl, {
                 cache: 'no-store',
                 credentials: 'omit'
             })
@@ -361,7 +361,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     return response.json();
                 })
                 .then(function (data) {
-                    displayDownloadCount(data.value);
+                    displayDownloadCount(data);
                 })
                 .catch(function () {
                     if (downloadCount.textContent === 'Loading…') {
@@ -375,14 +375,14 @@ document.addEventListener('DOMContentLoaded', function () {
         }
 
         refreshDownloadCount();
-        window.setInterval(refreshDownloadCount, 30000);
+        window.setInterval(refreshDownloadCount, 120000);
         document.addEventListener('visibilitychange', function () {
             if (!document.hidden) refreshDownloadCount();
         });
 
         function trackDownload() {
             fetch(counterUrl, {
-                method: 'GET',
+                method: 'POST',
                 mode: 'cors',
                 cache: 'no-store',
                 credentials: 'omit',
@@ -393,7 +393,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     return response.json();
                 })
                 .then(function (data) {
-                    displayDownloadCount(data.value);
+                    displayDownloadCount(data);
                 })
                 .catch(function () {
                     // Keep the page usable if the external counter is unavailable.
@@ -411,8 +411,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
             const href = link.href;
             const isTrackedDownload =
-                href.startsWith('https://drive.google.com/drive/folders/') ||
-                href.startsWith('https://www.hackdex.app/hack/hoenns-last-wish');
+                href.startsWith('https://drive.google.com/drive/folders/');
 
             if (isTrackedDownload) {
                 trackDownload();
