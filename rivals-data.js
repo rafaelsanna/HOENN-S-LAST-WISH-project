@@ -324,7 +324,7 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Magical Leaf",
+                  "Detect",
                   "Sand Attack",
                   "Leaf Tornado",
                   "Aerial Ace"
@@ -383,7 +383,7 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Magical Leaf",
+                  "Detect",
                   "Sand Attack",
                   "Leaf Tornado",
                   "Aerial Ace"
@@ -448,17 +448,17 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Mud Shot",
                   "Mud Sport",
                   "Spikes",
-                  "Bubble Beam",
-                  "Dig"
+                  "Bubble Beam"
                 ],
                 "trainer": "Zenno",
                 "types": [
                   "Water",
                   "Ground"
                 ],
-                "sprite": "images/teams/pokemon/ivysaur.png?v=747b105112a5"
+                "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1"
               },
               {
                 "name": "Vulpix",
@@ -508,17 +508,17 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Mud Shot",
                   "Mud Sport",
                   "Spikes",
-                  "Bubble Beam",
-                  "Dig"
+                  "Bubble Beam"
                 ],
                 "trainer": "Zinnia",
                 "types": [
                   "Water",
                   "Ground"
                 ],
-                "sprite": "images/teams/pokemon/ivysaur.png?v=747b105112a5"
+                "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1"
               }
             ]
           },
@@ -574,8 +574,8 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Smokescreen",
-                  "Rock Smash",
+                  "Twister",
+                  "Bite",
                   "Scary Face",
                   "Fire Fang"
                 ],
@@ -633,8 +633,8 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Smokescreen",
-                  "Rock Smash",
+                  "Twister",
+                  "Bite",
                   "Scary Face",
                   "Fire Fang"
                 ],
@@ -842,7 +842,7 @@ window.TEAMS_DATA = [
                   "Water",
                   "Ground"
                 ],
-                "sprite": "images/teams/pokemon/ivysaur.png?v=747b105112a5",
+                "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1",
                 "itemSprite": "images/teams/items/mystic_water.png?v=fc112e6c7f00"
               },
               {
@@ -905,7 +905,7 @@ window.TEAMS_DATA = [
                   "Water",
                   "Ground"
                 ],
-                "sprite": "images/teams/pokemon/ivysaur.png?v=747b105112a5",
+                "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1",
                 "itemSprite": "images/teams/items/mystic_water.png?v=fc112e6c7f00"
               }
             ]
@@ -1058,10 +1058,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Incinerate",
                   "Confuse Ray",
                   "Will-O-Wisp",
-                  "Extrasensory",
-                  "Draining Kiss"
+                  "Extrasensory"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -1078,9 +1078,9 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Bubble Beam",
+                  "Spark",
                   "Rain Dance",
-                  "Water Pulse",
-                  "Electroweb",
                   "Body Slam"
                 ],
                 "trainer": "Zenno",
@@ -1098,8 +1098,8 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Protect",
                   "Rest",
-                  "Bug Bite",
                   "Endure",
                   "Iron Defense"
                 ],
@@ -1118,9 +1118,9 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Air Cutter",
                   "Slash",
                   "Trop Kick",
+                  "Acrobatics",
                   "Bounce"
                 ],
                 "trainer": "Zenno",
@@ -1137,10 +1137,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Incinerate",
                   "Confuse Ray",
                   "Will-O-Wisp",
-                  "Extrasensory",
-                  "Draining Kiss"
+                  "Extrasensory"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -1157,9 +1157,9 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Bubble Beam",
+                  "Spark",
                   "Rain Dance",
-                  "Water Pulse",
-                  "Electroweb",
                   "Body Slam"
                 ],
                 "trainer": "Zinnia",
@@ -1177,8 +1177,8 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Protect",
                   "Rest",
-                  "Bug Bite",
                   "Endure",
                   "Iron Defense"
                 ],
@@ -1197,9 +1197,9 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Air Cutter",
                   "Slash",
                   "Trop Kick",
+                  "Acrobatics",
                   "Bounce"
                 ],
                 "trainer": "Zinnia",
@@ -1222,10 +1222,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Incinerate",
                   "Confuse Ray",
                   "Will-O-Wisp",
-                  "Extrasensory",
-                  "Draining Kiss"
+                  "Extrasensory"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -1262,8 +1262,8 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Protect",
                   "Rest",
-                  "Bug Bite",
                   "Endure",
                   "Iron Defense"
                 ],
@@ -1282,9 +1282,9 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Ancient Power",
                   "Take Down",
                   "Crunch",
-                  "Stomp",
                   "Aqua Ring"
                 ],
                 "trainer": "Zenno",
@@ -1292,7 +1292,7 @@ window.TEAMS_DATA = [
                   "Water",
                   "Ground"
                 ],
-                "sprite": "images/teams/pokemon/ivysaur.png?v=747b105112a5"
+                "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1"
               },
               {
                 "name": "Vulpix",
@@ -1302,10 +1302,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Incinerate",
                   "Confuse Ray",
                   "Will-O-Wisp",
-                  "Extrasensory",
-                  "Draining Kiss"
+                  "Extrasensory"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -1342,8 +1342,8 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Protect",
                   "Rest",
-                  "Bug Bite",
                   "Endure",
                   "Iron Defense"
                 ],
@@ -1362,9 +1362,9 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Ancient Power",
                   "Take Down",
                   "Crunch",
-                  "Stomp",
                   "Aqua Ring"
                 ],
                 "trainer": "Zinnia",
@@ -1372,7 +1372,7 @@ window.TEAMS_DATA = [
                   "Water",
                   "Ground"
                 ],
-                "sprite": "images/teams/pokemon/ivysaur.png?v=747b105112a5"
+                "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1"
               }
             ]
           },
@@ -1388,10 +1388,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Shock Wave",
-                  "Rain Dance",
-                  "Water Pulse",
-                  "Electroweb"
+                  "Thunder Wave",
+                  "Bubble Beam",
+                  "Spark",
+                  "Rain Dance"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -1428,8 +1428,8 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Protect",
                   "Rest",
-                  "Bug Bite",
                   "Endure",
                   "Iron Defense"
                 ],
@@ -1448,9 +1448,9 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Fire Fang",
                   "Fire Spin",
                   "Crunch",
-                  "Will-O-Wisp",
                   "Dragon Tail"
                 ],
                 "trainer": "Zenno",
@@ -1467,10 +1467,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Shock Wave",
-                  "Rain Dance",
-                  "Water Pulse",
-                  "Electroweb"
+                  "Thunder Wave",
+                  "Bubble Beam",
+                  "Spark",
+                  "Rain Dance"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -1507,8 +1507,8 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Protect",
                   "Rest",
-                  "Bug Bite",
                   "Endure",
                   "Iron Defense"
                 ],
@@ -1527,9 +1527,9 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Fire Fang",
                   "Fire Spin",
                   "Crunch",
-                  "Will-O-Wisp",
                   "Dragon Tail"
                 ],
                 "trainer": "Zinnia",
@@ -1799,7 +1799,7 @@ window.TEAMS_DATA = [
                   "Water",
                   "Ground"
                 ],
-                "sprite": "images/teams/pokemon/ivysaur.png?v=747b105112a5",
+                "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1",
                 "itemSprite": "images/teams/items/mystic_water.png?v=fc112e6c7f00"
               },
               {
@@ -1883,7 +1883,7 @@ window.TEAMS_DATA = [
                   "Water",
                   "Ground"
                 ],
-                "sprite": "images/teams/pokemon/ivysaur.png?v=747b105112a5",
+                "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1",
                 "itemSprite": "images/teams/items/mystic_water.png?v=fc112e6c7f00"
               }
             ]
@@ -2098,7 +2098,7 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Parabolic Charge",
+                  "Earth Power",
                   "Wild Charge",
                   "Hydro Pump",
                   "Perish Song"
@@ -2157,10 +2157,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Detect",
-                  "Tailwind",
-                  "Razor Wind",
-                  "Jump Kick"
+                  "Focus Energy",
+                  "Energy Ball",
+                  "Air Slash",
+                  "Tailwind"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -2197,7 +2197,7 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Parabolic Charge",
+                  "Earth Power",
                   "Wild Charge",
                   "Hydro Pump",
                   "Perish Song"
@@ -2256,10 +2256,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Detect",
-                  "Tailwind",
-                  "Razor Wind",
-                  "Jump Kick"
+                  "Focus Energy",
+                  "Energy Ball",
+                  "Air Slash",
+                  "Tailwind"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -2322,10 +2322,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Stomping Tantrum",
-                  "Smart Strike",
-                  "Horn Leech",
-                  "Jump Kick"
+                  "Bulk Up",
+                  "Role Play",
+                  "Zen Headbutt",
+                  "Horn Leech"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -2362,9 +2362,9 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Dragon Tail",
                   "Rain Dance",
                   "Roar",
-                  "Scald",
                   "Earthquake"
                 ],
                 "trainer": "Zenno",
@@ -2422,10 +2422,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Stomping Tantrum",
-                  "Smart Strike",
-                  "Horn Leech",
-                  "Jump Kick"
+                  "Bulk Up",
+                  "Role Play",
+                  "Zen Headbutt",
+                  "Horn Leech"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -2462,9 +2462,9 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Dragon Tail",
                   "Rain Dance",
                   "Roar",
-                  "Scald",
                   "Earthquake"
                 ],
                 "trainer": "Zinnia",
@@ -2488,10 +2488,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Seed Bomb",
-                  "Stomping Tantrum",
-                  "Smart Strike",
-                  "Horn Leech"
+                  "Confuse Ray",
+                  "Bulk Up",
+                  "Role Play",
+                  "Zen Headbutt"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -2508,7 +2508,7 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Parabolic Charge",
+                  "Earth Power",
                   "Wild Charge",
                   "Hydro Pump",
                   "Perish Song"
@@ -2567,10 +2567,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Roar",
+                  "Lava Plume",
                   "Dragon Breath",
-                  "Dragon Cheer",
-                  "Flamethrower"
+                  "Flamethrower",
+                  "Dragon Pulse"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -2587,10 +2587,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Seed Bomb",
-                  "Stomping Tantrum",
-                  "Smart Strike",
-                  "Horn Leech"
+                  "Confuse Ray",
+                  "Bulk Up",
+                  "Role Play",
+                  "Zen Headbutt"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -2607,7 +2607,7 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Parabolic Charge",
+                  "Earth Power",
                   "Wild Charge",
                   "Hydro Pump",
                   "Perish Song"
@@ -2666,10 +2666,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Roar",
+                  "Lava Plume",
                   "Dragon Breath",
-                  "Dragon Cheer",
-                  "Flamethrower"
+                  "Flamethrower",
+                  "Dragon Pulse"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -3423,9 +3423,9 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Energy Ball",
+                  "Air Slash",
                   "Tailwind",
-                  "Razor Wind",
-                  "Jump Kick",
                   "Hurricane"
                 ],
                 "trainer": "Zenno",
@@ -3522,9 +3522,9 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Energy Ball",
+                  "Air Slash",
                   "Tailwind",
-                  "Razor Wind",
-                  "Jump Kick",
                   "Hurricane"
                 ],
                 "trainer": "Zinnia",
@@ -3548,10 +3548,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Role Play",
+                  "Zen Headbutt",
                   "Horn Leech",
-                  "Jump Kick",
-                  "Imprison",
-                  "Skill Swap"
+                  "Imprison"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -3627,10 +3627,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Dragon Tail",
+                  "Rain Dance",
                   "Roar",
-                  "Scald",
-                  "Earthquake",
-                  "Aqua Tail"
+                  "Earthquake"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -3647,10 +3647,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Role Play",
+                  "Zen Headbutt",
                   "Horn Leech",
-                  "Jump Kick",
-                  "Imprison",
-                  "Skill Swap"
+                  "Imprison"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -3726,10 +3726,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Dragon Tail",
+                  "Rain Dance",
                   "Roar",
-                  "Scald",
-                  "Earthquake",
-                  "Aqua Tail"
+                  "Earthquake"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -3752,10 +3752,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Role Play",
+                  "Zen Headbutt",
                   "Horn Leech",
-                  "Jump Kick",
-                  "Imprison",
-                  "Skill Swap"
+                  "Imprison"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -3831,10 +3831,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Lava Plume",
                   "Dragon Breath",
-                  "Dragon Cheer",
                   "Flamethrower",
-                  "Sunny Day"
+                  "Dragon Pulse"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -3851,10 +3851,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Role Play",
+                  "Zen Headbutt",
                   "Horn Leech",
-                  "Jump Kick",
-                  "Imprison",
-                  "Skill Swap"
+                  "Imprison"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -3930,10 +3930,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Lava Plume",
                   "Dragon Breath",
-                  "Dragon Cheer",
                   "Flamethrower",
-                  "Sunny Day"
+                  "Dragon Pulse"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -4626,10 +4626,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Moonblast",
                   "Inferno",
-                  "Fire Blast",
-                  "Alluring Voice",
-                  "Calm Mind"
+                  "Calm Mind",
+                  "Fire Blast"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -4705,7 +4705,7 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Jump Kick",
+                  "Tailwind",
                   "Hurricane",
                   "Leaf Storm",
                   "Brave Bird"
@@ -4745,10 +4745,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Moonblast",
                   "Inferno",
-                  "Fire Blast",
-                  "Alluring Voice",
-                  "Calm Mind"
+                  "Calm Mind",
+                  "Fire Blast"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -4824,7 +4824,7 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Jump Kick",
+                  "Tailwind",
                   "Hurricane",
                   "Leaf Storm",
                   "Brave Bird"
@@ -4850,10 +4850,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Safeguard",
-                  "Double-Edge",
-                  "Grassy Terrain",
-                  "Grassy Glide"
+                  "Zen Headbutt",
+                  "Horn Leech",
+                  "Imprison",
+                  "Double-Edge"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -4870,10 +4870,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Moonblast",
                   "Inferno",
-                  "Fire Blast",
-                  "Alluring Voice",
-                  "Calm Mind"
+                  "Calm Mind",
+                  "Fire Blast"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -4950,9 +4950,9 @@ window.TEAMS_DATA = [
                 "shiny": false,
                 "moves": [
                   "Earthquake",
-                  "Aqua Tail",
                   "Hydro Pump",
-                  "Headlong Rush"
+                  "Headlong Rush",
+                  "Fissure"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -4969,10 +4969,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Safeguard",
-                  "Double-Edge",
-                  "Grassy Terrain",
-                  "Grassy Glide"
+                  "Zen Headbutt",
+                  "Horn Leech",
+                  "Imprison",
+                  "Double-Edge"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -4989,10 +4989,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Moonblast",
                   "Inferno",
-                  "Fire Blast",
-                  "Alluring Voice",
-                  "Calm Mind"
+                  "Calm Mind",
+                  "Fire Blast"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -5069,9 +5069,9 @@ window.TEAMS_DATA = [
                 "shiny": false,
                 "moves": [
                   "Earthquake",
-                  "Aqua Tail",
                   "Hydro Pump",
-                  "Headlong Rush"
+                  "Headlong Rush",
+                  "Fissure"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -5094,10 +5094,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Safeguard",
-                  "Double-Edge",
-                  "Grassy Terrain",
-                  "Grassy Glide"
+                  "Zen Headbutt",
+                  "Horn Leech",
+                  "Imprison",
+                  "Double-Edge"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -5193,7 +5193,7 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Jump Kick",
+                  "Tailwind",
                   "Hurricane",
                   "Leaf Storm",
                   "Brave Bird"
@@ -5213,10 +5213,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Safeguard",
-                  "Double-Edge",
-                  "Grassy Terrain",
-                  "Grassy Glide"
+                  "Zen Headbutt",
+                  "Horn Leech",
+                  "Imprison",
+                  "Double-Edge"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -5312,7 +5312,7 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Jump Kick",
+                  "Tailwind",
                   "Hurricane",
                   "Leaf Storm",
                   "Brave Bird"
@@ -6250,7 +6250,7 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Magical Leaf",
+          "Detect",
           "Sand Attack",
           "Leaf Tornado",
           "Aerial Ace"
@@ -6309,7 +6309,7 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Magical Leaf",
+          "Detect",
           "Sand Attack",
           "Leaf Tornado",
           "Aerial Ace"
@@ -6368,17 +6368,17 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Mud Shot",
           "Mud Sport",
           "Spikes",
-          "Bubble Beam",
-          "Dig"
+          "Bubble Beam"
         ],
         "trainer": "Zenno",
         "types": [
           "Water",
           "Ground"
         ],
-        "sprite": "images/teams/pokemon/ivysaur.png?v=747b105112a5"
+        "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1"
       },
       {
         "name": "Vulpix",
@@ -6428,167 +6428,167 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Mud Shot",
           "Mud Sport",
           "Spikes",
+          "Bubble Beam"
+        ],
+        "trainer": "Zinnia",
+        "types": [
+          "Water",
+          "Ground"
+        ],
+        "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1"
+      },
+      {
+        "name": "Oddish",
+        "item": null,
+        "level": 18,
+        "ability": "Chlorophyll",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Fairy Wind",
+          "Sweet Scent",
+          "Mega Drain",
+          "Poison Powder"
+        ],
+        "trainer": "Zenno",
+        "types": [
+          "Grass",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/oddish.png?v=a7162b0fc958"
+      },
+      {
+        "name": "Wingull",
+        "item": null,
+        "level": 19,
+        "ability": "Keen Eye",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Water Gun",
+          "Quick Attack",
+          "Supersonic",
+          "Wing Attack"
+        ],
+        "trainer": "Zenno",
+        "types": [
+          "Water",
+          "Flying"
+        ],
+        "sprite": "images/teams/pokemon/wingull.png?v=a3cd92776f77"
+      },
+      {
+        "name": "Croconaw",
+        "item": null,
+        "level": 20,
+        "ability": "Blaze",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Twister",
+          "Bite",
+          "Scary Face",
+          "Fire Fang"
+        ],
+        "trainer": "Zenno",
+        "types": [
+          "Fire"
+        ],
+        "sprite": "images/teams/pokemon/croconaw.png?v=c7986870adf8"
+      },
+      {
+        "name": "Oddish",
+        "item": null,
+        "level": 18,
+        "ability": "Chlorophyll",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Fairy Wind",
+          "Sweet Scent",
+          "Mega Drain",
+          "Poison Powder"
+        ],
+        "trainer": "Zinnia",
+        "types": [
+          "Grass",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/oddish.png?v=a7162b0fc958"
+      },
+      {
+        "name": "Wingull",
+        "item": null,
+        "level": 19,
+        "ability": "Keen Eye",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Water Gun",
+          "Quick Attack",
+          "Supersonic",
+          "Wing Attack"
+        ],
+        "trainer": "Zinnia",
+        "types": [
+          "Water",
+          "Flying"
+        ],
+        "sprite": "images/teams/pokemon/wingull.png?v=a3cd92776f77"
+      },
+      {
+        "name": "Croconaw",
+        "item": null,
+        "level": 20,
+        "ability": "Blaze",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Twister",
+          "Bite",
+          "Scary Face",
+          "Fire Fang"
+        ],
+        "trainer": "Zinnia",
+        "types": [
+          "Fire"
+        ],
+        "sprite": "images/teams/pokemon/croconaw.png?v=c7986870adf8"
+      },
+      {
+        "name": "Vulpix",
+        "item": null,
+        "level": 29,
+        "ability": "Flash Fire",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Incinerate",
+          "Confuse Ray",
+          "Will-O-Wisp",
+          "Extrasensory"
+        ],
+        "trainer": "Zenno",
+        "types": [
+          "Fire",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/vulpix.png?v=4383d123eaa2"
+      },
+      {
+        "name": "Poliwhirl",
+        "item": null,
+        "level": 30,
+        "ability": "Volt Absorb",
+        "ball": null,
+        "shiny": false,
+        "moves": [
           "Bubble Beam",
-          "Dig"
-        ],
-        "trainer": "Zinnia",
-        "types": [
-          "Water",
-          "Ground"
-        ],
-        "sprite": "images/teams/pokemon/ivysaur.png?v=747b105112a5"
-      },
-      {
-        "name": "Oddish",
-        "item": null,
-        "level": 18,
-        "ability": "Chlorophyll",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Fairy Wind",
-          "Sweet Scent",
-          "Mega Drain",
-          "Poison Powder"
-        ],
-        "trainer": "Zenno",
-        "types": [
-          "Grass",
-          "Fairy"
-        ],
-        "sprite": "images/teams/pokemon/oddish.png?v=a7162b0fc958"
-      },
-      {
-        "name": "Wingull",
-        "item": null,
-        "level": 19,
-        "ability": "Keen Eye",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Water Gun",
-          "Quick Attack",
-          "Supersonic",
-          "Wing Attack"
-        ],
-        "trainer": "Zenno",
-        "types": [
-          "Water",
-          "Flying"
-        ],
-        "sprite": "images/teams/pokemon/wingull.png?v=a3cd92776f77"
-      },
-      {
-        "name": "Croconaw",
-        "item": null,
-        "level": 20,
-        "ability": "Blaze",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Smokescreen",
-          "Rock Smash",
-          "Scary Face",
-          "Fire Fang"
-        ],
-        "trainer": "Zenno",
-        "types": [
-          "Fire"
-        ],
-        "sprite": "images/teams/pokemon/croconaw.png?v=c7986870adf8"
-      },
-      {
-        "name": "Oddish",
-        "item": null,
-        "level": 18,
-        "ability": "Chlorophyll",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Fairy Wind",
-          "Sweet Scent",
-          "Mega Drain",
-          "Poison Powder"
-        ],
-        "trainer": "Zinnia",
-        "types": [
-          "Grass",
-          "Fairy"
-        ],
-        "sprite": "images/teams/pokemon/oddish.png?v=a7162b0fc958"
-      },
-      {
-        "name": "Wingull",
-        "item": null,
-        "level": 19,
-        "ability": "Keen Eye",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Water Gun",
-          "Quick Attack",
-          "Supersonic",
-          "Wing Attack"
-        ],
-        "trainer": "Zinnia",
-        "types": [
-          "Water",
-          "Flying"
-        ],
-        "sprite": "images/teams/pokemon/wingull.png?v=a3cd92776f77"
-      },
-      {
-        "name": "Croconaw",
-        "item": null,
-        "level": 20,
-        "ability": "Blaze",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Smokescreen",
-          "Rock Smash",
-          "Scary Face",
-          "Fire Fang"
-        ],
-        "trainer": "Zinnia",
-        "types": [
-          "Fire"
-        ],
-        "sprite": "images/teams/pokemon/croconaw.png?v=c7986870adf8"
-      },
-      {
-        "name": "Vulpix",
-        "item": null,
-        "level": 29,
-        "ability": "Flash Fire",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Confuse Ray",
-          "Will-O-Wisp",
-          "Extrasensory",
-          "Draining Kiss"
-        ],
-        "trainer": "Zenno",
-        "types": [
-          "Fire",
-          "Fairy"
-        ],
-        "sprite": "images/teams/pokemon/vulpix.png?v=4383d123eaa2"
-      },
-      {
-        "name": "Poliwhirl",
-        "item": null,
-        "level": 30,
-        "ability": "Volt Absorb",
-        "ball": null,
-        "shiny": false,
-        "moves": [
+          "Spark",
           "Rain Dance",
-          "Water Pulse",
-          "Electroweb",
           "Body Slam"
         ],
         "trainer": "Zenno",
@@ -6606,8 +6606,8 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Protect",
           "Rest",
-          "Bug Bite",
           "Endure",
           "Iron Defense"
         ],
@@ -6626,9 +6626,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Air Cutter",
           "Slash",
           "Trop Kick",
+          "Acrobatics",
           "Bounce"
         ],
         "trainer": "Zenno",
@@ -6645,10 +6645,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Incinerate",
           "Confuse Ray",
           "Will-O-Wisp",
-          "Extrasensory",
-          "Draining Kiss"
+          "Extrasensory"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -6665,9 +6665,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Bubble Beam",
+          "Spark",
           "Rain Dance",
-          "Water Pulse",
-          "Electroweb",
           "Body Slam"
         ],
         "trainer": "Zinnia",
@@ -6685,8 +6685,8 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Protect",
           "Rest",
-          "Bug Bite",
           "Endure",
           "Iron Defense"
         ],
@@ -6705,9 +6705,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Air Cutter",
           "Slash",
           "Trop Kick",
+          "Acrobatics",
           "Bounce"
         ],
         "trainer": "Zinnia",
@@ -6724,10 +6724,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Incinerate",
           "Confuse Ray",
           "Will-O-Wisp",
-          "Extrasensory",
-          "Draining Kiss"
+          "Extrasensory"
         ],
         "trainer": "Zenno",
         "types": [
@@ -6764,8 +6764,8 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Protect",
           "Rest",
-          "Bug Bite",
           "Endure",
           "Iron Defense"
         ],
@@ -6784,9 +6784,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Ancient Power",
           "Take Down",
           "Crunch",
-          "Stomp",
           "Aqua Ring"
         ],
         "trainer": "Zenno",
@@ -6794,7 +6794,7 @@ window.TEAMS_DATA = [
           "Water",
           "Ground"
         ],
-        "sprite": "images/teams/pokemon/ivysaur.png?v=747b105112a5"
+        "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1"
       },
       {
         "name": "Vulpix",
@@ -6804,10 +6804,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Incinerate",
           "Confuse Ray",
           "Will-O-Wisp",
-          "Extrasensory",
-          "Draining Kiss"
+          "Extrasensory"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -6844,8 +6844,8 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Protect",
           "Rest",
-          "Bug Bite",
           "Endure",
           "Iron Defense"
         ],
@@ -6864,9 +6864,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Ancient Power",
           "Take Down",
           "Crunch",
-          "Stomp",
           "Aqua Ring"
         ],
         "trainer": "Zinnia",
@@ -6874,7 +6874,7 @@ window.TEAMS_DATA = [
           "Water",
           "Ground"
         ],
-        "sprite": "images/teams/pokemon/ivysaur.png?v=747b105112a5"
+        "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1"
       },
       {
         "name": "Poliwhirl",
@@ -6884,10 +6884,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Shock Wave",
-          "Rain Dance",
-          "Water Pulse",
-          "Electroweb"
+          "Thunder Wave",
+          "Bubble Beam",
+          "Spark",
+          "Rain Dance"
         ],
         "trainer": "Zenno",
         "types": [
@@ -6924,8 +6924,8 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Protect",
           "Rest",
-          "Bug Bite",
           "Endure",
           "Iron Defense"
         ],
@@ -6944,9 +6944,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Fire Fang",
           "Fire Spin",
           "Crunch",
-          "Will-O-Wisp",
           "Dragon Tail"
         ],
         "trainer": "Zenno",
@@ -6963,10 +6963,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Shock Wave",
-          "Rain Dance",
-          "Water Pulse",
-          "Electroweb"
+          "Thunder Wave",
+          "Bubble Beam",
+          "Spark",
+          "Rain Dance"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -7003,8 +7003,8 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Protect",
           "Rest",
-          "Bug Bite",
           "Endure",
           "Iron Defense"
         ],
@@ -7023,9 +7023,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Fire Fang",
           "Fire Spin",
           "Crunch",
-          "Will-O-Wisp",
           "Dragon Tail"
         ],
         "trainer": "Zinnia",
@@ -7062,7 +7062,7 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Parabolic Charge",
+          "Earth Power",
           "Wild Charge",
           "Hydro Pump",
           "Perish Song"
@@ -7121,10 +7121,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Detect",
-          "Tailwind",
-          "Razor Wind",
-          "Jump Kick"
+          "Focus Energy",
+          "Energy Ball",
+          "Air Slash",
+          "Tailwind"
         ],
         "trainer": "Zenno",
         "types": [
@@ -7161,7 +7161,7 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Parabolic Charge",
+          "Earth Power",
           "Wild Charge",
           "Hydro Pump",
           "Perish Song"
@@ -7220,10 +7220,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Detect",
-          "Tailwind",
-          "Razor Wind",
-          "Jump Kick"
+          "Focus Energy",
+          "Energy Ball",
+          "Air Slash",
+          "Tailwind"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -7280,169 +7280,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Stomping Tantrum",
-          "Smart Strike",
-          "Horn Leech",
-          "Jump Kick"
-        ],
-        "trainer": "Zenno",
-        "types": [
-          "Psychic",
-          "Grass"
-        ],
-        "sprite": "images/teams/pokemon/wyrdeer.png?v=42f535f0ad80"
-      },
-      {
-        "name": "Dachsbun",
-        "item": null,
-        "level": 48,
-        "ability": null,
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Fire Fang",
-          "Ice Fang",
-          "Thunder Fang",
-          "Take Down"
-        ],
-        "trainer": "Zenno",
-        "displayName": "Howlyena",
-        "types": [
-          "Dark"
-        ],
-        "sprite": "images/teams/pokemon/dachsbun.png?v=f28b7558a68c"
-      },
-      {
-        "name": "Venusaur",
-        "item": null,
-        "level": 49,
-        "ability": "Torrent",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Rain Dance",
-          "Roar",
-          "Scald",
-          "Earthquake"
-        ],
-        "trainer": "Zenno",
-        "types": [
-          "Water",
-          "Ground"
-        ],
-        "sprite": "images/teams/pokemon/venusaur.png?v=4f88cee3ac79"
-      },
-      {
-        "name": "Gardevoir",
-        "item": null,
-        "level": 46,
-        "ability": "Shield Dust",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Tailwind",
-          "Dazzling Gleam",
-          "Defog",
-          "Bug Buzz"
-        ],
-        "trainer": "Zinnia",
-        "types": [
-          "Bug",
-          "Fairy"
-        ],
-        "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df"
-      },
-      {
-        "name": "Ninetales",
-        "item": null,
-        "level": 47,
-        "ability": "Flash Fire",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Imprison",
-          "Fire Spin",
-          "Stored Power",
-          "Safeguard"
-        ],
-        "trainer": "Zinnia",
-        "types": [
-          "Fire",
-          "Fairy"
-        ],
-        "sprite": "images/teams/pokemon/ninetales.png?v=e4864bd761a6"
-      },
-      {
-        "name": "Wyrdeer",
-        "item": null,
-        "level": 48,
-        "ability": "Intimidate",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Stomping Tantrum",
-          "Smart Strike",
-          "Horn Leech",
-          "Jump Kick"
-        ],
-        "trainer": "Zinnia",
-        "types": [
-          "Psychic",
-          "Grass"
-        ],
-        "sprite": "images/teams/pokemon/wyrdeer.png?v=42f535f0ad80"
-      },
-      {
-        "name": "Dachsbun",
-        "item": null,
-        "level": 48,
-        "ability": null,
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Fire Fang",
-          "Ice Fang",
-          "Thunder Fang",
-          "Take Down"
-        ],
-        "trainer": "Zinnia",
-        "displayName": "Howlyena",
-        "types": [
-          "Dark"
-        ],
-        "sprite": "images/teams/pokemon/dachsbun.png?v=f28b7558a68c"
-      },
-      {
-        "name": "Venusaur",
-        "item": null,
-        "level": 49,
-        "ability": "Torrent",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Rain Dance",
-          "Roar",
-          "Scald",
-          "Earthquake"
-        ],
-        "trainer": "Zinnia",
-        "types": [
-          "Water",
-          "Ground"
-        ],
-        "sprite": "images/teams/pokemon/venusaur.png?v=4f88cee3ac79"
-      },
-      {
-        "name": "Wyrdeer",
-        "item": null,
-        "level": 46,
-        "ability": "Intimidate",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Seed Bomb",
-          "Stomping Tantrum",
-          "Smart Strike",
+          "Bulk Up",
+          "Role Play",
+          "Zen Headbutt",
           "Horn Leech"
         ],
         "trainer": "Zenno",
@@ -7453,6 +7293,166 @@ window.TEAMS_DATA = [
         "sprite": "images/teams/pokemon/wyrdeer.png?v=42f535f0ad80"
       },
       {
+        "name": "Dachsbun",
+        "item": null,
+        "level": 48,
+        "ability": null,
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Fire Fang",
+          "Ice Fang",
+          "Thunder Fang",
+          "Take Down"
+        ],
+        "trainer": "Zenno",
+        "displayName": "Howlyena",
+        "types": [
+          "Dark"
+        ],
+        "sprite": "images/teams/pokemon/dachsbun.png?v=f28b7558a68c"
+      },
+      {
+        "name": "Venusaur",
+        "item": null,
+        "level": 49,
+        "ability": "Torrent",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Dragon Tail",
+          "Rain Dance",
+          "Roar",
+          "Earthquake"
+        ],
+        "trainer": "Zenno",
+        "types": [
+          "Water",
+          "Ground"
+        ],
+        "sprite": "images/teams/pokemon/venusaur.png?v=4f88cee3ac79"
+      },
+      {
+        "name": "Gardevoir",
+        "item": null,
+        "level": 46,
+        "ability": "Shield Dust",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Tailwind",
+          "Dazzling Gleam",
+          "Defog",
+          "Bug Buzz"
+        ],
+        "trainer": "Zinnia",
+        "types": [
+          "Bug",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df"
+      },
+      {
+        "name": "Ninetales",
+        "item": null,
+        "level": 47,
+        "ability": "Flash Fire",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Imprison",
+          "Fire Spin",
+          "Stored Power",
+          "Safeguard"
+        ],
+        "trainer": "Zinnia",
+        "types": [
+          "Fire",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/ninetales.png?v=e4864bd761a6"
+      },
+      {
+        "name": "Wyrdeer",
+        "item": null,
+        "level": 48,
+        "ability": "Intimidate",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Bulk Up",
+          "Role Play",
+          "Zen Headbutt",
+          "Horn Leech"
+        ],
+        "trainer": "Zinnia",
+        "types": [
+          "Psychic",
+          "Grass"
+        ],
+        "sprite": "images/teams/pokemon/wyrdeer.png?v=42f535f0ad80"
+      },
+      {
+        "name": "Dachsbun",
+        "item": null,
+        "level": 48,
+        "ability": null,
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Fire Fang",
+          "Ice Fang",
+          "Thunder Fang",
+          "Take Down"
+        ],
+        "trainer": "Zinnia",
+        "displayName": "Howlyena",
+        "types": [
+          "Dark"
+        ],
+        "sprite": "images/teams/pokemon/dachsbun.png?v=f28b7558a68c"
+      },
+      {
+        "name": "Venusaur",
+        "item": null,
+        "level": 49,
+        "ability": "Torrent",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Dragon Tail",
+          "Rain Dance",
+          "Roar",
+          "Earthquake"
+        ],
+        "trainer": "Zinnia",
+        "types": [
+          "Water",
+          "Ground"
+        ],
+        "sprite": "images/teams/pokemon/venusaur.png?v=4f88cee3ac79"
+      },
+      {
+        "name": "Wyrdeer",
+        "item": null,
+        "level": 46,
+        "ability": "Intimidate",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Confuse Ray",
+          "Bulk Up",
+          "Role Play",
+          "Zen Headbutt"
+        ],
+        "trainer": "Zenno",
+        "types": [
+          "Psychic",
+          "Grass"
+        ],
+        "sprite": "images/teams/pokemon/wyrdeer.png?v=42f535f0ad80"
+      },
+      {
         "name": "Politoed",
         "item": null,
         "level": 47,
@@ -7460,7 +7460,7 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Parabolic Charge",
+          "Earth Power",
           "Wild Charge",
           "Hydro Pump",
           "Perish Song"
@@ -7519,10 +7519,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Roar",
+          "Lava Plume",
           "Dragon Breath",
-          "Dragon Cheer",
-          "Flamethrower"
+          "Flamethrower",
+          "Dragon Pulse"
         ],
         "trainer": "Zenno",
         "types": [
@@ -7539,10 +7539,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Seed Bomb",
-          "Stomping Tantrum",
-          "Smart Strike",
-          "Horn Leech"
+          "Confuse Ray",
+          "Bulk Up",
+          "Role Play",
+          "Zen Headbutt"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -7559,7 +7559,7 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Parabolic Charge",
+          "Earth Power",
           "Wild Charge",
           "Hydro Pump",
           "Perish Song"
@@ -7618,10 +7618,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Roar",
+          "Lava Plume",
           "Dragon Breath",
-          "Dragon Cheer",
-          "Flamethrower"
+          "Flamethrower",
+          "Dragon Pulse"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -7717,9 +7717,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Energy Ball",
+          "Air Slash",
           "Tailwind",
-          "Razor Wind",
-          "Jump Kick",
           "Hurricane"
         ],
         "trainer": "Zenno",
@@ -7816,9 +7816,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Energy Ball",
+          "Air Slash",
           "Tailwind",
-          "Razor Wind",
-          "Jump Kick",
           "Hurricane"
         ],
         "trainer": "Zinnia",
@@ -7836,10 +7836,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Role Play",
+          "Zen Headbutt",
           "Horn Leech",
-          "Jump Kick",
-          "Imprison",
-          "Skill Swap"
+          "Imprison"
         ],
         "trainer": "Zenno",
         "types": [
@@ -7915,10 +7915,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Dragon Tail",
+          "Rain Dance",
           "Roar",
-          "Scald",
-          "Earthquake",
-          "Aqua Tail"
+          "Earthquake"
         ],
         "trainer": "Zenno",
         "types": [
@@ -7935,10 +7935,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Role Play",
+          "Zen Headbutt",
           "Horn Leech",
-          "Jump Kick",
-          "Imprison",
-          "Skill Swap"
+          "Imprison"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8014,10 +8014,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Dragon Tail",
+          "Rain Dance",
           "Roar",
-          "Scald",
-          "Earthquake",
-          "Aqua Tail"
+          "Earthquake"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8034,10 +8034,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Role Play",
+          "Zen Headbutt",
           "Horn Leech",
-          "Jump Kick",
-          "Imprison",
-          "Skill Swap"
+          "Imprison"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8113,10 +8113,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Lava Plume",
           "Dragon Breath",
-          "Dragon Cheer",
           "Flamethrower",
-          "Sunny Day"
+          "Dragon Pulse"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8133,10 +8133,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Role Play",
+          "Zen Headbutt",
           "Horn Leech",
-          "Jump Kick",
-          "Imprison",
-          "Skill Swap"
+          "Imprison"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8212,10 +8212,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Lava Plume",
           "Dragon Breath",
-          "Dragon Cheer",
           "Flamethrower",
-          "Sunny Day"
+          "Dragon Pulse"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8252,10 +8252,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Moonblast",
           "Inferno",
-          "Fire Blast",
-          "Alluring Voice",
-          "Calm Mind"
+          "Calm Mind",
+          "Fire Blast"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8331,7 +8331,7 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Jump Kick",
+          "Tailwind",
           "Hurricane",
           "Leaf Storm",
           "Brave Bird"
@@ -8371,10 +8371,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Moonblast",
           "Inferno",
-          "Fire Blast",
-          "Alluring Voice",
-          "Calm Mind"
+          "Calm Mind",
+          "Fire Blast"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8450,7 +8450,7 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Jump Kick",
+          "Tailwind",
           "Hurricane",
           "Leaf Storm",
           "Brave Bird"
@@ -8470,10 +8470,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Safeguard",
-          "Double-Edge",
-          "Grassy Terrain",
-          "Grassy Glide"
+          "Zen Headbutt",
+          "Horn Leech",
+          "Imprison",
+          "Double-Edge"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8490,10 +8490,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Moonblast",
           "Inferno",
-          "Fire Blast",
-          "Alluring Voice",
-          "Calm Mind"
+          "Calm Mind",
+          "Fire Blast"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8570,9 +8570,9 @@ window.TEAMS_DATA = [
         "shiny": false,
         "moves": [
           "Earthquake",
-          "Aqua Tail",
           "Hydro Pump",
-          "Headlong Rush"
+          "Headlong Rush",
+          "Fissure"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8589,10 +8589,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Safeguard",
-          "Double-Edge",
-          "Grassy Terrain",
-          "Grassy Glide"
+          "Zen Headbutt",
+          "Horn Leech",
+          "Imprison",
+          "Double-Edge"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8609,10 +8609,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Moonblast",
           "Inferno",
-          "Fire Blast",
-          "Alluring Voice",
-          "Calm Mind"
+          "Calm Mind",
+          "Fire Blast"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8689,9 +8689,9 @@ window.TEAMS_DATA = [
         "shiny": false,
         "moves": [
           "Earthquake",
-          "Aqua Tail",
           "Hydro Pump",
-          "Headlong Rush"
+          "Headlong Rush",
+          "Fissure"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8708,10 +8708,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Safeguard",
-          "Double-Edge",
-          "Grassy Terrain",
-          "Grassy Glide"
+          "Zen Headbutt",
+          "Horn Leech",
+          "Imprison",
+          "Double-Edge"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8807,7 +8807,7 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Jump Kick",
+          "Tailwind",
           "Hurricane",
           "Leaf Storm",
           "Brave Bird"
@@ -8827,10 +8827,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Safeguard",
-          "Double-Edge",
-          "Grassy Terrain",
-          "Grassy Glide"
+          "Zen Headbutt",
+          "Horn Leech",
+          "Imprison",
+          "Double-Edge"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8926,7 +8926,7 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Jump Kick",
+          "Tailwind",
           "Hurricane",
           "Leaf Storm",
           "Brave Bird"
@@ -9232,7 +9232,7 @@ window.TEAMS_DATA = [
           "Water",
           "Ground"
         ],
-        "sprite": "images/teams/pokemon/ivysaur.png?v=747b105112a5",
+        "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1",
         "itemSprite": "images/teams/items/mystic_water.png?v=fc112e6c7f00"
       },
       {
@@ -9295,7 +9295,7 @@ window.TEAMS_DATA = [
           "Water",
           "Ground"
         ],
-        "sprite": "images/teams/pokemon/ivysaur.png?v=747b105112a5",
+        "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1",
         "itemSprite": "images/teams/items/mystic_water.png?v=fc112e6c7f00"
       },
       {
@@ -9669,7 +9669,7 @@ window.TEAMS_DATA = [
           "Water",
           "Ground"
         ],
-        "sprite": "images/teams/pokemon/ivysaur.png?v=747b105112a5",
+        "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1",
         "itemSprite": "images/teams/items/mystic_water.png?v=fc112e6c7f00"
       },
       {
@@ -9753,7 +9753,7 @@ window.TEAMS_DATA = [
           "Water",
           "Ground"
         ],
-        "sprite": "images/teams/pokemon/ivysaur.png?v=747b105112a5",
+        "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1",
         "itemSprite": "images/teams/items/mystic_water.png?v=fc112e6c7f00"
       },
       {
@@ -11939,6 +11939,512 @@ window.TEAMS_DATA = [
     "typeLabel": "Rival battles",
     "progressions": [
       {
+        "id": "petalburg-first",
+        "label": "Petalburg City · First battle",
+        "casual": {
+          "members": [
+            {
+              "name": "Pidgey",
+              "item": null,
+              "level": 7,
+              "ability": "Keen Eye",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Gust",
+                "Sand Attack",
+                "Disarming Voice"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Flying",
+                "Psychic"
+              ],
+              "sprite": "images/teams/pokemon/pidgey.png?v=17281cab06fd"
+            },
+            {
+              "name": "Eevee",
+              "item": null,
+              "level": 6,
+              "ability": "Run Away",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Growl",
+                "Helping Hand",
+                "Covet",
+                "Sand Attack"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Normal"
+              ],
+              "sprite": "images/teams/pokemon/eevee.png?v=9c59086cf56e"
+            }
+          ],
+          "battleType": "Doubles"
+        },
+        "hard": {
+          "members": [
+            {
+              "name": "Pidgey",
+              "item": null,
+              "level": 9,
+              "ability": "Keen Eye",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Gust",
+                "Sand Attack",
+                "Disarming Voice"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Flying",
+                "Psychic"
+              ],
+              "sprite": "images/teams/pokemon/pidgey.png?v=17281cab06fd"
+            },
+            {
+              "name": "Eevee",
+              "item": null,
+              "level": 9,
+              "ability": "Run Away",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Growl",
+                "Helping Hand",
+                "Covet",
+                "Sand Attack"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Normal"
+              ],
+              "sprite": "images/teams/pokemon/eevee.png?v=9c59086cf56e"
+            }
+          ],
+          "battleType": "Doubles"
+        }
+      },
+      {
+        "id": "mauville",
+        "label": "Mauville City · Rival battle",
+        "casual": {
+          "members": [
+            {
+              "name": "Raticate",
+              "item": null,
+              "level": 28,
+              "ability": "Run Away",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Quick Attack",
+                "Bite",
+                "Rock Smash",
+                "Headbutt"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Normal"
+              ],
+              "sprite": "images/teams/pokemon/raticate.png?v=74e7c8124059"
+            },
+            {
+              "name": "Dustox",
+              "item": null,
+              "level": 28,
+              "ability": "Shield Dust",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Bug Bite",
+                "Moonlight",
+                "Fairy Wind",
+                "Wing Attack"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Bug",
+                "Fairy"
+              ],
+              "sprite": "images/teams/pokemon/dustox.png?v=942c644b0d47"
+            },
+            {
+              "name": "Pidgeotto",
+              "item": null,
+              "level": 30,
+              "ability": "Magic Bounce",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Air Cutter",
+                "Psybeam",
+                "Roost",
+                "Magic Coat"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Flying",
+                "Psychic"
+              ],
+              "sprite": "images/teams/pokemon/pidgeotto.png?v=d32de6d4c37f"
+            },
+            {
+              "name": "Umbreon",
+              "item": null,
+              "level": 29,
+              "ability": "Synchronize",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Baby-Doll Eyes",
+                "Assurance",
+                "Confuse Ray",
+                "Moonlight"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Dark"
+              ],
+              "sprite": "images/teams/pokemon/umbreon.png?v=1b1f40ea9588"
+            }
+          ],
+          "battleType": "Doubles"
+        },
+        "hard": {
+          "members": [
+            {
+              "name": "Raticate",
+              "item": "Toxic Orb",
+              "level": 32,
+              "ability": "Guts",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Facade",
+                "Protect",
+                "Sucker Punch",
+                "Quick Attack"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Normal"
+              ],
+              "sprite": "images/teams/pokemon/raticate.png?v=74e7c8124059",
+              "itemSprite": "images/teams/items/toxic_orb.png?v=694b9eae4a61"
+            },
+            {
+              "name": "Dustox",
+              "item": "Lum Berry",
+              "level": 32,
+              "ability": "Shield Dust",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Bug Bite",
+                "Protect",
+                "Dazzling Gleam",
+                "Wing Attack"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Bug",
+                "Fairy"
+              ],
+              "sprite": "images/teams/pokemon/dustox.png?v=942c644b0d47",
+              "itemSprite": "images/teams/items/lum_berry.png?v=2aa76ed0d398"
+            },
+            {
+              "name": "Pidgeotto",
+              "item": "Sitrus Berry",
+              "level": 32,
+              "ability": "Magic Bounce",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Air Cutter",
+                "Psybeam",
+                "Protect",
+                "Magic Coat"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Flying",
+                "Psychic"
+              ],
+              "sprite": "images/teams/pokemon/pidgeotto.png?v=d32de6d4c37f",
+              "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+            },
+            {
+              "name": "Umbreon",
+              "item": "Lum Berry",
+              "level": 32,
+              "ability": "Synchronize",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Snarl",
+                "Protect",
+                "Confuse Ray",
+                "Moonlight"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Dark"
+              ],
+              "sprite": "images/teams/pokemon/umbreon.png?v=1b1f40ea9588",
+              "itemSprite": "images/teams/items/lum_berry.png?v=2aa76ed0d398"
+            }
+          ],
+          "battleType": "Doubles"
+        }
+      },
+      {
+        "id": "petalburg-gym",
+        "label": "Petalburg Gym · Follow-up battle",
+        "casual": {
+          "members": [
+            {
+              "name": "Scovillain",
+              "item": "Lum Berry",
+              "level": 45,
+              "ability": null,
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Yawn",
+                "Icy Wind",
+                "Scald",
+                "Giga Drain"
+              ],
+              "trainer": "Luka",
+              "displayName": "Ratybara",
+              "types": [
+                "Grass",
+                "Water"
+              ],
+              "sprite": "images/teams/pokemon/scovillain.png?v=a5f75f075ff7",
+              "itemSprite": "images/teams/items/lum_berry.png?v=2aa76ed0d398"
+            },
+            {
+              "name": "Vibrava",
+              "item": null,
+              "level": 45,
+              "ability": "Slush Rush",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Dragon Breath",
+                "Icy Wind",
+                "Dragon Tail",
+                "Ice Shard"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Ice",
+                "Dragon"
+              ],
+              "sprite": "images/teams/pokemon/vibrava.png?v=cb68a58aa133"
+            },
+            {
+              "name": "Dustox",
+              "item": null,
+              "level": 45,
+              "ability": "Shield Dust",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Bug Bite",
+                "Fell Stinger",
+                "Dazzling Gleam",
+                "Wing Attack"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Bug",
+                "Fairy"
+              ],
+              "sprite": "images/teams/pokemon/dustox.png?v=942c644b0d47"
+            },
+            {
+              "name": "Pidgeot",
+              "item": "Sitrus Berry",
+              "level": 45,
+              "ability": "Magic Bounce",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Hurricane",
+                "Psychic",
+                "Future Sight",
+                "Magic Coat"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Flying",
+                "Psychic"
+              ],
+              "sprite": "images/teams/pokemon/pidgeot.png?v=a33739962e78",
+              "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+            },
+            {
+              "name": "Umbreon",
+              "item": null,
+              "level": 45,
+              "ability": "Synchronize",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Dark Pulse",
+                "Wish",
+                "Confuse Ray",
+                "Helping Hand"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Dark"
+              ],
+              "sprite": "images/teams/pokemon/umbreon.png?v=1b1f40ea9588"
+            }
+          ],
+          "battleType": "Doubles"
+        },
+        "hard": {
+          "members": [
+            {
+              "name": "Pidgeot",
+              "item": "Sitrus Berry",
+              "level": 47,
+              "ability": "Magic Bounce",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Hurricane",
+                "Psychic",
+                "Protect",
+                "Heat Wave"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Flying",
+                "Psychic"
+              ],
+              "sprite": "images/teams/pokemon/pidgeot.png?v=a33739962e78",
+              "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+            },
+            {
+              "name": "Umbreon",
+              "item": "Lum Berry",
+              "level": 47,
+              "ability": "Synchronize",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Snarl",
+                "Protect",
+                "Wish",
+                "Helping Hand"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Dark"
+              ],
+              "sprite": "images/teams/pokemon/umbreon.png?v=1b1f40ea9588",
+              "itemSprite": "images/teams/items/lum_berry.png?v=2aa76ed0d398"
+            },
+            {
+              "name": "Scovillain",
+              "item": "Leftovers",
+              "level": 47,
+              "ability": "Thick Fat",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Leech Seed",
+                "Protect",
+                "Scald",
+                "Giga Drain"
+              ],
+              "trainer": "Luka",
+              "displayName": "Ratybara",
+              "types": [
+                "Grass",
+                "Water"
+              ],
+              "sprite": "images/teams/pokemon/scovillain.png?v=a5f75f075ff7",
+              "itemSprite": "images/teams/items/leftovers.png?v=e6f6ab9c500d"
+            },
+            {
+              "name": "Vibrava",
+              "item": "Weakness Policy",
+              "level": 47,
+              "ability": "Slush Rush",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Dragon Breath",
+                "Protect",
+                "Icy Wind",
+                "Thunder Wave"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Ice",
+                "Dragon"
+              ],
+              "sprite": "images/teams/pokemon/vibrava.png?v=cb68a58aa133",
+              "itemSprite": "images/teams/items/weakness_policy.png?v=e84279238c11"
+            },
+            {
+              "name": "Relicanth",
+              "item": "Assault Vest",
+              "level": 47,
+              "ability": "Storm Drain",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Hex",
+                "Earth Power",
+                "Power Gem",
+                "Scald"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Ghost",
+                "Rock"
+              ],
+              "sprite": "images/teams/pokemon/relicanth.png?v=4c7fd562cfd7",
+              "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
+            },
+            {
+              "name": "Dustox",
+              "item": "Lum Berry",
+              "level": 47,
+              "ability": "Shield Dust",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Bug Bite",
+                "Protect",
+                "Dazzling Gleam",
+                "Wing Attack"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Bug",
+                "Fairy"
+              ],
+              "sprite": "images/teams/pokemon/dustox.png?v=942c644b0d47",
+              "itemSprite": "images/teams/items/lum_berry.png?v=2aa76ed0d398"
+            }
+          ],
+          "battleType": "Doubles"
+        }
+      },
+      {
         "id": "victory-road-entrance",
         "label": "Victory Road · Entrance",
         "casual": {
@@ -12205,269 +12711,1081 @@ window.TEAMS_DATA = [
         }
       },
       {
-        "id": "petalburg-champion",
-        "label": "Petalburg City · Champion battle",
+        "id": "victory-road-exit",
+        "label": "Victory Road · Exit",
         "casual": {
           "members": [
             {
-              "name": "Umbreon",
-              "item": "Sitrus Berry",
-              "level": 80,
-              "ability": "Synchronize",
+              "name": "Altaria",
+              "item": null,
+              "level": 47,
+              "ability": "Natural Cure",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Foul Play",
-                "Wish",
-                "Helping Hand",
-                "Protect"
+                "Aerial Ace",
+                "Safeguard",
+                "Dragon Breath",
+                "Dragon Dance"
               ],
               "trainer": "Luka",
               "types": [
-                "Dark"
+                "Dragon",
+                "Fairy"
               ],
-              "sprite": "images/teams/pokemon/umbreon.png?v=1b1f40ea9588",
-              "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+              "sprite": "images/teams/pokemon/altaria.png?v=f4b9c2e7b883"
             },
             {
-              "name": "Kleavor",
-              "item": "Hard Stone",
-              "level": 80,
-              "ability": "Swarm",
-              "ball": null,
-              "shiny": false,
-              "moves": [
-                "Stone Axe",
-                "X-Scissor",
-                "Brick Break",
-                "Protect"
-              ],
-              "trainer": "Luka",
-              "types": [
-                "Bug",
-                "Rock"
-              ],
-              "sprite": "images/teams/pokemon/kleavor.png?v=40549d3b2b08",
-              "itemSprite": "images/teams/items/hard_stone.png?v=7bdbfb3d732a"
-            },
-            {
-              "name": "Flygon",
-              "item": "Never-Melt Ice",
-              "level": 80,
-              "ability": "Levitate",
-              "ball": null,
-              "shiny": false,
-              "moves": [
-                "Ice Beam",
-                "Dragon Pulse",
-                "Tailwind",
-                "Protect"
-              ],
-              "trainer": "Luka",
-              "types": [
-                "Ice",
-                "Dragon"
-              ],
-              "sprite": "images/teams/pokemon/flygon.png?v=9b9db986d654",
-              "itemSprite": "images/teams/items/never_melt_ice.png?v=16e7be56e6c6"
-            },
-            {
-              "name": "Ursaluna",
-              "item": "Sitrus Berry",
-              "level": 80,
-              "ability": "Guts",
-              "ball": null,
-              "shiny": false,
-              "moves": [
-                "Rock Slide",
-                "Poltergeist",
-                "Body Slam",
-                "Protect"
-              ],
-              "trainer": "Luka",
-              "types": [
-                "Ghost",
-                "Normal"
-              ],
-              "sprite": "images/teams/pokemon/ursaluna.png?v=0279a2d65ec8",
-              "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
-            },
-            {
-              "name": "Raikou",
-              "item": "Magnet",
-              "level": 80,
-              "ability": "Pressure",
-              "ball": null,
-              "shiny": false,
-              "moves": [
-                "Thunderbolt",
-                "Aura Sphere",
-                "Shadow Ball",
-                "Protect"
-              ],
-              "trainer": "Luka",
-              "types": [
-                "Electric"
-              ],
-              "sprite": "images/teams/pokemon/raikou.png?v=c02c25472183",
-              "itemSprite": "images/teams/items/magnet.png?v=988631502149"
-            },
-            {
-              "name": "Pidgeot",
-              "item": "Sharp Beak",
-              "level": 80,
-              "ability": "Magic Bounce",
-              "ball": null,
-              "shiny": false,
-              "moves": [
-                "Hurricane",
-                "Roost",
-                "Psyshock",
-                "Protect"
-              ],
-              "trainer": "Luka",
-              "types": [
-                "Flying",
-                "Psychic"
-              ],
-              "sprite": "images/teams/pokemon/pidgeot.png?v=a33739962e78",
-              "itemSprite": "images/teams/items/sharp_beak.png?v=4694911694b1"
-            }
-          ],
-          "battleType": "Doubles"
-        },
-        "hard": {
-          "members": [
-            {
-              "name": "Umbreon",
-              "item": "Sitrus Berry",
-              "level": 80,
-              "ability": "Synchronize",
-              "ball": null,
-              "shiny": false,
-              "moves": [
-                "Foul Play",
-                "Wish",
-                "Helping Hand",
-                "Protect"
-              ],
-              "trainer": "Luka",
-              "types": [
-                "Dark"
-              ],
-              "sprite": "images/teams/pokemon/umbreon.png?v=1b1f40ea9588",
-              "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
-            },
-            {
-              "name": "Kleavor",
-              "item": "Expert Belt",
-              "level": 80,
+              "name": "Delcatty",
+              "item": null,
+              "level": 46,
               "ability": "Sharpness",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Stone Axe",
-                "X-Scissor",
-                "Close Combat",
-                "Protect"
+                "Sing",
+                "Assist",
+                "Charm",
+                "Feint Attack"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Normal",
+                "Steel"
+              ],
+              "sprite": "images/teams/pokemon/delcatty.png?v=9abc26935dc4"
+            },
+            {
+              "name": "Roselia",
+              "item": null,
+              "level": 47,
+              "ability": "Natural Cure",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Magical Leaf",
+                "Leech Seed",
+                "Giga Drain",
+                "Toxic"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Grass",
+                "Poison"
+              ],
+              "sprite": "images/teams/pokemon/roselia.png?v=74c14fd669ef"
+            },
+            {
+              "name": "Magneton",
+              "item": null,
+              "level": 44,
+              "ability": "Magnet Pull",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Supersonic",
+                "Thunderbolt",
+                "Tri Attack",
+                "Screech"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Electric",
+                "Steel"
+              ],
+              "sprite": "images/teams/pokemon/magneton.png?v=b8f06244535c"
+            },
+            {
+              "name": "Gardevoir",
+              "item": null,
+              "level": 48,
+              "ability": "Shield Dust",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Double Team",
+                "Calm Mind",
+                "Psychic",
+                "Future Sight"
               ],
               "trainer": "Luka",
               "types": [
                 "Bug",
-                "Rock"
+                "Fairy"
               ],
-              "sprite": "images/teams/pokemon/kleavor.png?v=40549d3b2b08",
-              "itemSprite": "images/teams/items/expert_belt.png?v=3ccf6a09b9dc"
-            },
-            {
-              "name": "Flygon",
-              "item": "White Herb",
-              "level": 80,
-              "ability": "Levitate",
-              "ball": null,
-              "shiny": false,
-              "moves": [
-                "Blizzard",
-                "Draco Meteor",
-                "Tailwind",
-                "Protect"
-              ],
-              "trainer": "Luka",
-              "types": [
-                "Ice",
-                "Dragon"
-              ],
-              "sprite": "images/teams/pokemon/flygon.png?v=9b9db986d654",
-              "itemSprite": "images/teams/items/white_herb.png?v=5ec8cdd9006d"
-            },
-            {
-              "name": "Ursaluna",
-              "item": "Toxic Orb",
-              "level": 80,
-              "ability": "Guts",
-              "ball": null,
-              "shiny": false,
-              "moves": [
-                "Stone Axe",
-                "X-Scissor",
-                "Close Combat",
-                "Protect"
-              ],
-              "trainer": "Luka",
-              "types": [
-                "Ghost",
-                "Normal"
-              ],
-              "sprite": "images/teams/pokemon/ursaluna.png?v=0279a2d65ec8",
-              "itemSprite": "images/teams/items/toxic_orb.png?v=694b9eae4a61"
-            },
-            {
-              "name": "Raikou",
-              "item": "Air Balloon",
-              "level": 80,
-              "ability": "Pressure",
-              "ball": null,
-              "shiny": true,
-              "moves": [
-                "Protect",
-                "Facade",
-                "Play Rough",
-                "Poltergeist"
-              ],
-              "trainer": "Luka",
-              "types": [
-                "Electric"
-              ],
-              "sprite": "images/teams/pokemon/raikou.png?v=c02c25472183",
-              "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"
-            },
-            {
-              "name": "Pidgeot",
-              "item": "Life Orb",
-              "level": 80,
-              "ability": "No Guard",
-              "ball": null,
-              "shiny": false,
-              "moves": [
-                "Hurricane",
-                "Psyshock",
-                "Focus Blast",
-                "Protect"
-              ],
-              "trainer": "Luka",
-              "types": [
-                "Flying",
-                "Psychic"
-              ],
-              "sprite": "images/teams/pokemon/pidgeot.png?v=a33739962e78",
-              "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+              "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df"
             }
           ],
-          "battleType": "Doubles"
+          "battleType": "Singles"
+        },
+        "hard": {
+          "members": [
+            {
+              "name": "Altaria",
+              "item": null,
+              "level": 47,
+              "ability": "Natural Cure",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Aerial Ace",
+                "Safeguard",
+                "Dragon Breath",
+                "Dragon Dance"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Dragon",
+                "Fairy"
+              ],
+              "sprite": "images/teams/pokemon/altaria.png?v=f4b9c2e7b883"
+            },
+            {
+              "name": "Delcatty",
+              "item": null,
+              "level": 46,
+              "ability": "Sharpness",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Sing",
+                "Assist",
+                "Charm",
+                "Feint Attack"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Normal",
+                "Steel"
+              ],
+              "sprite": "images/teams/pokemon/delcatty.png?v=9abc26935dc4"
+            },
+            {
+              "name": "Roselia",
+              "item": null,
+              "level": 47,
+              "ability": "Natural Cure",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Magical Leaf",
+                "Leech Seed",
+                "Giga Drain",
+                "Toxic"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Grass",
+                "Poison"
+              ],
+              "sprite": "images/teams/pokemon/roselia.png?v=74c14fd669ef"
+            },
+            {
+              "name": "Magneton",
+              "item": null,
+              "level": 44,
+              "ability": "Magnet Pull",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Supersonic",
+                "Thunderbolt",
+                "Tri Attack",
+                "Screech"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Electric",
+                "Steel"
+              ],
+              "sprite": "images/teams/pokemon/magneton.png?v=b8f06244535c"
+            },
+            {
+              "name": "Gardevoir",
+              "item": null,
+              "level": 48,
+              "ability": "Shield Dust",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Double Team",
+                "Calm Mind",
+                "Psychic",
+                "Future Sight"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Bug",
+                "Fairy"
+              ],
+              "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df"
+            }
+          ],
+          "battleType": "Singles"
+        }
+      },
+      {
+        "id": "victory-road-postgame-1",
+        "label": "Victory Road · Post-game 1",
+        "casual": {
+          "members": [
+            {
+              "name": "Altaria",
+              "item": null,
+              "level": 50,
+              "ability": "Natural Cure",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Aerial Ace",
+                "Safeguard",
+                "Dragon Breath",
+                "Dragon Dance"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Dragon",
+                "Fairy"
+              ],
+              "sprite": "images/teams/pokemon/altaria.png?v=f4b9c2e7b883"
+            },
+            {
+              "name": "Delcatty",
+              "item": null,
+              "level": 49,
+              "ability": "Sharpness",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Sing",
+                "Assist",
+                "Charm",
+                "Feint Attack"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Normal",
+                "Steel"
+              ],
+              "sprite": "images/teams/pokemon/delcatty.png?v=9abc26935dc4"
+            },
+            {
+              "name": "Roselia",
+              "item": null,
+              "level": 50,
+              "ability": "Natural Cure",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Magical Leaf",
+                "Leech Seed",
+                "Giga Drain",
+                "Toxic"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Grass",
+                "Poison"
+              ],
+              "sprite": "images/teams/pokemon/roselia.png?v=74c14fd669ef"
+            },
+            {
+              "name": "Magneton",
+              "item": null,
+              "level": 47,
+              "ability": "Magnet Pull",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Supersonic",
+                "Thunderbolt",
+                "Tri Attack",
+                "Screech"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Electric",
+                "Steel"
+              ],
+              "sprite": "images/teams/pokemon/magneton.png?v=b8f06244535c"
+            },
+            {
+              "name": "Gardevoir",
+              "item": null,
+              "level": 51,
+              "ability": "Shield Dust",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Double Team",
+                "Calm Mind",
+                "Psychic",
+                "Future Sight"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Bug",
+                "Fairy"
+              ],
+              "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df"
+            }
+          ],
+          "battleType": "Singles"
+        },
+        "hard": {
+          "members": [
+            {
+              "name": "Altaria",
+              "item": null,
+              "level": 50,
+              "ability": "Natural Cure",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Aerial Ace",
+                "Safeguard",
+                "Dragon Breath",
+                "Dragon Dance"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Dragon",
+                "Fairy"
+              ],
+              "sprite": "images/teams/pokemon/altaria.png?v=f4b9c2e7b883"
+            },
+            {
+              "name": "Delcatty",
+              "item": null,
+              "level": 49,
+              "ability": "Sharpness",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Sing",
+                "Assist",
+                "Charm",
+                "Feint Attack"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Normal",
+                "Steel"
+              ],
+              "sprite": "images/teams/pokemon/delcatty.png?v=9abc26935dc4"
+            },
+            {
+              "name": "Roselia",
+              "item": null,
+              "level": 50,
+              "ability": "Natural Cure",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Magical Leaf",
+                "Leech Seed",
+                "Giga Drain",
+                "Toxic"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Grass",
+                "Poison"
+              ],
+              "sprite": "images/teams/pokemon/roselia.png?v=74c14fd669ef"
+            },
+            {
+              "name": "Magneton",
+              "item": null,
+              "level": 47,
+              "ability": "Magnet Pull",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Supersonic",
+                "Thunderbolt",
+                "Tri Attack",
+                "Screech"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Electric",
+                "Steel"
+              ],
+              "sprite": "images/teams/pokemon/magneton.png?v=b8f06244535c"
+            },
+            {
+              "name": "Gardevoir",
+              "item": null,
+              "level": 51,
+              "ability": "Shield Dust",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Double Team",
+                "Calm Mind",
+                "Psychic",
+                "Future Sight"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Bug",
+                "Fairy"
+              ],
+              "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df"
+            }
+          ],
+          "battleType": "Singles"
+        }
+      },
+      {
+        "id": "victory-road-postgame-2",
+        "label": "Victory Road · Post-game 2",
+        "casual": {
+          "members": [
+            {
+              "name": "Altaria",
+              "item": null,
+              "level": 53,
+              "ability": "Natural Cure",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Aerial Ace",
+                "Safeguard",
+                "Dragon Breath",
+                "Dragon Dance"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Dragon",
+                "Fairy"
+              ],
+              "sprite": "images/teams/pokemon/altaria.png?v=f4b9c2e7b883"
+            },
+            {
+              "name": "Delcatty",
+              "item": null,
+              "level": 52,
+              "ability": "Sharpness",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Sing",
+                "Assist",
+                "Charm",
+                "Feint Attack"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Normal",
+                "Steel"
+              ],
+              "sprite": "images/teams/pokemon/delcatty.png?v=9abc26935dc4"
+            },
+            {
+              "name": "Roselia",
+              "item": null,
+              "level": 53,
+              "ability": "Natural Cure",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Magical Leaf",
+                "Leech Seed",
+                "Giga Drain",
+                "Toxic"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Grass",
+                "Poison"
+              ],
+              "sprite": "images/teams/pokemon/roselia.png?v=74c14fd669ef"
+            },
+            {
+              "name": "Magneton",
+              "item": null,
+              "level": 50,
+              "ability": "Magnet Pull",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Supersonic",
+                "Thunderbolt",
+                "Tri Attack",
+                "Screech"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Electric",
+                "Steel"
+              ],
+              "sprite": "images/teams/pokemon/magneton.png?v=b8f06244535c"
+            },
+            {
+              "name": "Gardevoir",
+              "item": null,
+              "level": 54,
+              "ability": "Shield Dust",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Double Team",
+                "Calm Mind",
+                "Psychic",
+                "Future Sight"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Bug",
+                "Fairy"
+              ],
+              "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df"
+            }
+          ],
+          "battleType": "Singles"
+        },
+        "hard": {
+          "members": [
+            {
+              "name": "Altaria",
+              "item": null,
+              "level": 53,
+              "ability": "Natural Cure",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Aerial Ace",
+                "Safeguard",
+                "Dragon Breath",
+                "Dragon Dance"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Dragon",
+                "Fairy"
+              ],
+              "sprite": "images/teams/pokemon/altaria.png?v=f4b9c2e7b883"
+            },
+            {
+              "name": "Delcatty",
+              "item": null,
+              "level": 52,
+              "ability": "Sharpness",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Sing",
+                "Assist",
+                "Charm",
+                "Feint Attack"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Normal",
+                "Steel"
+              ],
+              "sprite": "images/teams/pokemon/delcatty.png?v=9abc26935dc4"
+            },
+            {
+              "name": "Roselia",
+              "item": null,
+              "level": 53,
+              "ability": "Natural Cure",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Magical Leaf",
+                "Leech Seed",
+                "Giga Drain",
+                "Toxic"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Grass",
+                "Poison"
+              ],
+              "sprite": "images/teams/pokemon/roselia.png?v=74c14fd669ef"
+            },
+            {
+              "name": "Magneton",
+              "item": null,
+              "level": 50,
+              "ability": "Magnet Pull",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Supersonic",
+                "Thunderbolt",
+                "Tri Attack",
+                "Screech"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Electric",
+                "Steel"
+              ],
+              "sprite": "images/teams/pokemon/magneton.png?v=b8f06244535c"
+            },
+            {
+              "name": "Gardevoir",
+              "item": null,
+              "level": 54,
+              "ability": "Shield Dust",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Double Team",
+                "Calm Mind",
+                "Psychic",
+                "Future Sight"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Bug",
+                "Fairy"
+              ],
+              "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df"
+            }
+          ],
+          "battleType": "Singles"
+        }
+      },
+      {
+        "id": "victory-road-postgame-3",
+        "label": "Victory Road · Post-game 3",
+        "casual": {
+          "members": [
+            {
+              "name": "Altaria",
+              "item": null,
+              "level": 56,
+              "ability": "Natural Cure",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Aerial Ace",
+                "Safeguard",
+                "Dragon Breath",
+                "Dragon Dance"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Dragon",
+                "Fairy"
+              ],
+              "sprite": "images/teams/pokemon/altaria.png?v=f4b9c2e7b883"
+            },
+            {
+              "name": "Delcatty",
+              "item": null,
+              "level": 55,
+              "ability": "Sharpness",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Sing",
+                "Assist",
+                "Charm",
+                "Feint Attack"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Normal",
+                "Steel"
+              ],
+              "sprite": "images/teams/pokemon/delcatty.png?v=9abc26935dc4"
+            },
+            {
+              "name": "Roselia",
+              "item": null,
+              "level": 56,
+              "ability": "Natural Cure",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Magical Leaf",
+                "Leech Seed",
+                "Giga Drain",
+                "Toxic"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Grass",
+                "Poison"
+              ],
+              "sprite": "images/teams/pokemon/roselia.png?v=74c14fd669ef"
+            },
+            {
+              "name": "Magneton",
+              "item": null,
+              "level": 53,
+              "ability": "Magnet Pull",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Supersonic",
+                "Thunderbolt",
+                "Tri Attack",
+                "Screech"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Electric",
+                "Steel"
+              ],
+              "sprite": "images/teams/pokemon/magneton.png?v=b8f06244535c"
+            },
+            {
+              "name": "Gardevoir",
+              "item": null,
+              "level": 57,
+              "ability": "Shield Dust",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Double Team",
+                "Calm Mind",
+                "Psychic",
+                "Future Sight"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Bug",
+                "Fairy"
+              ],
+              "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df"
+            }
+          ],
+          "battleType": "Singles"
+        },
+        "hard": {
+          "members": [
+            {
+              "name": "Altaria",
+              "item": null,
+              "level": 56,
+              "ability": "Natural Cure",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Aerial Ace",
+                "Safeguard",
+                "Dragon Breath",
+                "Dragon Dance"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Dragon",
+                "Fairy"
+              ],
+              "sprite": "images/teams/pokemon/altaria.png?v=f4b9c2e7b883"
+            },
+            {
+              "name": "Delcatty",
+              "item": null,
+              "level": 55,
+              "ability": "Sharpness",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Sing",
+                "Assist",
+                "Charm",
+                "Feint Attack"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Normal",
+                "Steel"
+              ],
+              "sprite": "images/teams/pokemon/delcatty.png?v=9abc26935dc4"
+            },
+            {
+              "name": "Roselia",
+              "item": null,
+              "level": 56,
+              "ability": "Natural Cure",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Magical Leaf",
+                "Leech Seed",
+                "Giga Drain",
+                "Toxic"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Grass",
+                "Poison"
+              ],
+              "sprite": "images/teams/pokemon/roselia.png?v=74c14fd669ef"
+            },
+            {
+              "name": "Magneton",
+              "item": null,
+              "level": 53,
+              "ability": "Magnet Pull",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Supersonic",
+                "Thunderbolt",
+                "Tri Attack",
+                "Screech"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Electric",
+                "Steel"
+              ],
+              "sprite": "images/teams/pokemon/magneton.png?v=b8f06244535c"
+            },
+            {
+              "name": "Gardevoir",
+              "item": null,
+              "level": 57,
+              "ability": "Shield Dust",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Double Team",
+                "Calm Mind",
+                "Psychic",
+                "Future Sight"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Bug",
+                "Fairy"
+              ],
+              "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df"
+            }
+          ],
+          "battleType": "Singles"
         }
       }
     ],
     "casual": [
+      {
+        "name": "Pidgey",
+        "item": null,
+        "level": 7,
+        "ability": "Keen Eye",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Gust",
+          "Sand Attack",
+          "Disarming Voice"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Flying",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/pidgey.png?v=17281cab06fd"
+      },
+      {
+        "name": "Eevee",
+        "item": null,
+        "level": 6,
+        "ability": "Run Away",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Growl",
+          "Helping Hand",
+          "Covet",
+          "Sand Attack"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Normal"
+        ],
+        "sprite": "images/teams/pokemon/eevee.png?v=9c59086cf56e"
+      },
+      {
+        "name": "Raticate",
+        "item": null,
+        "level": 28,
+        "ability": "Run Away",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Quick Attack",
+          "Bite",
+          "Rock Smash",
+          "Headbutt"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Normal"
+        ],
+        "sprite": "images/teams/pokemon/raticate.png?v=74e7c8124059"
+      },
+      {
+        "name": "Dustox",
+        "item": null,
+        "level": 28,
+        "ability": "Shield Dust",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Bug Bite",
+          "Moonlight",
+          "Fairy Wind",
+          "Wing Attack"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Bug",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/dustox.png?v=942c644b0d47"
+      },
+      {
+        "name": "Pidgeotto",
+        "item": null,
+        "level": 30,
+        "ability": "Magic Bounce",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Air Cutter",
+          "Psybeam",
+          "Roost",
+          "Magic Coat"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Flying",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/pidgeotto.png?v=d32de6d4c37f"
+      },
+      {
+        "name": "Umbreon",
+        "item": null,
+        "level": 29,
+        "ability": "Synchronize",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Baby-Doll Eyes",
+          "Assurance",
+          "Confuse Ray",
+          "Moonlight"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Dark"
+        ],
+        "sprite": "images/teams/pokemon/umbreon.png?v=1b1f40ea9588"
+      },
+      {
+        "name": "Scovillain",
+        "item": "Lum Berry",
+        "level": 45,
+        "ability": null,
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Yawn",
+          "Icy Wind",
+          "Scald",
+          "Giga Drain"
+        ],
+        "trainer": "Luka",
+        "displayName": "Ratybara",
+        "types": [
+          "Grass",
+          "Water"
+        ],
+        "sprite": "images/teams/pokemon/scovillain.png?v=a5f75f075ff7",
+        "itemSprite": "images/teams/items/lum_berry.png?v=2aa76ed0d398"
+      },
+      {
+        "name": "Vibrava",
+        "item": null,
+        "level": 45,
+        "ability": "Slush Rush",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Dragon Breath",
+          "Icy Wind",
+          "Dragon Tail",
+          "Ice Shard"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Ice",
+          "Dragon"
+        ],
+        "sprite": "images/teams/pokemon/vibrava.png?v=cb68a58aa133"
+      },
+      {
+        "name": "Dustox",
+        "item": null,
+        "level": 45,
+        "ability": "Shield Dust",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Bug Bite",
+          "Fell Stinger",
+          "Dazzling Gleam",
+          "Wing Attack"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Bug",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/dustox.png?v=942c644b0d47"
+      },
+      {
+        "name": "Pidgeot",
+        "item": "Sitrus Berry",
+        "level": 45,
+        "ability": "Magic Bounce",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Hurricane",
+          "Psychic",
+          "Future Sight",
+          "Magic Coat"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Flying",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/pidgeot.png?v=a33739962e78",
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+      },
+      {
+        "name": "Umbreon",
+        "item": null,
+        "level": 45,
+        "ability": "Synchronize",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Dark Pulse",
+          "Wish",
+          "Confuse Ray",
+          "Helping Hand"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Dark"
+        ],
+        "sprite": "images/teams/pokemon/umbreon.png?v=1b1f40ea9588"
+      },
       {
         "name": "Scovillain",
         "item": "Leftovers",
@@ -12595,120 +13913,539 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/twisted_spoon.png?v=a090849ccab4"
       },
       {
-        "name": "Umbreon",
+        "name": "Altaria",
+        "item": null,
+        "level": 47,
+        "ability": "Natural Cure",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Aerial Ace",
+          "Safeguard",
+          "Dragon Breath",
+          "Dragon Dance"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Dragon",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/altaria.png?v=f4b9c2e7b883"
+      },
+      {
+        "name": "Delcatty",
+        "item": null,
+        "level": 46,
+        "ability": "Sharpness",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Sing",
+          "Assist",
+          "Charm",
+          "Feint Attack"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Normal",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/delcatty.png?v=9abc26935dc4"
+      },
+      {
+        "name": "Roselia",
+        "item": null,
+        "level": 47,
+        "ability": "Natural Cure",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Magical Leaf",
+          "Leech Seed",
+          "Giga Drain",
+          "Toxic"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Grass",
+          "Poison"
+        ],
+        "sprite": "images/teams/pokemon/roselia.png?v=74c14fd669ef"
+      },
+      {
+        "name": "Magneton",
+        "item": null,
+        "level": 44,
+        "ability": "Magnet Pull",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Supersonic",
+          "Thunderbolt",
+          "Tri Attack",
+          "Screech"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/magneton.png?v=b8f06244535c"
+      },
+      {
+        "name": "Gardevoir",
+        "item": null,
+        "level": 48,
+        "ability": "Shield Dust",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Double Team",
+          "Calm Mind",
+          "Psychic",
+          "Future Sight"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Bug",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df"
+      },
+      {
+        "name": "Altaria",
+        "item": null,
+        "level": 50,
+        "ability": "Natural Cure",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Aerial Ace",
+          "Safeguard",
+          "Dragon Breath",
+          "Dragon Dance"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Dragon",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/altaria.png?v=f4b9c2e7b883"
+      },
+      {
+        "name": "Delcatty",
+        "item": null,
+        "level": 49,
+        "ability": "Sharpness",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Sing",
+          "Assist",
+          "Charm",
+          "Feint Attack"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Normal",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/delcatty.png?v=9abc26935dc4"
+      },
+      {
+        "name": "Roselia",
+        "item": null,
+        "level": 50,
+        "ability": "Natural Cure",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Magical Leaf",
+          "Leech Seed",
+          "Giga Drain",
+          "Toxic"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Grass",
+          "Poison"
+        ],
+        "sprite": "images/teams/pokemon/roselia.png?v=74c14fd669ef"
+      },
+      {
+        "name": "Magneton",
+        "item": null,
+        "level": 47,
+        "ability": "Magnet Pull",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Supersonic",
+          "Thunderbolt",
+          "Tri Attack",
+          "Screech"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/magneton.png?v=b8f06244535c"
+      },
+      {
+        "name": "Gardevoir",
+        "item": null,
+        "level": 51,
+        "ability": "Shield Dust",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Double Team",
+          "Calm Mind",
+          "Psychic",
+          "Future Sight"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Bug",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df"
+      },
+      {
+        "name": "Altaria",
+        "item": null,
+        "level": 53,
+        "ability": "Natural Cure",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Aerial Ace",
+          "Safeguard",
+          "Dragon Breath",
+          "Dragon Dance"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Dragon",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/altaria.png?v=f4b9c2e7b883"
+      },
+      {
+        "name": "Delcatty",
+        "item": null,
+        "level": 52,
+        "ability": "Sharpness",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Sing",
+          "Assist",
+          "Charm",
+          "Feint Attack"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Normal",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/delcatty.png?v=9abc26935dc4"
+      },
+      {
+        "name": "Roselia",
+        "item": null,
+        "level": 53,
+        "ability": "Natural Cure",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Magical Leaf",
+          "Leech Seed",
+          "Giga Drain",
+          "Toxic"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Grass",
+          "Poison"
+        ],
+        "sprite": "images/teams/pokemon/roselia.png?v=74c14fd669ef"
+      },
+      {
+        "name": "Magneton",
+        "item": null,
+        "level": 50,
+        "ability": "Magnet Pull",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Supersonic",
+          "Thunderbolt",
+          "Tri Attack",
+          "Screech"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/magneton.png?v=b8f06244535c"
+      },
+      {
+        "name": "Gardevoir",
+        "item": null,
+        "level": 54,
+        "ability": "Shield Dust",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Double Team",
+          "Calm Mind",
+          "Psychic",
+          "Future Sight"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Bug",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df"
+      },
+      {
+        "name": "Altaria",
+        "item": null,
+        "level": 56,
+        "ability": "Natural Cure",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Aerial Ace",
+          "Safeguard",
+          "Dragon Breath",
+          "Dragon Dance"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Dragon",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/altaria.png?v=f4b9c2e7b883"
+      },
+      {
+        "name": "Delcatty",
+        "item": null,
+        "level": 55,
+        "ability": "Sharpness",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Sing",
+          "Assist",
+          "Charm",
+          "Feint Attack"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Normal",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/delcatty.png?v=9abc26935dc4"
+      },
+      {
+        "name": "Roselia",
+        "item": null,
+        "level": 56,
+        "ability": "Natural Cure",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Magical Leaf",
+          "Leech Seed",
+          "Giga Drain",
+          "Toxic"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Grass",
+          "Poison"
+        ],
+        "sprite": "images/teams/pokemon/roselia.png?v=74c14fd669ef"
+      },
+      {
+        "name": "Magneton",
+        "item": null,
+        "level": 53,
+        "ability": "Magnet Pull",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Supersonic",
+          "Thunderbolt",
+          "Tri Attack",
+          "Screech"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/magneton.png?v=b8f06244535c"
+      },
+      {
+        "name": "Gardevoir",
+        "item": null,
+        "level": 57,
+        "ability": "Shield Dust",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Double Team",
+          "Calm Mind",
+          "Psychic",
+          "Future Sight"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Bug",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df"
+      }
+    ],
+    "hard": [
+      {
+        "name": "Pidgey",
+        "item": null,
+        "level": 9,
+        "ability": "Keen Eye",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Gust",
+          "Sand Attack",
+          "Disarming Voice"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Flying",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/pidgey.png?v=17281cab06fd"
+      },
+      {
+        "name": "Eevee",
+        "item": null,
+        "level": 9,
+        "ability": "Run Away",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Growl",
+          "Helping Hand",
+          "Covet",
+          "Sand Attack"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Normal"
+        ],
+        "sprite": "images/teams/pokemon/eevee.png?v=9c59086cf56e"
+      },
+      {
+        "name": "Raticate",
+        "item": "Toxic Orb",
+        "level": 32,
+        "ability": "Guts",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Facade",
+          "Protect",
+          "Sucker Punch",
+          "Quick Attack"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Normal"
+        ],
+        "sprite": "images/teams/pokemon/raticate.png?v=74e7c8124059",
+        "itemSprite": "images/teams/items/toxic_orb.png?v=694b9eae4a61"
+      },
+      {
+        "name": "Dustox",
+        "item": "Lum Berry",
+        "level": 32,
+        "ability": "Shield Dust",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Bug Bite",
+          "Protect",
+          "Dazzling Gleam",
+          "Wing Attack"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Bug",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/dustox.png?v=942c644b0d47",
+        "itemSprite": "images/teams/items/lum_berry.png?v=2aa76ed0d398"
+      },
+      {
+        "name": "Pidgeotto",
         "item": "Sitrus Berry",
-        "level": 80,
+        "level": 32,
+        "ability": "Magic Bounce",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Air Cutter",
+          "Psybeam",
+          "Protect",
+          "Magic Coat"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Flying",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/pidgeotto.png?v=d32de6d4c37f",
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+      },
+      {
+        "name": "Umbreon",
+        "item": "Lum Berry",
+        "level": 32,
         "ability": "Synchronize",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Foul Play",
-          "Wish",
-          "Helping Hand",
-          "Protect"
+          "Snarl",
+          "Protect",
+          "Confuse Ray",
+          "Moonlight"
         ],
         "trainer": "Luka",
         "types": [
           "Dark"
         ],
         "sprite": "images/teams/pokemon/umbreon.png?v=1b1f40ea9588",
-        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
-      },
-      {
-        "name": "Kleavor",
-        "item": "Hard Stone",
-        "level": 80,
-        "ability": "Swarm",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Stone Axe",
-          "X-Scissor",
-          "Brick Break",
-          "Protect"
-        ],
-        "trainer": "Luka",
-        "types": [
-          "Bug",
-          "Rock"
-        ],
-        "sprite": "images/teams/pokemon/kleavor.png?v=40549d3b2b08",
-        "itemSprite": "images/teams/items/hard_stone.png?v=7bdbfb3d732a"
-      },
-      {
-        "name": "Flygon",
-        "item": "Never-Melt Ice",
-        "level": 80,
-        "ability": "Levitate",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Ice Beam",
-          "Dragon Pulse",
-          "Tailwind",
-          "Protect"
-        ],
-        "trainer": "Luka",
-        "types": [
-          "Ice",
-          "Dragon"
-        ],
-        "sprite": "images/teams/pokemon/flygon.png?v=9b9db986d654",
-        "itemSprite": "images/teams/items/never_melt_ice.png?v=16e7be56e6c6"
-      },
-      {
-        "name": "Ursaluna",
-        "item": "Sitrus Berry",
-        "level": 80,
-        "ability": "Guts",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Rock Slide",
-          "Poltergeist",
-          "Body Slam",
-          "Protect"
-        ],
-        "trainer": "Luka",
-        "types": [
-          "Ghost",
-          "Normal"
-        ],
-        "sprite": "images/teams/pokemon/ursaluna.png?v=0279a2d65ec8",
-        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
-      },
-      {
-        "name": "Raikou",
-        "item": "Magnet",
-        "level": 80,
-        "ability": "Pressure",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Thunderbolt",
-          "Aura Sphere",
-          "Shadow Ball",
-          "Protect"
-        ],
-        "trainer": "Luka",
-        "types": [
-          "Electric"
-        ],
-        "sprite": "images/teams/pokemon/raikou.png?v=c02c25472183",
-        "itemSprite": "images/teams/items/magnet.png?v=988631502149"
+        "itemSprite": "images/teams/items/lum_berry.png?v=2aa76ed0d398"
       },
       {
         "name": "Pidgeot",
-        "item": "Sharp Beak",
-        "level": 80,
+        "item": "Sitrus Berry",
+        "level": 47,
         "ability": "Magic Bounce",
         "ball": null,
         "shiny": false,
         "moves": [
           "Hurricane",
-          "Roost",
-          "Psyshock",
-          "Protect"
+          "Psychic",
+          "Protect",
+          "Heat Wave"
         ],
         "trainer": "Luka",
         "types": [
@@ -12716,10 +14453,113 @@ window.TEAMS_DATA = [
           "Psychic"
         ],
         "sprite": "images/teams/pokemon/pidgeot.png?v=a33739962e78",
-        "itemSprite": "images/teams/items/sharp_beak.png?v=4694911694b1"
-      }
-    ],
-    "hard": [
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+      },
+      {
+        "name": "Umbreon",
+        "item": "Lum Berry",
+        "level": 47,
+        "ability": "Synchronize",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Snarl",
+          "Protect",
+          "Wish",
+          "Helping Hand"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Dark"
+        ],
+        "sprite": "images/teams/pokemon/umbreon.png?v=1b1f40ea9588",
+        "itemSprite": "images/teams/items/lum_berry.png?v=2aa76ed0d398"
+      },
+      {
+        "name": "Scovillain",
+        "item": "Leftovers",
+        "level": 47,
+        "ability": "Thick Fat",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Leech Seed",
+          "Protect",
+          "Scald",
+          "Giga Drain"
+        ],
+        "trainer": "Luka",
+        "displayName": "Ratybara",
+        "types": [
+          "Grass",
+          "Water"
+        ],
+        "sprite": "images/teams/pokemon/scovillain.png?v=a5f75f075ff7",
+        "itemSprite": "images/teams/items/leftovers.png?v=e6f6ab9c500d"
+      },
+      {
+        "name": "Vibrava",
+        "item": "Weakness Policy",
+        "level": 47,
+        "ability": "Slush Rush",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Dragon Breath",
+          "Protect",
+          "Icy Wind",
+          "Thunder Wave"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Ice",
+          "Dragon"
+        ],
+        "sprite": "images/teams/pokemon/vibrava.png?v=cb68a58aa133",
+        "itemSprite": "images/teams/items/weakness_policy.png?v=e84279238c11"
+      },
+      {
+        "name": "Relicanth",
+        "item": "Assault Vest",
+        "level": 47,
+        "ability": "Storm Drain",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Hex",
+          "Earth Power",
+          "Power Gem",
+          "Scald"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Ghost",
+          "Rock"
+        ],
+        "sprite": "images/teams/pokemon/relicanth.png?v=4c7fd562cfd7",
+        "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
+      },
+      {
+        "name": "Dustox",
+        "item": "Lum Berry",
+        "level": 47,
+        "ability": "Shield Dust",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Bug Bite",
+          "Protect",
+          "Dazzling Gleam",
+          "Wing Attack"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Bug",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/dustox.png?v=942c644b0d47",
+        "itemSprite": "images/teams/items/lum_berry.png?v=2aa76ed0d398"
+      },
       {
         "name": "Scovillain",
         "item": "Leftovers",
@@ -12847,128 +14687,404 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
       },
       {
-        "name": "Umbreon",
-        "item": "Sitrus Berry",
-        "level": 80,
-        "ability": "Synchronize",
+        "name": "Altaria",
+        "item": null,
+        "level": 47,
+        "ability": "Natural Cure",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Foul Play",
-          "Wish",
-          "Helping Hand",
-          "Protect"
+          "Aerial Ace",
+          "Safeguard",
+          "Dragon Breath",
+          "Dragon Dance"
         ],
         "trainer": "Luka",
         "types": [
-          "Dark"
+          "Dragon",
+          "Fairy"
         ],
-        "sprite": "images/teams/pokemon/umbreon.png?v=1b1f40ea9588",
-        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+        "sprite": "images/teams/pokemon/altaria.png?v=f4b9c2e7b883"
       },
       {
-        "name": "Kleavor",
-        "item": "Expert Belt",
-        "level": 80,
+        "name": "Delcatty",
+        "item": null,
+        "level": 46,
         "ability": "Sharpness",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Stone Axe",
-          "X-Scissor",
-          "Close Combat",
-          "Protect"
+          "Sing",
+          "Assist",
+          "Charm",
+          "Feint Attack"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Normal",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/delcatty.png?v=9abc26935dc4"
+      },
+      {
+        "name": "Roselia",
+        "item": null,
+        "level": 47,
+        "ability": "Natural Cure",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Magical Leaf",
+          "Leech Seed",
+          "Giga Drain",
+          "Toxic"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Grass",
+          "Poison"
+        ],
+        "sprite": "images/teams/pokemon/roselia.png?v=74c14fd669ef"
+      },
+      {
+        "name": "Magneton",
+        "item": null,
+        "level": 44,
+        "ability": "Magnet Pull",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Supersonic",
+          "Thunderbolt",
+          "Tri Attack",
+          "Screech"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/magneton.png?v=b8f06244535c"
+      },
+      {
+        "name": "Gardevoir",
+        "item": null,
+        "level": 48,
+        "ability": "Shield Dust",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Double Team",
+          "Calm Mind",
+          "Psychic",
+          "Future Sight"
         ],
         "trainer": "Luka",
         "types": [
           "Bug",
-          "Rock"
+          "Fairy"
         ],
-        "sprite": "images/teams/pokemon/kleavor.png?v=40549d3b2b08",
-        "itemSprite": "images/teams/items/expert_belt.png?v=3ccf6a09b9dc"
+        "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df"
       },
       {
-        "name": "Flygon",
-        "item": "White Herb",
-        "level": 80,
-        "ability": "Levitate",
+        "name": "Altaria",
+        "item": null,
+        "level": 50,
+        "ability": "Natural Cure",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Blizzard",
-          "Draco Meteor",
-          "Tailwind",
-          "Protect"
+          "Aerial Ace",
+          "Safeguard",
+          "Dragon Breath",
+          "Dragon Dance"
         ],
         "trainer": "Luka",
         "types": [
-          "Ice",
-          "Dragon"
+          "Dragon",
+          "Fairy"
         ],
-        "sprite": "images/teams/pokemon/flygon.png?v=9b9db986d654",
-        "itemSprite": "images/teams/items/white_herb.png?v=5ec8cdd9006d"
+        "sprite": "images/teams/pokemon/altaria.png?v=f4b9c2e7b883"
       },
       {
-        "name": "Ursaluna",
-        "item": "Toxic Orb",
-        "level": 80,
-        "ability": "Guts",
+        "name": "Delcatty",
+        "item": null,
+        "level": 49,
+        "ability": "Sharpness",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Stone Axe",
-          "X-Scissor",
-          "Close Combat",
-          "Protect"
+          "Sing",
+          "Assist",
+          "Charm",
+          "Feint Attack"
         ],
         "trainer": "Luka",
         "types": [
-          "Ghost",
-          "Normal"
+          "Normal",
+          "Steel"
         ],
-        "sprite": "images/teams/pokemon/ursaluna.png?v=0279a2d65ec8",
-        "itemSprite": "images/teams/items/toxic_orb.png?v=694b9eae4a61"
+        "sprite": "images/teams/pokemon/delcatty.png?v=9abc26935dc4"
       },
       {
-        "name": "Raikou",
-        "item": "Air Balloon",
-        "level": 80,
-        "ability": "Pressure",
-        "ball": null,
-        "shiny": true,
-        "moves": [
-          "Protect",
-          "Facade",
-          "Play Rough",
-          "Poltergeist"
-        ],
-        "trainer": "Luka",
-        "types": [
-          "Electric"
-        ],
-        "sprite": "images/teams/pokemon/raikou.png?v=c02c25472183",
-        "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"
-      },
-      {
-        "name": "Pidgeot",
-        "item": "Life Orb",
-        "level": 80,
-        "ability": "No Guard",
+        "name": "Roselia",
+        "item": null,
+        "level": 50,
+        "ability": "Natural Cure",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Hurricane",
-          "Psyshock",
-          "Focus Blast",
-          "Protect"
+          "Magical Leaf",
+          "Leech Seed",
+          "Giga Drain",
+          "Toxic"
         ],
         "trainer": "Luka",
         "types": [
-          "Flying",
-          "Psychic"
+          "Grass",
+          "Poison"
         ],
-        "sprite": "images/teams/pokemon/pidgeot.png?v=a33739962e78",
-        "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+        "sprite": "images/teams/pokemon/roselia.png?v=74c14fd669ef"
+      },
+      {
+        "name": "Magneton",
+        "item": null,
+        "level": 47,
+        "ability": "Magnet Pull",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Supersonic",
+          "Thunderbolt",
+          "Tri Attack",
+          "Screech"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/magneton.png?v=b8f06244535c"
+      },
+      {
+        "name": "Gardevoir",
+        "item": null,
+        "level": 51,
+        "ability": "Shield Dust",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Double Team",
+          "Calm Mind",
+          "Psychic",
+          "Future Sight"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Bug",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df"
+      },
+      {
+        "name": "Altaria",
+        "item": null,
+        "level": 53,
+        "ability": "Natural Cure",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Aerial Ace",
+          "Safeguard",
+          "Dragon Breath",
+          "Dragon Dance"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Dragon",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/altaria.png?v=f4b9c2e7b883"
+      },
+      {
+        "name": "Delcatty",
+        "item": null,
+        "level": 52,
+        "ability": "Sharpness",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Sing",
+          "Assist",
+          "Charm",
+          "Feint Attack"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Normal",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/delcatty.png?v=9abc26935dc4"
+      },
+      {
+        "name": "Roselia",
+        "item": null,
+        "level": 53,
+        "ability": "Natural Cure",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Magical Leaf",
+          "Leech Seed",
+          "Giga Drain",
+          "Toxic"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Grass",
+          "Poison"
+        ],
+        "sprite": "images/teams/pokemon/roselia.png?v=74c14fd669ef"
+      },
+      {
+        "name": "Magneton",
+        "item": null,
+        "level": 50,
+        "ability": "Magnet Pull",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Supersonic",
+          "Thunderbolt",
+          "Tri Attack",
+          "Screech"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/magneton.png?v=b8f06244535c"
+      },
+      {
+        "name": "Gardevoir",
+        "item": null,
+        "level": 54,
+        "ability": "Shield Dust",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Double Team",
+          "Calm Mind",
+          "Psychic",
+          "Future Sight"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Bug",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df"
+      },
+      {
+        "name": "Altaria",
+        "item": null,
+        "level": 56,
+        "ability": "Natural Cure",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Aerial Ace",
+          "Safeguard",
+          "Dragon Breath",
+          "Dragon Dance"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Dragon",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/altaria.png?v=f4b9c2e7b883"
+      },
+      {
+        "name": "Delcatty",
+        "item": null,
+        "level": 55,
+        "ability": "Sharpness",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Sing",
+          "Assist",
+          "Charm",
+          "Feint Attack"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Normal",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/delcatty.png?v=9abc26935dc4"
+      },
+      {
+        "name": "Roselia",
+        "item": null,
+        "level": 56,
+        "ability": "Natural Cure",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Magical Leaf",
+          "Leech Seed",
+          "Giga Drain",
+          "Toxic"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Grass",
+          "Poison"
+        ],
+        "sprite": "images/teams/pokemon/roselia.png?v=74c14fd669ef"
+      },
+      {
+        "name": "Magneton",
+        "item": null,
+        "level": 53,
+        "ability": "Magnet Pull",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Supersonic",
+          "Thunderbolt",
+          "Tri Attack",
+          "Screech"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Electric",
+          "Steel"
+        ],
+        "sprite": "images/teams/pokemon/magneton.png?v=b8f06244535c"
+      },
+      {
+        "name": "Gardevoir",
+        "item": null,
+        "level": 57,
+        "ability": "Shield Dust",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Double Team",
+          "Calm Mind",
+          "Psychic",
+          "Future Sight"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Bug",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df"
       }
     ],
     "casualBattleType": "Doubles",

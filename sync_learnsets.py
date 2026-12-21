@@ -3,8 +3,8 @@ import json
 import shutil
 from pathlib import Path
 
-source = Path.home() / "HOENN-S-LAST-WISH-source/src/data/pokemon/level_up_learnsets/gen_9.h"
-target = Path.home() / "HOENN-S-LAST-WISH-project/pokedex-data.js"
+source = Path.home() / "Projects/HLW/src/data/pokemon/level_up_learnsets/gen_9.h"
+target = Path.home() / "Projects/HLW-page/pokedex-data.js"
 
 def normalize(name):
     return re.sub(r"[^a-z0-9]", "", name.lower())

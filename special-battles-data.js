@@ -228,15 +228,15 @@ window.TEAMS_DATA = [
       {
         "name": "Staryu",
         "item": null,
-        "level": 22,
-        "ability": "Natural Cure",
+        "level": 25,
+        "ability": "Illuminate",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Flash",
           "Water Gun",
-          "Confusion",
-          "Swift"
+          "Psybeam",
+          "Swift",
+          "Protect"
         ],
         "trainer": "Aurora",
         "types": [
@@ -247,15 +247,15 @@ window.TEAMS_DATA = [
       {
         "name": "Bayleef",
         "item": null,
-        "level": 23,
+        "level": 25,
         "ability": "Magic Guard",
         "ball": null,
         "shiny": false,
         "moves": [
           "Sleep Powder",
-          "Protect",
+          "Safeguard",
           "Confusion",
-          "Fairy Wind"
+          "Swift"
         ],
         "trainer": "Aurora",
         "types": [
@@ -267,15 +267,15 @@ window.TEAMS_DATA = [
       {
         "name": "Chinchou",
         "item": null,
-        "level": 22,
-        "ability": "Volt Absorb",
+        "level": 25,
+        "ability": "Illuminate",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Flash",
           "Thunder Wave",
           "Spark",
-          "Water Gun"
+          "Water Pulse",
+          "Confuse Ray"
         ],
         "trainer": "Aurora",
         "types": [
@@ -287,7 +287,7 @@ window.TEAMS_DATA = [
       {
         "name": "Kirlia",
         "item": null,
-        "level": 23,
+        "level": 25,
         "ability": "Shed Skin",
         "ball": null,
         "shiny": false,
@@ -295,7 +295,7 @@ window.TEAMS_DATA = [
           "Sleep Powder",
           "Struggle Bug",
           "Dig",
-          "String Shot"
+          "Protect"
         ],
         "trainer": "Aurora",
         "types": [
@@ -1212,10 +1212,10 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Baby-Doll Eyes",
+                "Rollout",
+                "Defense Curl",
                 "Bubble Beam",
-                "Charm",
-                "Fake Tears"
+                "Charm"
               ],
               "trainer": "Jolene",
               "types": [
@@ -1256,10 +1256,10 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Baby-Doll Eyes",
+                "Rollout",
+                "Defense Curl",
                 "Bubble Beam",
-                "Charm",
-                "Fake Tears"
+                "Charm"
               ],
               "trainer": "Jolene",
               "types": [
@@ -1324,8 +1324,8 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
+                "Fury Swipes",
                 "Helping Hand",
-                "Mud Shot",
                 "Quick Attack",
                 "Follow Me"
               ],
@@ -1370,8 +1370,8 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
+                "Fury Swipes",
                 "Helping Hand",
-                "Mud Shot",
                 "Quick Attack",
                 "Follow Me"
               ],
@@ -1436,10 +1436,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Baby-Doll Eyes",
+          "Rollout",
+          "Defense Curl",
           "Bubble Beam",
-          "Charm",
-          "Fake Tears"
+          "Charm"
         ],
         "trainer": "Jolene",
         "types": [
@@ -1495,8 +1495,8 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Fury Swipes",
           "Helping Hand",
-          "Mud Shot",
           "Quick Attack",
           "Follow Me"
         ],
@@ -1557,10 +1557,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Baby-Doll Eyes",
+          "Rollout",
+          "Defense Curl",
           "Bubble Beam",
-          "Charm",
-          "Fake Tears"
+          "Charm"
         ],
         "trainer": "Jolene",
         "types": [
@@ -1616,8 +1616,8 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Fury Swipes",
           "Helping Hand",
-          "Mud Shot",
           "Quick Attack",
           "Follow Me"
         ],
@@ -3301,10 +3301,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Swords Dance",
-          "Sandstorm",
-          "Earthquake",
-          "Rock Slide"
+          "Sand Tomb",
+          "Slash",
+          "Dig",
+          "Gyro Ball"
         ],
         "trainer": "Adam",
         "types": [
@@ -3362,10 +3362,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Swords Dance",
-          "Sandstorm",
-          "Earthquake",
-          "Rock Slide"
+          "Sand Tomb",
+          "Slash",
+          "Dig",
+          "Gyro Ball"
         ],
         "trainer": "Adam",
         "types": [
@@ -3415,10 +3415,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Night Shade",
+          "Sucker Punch",
           "Dark Pulse",
-          "Shadow Sneak",
-          "Pain Split",
-          "Sludge Bomb"
+          "Shadow Ball"
         ],
         "trainer": "Clair",
         "types": [
@@ -3435,10 +3435,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Psychic",
+          "Role Play",
           "Future Sight",
-          "Psychic Noise",
-          "Expanding Force",
-          "Psychic Terrain"
+          "Calm Mind"
         ],
         "trainer": "Clair",
         "types": [
@@ -3476,10 +3476,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Night Shade",
+          "Sucker Punch",
           "Dark Pulse",
-          "Shadow Sneak",
-          "Pain Split",
-          "Sludge Bomb"
+          "Shadow Ball"
         ],
         "trainer": "Clair",
         "types": [
@@ -3496,10 +3496,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Psychic",
+          "Role Play",
           "Future Sight",
-          "Psychic Noise",
-          "Expanding Force",
-          "Psychic Terrain"
+          "Calm Mind"
         ],
         "trainer": "Clair",
         "types": [
@@ -3548,10 +3548,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Night Shade",
+          "Sucker Punch",
           "Dark Pulse",
-          "Shadow Sneak",
-          "Pain Split",
-          "Sludge Bomb"
+          "Shadow Ball"
         ],
         "trainer": "Lewis",
         "types": [
@@ -3569,10 +3569,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Psychic",
+          "Role Play",
           "Future Sight",
-          "Psychic Noise",
-          "Expanding Force",
-          "Psychic Terrain"
+          "Calm Mind"
         ],
         "trainer": "Lewis",
         "types": [
@@ -3609,10 +3609,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Night Shade",
+          "Sucker Punch",
           "Dark Pulse",
-          "Shadow Sneak",
-          "Pain Split",
-          "Sludge Bomb"
+          "Shadow Ball"
         ],
         "trainer": "Ward",
         "types": [
@@ -3630,10 +3630,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Psychic",
+          "Role Play",
           "Future Sight",
-          "Psychic Noise",
-          "Expanding Force",
-          "Psychic Terrain"
+          "Calm Mind"
         ],
         "trainer": "Ward",
         "types": [
@@ -3673,10 +3673,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Night Shade",
+          "Sucker Punch",
           "Dark Pulse",
-          "Shadow Sneak",
-          "Pain Split",
-          "Sludge Bomb"
+          "Shadow Ball"
         ],
         "trainer": "Lewis",
         "types": [
@@ -3694,10 +3694,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Psychic",
+          "Role Play",
           "Future Sight",
-          "Psychic Noise",
-          "Expanding Force",
-          "Psychic Terrain"
+          "Calm Mind"
         ],
         "trainer": "Lewis",
         "types": [
@@ -3734,10 +3734,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Night Shade",
+          "Sucker Punch",
           "Dark Pulse",
-          "Shadow Sneak",
-          "Pain Split",
-          "Sludge Bomb"
+          "Shadow Ball"
         ],
         "trainer": "Ward",
         "types": [
@@ -3755,10 +3755,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Psychic",
+          "Role Play",
           "Future Sight",
-          "Psychic Noise",
-          "Expanding Force",
-          "Psychic Terrain"
+          "Calm Mind"
         ],
         "trainer": "Ward",
         "types": [
@@ -3810,10 +3810,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Jump Kick",
+          "Power Trick",
           "Recover",
-          "Agility",
-          "Counter"
+          "Counter",
+          "Axe Kick"
         ],
         "trainer": "Daniel",
         "types": [
@@ -3852,7 +3852,7 @@ window.TEAMS_DATA = [
           "Dual Chop",
           "Bulk Up",
           "Seismic Toss",
-          "Drain Punch"
+          "Dynamic Punch"
         ],
         "trainer": "Daniel",
         "types": [
@@ -3871,10 +3871,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Jump Kick",
+          "Power Trick",
           "Recover",
-          "Agility",
-          "Counter"
+          "Counter",
+          "Axe Kick"
         ],
         "trainer": "Daniel",
         "types": [
@@ -3913,7 +3913,7 @@ window.TEAMS_DATA = [
           "Dual Chop",
           "Bulk Up",
           "Seismic Toss",
-          "Drain Punch"
+          "Dynamic Punch"
         ],
         "trainer": "Daniel",
         "types": [
@@ -3962,10 +3962,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Dig",
           "Close Combat",
           "Counter",
-          "Endeavor",
-          "Rolling Kick"
+          "Endeavor"
         ],
         "trainer": "Miyagi",
         "types": [
@@ -3981,10 +3981,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Jump Kick",
+          "Power Trick",
           "Recover",
-          "Agility",
-          "Counter"
+          "Counter",
+          "Axe Kick"
         ],
         "trainer": "Miyagi",
         "types": [
@@ -4023,10 +4023,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Dig",
           "Close Combat",
           "Counter",
-          "Endeavor",
-          "Rolling Kick"
+          "Endeavor"
         ],
         "trainer": "Miyagi",
         "types": [
@@ -4042,10 +4042,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Jump Kick",
+          "Power Trick",
           "Recover",
-          "Agility",
-          "Counter"
+          "Counter",
+          "Axe Kick"
         ],
         "trainer": "Miyagi",
         "types": [
@@ -4315,10 +4315,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Helping Hand",
-          "Work Up",
           "Nasty Plot",
-          "Tail Slap"
+          "Helping Hand",
+          "Last Resort",
+          "Double-Edge"
         ],
         "trainer": "Ren",
         "types": [
@@ -4392,10 +4392,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Stomp",
+          "Roar",
           "Supersonic",
-          "Parting Shot",
-          "Uproar",
-          "Psychic Noise"
+          "Uproar"
         ],
         "trainer": "Ren",
         "types": [
@@ -4411,10 +4411,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Lava Plume",
           "Dragon Breath",
-          "Dragon Cheer",
           "Flamethrower",
-          "Sunny Day"
+          "Dragon Pulse"
         ],
         "trainer": "Ren",
         "types": [
@@ -4583,10 +4583,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Metal Sound",
+          "Astonish",
+          "Mean Look",
           "Poison Fang",
-          "Metal Claw",
-          "Acid Armor"
+          "Metal Claw"
         ],
         "trainer": "Mike",
         "types": [
@@ -4603,10 +4603,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Disarming Voice",
+          "Echoed Voice",
+          "Howl",
           "Rest",
-          "Sleep Talk",
-          "Snarl"
+          "Sleep Talk"
         ],
         "trainer": "Mike",
         "types": [
@@ -4644,10 +4644,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Metal Sound",
+          "Astonish",
+          "Mean Look",
           "Poison Fang",
-          "Metal Claw",
-          "Acid Armor"
+          "Metal Claw"
         ],
         "trainer": "Mike",
         "types": [
@@ -4664,10 +4664,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Disarming Voice",
+          "Echoed Voice",
+          "Howl",
           "Rest",
-          "Sleep Talk",
-          "Snarl"
+          "Sleep Talk"
         ],
         "trainer": "Mike",
         "types": [
@@ -5269,5 +5269,274 @@ window.TEAMS_DATA = [
     "trainerSprites": [
       "images/teams/trainers/fisherman.png?v=ced0bb33d713"
     ]
+  },
+  {
+    "id": "aurora-grove",
+    "name": "Aurora",
+    "location": "Aurora Grove · Final battle",
+    "role": "Special Battle",
+    "type": "Psychic",
+    "casual": [
+      {
+        "name": "Starmie",
+        "item": "Mystic Water",
+        "level": 80,
+        "ability": "Natural Cure",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Flash",
+          "Expanding Force",
+          "Hydro Pump",
+          "Protect"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Water",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/starmie.png?v=8bb49517d60f",
+        "itemSprite": "images/teams/items/mystic_water.png?v=fc112e6c7f00"
+      },
+      {
+        "name": "Meganium",
+        "item": "Sitrus Berry",
+        "level": 80,
+        "ability": "Psychic Surge",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Sing",
+          "Expanding Force",
+          "Dazzling Gleam",
+          "Reflect"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Psychic",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/meganium.png?v=42a22feffb9c",
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+      },
+      {
+        "name": "Xatu",
+        "item": "Twisted Spoon",
+        "level": 80,
+        "ability": "Mind's Eye",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Expanding Force",
+          "Focus Blast",
+          "Tailwind",
+          "Protect"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Psychic",
+          "Ghost"
+        ],
+        "sprite": "images/teams/pokemon/xatu.png?v=e0ed7639f214",
+        "itemSprite": "images/teams/items/twisted_spoon.png?v=a090849ccab4"
+      },
+      {
+        "name": "Farigiraf",
+        "item": "Leftovers",
+        "level": 80,
+        "ability": "Armor Tail",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Twin Beam",
+          "Dazzling Gleam",
+          "Light Screen",
+          "Protect"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Normal",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/farigiraf.png?v=bebf99fd50ef",
+        "itemSprite": "images/teams/items/leftovers.png?v=e6f6ab9c500d"
+      },
+      {
+        "name": "Lanturn",
+        "item": "Air Balloon",
+        "level": 80,
+        "ability": "Volt Absorb",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Flash",
+          "Zap Cannon",
+          "Hydro Pump",
+          "Volt Switch"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Water",
+          "Electric"
+        ],
+        "sprite": "images/teams/pokemon/lanturn.png?v=d225a4cadab1",
+        "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"
+      },
+      {
+        "name": "Gardevoir",
+        "item": "Lum Berry",
+        "level": 80,
+        "ability": "Tinted Lens",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Sleep Powder",
+          "Quiver Dance",
+          "Dazzling Gleam",
+          "Bug Buzz"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Bug",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df",
+        "itemSprite": "images/teams/items/lum_berry.png?v=2aa76ed0d398"
+      }
+    ],
+    "casualBattleType": "Doubles",
+    "hard": [
+      {
+        "name": "Starmie",
+        "item": "Focus Sash",
+        "level": 80,
+        "ability": "Illuminate",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Expanding Force",
+          "Hydro Pump",
+          "Blizzard",
+          "Protect"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Water",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/starmie.png?v=8bb49517d60f",
+        "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
+      },
+      {
+        "name": "Meganium",
+        "item": "Terrain Extender",
+        "level": 80,
+        "ability": "Psychic Surge",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Sing",
+          "Expanding Force",
+          "Moonblast",
+          "Protect"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Psychic",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/meganium.png?v=42a22feffb9c",
+        "itemSprite": "images/teams/items/terrain_extender.png?v=0997b24e42eb"
+      },
+      {
+        "name": "Xatu",
+        "item": "Life Orb",
+        "level": 80,
+        "ability": "Mind's Eye",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Expanding Force",
+          "Focus Blast",
+          "Tailwind",
+          "Protect"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Psychic",
+          "Ghost"
+        ],
+        "sprite": "images/teams/pokemon/xatu.png?v=e0ed7639f214",
+        "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+      },
+      {
+        "name": "Farigiraf",
+        "item": "Sitrus Berry",
+        "level": 80,
+        "ability": "Armor Tail",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Twin Beam",
+          "Dazzling Gleam",
+          "Expanding Force",
+          "Protect"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Normal",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/farigiraf.png?v=bebf99fd50ef",
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+      },
+      {
+        "name": "Lanturn",
+        "item": "Assault Vest",
+        "level": 80,
+        "ability": "Illuminate",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Zap Cannon",
+          "Hydro Pump",
+          "Blizzard",
+          "Volt Switch"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Water",
+          "Electric"
+        ],
+        "sprite": "images/teams/pokemon/lanturn.png?v=d225a4cadab1",
+        "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
+      },
+      {
+        "name": "Gardevoir",
+        "item": "Lum Berry",
+        "level": 80,
+        "ability": "Tinted Lens",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Sleep Powder",
+          "Quiver Dance",
+          "Dazzling Gleam",
+          "Bug Buzz"
+        ],
+        "trainer": "Aurora",
+        "types": [
+          "Bug",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df",
+        "itemSprite": "images/teams/items/lum_berry.png?v=2aa76ed0d398"
+      }
+    ],
+    "hardBattleType": "Doubles",
+    "trainerSprites": [
+      "images/teams/trainers/aurora.png?v=467792154f7c"
+    ],
+    "spoilerTitle": "Aurora’s Final Battle"
   }
 ];
