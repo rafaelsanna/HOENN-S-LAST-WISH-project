@@ -1,32 +1,49 @@
-"""Refresh the Pokédex machine lists from the adjacent HLW source checkout."""
+"""Refresh public Pokédex machine compatibility from the configured HLW source."""
+import argparse
+import importlib.util
 import json
 import re
 import subprocess
-import sys
 from pathlib import Path
 
 page = Path(__file__).resolve().parent
-source = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else page.parent / 'HLW'
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('source', type=Path, help='Path to the HLW game source checkout')
+parser.add_argument('--check', action='store_true', help='Verify the exported data without writing')
+args = parser.parse_args()
+source = args.source.resolve()
 dex = (page / 'pokedex-data.js').read_text().split('window.HLW_POKEDEX = ', 1)[1]
 rows, _ = json.JSONDecoder().raw_decode(dex)
-# Resolve game switches and custom species pointers with the ROM's preprocessor.
+
 cpp = ['arm-none-eabi-cpp', '-P', '-iquote', 'include', '-DMODERN=1', '-DTESTING=0', '-std=gnu17']
-game = subprocess.check_output(cpp + ['src/pokemon.c'], cwd=source, text=True)
-header = (source / 'include/constants/tms_hms.h').read_text()
-keys = [re.findall(r'F\((\w+)\)', header.split('#define FOREACH_' + group + '(F)')[1].split('#define')[0])
-        for group in ('TM', 'HM')]
+
+def preprocess(text):
+    return subprocess.check_output(cpp + ['-'], input=text, cwd=source, text=True)
+
+# Expand the game's macros, including any nested ranges of TMs. Machine order
+# is the displayed numbering and must agree with the game even if item IDs differ.
+keys = [line.split() for line in preprocess(
+    '#include "constants/tms_hms.h"\n#define PUBLIC_MOVE(name) name\n'
+    'FOREACH_TM(PUBLIC_MOVE)\nFOREACH_HM(PUBLIC_MOVE)\n'
+).splitlines() if line.strip()]
+assert len(keys) == 2 and all(keys)
 symbols = ['MOVE_' + key for group in keys for key in group]
-macros = '#include "constants/moves.h"\n' + '\n'.join(symbols)
-ids = list(map(int, subprocess.check_output(cpp + ['-'], input=macros, cwd=source, text=True).split()))
+ids = list(map(int, preprocess('#include "constants/moves.h"\n' + '\n'.join(symbols)).split()))
 if len(set(ids)) != len(symbols):
     raise ValueError('Duplicate machine move')
 
-def normalize(value):
-    return re.sub('[^a-z0-9]', '', value.lower())
+# Reuse the WishDex parser for authoritative move labels (including punctuation).
+spec = importlib.util.spec_from_file_location('hlw_wishdex', source / 'tools/wishdex/generate.py')
+wishdex = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(wishdex)
+species_info, _, _, _, _, move_names, _ = wishdex.game_tables()
+public_names = {name: wishdex.strings(wishdex.field(species_info[slot], 'speciesName'))
+                for slot, name in wishdex.PUBLIC_SPECIES_NAMES.items()}
+machines = [[move_names['MOVE_' + key] for key in group] for group in keys]
 
-sets = (page / 'wishdex-sets.js').read_text().split('moves: {')[1]
-labels = {normalize(name): name for name in re.findall(r'^\s*"([^"]+)":\s*\[', sets, re.M)}
-machines = [[labels.get(normalize(key), key.replace('_', ' ').title()) for key in group] for group in keys]
+# Resolve game switches and custom species learnset pointers with the ROM's
+# preprocessor. Compatibility mirrors CanLearnTeachableMove in pokemon.c.
+game = subprocess.check_output(cpp + ['src/pokemon.c'], cwd=source, text=True)
 arrays = {name: set(map(int, re.findall(r'^\s*(\d+),', body, re.M)))
           for name, body in re.findall(r'static const u16 (s\w+TeachableLearnset|sUniversalMoves)\[\]\s*=\s*\{(.*?)\};', game, re.S)}
 levels = dict(re.findall(r'LevelUpMove (s\w+LevelUpLearnset)\[\] = \{(.*?)\};', game, re.S))
@@ -38,20 +55,27 @@ for body in re.split(r'^\s*\[\d+\] =', table, flags=re.M):
         # The base species precedes its alternate forms in gSpeciesInfo.
         species.setdefault(match[1], body)
 
+mew_exclusions = set(re.findall(r'case (MOVE_\w+):', (
+    source / 'src/pokemon.c').read_text().split('else if (species == SPECIES_MEW)', 1)[1].split('default:', 1)[0]))
+
 def compatibility(name):
-    body = species[name]
+    game_name = public_names.get(name, name)
+    body = species[game_name]
     if name == 'Mew':
-        return list(range(len(ids)))
+        return [i for i, token in enumerate(symbols) if token not in mew_exclusions]
     pointer = re.search(r'\.teachableLearnset = (\w+)', body)
     if not pointer:
-        raise ValueError(f"Missing learnset for {name}")
+        raise ValueError(f'Missing learnset for {name}')
     moves = arrays[pointer[1]]
     universal = arrays['sUniversalMoves']
     if '.tmIlliterate = 1' in body:
         level = re.search(r'\.levelUpLearnset = (\w+)', body)[1]
         universal = universal.intersection(map(int, re.findall(r'\.move = (\d+)', levels[level])))
     if name == 'Pyukumuku':
-        universal = universal.difference(ids[symbols.index('MOVE_' + key)] for key in ('HIDDEN_POWER', 'RETURN', 'FRUSTRATION'))
+        universal = universal.difference(ids[i] for i, token in enumerate(symbols)
+                                         if token in ('MOVE_HIDDEN_POWER', 'MOVE_RETURN', 'MOVE_FRUSTRATION'))
+    if name == 'Terapagos':
+        universal = universal.difference(ids[i] for i, token in enumerate(symbols) if token == 'MOVE_TERA_BLAST')
     allowed = moves | universal
     return [i for i, move in enumerate(ids) if move in allowed]
 
@@ -62,5 +86,11 @@ output = ['// Generated by sync_machines.py. Indices follow TMs, then HMs.',
 for name, indices in entries.items():
     output.append('        ' + json.dumps(name, ensure_ascii=False) + ': ' + json.dumps(indices) + ',')
 output.extend(['    }', '};', ''])
-(page / 'machines-data.js').write_text('\n'.join(output))
+target = page / 'machines-data.js'
+contents = '\n'.join(output)
+if args.check:
+    if target.read_text() != contents:
+        raise SystemExit('Machine compatibility needs regeneration')
+else:
+    target.write_text(contents)
 print(len(entries), 'profiles,', len(keys[0]), 'TMs,', len(keys[1]), 'HMs')

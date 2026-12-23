@@ -27,7 +27,8 @@ window.TEAMS_DATA = [
               ],
               "trainer": "Alejandro",
               "types": [
-                "Water"
+                "Water",
+                "Fairy"
               ],
               "sprite": "images/teams/pokemon/milotic.png?v=0dca6495d9c4"
             },
@@ -71,7 +72,8 @@ window.TEAMS_DATA = [
               ],
               "trainer": "Alejandro",
               "types": [
-                "Water"
+                "Water",
+                "Fairy"
               ],
               "sprite": "images/teams/pokemon/milotic.png?v=0dca6495d9c4",
               "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
@@ -103,134 +105,260 @@ window.TEAMS_DATA = [
       },
       {
         "id": "mossdeep",
-        "label": "Mossdeep City",
+        "label": "Mossdeep Space Center 1F",
         "casual": {
           "members": [
             {
-              "name": "Magmortar",
+              "name": "Luvdisc",
               "item": null,
               "level": 60,
-              "ability": "Flame Body",
+              "ability": "Swift Swim",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Low Kick",
-                "Flamethrower",
-                "Sunny Day",
-                "Fire Blast"
+                "Speed Swap",
+                "Trump Card",
+                "Power Trip",
+                "Grudge"
               ],
               "trainer": "Alejandro",
               "types": [
-                "Fire"
+                "Water",
+                "Dark"
               ],
-              "sprite": "images/teams/pokemon/magmortar.png?v=3860a79a2f37"
+              "sprite": "images/teams/pokemon/luvdisc.png?v=03dd6f81fb75"
             },
             {
-              "name": "Pinsir",
+              "name": "Dewgong",
               "item": null,
               "level": 60,
-              "ability": "Hyper Cutter",
+              "ability": "Thick Fat",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Guillotine",
-                "Superpower",
-                "Megahorn",
-                "Horn Drill"
+                "Slack Off",
+                "Aurora Veil",
+                "Aqua Tail",
+                "Ice Beam"
+              ],
+              "trainer": "Alejandro",
+              "types": [
+                "Water",
+                "Ice"
+              ],
+              "sprite": "images/teams/pokemon/dewgong.png?v=85aba4935cc7"
+            },
+            {
+              "name": "Golduck",
+              "item": null,
+              "level": 60,
+              "ability": "Damp",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Nasty Plot",
+                "Focus Blast",
+                "Future Sight",
+                "Stored Power"
+              ],
+              "trainer": "Alejandro",
+              "types": [
+                "Water",
+                "Psychic"
+              ],
+              "sprite": "images/teams/pokemon/golduck.png?v=4dd7824d248c"
+            },
+            {
+              "name": "Vaporeon",
+              "item": null,
+              "level": 60,
+              "ability": "Water Absorb",
+              "ball": null,
+              "shiny": true,
+              "moves": [
+                "Soak",
+                "Last Resort",
+                "Heal Bell",
+                "Wish"
+              ],
+              "trainer": "Alejandro",
+              "types": [
+                "Water"
+              ],
+              "sprite": "images/teams/pokemon/vaporeon.png?v=8d2b69866c93"
+            },
+            {
+              "name": "Milotic",
+              "item": null,
+              "level": 60,
+              "ability": "Marvel Scale",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Coil",
+                "Hydro Pump",
+                "Mirror Coat",
+                "Misty Terrain"
+              ],
+              "trainer": "Alejandro",
+              "types": [
+                "Water",
+                "Fairy"
+              ],
+              "sprite": "images/teams/pokemon/milotic.png?v=0dca6495d9c4"
+            },
+            {
+              "name": "Masquerain",
+              "item": null,
+              "level": 60,
+              "ability": "Water Bubble",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Bug Buzz",
+                "Quiver Dance",
+                "Hurricane",
+                "Hydro Pump"
               ],
               "trainer": "Alejandro",
               "types": [
                 "Bug",
-                "Dark"
+                "Flying"
               ],
-              "sprite": "images/teams/pokemon/pinsir.png?v=946e6882912b"
-            },
-            {
-              "name": "Granbull",
-              "item": null,
-              "level": 60,
-              "ability": "Intimidate",
-              "ball": null,
-              "shiny": false,
-              "moves": [
-                "Payback",
-                "Crunch",
-                "Superpower",
-                "Flare Blitz"
-              ],
-              "trainer": "Alejandro",
-              "types": [
-                "Fire",
-                "Fighting"
-              ],
-              "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e"
+              "sprite": "images/teams/pokemon/masquerain.png?v=af8e5f763d4a"
             }
           ],
-          "battleType": "Singles"
+          "battleType": "Doubles"
         },
         "hard": {
           "members": [
             {
-              "name": "Magmortar",
-              "item": null,
-              "level": 63,
-              "ability": "Flame Body",
-              "ball": null,
-              "shiny": false,
-              "moves": [
-                "Flamethrower",
-                "Thunderbolt",
-                "Focus Blast",
-                "Will-O-Wisp"
-              ],
-              "trainer": "Alejandro",
-              "types": [
-                "Fire"
-              ],
-              "sprite": "images/teams/pokemon/magmortar.png?v=3860a79a2f37"
-            },
-            {
-              "name": "Pinsir",
-              "item": null,
-              "level": 63,
-              "ability": "Hyper Cutter",
-              "ball": null,
-              "shiny": false,
-              "moves": [
-                "X-Scissor",
-                "Close Combat",
-                "Earthquake",
-                "Swords Dance"
-              ],
-              "trainer": "Alejandro",
-              "types": [
-                "Bug",
-                "Dark"
-              ],
-              "sprite": "images/teams/pokemon/pinsir.png?v=946e6882912b"
-            },
-            {
-              "name": "Granbull",
-              "item": null,
+              "name": "Masquerain",
+              "item": "Charti Berry",
               "level": 63,
               "ability": "Intimidate",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Play Rough",
-                "Crunch",
-                "Fire Fang",
-                "Bulk Up"
+                "Tailwind",
+                "Flip Turn",
+                "Icy Wind",
+                "Protect"
               ],
               "trainer": "Alejandro",
               "types": [
-                "Fire",
-                "Fighting"
+                "Bug",
+                "Flying"
               ],
-              "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e"
+              "sprite": "images/teams/pokemon/masquerain.png?v=af8e5f763d4a",
+              "itemSprite": "images/teams/items/charti_berry.png?v=66cda2f0e52a"
+            },
+            {
+              "name": "Luvdisc",
+              "item": "Mental Herb",
+              "level": 63,
+              "ability": "Prankster",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Parting Shot",
+                "Taunt",
+                "Destiny Bond",
+                "Flip Turn"
+              ],
+              "trainer": "Alejandro",
+              "types": [
+                "Water",
+                "Dark"
+              ],
+              "sprite": "images/teams/pokemon/luvdisc.png?v=03dd6f81fb75",
+              "itemSprite": "images/teams/items/mental_herb.png?v=5ec8cdd9006d"
+            },
+            {
+              "name": "Vaporeon",
+              "item": "Sitrus Berry",
+              "level": 63,
+              "ability": "Water Absorb",
+              "ball": null,
+              "shiny": true,
+              "moves": [
+                "Surf",
+                "Calm Mind",
+                "Wish",
+                "Dazzling Gleam"
+              ],
+              "trainer": "Alejandro",
+              "types": [
+                "Water"
+              ],
+              "sprite": "images/teams/pokemon/vaporeon.png?v=8d2b69866c93",
+              "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+            },
+            {
+              "name": "Milotic",
+              "item": "Weakness Policy",
+              "level": 63,
+              "ability": "Competitive",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Scald",
+                "Dazzling Gleam",
+                "Recover",
+                "Protect"
+              ],
+              "trainer": "Alejandro",
+              "types": [
+                "Water",
+                "Fairy"
+              ],
+              "sprite": "images/teams/pokemon/milotic.png?v=0dca6495d9c4",
+              "itemSprite": "images/teams/items/weakness_policy.png?v=e84279238c11"
+            },
+            {
+              "name": "Dewgong",
+              "item": "Assault Vest",
+              "level": 63,
+              "ability": "Thick Fat",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Icy Wind",
+                "Scald",
+                "Flip Turn",
+                "Fake Out"
+              ],
+              "trainer": "Alejandro",
+              "types": [
+                "Water",
+                "Ice"
+              ],
+              "sprite": "images/teams/pokemon/dewgong.png?v=85aba4935cc7",
+              "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
+            },
+            {
+              "name": "Golduck",
+              "item": "Life Orb",
+              "level": 63,
+              "ability": "Damp",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Focus Blast",
+                "Psyshock",
+                "Surf",
+                "Icy Wind"
+              ],
+              "trainer": "Alejandro",
+              "types": [
+                "Water",
+                "Psychic"
+              ],
+              "sprite": "images/teams/pokemon/golduck.png?v=4dd7824d248c",
+              "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
             }
           ],
-          "battleType": "Singles"
+          "battleType": "Doubles"
         }
       }
     ],
@@ -250,7 +378,8 @@ window.TEAMS_DATA = [
         ],
         "trainer": "Alejandro",
         "types": [
-          "Water"
+          "Water",
+          "Fairy"
         ],
         "sprite": "images/teams/pokemon/milotic.png?v=0dca6495d9c4"
       },
@@ -275,63 +404,123 @@ window.TEAMS_DATA = [
         "sprite": "images/teams/pokemon/masquerain.png?v=af8e5f763d4a"
       },
       {
-        "name": "Magmortar",
+        "name": "Luvdisc",
         "item": null,
         "level": 60,
-        "ability": "Flame Body",
+        "ability": "Swift Swim",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Low Kick",
-          "Flamethrower",
-          "Sunny Day",
-          "Fire Blast"
+          "Speed Swap",
+          "Trump Card",
+          "Power Trip",
+          "Grudge"
         ],
         "trainer": "Alejandro",
         "types": [
-          "Fire"
+          "Water",
+          "Dark"
         ],
-        "sprite": "images/teams/pokemon/magmortar.png?v=3860a79a2f37"
+        "sprite": "images/teams/pokemon/luvdisc.png?v=03dd6f81fb75"
       },
       {
-        "name": "Pinsir",
+        "name": "Dewgong",
         "item": null,
         "level": 60,
-        "ability": "Hyper Cutter",
+        "ability": "Thick Fat",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Guillotine",
-          "Superpower",
-          "Megahorn",
-          "Horn Drill"
+          "Slack Off",
+          "Aurora Veil",
+          "Aqua Tail",
+          "Ice Beam"
+        ],
+        "trainer": "Alejandro",
+        "types": [
+          "Water",
+          "Ice"
+        ],
+        "sprite": "images/teams/pokemon/dewgong.png?v=85aba4935cc7"
+      },
+      {
+        "name": "Golduck",
+        "item": null,
+        "level": 60,
+        "ability": "Damp",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Nasty Plot",
+          "Focus Blast",
+          "Future Sight",
+          "Stored Power"
+        ],
+        "trainer": "Alejandro",
+        "types": [
+          "Water",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/golduck.png?v=4dd7824d248c"
+      },
+      {
+        "name": "Vaporeon",
+        "item": null,
+        "level": 60,
+        "ability": "Water Absorb",
+        "ball": null,
+        "shiny": true,
+        "moves": [
+          "Soak",
+          "Last Resort",
+          "Heal Bell",
+          "Wish"
+        ],
+        "trainer": "Alejandro",
+        "types": [
+          "Water"
+        ],
+        "sprite": "images/teams/pokemon/vaporeon.png?v=8d2b69866c93"
+      },
+      {
+        "name": "Milotic",
+        "item": null,
+        "level": 60,
+        "ability": "Marvel Scale",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Coil",
+          "Hydro Pump",
+          "Mirror Coat",
+          "Misty Terrain"
+        ],
+        "trainer": "Alejandro",
+        "types": [
+          "Water",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/milotic.png?v=0dca6495d9c4"
+      },
+      {
+        "name": "Masquerain",
+        "item": null,
+        "level": 60,
+        "ability": "Water Bubble",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Bug Buzz",
+          "Quiver Dance",
+          "Hurricane",
+          "Hydro Pump"
         ],
         "trainer": "Alejandro",
         "types": [
           "Bug",
-          "Dark"
+          "Flying"
         ],
-        "sprite": "images/teams/pokemon/pinsir.png?v=946e6882912b"
-      },
-      {
-        "name": "Granbull",
-        "item": null,
-        "level": 60,
-        "ability": "Intimidate",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Payback",
-          "Crunch",
-          "Superpower",
-          "Flare Blitz"
-        ],
-        "trainer": "Alejandro",
-        "types": [
-          "Fire",
-          "Fighting"
-        ],
-        "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e"
+        "sprite": "images/teams/pokemon/masquerain.png?v=af8e5f763d4a"
       }
     ],
     "hard": [
@@ -350,7 +539,8 @@ window.TEAMS_DATA = [
         ],
         "trainer": "Alejandro",
         "types": [
-          "Water"
+          "Water",
+          "Fairy"
         ],
         "sprite": "images/teams/pokemon/milotic.png?v=0dca6495d9c4",
         "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
@@ -377,63 +567,129 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/rocky_helmet.png?v=aa9b2e438794"
       },
       {
-        "name": "Magmortar",
-        "item": null,
-        "level": 63,
-        "ability": "Flame Body",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Flamethrower",
-          "Thunderbolt",
-          "Focus Blast",
-          "Will-O-Wisp"
-        ],
-        "trainer": "Alejandro",
-        "types": [
-          "Fire"
-        ],
-        "sprite": "images/teams/pokemon/magmortar.png?v=3860a79a2f37"
-      },
-      {
-        "name": "Pinsir",
-        "item": null,
-        "level": 63,
-        "ability": "Hyper Cutter",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "X-Scissor",
-          "Close Combat",
-          "Earthquake",
-          "Swords Dance"
-        ],
-        "trainer": "Alejandro",
-        "types": [
-          "Bug",
-          "Dark"
-        ],
-        "sprite": "images/teams/pokemon/pinsir.png?v=946e6882912b"
-      },
-      {
-        "name": "Granbull",
-        "item": null,
+        "name": "Masquerain",
+        "item": "Charti Berry",
         "level": 63,
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Play Rough",
-          "Crunch",
-          "Fire Fang",
-          "Bulk Up"
+          "Tailwind",
+          "Flip Turn",
+          "Icy Wind",
+          "Protect"
         ],
         "trainer": "Alejandro",
         "types": [
-          "Fire",
-          "Fighting"
+          "Bug",
+          "Flying"
         ],
-        "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e"
+        "sprite": "images/teams/pokemon/masquerain.png?v=af8e5f763d4a",
+        "itemSprite": "images/teams/items/charti_berry.png?v=66cda2f0e52a"
+      },
+      {
+        "name": "Luvdisc",
+        "item": "Mental Herb",
+        "level": 63,
+        "ability": "Prankster",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Parting Shot",
+          "Taunt",
+          "Destiny Bond",
+          "Flip Turn"
+        ],
+        "trainer": "Alejandro",
+        "types": [
+          "Water",
+          "Dark"
+        ],
+        "sprite": "images/teams/pokemon/luvdisc.png?v=03dd6f81fb75",
+        "itemSprite": "images/teams/items/mental_herb.png?v=5ec8cdd9006d"
+      },
+      {
+        "name": "Vaporeon",
+        "item": "Sitrus Berry",
+        "level": 63,
+        "ability": "Water Absorb",
+        "ball": null,
+        "shiny": true,
+        "moves": [
+          "Surf",
+          "Calm Mind",
+          "Wish",
+          "Dazzling Gleam"
+        ],
+        "trainer": "Alejandro",
+        "types": [
+          "Water"
+        ],
+        "sprite": "images/teams/pokemon/vaporeon.png?v=8d2b69866c93",
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+      },
+      {
+        "name": "Milotic",
+        "item": "Weakness Policy",
+        "level": 63,
+        "ability": "Competitive",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Scald",
+          "Dazzling Gleam",
+          "Recover",
+          "Protect"
+        ],
+        "trainer": "Alejandro",
+        "types": [
+          "Water",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/milotic.png?v=0dca6495d9c4",
+        "itemSprite": "images/teams/items/weakness_policy.png?v=e84279238c11"
+      },
+      {
+        "name": "Dewgong",
+        "item": "Assault Vest",
+        "level": 63,
+        "ability": "Thick Fat",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Icy Wind",
+          "Scald",
+          "Flip Turn",
+          "Fake Out"
+        ],
+        "trainer": "Alejandro",
+        "types": [
+          "Water",
+          "Ice"
+        ],
+        "sprite": "images/teams/pokemon/dewgong.png?v=85aba4935cc7",
+        "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
+      },
+      {
+        "name": "Golduck",
+        "item": "Life Orb",
+        "level": 63,
+        "ability": "Damp",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Focus Blast",
+          "Psyshock",
+          "Surf",
+          "Icy Wind"
+        ],
+        "trainer": "Alejandro",
+        "types": [
+          "Water",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/golduck.png?v=4dd7824d248c",
+        "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
       }
     ],
     "casualBattleType": "Doubles",
@@ -462,10 +718,10 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Spit Up",
-                "Swallow",
-                "Fling",
-                "Mist"
+                "Soak",
+                "Chilling Water",
+                "Roost",
+                "Rain Dance"
               ],
               "trainer": "Lazuli",
               "types": [
@@ -483,9 +739,9 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Lock-On",
-                "Bullet Seed",
+                "Dark Pulse",
                 "Ice Beam",
+                "Flash Cannon",
                 "Hydro Pump"
               ],
               "trainer": "Lazuli",
@@ -523,10 +779,10 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Night Slash",
-                "Razor Shell",
-                "Swords Dance",
-                "Crunch"
+                "Lash Out",
+                "Crunch",
+                "Liquidation",
+                "Crabhammer"
               ],
               "trainer": "Lazuli",
               "types": [
@@ -640,9 +896,9 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Fling",
-                "Mist",
                 "Roost",
+                "Rain Dance",
+                "Tailwind",
                 "Hurricane"
               ],
               "trainer": "Lazuli",
@@ -661,10 +917,10 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Ice Beam",
-                "Hydro Pump",
                 "Soak",
-                "Hyper Beam"
+                "Dragon Pulse",
+                "Hyper Beam",
+                "Gunk Shot"
               ],
               "trainer": "Lazuli",
               "types": [
@@ -701,10 +957,10 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Swords Dance",
-                "Crunch",
                 "Crabhammer",
-                "Endeavor"
+                "Endeavor",
+                "X-Scissor",
+                "Jaw Lock"
               ],
               "trainer": "Lazuli",
               "types": [
@@ -854,10 +1110,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Spit Up",
-          "Swallow",
-          "Fling",
-          "Mist"
+          "Soak",
+          "Chilling Water",
+          "Roost",
+          "Rain Dance"
         ],
         "trainer": "Lazuli",
         "types": [
@@ -875,9 +1131,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Lock-On",
-          "Bullet Seed",
+          "Dark Pulse",
           "Ice Beam",
+          "Flash Cannon",
           "Hydro Pump"
         ],
         "trainer": "Lazuli",
@@ -915,10 +1171,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Night Slash",
-          "Razor Shell",
-          "Swords Dance",
-          "Crunch"
+          "Lash Out",
+          "Crunch",
+          "Liquidation",
+          "Crabhammer"
         ],
         "trainer": "Lazuli",
         "types": [
@@ -935,9 +1191,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Fling",
-          "Mist",
           "Roost",
+          "Rain Dance",
+          "Tailwind",
           "Hurricane"
         ],
         "trainer": "Lazuli",
@@ -956,10 +1212,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Ice Beam",
-          "Hydro Pump",
           "Soak",
-          "Hyper Beam"
+          "Dragon Pulse",
+          "Hyper Beam",
+          "Gunk Shot"
         ],
         "trainer": "Lazuli",
         "types": [
@@ -996,10 +1252,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Swords Dance",
-          "Crunch",
           "Crabhammer",
-          "Endeavor"
+          "Endeavor",
+          "X-Scissor",
+          "Jaw Lock"
         ],
         "trainer": "Lazuli",
         "types": [
@@ -1225,7 +1481,7 @@ window.TEAMS_DATA = [
   {
     "id": "rob",
     "name": "Rob",
-    "location": "Weather Institute · Admin",
+    "location": "Team Aqua · Admin progression",
     "role": "Team Aqua Admin",
     "type": "Water",
     "progressions": [
@@ -1242,10 +1498,10 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
+                "Dragon Tail",
                 "Hydro Pump",
                 "Hurricane",
-                "Thrash",
-                "Dragon Dance"
+                "Thrash"
               ],
               "trainer": "Rob",
               "types": [
@@ -1263,17 +1519,17 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Razor Shell",
                 "Iron Defense",
                 "Ice Beam",
-                "Shell Smash"
+                "Icicle Crash",
+                "Body Press"
               ],
               "trainer": "Rob",
               "types": [
                 "Water",
                 "Ice"
               ],
-              "sprite": "images/teams/pokemon/cloyster.png?v=b2dcfe88fa20",
+              "sprite": "images/teams/pokemon/cloyster.png?v=c60768c6a487",
               "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
             },
             {
@@ -1305,9 +1561,9 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Body Slam",
                 "Rest",
                 "Amnesia",
+                "Body Press",
                 "Hydro Pump"
               ],
               "trainer": "Rob",
@@ -1330,10 +1586,10 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
+                "Dragon Tail",
                 "Hydro Pump",
                 "Hurricane",
-                "Thrash",
-                "Dragon Dance"
+                "Thrash"
               ],
               "trainer": "Rob",
               "types": [
@@ -1351,17 +1607,17 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Razor Shell",
                 "Iron Defense",
                 "Ice Beam",
-                "Shell Smash"
+                "Icicle Crash",
+                "Body Press"
               ],
               "trainer": "Rob",
               "types": [
                 "Water",
                 "Ice"
               ],
-              "sprite": "images/teams/pokemon/cloyster.png?v=b2dcfe88fa20",
+              "sprite": "images/teams/pokemon/cloyster.png?v=c60768c6a487",
               "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
             },
             {
@@ -1393,9 +1649,9 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Body Slam",
                 "Rest",
                 "Amnesia",
+                "Body Press",
                 "Hydro Pump"
               ],
               "trainer": "Rob",
@@ -1404,6 +1660,264 @@ window.TEAMS_DATA = [
               ],
               "sprite": "images/teams/pokemon/wailord.png?v=99d0da16ff3a",
               "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+            }
+          ],
+          "battleType": "Doubles"
+        }
+      },
+      {
+        "id": "mossdeep",
+        "label": "Mossdeep Space Center 2F",
+        "casual": {
+          "members": [
+            {
+              "name": "Slowbro",
+              "item": null,
+              "level": 60,
+              "ability": "Oblivious",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Rain Dance",
+                "Heal Pulse",
+                "Hydro Pump",
+                "Body Press"
+              ],
+              "trainer": "Rob",
+              "types": [
+                "Water",
+                "Psychic"
+              ],
+              "sprite": "images/teams/pokemon/slowbro.png?v=109761e649fa"
+            },
+            {
+              "name": "Azumarill",
+              "item": null,
+              "level": 60,
+              "ability": "Thick Fat",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Misty Terrain",
+                "Superpower",
+                "Body Press",
+                "Liquidation"
+              ],
+              "trainer": "Rob",
+              "types": [
+                "Water",
+                "Fairy"
+              ],
+              "sprite": "images/teams/pokemon/azumarill.png?v=a6f3a5202b34"
+            },
+            {
+              "name": "Octillery",
+              "item": null,
+              "level": 60,
+              "ability": "Suction Cups",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Dragon Pulse",
+                "Hyper Beam",
+                "Gunk Shot",
+                "Snipe Shot"
+              ],
+              "trainer": "Rob",
+              "types": [
+                "Water"
+              ],
+              "sprite": "images/teams/pokemon/octillery.png?v=5b3f3e8b6c25"
+            },
+            {
+              "name": "Slowking",
+              "item": null,
+              "level": 60,
+              "ability": "Oblivious",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Future Sight",
+                "Heal Pulse",
+                "Hydro Pump",
+                "Psychic Noise"
+              ],
+              "trainer": "Inae",
+              "types": [
+                "Water",
+                "Psychic"
+              ],
+              "sprite": "images/teams/pokemon/slowking.png?v=9d188ccbc9a9"
+            },
+            {
+              "name": "Lapras",
+              "item": null,
+              "level": 60,
+              "ability": "Water Absorb",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Freeze-Dry",
+                "Hydro Pump",
+                "Snowscape",
+                "Perish Song"
+              ],
+              "trainer": "Inae",
+              "types": [
+                "Water",
+                "Ice"
+              ],
+              "sprite": "images/teams/pokemon/lapras.png?v=e79f1c4c3fe6"
+            },
+            {
+              "name": "Camerupt",
+              "item": null,
+              "level": 60,
+              "ability": "Solid Rock",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Earth Power",
+                "Stone Edge",
+                "Body Press",
+                "Fissure"
+              ],
+              "trainer": "Inae",
+              "types": [
+                "Water",
+                "Rock"
+              ],
+              "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f"
+            }
+          ],
+          "battleType": "Doubles"
+        },
+        "hard": {
+          "members": [
+            {
+              "name": "Slowbro",
+              "item": "Safety Goggles",
+              "level": 63,
+              "ability": "Regenerator",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Trick Room",
+                "Heal Pulse",
+                "Teleport",
+                "Scald"
+              ],
+              "trainer": "Rob",
+              "types": [
+                "Water",
+                "Psychic"
+              ],
+              "sprite": "images/teams/pokemon/slowbro.png?v=109761e649fa",
+              "itemSprite": "images/teams/items/safety_goggles.png?v=0940f86670f3"
+            },
+            {
+              "name": "Azumarill",
+              "item": "Sitrus Berry",
+              "level": 63,
+              "ability": "Huge Power",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Belly Drum",
+                "Aqua Jet",
+                "Liquidation",
+                "Play Rough"
+              ],
+              "trainer": "Rob",
+              "types": [
+                "Water",
+                "Fairy"
+              ],
+              "sprite": "images/teams/pokemon/azumarill.png?v=a6f3a5202b34",
+              "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+            },
+            {
+              "name": "Octillery",
+              "item": "Life Orb",
+              "level": 63,
+              "ability": "Mega Launcher",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Snipe Shot",
+                "Dark Pulse",
+                "Aura Sphere",
+                "Flash Cannon"
+              ],
+              "trainer": "Rob",
+              "types": [
+                "Water"
+              ],
+              "sprite": "images/teams/pokemon/octillery.png?v=5b3f3e8b6c25",
+              "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+            },
+            {
+              "name": "Slowking",
+              "item": "Mental Herb",
+              "level": 63,
+              "ability": "Regenerator",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Heal Pulse",
+                "Scald",
+                "Safeguard",
+                "Teleport"
+              ],
+              "trainer": "Inae",
+              "types": [
+                "Water",
+                "Psychic"
+              ],
+              "sprite": "images/teams/pokemon/slowking.png?v=9d188ccbc9a9",
+              "itemSprite": "images/teams/items/mental_herb.png?v=5ec8cdd9006d"
+            },
+            {
+              "name": "Lapras",
+              "item": "Clear Amulet",
+              "level": 63,
+              "ability": "Water Absorb",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Freeze-Dry",
+                "Blizzard",
+                "Body Press",
+                "Surf"
+              ],
+              "trainer": "Inae",
+              "types": [
+                "Water",
+                "Ice"
+              ],
+              "sprite": "images/teams/pokemon/lapras.png?v=e79f1c4c3fe6",
+              "itemSprite": "images/teams/items/clear_amulet.png?v=e3aac958daa1"
+            },
+            {
+              "name": "Camerupt",
+              "item": "Assault Vest",
+              "level": 63,
+              "ability": "Sap Sipper",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Rock Slide",
+                "Liquidation",
+                "Heavy Slam",
+                "Jaw Lock"
+              ],
+              "trainer": "Inae",
+              "types": [
+                "Water",
+                "Rock"
+              ],
+              "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f",
+              "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
             }
           ],
           "battleType": "Doubles"
@@ -1419,10 +1933,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Dragon Tail",
           "Hydro Pump",
           "Hurricane",
-          "Thrash",
-          "Dragon Dance"
+          "Thrash"
         ],
         "trainer": "Rob",
         "types": [
@@ -1440,17 +1954,17 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Razor Shell",
           "Iron Defense",
           "Ice Beam",
-          "Shell Smash"
+          "Icicle Crash",
+          "Body Press"
         ],
         "trainer": "Rob",
         "types": [
           "Water",
           "Ice"
         ],
-        "sprite": "images/teams/pokemon/cloyster.png?v=b2dcfe88fa20",
+        "sprite": "images/teams/pokemon/cloyster.png?v=c60768c6a487",
         "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       },
       {
@@ -1482,9 +1996,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Body Slam",
           "Rest",
           "Amnesia",
+          "Body Press",
           "Hydro Pump"
         ],
         "trainer": "Rob",
@@ -1493,6 +2007,125 @@ window.TEAMS_DATA = [
         ],
         "sprite": "images/teams/pokemon/wailord.png?v=99d0da16ff3a",
         "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+      },
+      {
+        "name": "Slowbro",
+        "item": null,
+        "level": 60,
+        "ability": "Oblivious",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Rain Dance",
+          "Heal Pulse",
+          "Hydro Pump",
+          "Body Press"
+        ],
+        "trainer": "Rob",
+        "types": [
+          "Water",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/slowbro.png?v=109761e649fa"
+      },
+      {
+        "name": "Azumarill",
+        "item": null,
+        "level": 60,
+        "ability": "Thick Fat",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Misty Terrain",
+          "Superpower",
+          "Body Press",
+          "Liquidation"
+        ],
+        "trainer": "Rob",
+        "types": [
+          "Water",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/azumarill.png?v=a6f3a5202b34"
+      },
+      {
+        "name": "Octillery",
+        "item": null,
+        "level": 60,
+        "ability": "Suction Cups",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Dragon Pulse",
+          "Hyper Beam",
+          "Gunk Shot",
+          "Snipe Shot"
+        ],
+        "trainer": "Rob",
+        "types": [
+          "Water"
+        ],
+        "sprite": "images/teams/pokemon/octillery.png?v=5b3f3e8b6c25"
+      },
+      {
+        "name": "Slowking",
+        "item": null,
+        "level": 60,
+        "ability": "Oblivious",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Future Sight",
+          "Heal Pulse",
+          "Hydro Pump",
+          "Psychic Noise"
+        ],
+        "trainer": "Inae",
+        "types": [
+          "Water",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/slowking.png?v=9d188ccbc9a9"
+      },
+      {
+        "name": "Lapras",
+        "item": null,
+        "level": 60,
+        "ability": "Water Absorb",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Freeze-Dry",
+          "Hydro Pump",
+          "Snowscape",
+          "Perish Song"
+        ],
+        "trainer": "Inae",
+        "types": [
+          "Water",
+          "Ice"
+        ],
+        "sprite": "images/teams/pokemon/lapras.png?v=e79f1c4c3fe6"
+      },
+      {
+        "name": "Camerupt",
+        "item": null,
+        "level": 60,
+        "ability": "Solid Rock",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Earth Power",
+          "Stone Edge",
+          "Body Press",
+          "Fissure"
+        ],
+        "trainer": "Inae",
+        "types": [
+          "Water",
+          "Rock"
+        ],
+        "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f"
       }
     ],
     "hard": [
@@ -1504,10 +2137,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Dragon Tail",
           "Hydro Pump",
           "Hurricane",
-          "Thrash",
-          "Dragon Dance"
+          "Thrash"
         ],
         "trainer": "Rob",
         "types": [
@@ -1525,17 +2158,17 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Razor Shell",
           "Iron Defense",
           "Ice Beam",
-          "Shell Smash"
+          "Icicle Crash",
+          "Body Press"
         ],
         "trainer": "Rob",
         "types": [
           "Water",
           "Ice"
         ],
-        "sprite": "images/teams/pokemon/cloyster.png?v=b2dcfe88fa20",
+        "sprite": "images/teams/pokemon/cloyster.png?v=c60768c6a487",
         "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       },
       {
@@ -1567,9 +2200,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Body Slam",
           "Rest",
           "Amnesia",
+          "Body Press",
           "Hydro Pump"
         ],
         "trainer": "Rob",
@@ -1578,12 +2211,325 @@ window.TEAMS_DATA = [
         ],
         "sprite": "images/teams/pokemon/wailord.png?v=99d0da16ff3a",
         "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+      },
+      {
+        "name": "Slowbro",
+        "item": "Safety Goggles",
+        "level": 63,
+        "ability": "Regenerator",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Trick Room",
+          "Heal Pulse",
+          "Teleport",
+          "Scald"
+        ],
+        "trainer": "Rob",
+        "types": [
+          "Water",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/slowbro.png?v=109761e649fa",
+        "itemSprite": "images/teams/items/safety_goggles.png?v=0940f86670f3"
+      },
+      {
+        "name": "Azumarill",
+        "item": "Sitrus Berry",
+        "level": 63,
+        "ability": "Huge Power",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Belly Drum",
+          "Aqua Jet",
+          "Liquidation",
+          "Play Rough"
+        ],
+        "trainer": "Rob",
+        "types": [
+          "Water",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/azumarill.png?v=a6f3a5202b34",
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+      },
+      {
+        "name": "Octillery",
+        "item": "Life Orb",
+        "level": 63,
+        "ability": "Mega Launcher",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Snipe Shot",
+          "Dark Pulse",
+          "Aura Sphere",
+          "Flash Cannon"
+        ],
+        "trainer": "Rob",
+        "types": [
+          "Water"
+        ],
+        "sprite": "images/teams/pokemon/octillery.png?v=5b3f3e8b6c25",
+        "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+      },
+      {
+        "name": "Slowking",
+        "item": "Mental Herb",
+        "level": 63,
+        "ability": "Regenerator",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Heal Pulse",
+          "Scald",
+          "Safeguard",
+          "Teleport"
+        ],
+        "trainer": "Inae",
+        "types": [
+          "Water",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/slowking.png?v=9d188ccbc9a9",
+        "itemSprite": "images/teams/items/mental_herb.png?v=5ec8cdd9006d"
+      },
+      {
+        "name": "Lapras",
+        "item": "Clear Amulet",
+        "level": 63,
+        "ability": "Water Absorb",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Freeze-Dry",
+          "Blizzard",
+          "Body Press",
+          "Surf"
+        ],
+        "trainer": "Inae",
+        "types": [
+          "Water",
+          "Ice"
+        ],
+        "sprite": "images/teams/pokemon/lapras.png?v=e79f1c4c3fe6",
+        "itemSprite": "images/teams/items/clear_amulet.png?v=e3aac958daa1"
+      },
+      {
+        "name": "Camerupt",
+        "item": "Assault Vest",
+        "level": 63,
+        "ability": "Sap Sipper",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Rock Slide",
+          "Liquidation",
+          "Heavy Slam",
+          "Jaw Lock"
+        ],
+        "trainer": "Inae",
+        "types": [
+          "Water",
+          "Rock"
+        ],
+        "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f",
+        "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
       }
     ],
     "casualBattleType": "Doubles",
     "hardBattleType": "Doubles",
     "trainerSprites": [
       "images/teams/trainers/rob.png?v=c67c3a9360bd"
+    ]
+  },
+  {
+    "id": "shelly",
+    "name": "Shelly",
+    "location": "Seafloor Cavern · Admin",
+    "role": "Team Aqua Admin",
+    "type": "Water",
+    "progressions": [
+      {
+        "id": "seafloor-cavern",
+        "label": "Seafloor Cavern",
+        "casual": {
+          "members": [
+            {
+              "name": "Luvdisc",
+              "item": null,
+              "level": 62,
+              "ability": "Swift Swim",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Speed Swap",
+                "Trump Card",
+                "Power Trip",
+                "Grudge"
+              ],
+              "trainer": "Shelly",
+              "types": [
+                "Water",
+                "Dark"
+              ],
+              "sprite": "images/teams/pokemon/luvdisc.png?v=03dd6f81fb75"
+            },
+            {
+              "name": "Mightyena",
+              "item": null,
+              "level": 62,
+              "ability": "Intimidate",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Thunder Fang",
+                "Take Down",
+                "Sucker Punch",
+                "Play Rough"
+              ],
+              "trainer": "Shelly",
+              "types": [
+                "Dark"
+              ],
+              "sprite": "images/teams/pokemon/mightyena.png?v=2a254a06a723"
+            }
+          ],
+          "battleType": "Singles"
+        },
+        "hard": {
+          "members": [
+            {
+              "name": "Luvdisc",
+              "item": null,
+              "level": 65,
+              "ability": "Swift Swim",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Scald",
+                "Moonblast",
+                "Ice Beam",
+                "Charm"
+              ],
+              "trainer": "Shelly",
+              "types": [
+                "Water",
+                "Dark"
+              ],
+              "sprite": "images/teams/pokemon/luvdisc.png?v=03dd6f81fb75"
+            },
+            {
+              "name": "Mightyena",
+              "item": null,
+              "level": 65,
+              "ability": "Intimidate",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Crunch",
+                "Sucker Punch",
+                "Play Rough",
+                "Taunt"
+              ],
+              "trainer": "Shelly",
+              "types": [
+                "Dark"
+              ],
+              "sprite": "images/teams/pokemon/mightyena.png?v=2a254a06a723"
+            }
+          ],
+          "battleType": "Singles"
+        }
+      }
+    ],
+    "casual": [
+      {
+        "name": "Luvdisc",
+        "item": null,
+        "level": 62,
+        "ability": "Swift Swim",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Speed Swap",
+          "Trump Card",
+          "Power Trip",
+          "Grudge"
+        ],
+        "trainer": "Shelly",
+        "types": [
+          "Water",
+          "Dark"
+        ],
+        "sprite": "images/teams/pokemon/luvdisc.png?v=03dd6f81fb75"
+      },
+      {
+        "name": "Mightyena",
+        "item": null,
+        "level": 62,
+        "ability": "Intimidate",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Thunder Fang",
+          "Take Down",
+          "Sucker Punch",
+          "Play Rough"
+        ],
+        "trainer": "Shelly",
+        "types": [
+          "Dark"
+        ],
+        "sprite": "images/teams/pokemon/mightyena.png?v=2a254a06a723"
+      }
+    ],
+    "hard": [
+      {
+        "name": "Luvdisc",
+        "item": null,
+        "level": 65,
+        "ability": "Swift Swim",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Scald",
+          "Moonblast",
+          "Ice Beam",
+          "Charm"
+        ],
+        "trainer": "Shelly",
+        "types": [
+          "Water",
+          "Dark"
+        ],
+        "sprite": "images/teams/pokemon/luvdisc.png?v=03dd6f81fb75"
+      },
+      {
+        "name": "Mightyena",
+        "item": null,
+        "level": 65,
+        "ability": "Intimidate",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Crunch",
+          "Sucker Punch",
+          "Play Rough",
+          "Taunt"
+        ],
+        "trainer": "Shelly",
+        "types": [
+          "Dark"
+        ],
+        "sprite": "images/teams/pokemon/mightyena.png?v=2a254a06a723"
+      }
+    ],
+    "casualBattleType": "Singles",
+    "hardBattleType": "Singles",
+    "trainerSprites": [
+      "images/teams/trainers/aqua_admin_f.png?v=3debdfd7b580"
     ]
   },
   {
@@ -1601,15 +2547,15 @@ window.TEAMS_DATA = [
             {
               "name": "Lapras",
               "item": null,
-              "level": 41,
+              "level": 46,
               "ability": "Water Absorb",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Confuse Ray",
-                "Water Pulse",
                 "Brine",
-                "Body Slam"
+                "Icicle Crash",
+                "Body Slam",
+                "Ice Beam"
               ],
               "trainer": "Inae",
               "types": [
@@ -1621,15 +2567,15 @@ window.TEAMS_DATA = [
             {
               "name": "Pelipper",
               "item": null,
-              "level": 41,
+              "level": 46,
               "ability": "Drizzle",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Spit Up",
-                "Swallow",
-                "Fling",
-                "Mist"
+                "Soak",
+                "Chilling Water",
+                "Roost",
+                "Rain Dance"
               ],
               "trainer": "Inae",
               "types": [
@@ -1641,15 +2587,15 @@ window.TEAMS_DATA = [
             {
               "name": "Slowking",
               "item": null,
-              "level": 41,
+              "level": 46,
               "ability": "Oblivious",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Nasty Plot",
-                "Slack Off",
-                "Psychic",
-                "Psych Up"
+                "Psych Up",
+                "Rain Dance",
+                "Psyshock",
+                "Future Sight"
               ],
               "trainer": "Inae",
               "types": [
@@ -1661,15 +2607,15 @@ window.TEAMS_DATA = [
             {
               "name": "Mantine",
               "item": null,
-              "level": 41,
+              "level": 46,
               "ability": "Swift Swim",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Headbutt",
-                "Air Slash",
-                "Aqua Ring",
-                "Bounce"
+                "Bounce",
+                "Tailwind",
+                "Take Down",
+                "Haze"
               ],
               "trainer": "Inae",
               "types": [
@@ -1681,22 +2627,22 @@ window.TEAMS_DATA = [
             {
               "name": "Camerupt",
               "item": null,
-              "level": 43,
+              "level": 47,
               "ability": "Solid Rock",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Liquidation",
-                "Flip Turn",
-                "Earthquake",
-                "Rain Dance"
+                "Rain Dance",
+                "Scald",
+                "Life Dew",
+                "Hydro Pump"
               ],
               "trainer": "Inae",
               "types": [
                 "Water",
                 "Rock"
               ],
-              "sprite": "images/teams/pokemon/camerupt.png?v=66310c4184d6"
+              "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f"
             }
           ],
           "battleType": "Doubles"
@@ -1706,7 +2652,7 @@ window.TEAMS_DATA = [
             {
               "name": "Pelipper",
               "item": "Damp Rock",
-              "level": 45,
+              "level": 47,
               "ability": "Drizzle",
               "ball": null,
               "shiny": false,
@@ -1727,7 +2673,7 @@ window.TEAMS_DATA = [
             {
               "name": "Lapras",
               "item": "Sitrus Berry",
-              "level": 45,
+              "level": 47,
               "ability": "Hydration",
               "ball": null,
               "shiny": false,
@@ -1748,7 +2694,7 @@ window.TEAMS_DATA = [
             {
               "name": "Crobat",
               "item": "Expert Belt",
-              "level": 45,
+              "level": 47,
               "ability": "Levitate",
               "ball": null,
               "shiny": false,
@@ -1769,7 +2715,7 @@ window.TEAMS_DATA = [
             {
               "name": "Slowking",
               "item": "Leftovers",
-              "level": 45,
+              "level": 47,
               "ability": "Regenerator",
               "ball": null,
               "shiny": false,
@@ -1790,7 +2736,7 @@ window.TEAMS_DATA = [
             {
               "name": "Kingdra",
               "item": "Lum Berry",
-              "level": 45,
+              "level": 47,
               "ability": "Swift Swim",
               "ball": null,
               "shiny": false,
@@ -1811,7 +2757,7 @@ window.TEAMS_DATA = [
             {
               "name": "Camerupt",
               "item": "Assault Vest",
-              "level": 45,
+              "level": 47,
               "ability": "Thick Fat",
               "ball": null,
               "shiny": false,
@@ -1826,7 +2772,7 @@ window.TEAMS_DATA = [
                 "Water",
                 "Rock"
               ],
-              "sprite": "images/teams/pokemon/camerupt.png?v=66310c4184d6",
+              "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f",
               "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
             }
           ],
@@ -1841,7 +2787,7 @@ window.TEAMS_DATA = [
             {
               "name": "Pelipper",
               "item": "Damp Rock",
-              "level": 60,
+              "level": 62,
               "ability": "Drizzle",
               "ball": null,
               "shiny": false,
@@ -1862,7 +2808,7 @@ window.TEAMS_DATA = [
             {
               "name": "Lapras",
               "item": "Sitrus Berry",
-              "level": 60,
+              "level": 62,
               "ability": "Water Absorb",
               "ball": null,
               "shiny": false,
@@ -1883,7 +2829,7 @@ window.TEAMS_DATA = [
             {
               "name": "Crobat",
               "item": "Assault Vest",
-              "level": 60,
+              "level": 62,
               "ability": "Levitate",
               "ball": null,
               "shiny": false,
@@ -1904,7 +2850,7 @@ window.TEAMS_DATA = [
             {
               "name": "Camerupt",
               "item": "Air Balloon",
-              "level": 60,
+              "level": 63,
               "ability": "Sap Sipper",
               "ball": null,
               "shiny": false,
@@ -1919,13 +2865,13 @@ window.TEAMS_DATA = [
                 "Water",
                 "Rock"
               ],
-              "sprite": "images/teams/pokemon/camerupt.png?v=66310c4184d6",
+              "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f",
               "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"
             },
             {
               "name": "Ludicolo",
               "item": "Expert Belt",
-              "level": 60,
+              "level": 63,
               "ability": "Swift Swim",
               "ball": null,
               "shiny": false,
@@ -1946,7 +2892,7 @@ window.TEAMS_DATA = [
             {
               "name": "Omastar",
               "item": "Power Herb",
-              "level": 60,
+              "level": 63,
               "ability": "Swift Swim",
               "ball": null,
               "shiny": false,
@@ -2050,7 +2996,7 @@ window.TEAMS_DATA = [
                 "Water",
                 "Rock"
               ],
-              "sprite": "images/teams/pokemon/camerupt.png?v=66310c4184d6",
+              "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f",
               "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"
             },
             {
@@ -2101,106 +3047,41 @@ window.TEAMS_DATA = [
       },
       {
         "id": "mossdeep",
-        "label": "Mossdeep City",
+        "label": "Mossdeep Space Center 2F",
         "casual": {
           "members": [
             {
-              "name": "Dachsbun",
+              "name": "Slowking",
               "item": null,
               "level": 60,
-              "ability": null,
+              "ability": "Oblivious",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Thunder Fang",
-                "Take Down",
-                "Sucker Punch",
-                "Play Rough"
-              ],
-              "trainer": "Inae",
-              "displayName": "Howlyena",
-              "types": [
-                "Dark"
-              ],
-              "sprite": "images/teams/pokemon/dachsbun.png?v=f28b7558a68c"
-            },
-            {
-              "name": "Swampert",
-              "item": null,
-              "level": 60,
-              "ability": "Rough Skin",
-              "ball": null,
-              "shiny": false,
-              "moves": [
-                "Endeavor",
-                "Spiky Shield",
-                "Knock Off",
-                "Earth Power"
+                "Future Sight",
+                "Heal Pulse",
+                "Hydro Pump",
+                "Psychic Noise"
               ],
               "trainer": "Inae",
               "types": [
-                "Dark",
-                "Ground"
+                "Water",
+                "Psychic"
               ],
-              "sprite": "images/teams/pokemon/swampert.png?v=3dc5f0593463"
-            },
-            {
-              "name": "Sharpedo",
-              "item": null,
-              "level": 60,
-              "ability": "Flame Body",
-              "ball": null,
-              "shiny": false,
-              "moves": [
-                "Heat Wave",
-                "Earth Power",
-                "Earthquake",
-                "Raging Fury"
-              ],
-              "trainer": "Inae",
-              "types": [
-                "Fire",
-                "Ground"
-              ],
-              "sprite": "images/teams/pokemon/sharpedo.png?v=41df7b5c1be2"
-            }
-          ],
-          "battleType": "Singles"
-        },
-        "hard": {
-          "members": [
-            {
-              "name": "Crobat",
-              "item": null,
-              "level": 63,
-              "ability": "Levitate",
-              "ball": null,
-              "shiny": false,
-              "moves": [
-                "Acrobatics",
-                "Tailwind",
-                "Iron Head",
-                "Cross Poison"
-              ],
-              "trainer": "Inae",
-              "types": [
-                "Poison",
-                "Steel"
-              ],
-              "sprite": "images/teams/pokemon/crobat.png?v=c6935688fa2f"
+              "sprite": "images/teams/pokemon/slowking.png?v=9d188ccbc9a9"
             },
             {
               "name": "Lapras",
               "item": null,
-              "level": 63,
+              "level": 60,
               "ability": "Water Absorb",
               "ball": null,
               "shiny": false,
               "moves": [
                 "Freeze-Dry",
                 "Hydro Pump",
-                "Perish Song",
-                "Blizzard"
+                "Snowscape",
+                "Perish Song"
               ],
               "trainer": "Inae",
               "types": [
@@ -2210,27 +3091,216 @@ window.TEAMS_DATA = [
               "sprite": "images/teams/pokemon/lapras.png?v=e79f1c4c3fe6"
             },
             {
-              "name": "Slowking",
+              "name": "Camerupt",
               "item": null,
-              "level": 63,
+              "level": 60,
+              "ability": "Solid Rock",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Earth Power",
+                "Stone Edge",
+                "Body Press",
+                "Fissure"
+              ],
+              "trainer": "Inae",
+              "types": [
+                "Water",
+                "Rock"
+              ],
+              "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f"
+            },
+            {
+              "name": "Slowbro",
+              "item": null,
+              "level": 60,
               "ability": "Oblivious",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Psyshock",
-                "Future Sight",
+                "Rain Dance",
                 "Heal Pulse",
-                "Hydro Pump"
+                "Hydro Pump",
+                "Body Press"
+              ],
+              "trainer": "Rob",
+              "types": [
+                "Water",
+                "Psychic"
+              ],
+              "sprite": "images/teams/pokemon/slowbro.png?v=109761e649fa"
+            },
+            {
+              "name": "Azumarill",
+              "item": null,
+              "level": 60,
+              "ability": "Thick Fat",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Misty Terrain",
+                "Superpower",
+                "Body Press",
+                "Liquidation"
+              ],
+              "trainer": "Rob",
+              "types": [
+                "Water",
+                "Fairy"
+              ],
+              "sprite": "images/teams/pokemon/azumarill.png?v=a6f3a5202b34"
+            },
+            {
+              "name": "Octillery",
+              "item": null,
+              "level": 60,
+              "ability": "Suction Cups",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Dragon Pulse",
+                "Hyper Beam",
+                "Gunk Shot",
+                "Snipe Shot"
+              ],
+              "trainer": "Rob",
+              "types": [
+                "Water"
+              ],
+              "sprite": "images/teams/pokemon/octillery.png?v=5b3f3e8b6c25"
+            }
+          ],
+          "battleType": "Doubles"
+        },
+        "hard": {
+          "members": [
+            {
+              "name": "Slowking",
+              "item": "Mental Herb",
+              "level": 63,
+              "ability": "Regenerator",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Heal Pulse",
+                "Scald",
+                "Safeguard",
+                "Teleport"
               ],
               "trainer": "Inae",
               "types": [
                 "Water",
                 "Psychic"
               ],
-              "sprite": "images/teams/pokemon/slowking.png?v=9d188ccbc9a9"
+              "sprite": "images/teams/pokemon/slowking.png?v=9d188ccbc9a9",
+              "itemSprite": "images/teams/items/mental_herb.png?v=5ec8cdd9006d"
+            },
+            {
+              "name": "Lapras",
+              "item": "Clear Amulet",
+              "level": 63,
+              "ability": "Water Absorb",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Freeze-Dry",
+                "Blizzard",
+                "Body Press",
+                "Surf"
+              ],
+              "trainer": "Inae",
+              "types": [
+                "Water",
+                "Ice"
+              ],
+              "sprite": "images/teams/pokemon/lapras.png?v=e79f1c4c3fe6",
+              "itemSprite": "images/teams/items/clear_amulet.png?v=e3aac958daa1"
+            },
+            {
+              "name": "Camerupt",
+              "item": "Assault Vest",
+              "level": 63,
+              "ability": "Sap Sipper",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Rock Slide",
+                "Liquidation",
+                "Heavy Slam",
+                "Jaw Lock"
+              ],
+              "trainer": "Inae",
+              "types": [
+                "Water",
+                "Rock"
+              ],
+              "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f",
+              "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
+            },
+            {
+              "name": "Slowbro",
+              "item": "Safety Goggles",
+              "level": 63,
+              "ability": "Regenerator",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Trick Room",
+                "Heal Pulse",
+                "Teleport",
+                "Scald"
+              ],
+              "trainer": "Rob",
+              "types": [
+                "Water",
+                "Psychic"
+              ],
+              "sprite": "images/teams/pokemon/slowbro.png?v=109761e649fa",
+              "itemSprite": "images/teams/items/safety_goggles.png?v=0940f86670f3"
+            },
+            {
+              "name": "Azumarill",
+              "item": "Sitrus Berry",
+              "level": 63,
+              "ability": "Huge Power",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Belly Drum",
+                "Aqua Jet",
+                "Liquidation",
+                "Play Rough"
+              ],
+              "trainer": "Rob",
+              "types": [
+                "Water",
+                "Fairy"
+              ],
+              "sprite": "images/teams/pokemon/azumarill.png?v=a6f3a5202b34",
+              "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+            },
+            {
+              "name": "Octillery",
+              "item": "Life Orb",
+              "level": 63,
+              "ability": "Mega Launcher",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Snipe Shot",
+                "Dark Pulse",
+                "Aura Sphere",
+                "Flash Cannon"
+              ],
+              "trainer": "Rob",
+              "types": [
+                "Water"
+              ],
+              "sprite": "images/teams/pokemon/octillery.png?v=5b3f3e8b6c25",
+              "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
             }
           ],
-          "battleType": "Singles"
+          "battleType": "Doubles"
         }
       },
       {
@@ -2241,13 +3311,13 @@ window.TEAMS_DATA = [
             {
               "name": "Gyarados",
               "item": null,
-              "level": 60,
+              "level": 64,
               "ability": "Intimidate",
               "ball": null,
               "shiny": false,
               "moves": [
+                "Hurricane",
                 "Thrash",
-                "Dragon Dance",
                 "Hyper Beam",
                 "Acrobatics"
               ],
@@ -2261,15 +3331,15 @@ window.TEAMS_DATA = [
             {
               "name": "Crobat",
               "item": null,
-              "level": 60,
+              "level": 64,
               "ability": "Levitate",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Bite",
-                "Haze",
-                "Venoshock",
-                "Confuse Ray"
+                "Roost",
+                "Confuse Ray",
+                "Poison Jab",
+                "Acrobatics"
               ],
               "trainer": "Inae",
               "types": [
@@ -2281,35 +3351,35 @@ window.TEAMS_DATA = [
             {
               "name": "Camerupt",
               "item": null,
-              "level": 60,
+              "level": 65,
               "ability": "Solid Rock",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Smack Down",
                 "Stone Edge",
+                "Body Press",
                 "Fissure",
-                "Rain Dance"
+                "Hyper Voice"
               ],
               "trainer": "Inae",
               "types": [
                 "Water",
                 "Rock"
               ],
-              "sprite": "images/teams/pokemon/camerupt.png?v=66310c4184d6"
+              "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f"
             },
             {
               "name": "Dachsbun",
               "item": null,
-              "level": 60,
-              "ability": null,
+              "level": 64,
+              "ability": "Intimidate",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Thunder Fang",
                 "Take Down",
                 "Sucker Punch",
-                "Play Rough"
+                "Play Rough",
+                "Super Fang"
               ],
               "trainer": "Magnus",
               "displayName": "Howlyena",
@@ -2321,15 +3391,15 @@ window.TEAMS_DATA = [
             {
               "name": "Swampert",
               "item": null,
-              "level": 60,
+              "level": 64,
               "ability": "Rough Skin",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Endeavor",
-                "Spiky Shield",
                 "Knock Off",
-                "Earth Power"
+                "Earth Power",
+                "Body Press",
+                "Earthquake"
               ],
               "trainer": "Magnus",
               "types": [
@@ -2341,22 +3411,22 @@ window.TEAMS_DATA = [
             {
               "name": "Camerupt",
               "item": null,
-              "level": 60,
+              "level": 65,
               "ability": "Solid Rock",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Smack Down",
                 "Stone Edge",
+                "Body Press",
                 "Fissure",
-                "Rain Dance"
+                "Hyper Voice"
               ],
               "trainer": "Magnus",
               "types": [
                 "Water",
                 "Rock"
               ],
-              "sprite": "images/teams/pokemon/camerupt.png?v=66310c4184d6"
+              "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f"
             }
           ],
           "battleType": "Doubles"
@@ -2366,7 +3436,7 @@ window.TEAMS_DATA = [
             {
               "name": "Gyarados",
               "item": "Wacan Berry",
-              "level": 60,
+              "level": 67,
               "ability": "Intimidate",
               "ball": null,
               "shiny": false,
@@ -2387,7 +3457,7 @@ window.TEAMS_DATA = [
             {
               "name": "Crobat",
               "item": "Sitrus Berry",
-              "level": 60,
+              "level": 67,
               "ability": "Levitate",
               "ball": null,
               "shiny": false,
@@ -2408,7 +3478,7 @@ window.TEAMS_DATA = [
             {
               "name": "Camerupt",
               "item": "Weakness Policy",
-              "level": 60,
+              "level": 67,
               "ability": "Sap Sipper",
               "ball": null,
               "shiny": false,
@@ -2423,13 +3493,13 @@ window.TEAMS_DATA = [
                 "Water",
                 "Rock"
               ],
-              "sprite": "images/teams/pokemon/camerupt.png?v=66310c4184d6",
+              "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f",
               "itemSprite": "images/teams/items/weakness_policy.png?v=e84279238c11"
             },
             {
               "name": "Dachsbun",
               "item": "Sitrus Berry",
-              "level": 60,
+              "level": 67,
               "ability": "Intimidate",
               "ball": null,
               "shiny": false,
@@ -2450,7 +3520,7 @@ window.TEAMS_DATA = [
             {
               "name": "Swampert",
               "item": "Rocky Helmet",
-              "level": 60,
+              "level": 67,
               "ability": "Rough Skin",
               "ball": null,
               "shiny": false,
@@ -2471,7 +3541,7 @@ window.TEAMS_DATA = [
             {
               "name": "Sharpedo",
               "item": "Focus Sash",
-              "level": 60,
+              "level": 67,
               "ability": "Solid Rock",
               "ball": null,
               "shiny": false,
@@ -2501,15 +3571,15 @@ window.TEAMS_DATA = [
             {
               "name": "Slowbro",
               "item": null,
-              "level": 60,
+              "level": 64,
               "ability": "Oblivious",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Future Sight",
-                "Rain Dance",
                 "Heal Pulse",
-                "Hydro Pump"
+                "Hydro Pump",
+                "Body Press",
+                "Iron Defense"
               ],
               "trainer": "Inae",
               "types": [
@@ -2521,15 +3591,15 @@ window.TEAMS_DATA = [
             {
               "name": "Omastar",
               "item": null,
-              "level": 60,
+              "level": 64,
               "ability": "Swift Swim",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Brine",
                 "Protect",
                 "Rock Blast",
-                "Surf"
+                "Surf",
+                "Shell Smash"
               ],
               "trainer": "Inae",
               "types": [
@@ -2541,15 +3611,15 @@ window.TEAMS_DATA = [
             {
               "name": "Steelix",
               "item": null,
-              "level": 60,
+              "level": 65,
               "ability": "Rock Head",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Iron Tail",
                 "Stone Edge",
                 "Double-Edge",
-                "Magnet Rise"
+                "Magnet Rise",
+                "Iron Head"
               ],
               "trainer": "Inae",
               "types": [
@@ -2561,15 +3631,15 @@ window.TEAMS_DATA = [
             {
               "name": "Tyranitar",
               "item": null,
-              "level": 60,
+              "level": 64,
               "ability": "Sand Stream",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Thrash",
+                "Jaw Lock",
                 "Sandstorm",
-                "Hyper Beam",
-                "Giga Impact"
+                "Stealth Rock",
+                "Stone Edge"
               ],
               "trainer": "Magnus",
               "types": [
@@ -2581,15 +3651,15 @@ window.TEAMS_DATA = [
             {
               "name": "Slugma",
               "item": null,
-              "level": 60,
+              "level": 64,
               "ability": "Poison Point",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Body Slam",
-                "Recover",
                 "Sludge Wave",
-                "Earth Power"
+                "Earth Power",
+                "Belch",
+                "Shore Up"
               ],
               "trainer": "Magnus",
               "types": [
@@ -2600,15 +3670,15 @@ window.TEAMS_DATA = [
             {
               "name": "Feraligatr",
               "item": null,
-              "level": 60,
+              "level": 65,
               "ability": "Blaze",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Flamethrower",
-                "Dragon Pulse",
                 "Inferno",
-                "Fire Blast"
+                "Fire Blast",
+                "Scale Shot",
+                "Scorching Sands"
               ],
               "trainer": "Magnus",
               "types": [
@@ -2625,7 +3695,7 @@ window.TEAMS_DATA = [
             {
               "name": "Slowking",
               "item": "Sitrus Berry",
-              "level": 60,
+              "level": 67,
               "ability": "Regenerator",
               "ball": null,
               "shiny": false,
@@ -2646,7 +3716,7 @@ window.TEAMS_DATA = [
             {
               "name": "Omastar",
               "item": "Rindo Berry",
-              "level": 60,
+              "level": 67,
               "ability": "Weak Armor",
               "ball": null,
               "shiny": false,
@@ -2667,7 +3737,7 @@ window.TEAMS_DATA = [
             {
               "name": "Kingdra",
               "item": "Weakness Policy",
-              "level": 60,
+              "level": 67,
               "ability": "Sturdy",
               "ball": null,
               "shiny": false,
@@ -2688,7 +3758,7 @@ window.TEAMS_DATA = [
             {
               "name": "Tyranitar",
               "item": "Rocky Helmet",
-              "level": 60,
+              "level": 67,
               "ability": "Sand Stream",
               "ball": null,
               "shiny": false,
@@ -2709,7 +3779,7 @@ window.TEAMS_DATA = [
             {
               "name": "Slugma",
               "item": "Eviolite",
-              "level": 60,
+              "level": 67,
               "ability": "Earth Eater",
               "ball": null,
               "shiny": false,
@@ -2729,7 +3799,7 @@ window.TEAMS_DATA = [
             {
               "name": "Feraligatr",
               "item": "Life Orb",
-              "level": 60,
+              "level": 67,
               "ability": "Sheer Force",
               "ball": null,
               "shiny": false,
@@ -2756,15 +3826,15 @@ window.TEAMS_DATA = [
       {
         "name": "Lapras",
         "item": null,
-        "level": 41,
+        "level": 46,
         "ability": "Water Absorb",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Confuse Ray",
-          "Water Pulse",
           "Brine",
-          "Body Slam"
+          "Icicle Crash",
+          "Body Slam",
+          "Ice Beam"
         ],
         "trainer": "Inae",
         "types": [
@@ -2776,15 +3846,15 @@ window.TEAMS_DATA = [
       {
         "name": "Pelipper",
         "item": null,
-        "level": 41,
+        "level": 46,
         "ability": "Drizzle",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Spit Up",
-          "Swallow",
-          "Fling",
-          "Mist"
+          "Soak",
+          "Chilling Water",
+          "Roost",
+          "Rain Dance"
         ],
         "trainer": "Inae",
         "types": [
@@ -2796,15 +3866,15 @@ window.TEAMS_DATA = [
       {
         "name": "Slowking",
         "item": null,
-        "level": 41,
+        "level": 46,
         "ability": "Oblivious",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Nasty Plot",
-          "Slack Off",
-          "Psychic",
-          "Psych Up"
+          "Psych Up",
+          "Rain Dance",
+          "Psyshock",
+          "Future Sight"
         ],
         "trainer": "Inae",
         "types": [
@@ -2816,15 +3886,15 @@ window.TEAMS_DATA = [
       {
         "name": "Mantine",
         "item": null,
-        "level": 41,
+        "level": 46,
         "ability": "Swift Swim",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Headbutt",
-          "Air Slash",
-          "Aqua Ring",
-          "Bounce"
+          "Bounce",
+          "Tailwind",
+          "Take Down",
+          "Haze"
         ],
         "trainer": "Inae",
         "types": [
@@ -2836,27 +3906,27 @@ window.TEAMS_DATA = [
       {
         "name": "Camerupt",
         "item": null,
-        "level": 43,
+        "level": 47,
         "ability": "Solid Rock",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Liquidation",
-          "Flip Turn",
-          "Earthquake",
-          "Rain Dance"
+          "Rain Dance",
+          "Scald",
+          "Life Dew",
+          "Hydro Pump"
         ],
         "trainer": "Inae",
         "types": [
           "Water",
           "Rock"
         ],
-        "sprite": "images/teams/pokemon/camerupt.png?v=66310c4184d6"
+        "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f"
       },
       {
         "name": "Pelipper",
         "item": "Damp Rock",
-        "level": 60,
+        "level": 62,
         "ability": "Drizzle",
         "ball": null,
         "shiny": false,
@@ -2877,7 +3947,7 @@ window.TEAMS_DATA = [
       {
         "name": "Lapras",
         "item": "Sitrus Berry",
-        "level": 60,
+        "level": 62,
         "ability": "Water Absorb",
         "ball": null,
         "shiny": false,
@@ -2898,7 +3968,7 @@ window.TEAMS_DATA = [
       {
         "name": "Crobat",
         "item": "Assault Vest",
-        "level": 60,
+        "level": 62,
         "ability": "Levitate",
         "ball": null,
         "shiny": false,
@@ -2919,7 +3989,7 @@ window.TEAMS_DATA = [
       {
         "name": "Camerupt",
         "item": "Air Balloon",
-        "level": 60,
+        "level": 63,
         "ability": "Sap Sipper",
         "ball": null,
         "shiny": false,
@@ -2934,13 +4004,13 @@ window.TEAMS_DATA = [
           "Water",
           "Rock"
         ],
-        "sprite": "images/teams/pokemon/camerupt.png?v=66310c4184d6",
+        "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f",
         "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"
       },
       {
         "name": "Ludicolo",
         "item": "Expert Belt",
-        "level": 60,
+        "level": 63,
         "ability": "Swift Swim",
         "ball": null,
         "shiny": false,
@@ -2961,7 +4031,7 @@ window.TEAMS_DATA = [
       {
         "name": "Omastar",
         "item": "Power Herb",
-        "level": 60,
+        "level": 63,
         "ability": "Swift Swim",
         "ball": null,
         "shiny": false,
@@ -2980,75 +4050,134 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/power_herb.png?v=13e123a37f8c"
       },
       {
-        "name": "Dachsbun",
+        "name": "Slowking",
         "item": null,
         "level": 60,
-        "ability": null,
+        "ability": "Oblivious",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Thunder Fang",
-          "Take Down",
-          "Sucker Punch",
-          "Play Rough"
-        ],
-        "trainer": "Inae",
-        "displayName": "Howlyena",
-        "types": [
-          "Dark"
-        ],
-        "sprite": "images/teams/pokemon/dachsbun.png?v=f28b7558a68c"
-      },
-      {
-        "name": "Swampert",
-        "item": null,
-        "level": 60,
-        "ability": "Rough Skin",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Endeavor",
-          "Spiky Shield",
-          "Knock Off",
-          "Earth Power"
+          "Future Sight",
+          "Heal Pulse",
+          "Hydro Pump",
+          "Psychic Noise"
         ],
         "trainer": "Inae",
         "types": [
-          "Dark",
-          "Ground"
+          "Water",
+          "Psychic"
         ],
-        "sprite": "images/teams/pokemon/swampert.png?v=3dc5f0593463"
+        "sprite": "images/teams/pokemon/slowking.png?v=9d188ccbc9a9"
       },
       {
-        "name": "Sharpedo",
+        "name": "Lapras",
         "item": null,
         "level": 60,
-        "ability": "Flame Body",
+        "ability": "Water Absorb",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Heat Wave",
+          "Freeze-Dry",
+          "Hydro Pump",
+          "Snowscape",
+          "Perish Song"
+        ],
+        "trainer": "Inae",
+        "types": [
+          "Water",
+          "Ice"
+        ],
+        "sprite": "images/teams/pokemon/lapras.png?v=e79f1c4c3fe6"
+      },
+      {
+        "name": "Camerupt",
+        "item": null,
+        "level": 60,
+        "ability": "Solid Rock",
+        "ball": null,
+        "shiny": false,
+        "moves": [
           "Earth Power",
-          "Earthquake",
-          "Raging Fury"
+          "Stone Edge",
+          "Body Press",
+          "Fissure"
         ],
         "trainer": "Inae",
         "types": [
-          "Fire",
-          "Ground"
+          "Water",
+          "Rock"
         ],
-        "sprite": "images/teams/pokemon/sharpedo.png?v=41df7b5c1be2"
+        "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f"
+      },
+      {
+        "name": "Slowbro",
+        "item": null,
+        "level": 60,
+        "ability": "Oblivious",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Rain Dance",
+          "Heal Pulse",
+          "Hydro Pump",
+          "Body Press"
+        ],
+        "trainer": "Rob",
+        "types": [
+          "Water",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/slowbro.png?v=109761e649fa"
+      },
+      {
+        "name": "Azumarill",
+        "item": null,
+        "level": 60,
+        "ability": "Thick Fat",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Misty Terrain",
+          "Superpower",
+          "Body Press",
+          "Liquidation"
+        ],
+        "trainer": "Rob",
+        "types": [
+          "Water",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/azumarill.png?v=a6f3a5202b34"
+      },
+      {
+        "name": "Octillery",
+        "item": null,
+        "level": 60,
+        "ability": "Suction Cups",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Dragon Pulse",
+          "Hyper Beam",
+          "Gunk Shot",
+          "Snipe Shot"
+        ],
+        "trainer": "Rob",
+        "types": [
+          "Water"
+        ],
+        "sprite": "images/teams/pokemon/octillery.png?v=5b3f3e8b6c25"
       },
       {
         "name": "Gyarados",
         "item": null,
-        "level": 60,
+        "level": 64,
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
         "moves": [
+          "Hurricane",
           "Thrash",
-          "Dragon Dance",
           "Hyper Beam",
           "Acrobatics"
         ],
@@ -3062,15 +4191,15 @@ window.TEAMS_DATA = [
       {
         "name": "Crobat",
         "item": null,
-        "level": 60,
+        "level": 64,
         "ability": "Levitate",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Bite",
-          "Haze",
-          "Venoshock",
-          "Confuse Ray"
+          "Roost",
+          "Confuse Ray",
+          "Poison Jab",
+          "Acrobatics"
         ],
         "trainer": "Inae",
         "types": [
@@ -3082,35 +4211,35 @@ window.TEAMS_DATA = [
       {
         "name": "Camerupt",
         "item": null,
-        "level": 60,
+        "level": 65,
         "ability": "Solid Rock",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Smack Down",
           "Stone Edge",
+          "Body Press",
           "Fissure",
-          "Rain Dance"
+          "Hyper Voice"
         ],
         "trainer": "Inae",
         "types": [
           "Water",
           "Rock"
         ],
-        "sprite": "images/teams/pokemon/camerupt.png?v=66310c4184d6"
+        "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f"
       },
       {
         "name": "Dachsbun",
         "item": null,
-        "level": 60,
-        "ability": null,
+        "level": 64,
+        "ability": "Intimidate",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Thunder Fang",
           "Take Down",
           "Sucker Punch",
-          "Play Rough"
+          "Play Rough",
+          "Super Fang"
         ],
         "trainer": "Magnus",
         "displayName": "Howlyena",
@@ -3122,15 +4251,15 @@ window.TEAMS_DATA = [
       {
         "name": "Swampert",
         "item": null,
-        "level": 60,
+        "level": 64,
         "ability": "Rough Skin",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Endeavor",
-          "Spiky Shield",
           "Knock Off",
-          "Earth Power"
+          "Earth Power",
+          "Body Press",
+          "Earthquake"
         ],
         "trainer": "Magnus",
         "types": [
@@ -3142,35 +4271,35 @@ window.TEAMS_DATA = [
       {
         "name": "Camerupt",
         "item": null,
-        "level": 60,
+        "level": 65,
         "ability": "Solid Rock",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Smack Down",
           "Stone Edge",
+          "Body Press",
           "Fissure",
-          "Rain Dance"
+          "Hyper Voice"
         ],
         "trainer": "Magnus",
         "types": [
           "Water",
           "Rock"
         ],
-        "sprite": "images/teams/pokemon/camerupt.png?v=66310c4184d6"
+        "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f"
       },
       {
         "name": "Slowbro",
         "item": null,
-        "level": 60,
+        "level": 64,
         "ability": "Oblivious",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Future Sight",
-          "Rain Dance",
           "Heal Pulse",
-          "Hydro Pump"
+          "Hydro Pump",
+          "Body Press",
+          "Iron Defense"
         ],
         "trainer": "Inae",
         "types": [
@@ -3182,15 +4311,15 @@ window.TEAMS_DATA = [
       {
         "name": "Omastar",
         "item": null,
-        "level": 60,
+        "level": 64,
         "ability": "Swift Swim",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Brine",
           "Protect",
           "Rock Blast",
-          "Surf"
+          "Surf",
+          "Shell Smash"
         ],
         "trainer": "Inae",
         "types": [
@@ -3202,15 +4331,15 @@ window.TEAMS_DATA = [
       {
         "name": "Steelix",
         "item": null,
-        "level": 60,
+        "level": 65,
         "ability": "Rock Head",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Iron Tail",
           "Stone Edge",
           "Double-Edge",
-          "Magnet Rise"
+          "Magnet Rise",
+          "Iron Head"
         ],
         "trainer": "Inae",
         "types": [
@@ -3222,15 +4351,15 @@ window.TEAMS_DATA = [
       {
         "name": "Tyranitar",
         "item": null,
-        "level": 60,
+        "level": 64,
         "ability": "Sand Stream",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Thrash",
+          "Jaw Lock",
           "Sandstorm",
-          "Hyper Beam",
-          "Giga Impact"
+          "Stealth Rock",
+          "Stone Edge"
         ],
         "trainer": "Magnus",
         "types": [
@@ -3242,15 +4371,15 @@ window.TEAMS_DATA = [
       {
         "name": "Slugma",
         "item": null,
-        "level": 60,
+        "level": 64,
         "ability": "Poison Point",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Body Slam",
-          "Recover",
           "Sludge Wave",
-          "Earth Power"
+          "Earth Power",
+          "Belch",
+          "Shore Up"
         ],
         "trainer": "Magnus",
         "types": [
@@ -3261,15 +4390,15 @@ window.TEAMS_DATA = [
       {
         "name": "Feraligatr",
         "item": null,
-        "level": 60,
+        "level": 65,
         "ability": "Blaze",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Flamethrower",
-          "Dragon Pulse",
           "Inferno",
-          "Fire Blast"
+          "Fire Blast",
+          "Scale Shot",
+          "Scorching Sands"
         ],
         "trainer": "Magnus",
         "types": [
@@ -3283,7 +4412,7 @@ window.TEAMS_DATA = [
       {
         "name": "Pelipper",
         "item": "Damp Rock",
-        "level": 45,
+        "level": 47,
         "ability": "Drizzle",
         "ball": null,
         "shiny": false,
@@ -3304,7 +4433,7 @@ window.TEAMS_DATA = [
       {
         "name": "Lapras",
         "item": "Sitrus Berry",
-        "level": 45,
+        "level": 47,
         "ability": "Hydration",
         "ball": null,
         "shiny": false,
@@ -3325,7 +4454,7 @@ window.TEAMS_DATA = [
       {
         "name": "Crobat",
         "item": "Expert Belt",
-        "level": 45,
+        "level": 47,
         "ability": "Levitate",
         "ball": null,
         "shiny": false,
@@ -3346,7 +4475,7 @@ window.TEAMS_DATA = [
       {
         "name": "Slowking",
         "item": "Leftovers",
-        "level": 45,
+        "level": 47,
         "ability": "Regenerator",
         "ball": null,
         "shiny": false,
@@ -3367,7 +4496,7 @@ window.TEAMS_DATA = [
       {
         "name": "Kingdra",
         "item": "Lum Berry",
-        "level": 45,
+        "level": 47,
         "ability": "Swift Swim",
         "ball": null,
         "shiny": false,
@@ -3388,7 +4517,7 @@ window.TEAMS_DATA = [
       {
         "name": "Camerupt",
         "item": "Assault Vest",
-        "level": 45,
+        "level": 47,
         "ability": "Thick Fat",
         "ball": null,
         "shiny": false,
@@ -3403,7 +4532,7 @@ window.TEAMS_DATA = [
           "Water",
           "Rock"
         ],
-        "sprite": "images/teams/pokemon/camerupt.png?v=66310c4184d6",
+        "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f",
         "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
       },
       {
@@ -3487,7 +4616,7 @@ window.TEAMS_DATA = [
           "Water",
           "Rock"
         ],
-        "sprite": "images/teams/pokemon/camerupt.png?v=66310c4184d6",
+        "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f",
         "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"
       },
       {
@@ -3533,69 +4662,134 @@ window.TEAMS_DATA = [
         "itemSprite": "images/teams/items/power_herb.png?v=13e123a37f8c"
       },
       {
-        "name": "Crobat",
-        "item": null,
-        "level": 63,
-        "ability": "Levitate",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Acrobatics",
-          "Tailwind",
-          "Iron Head",
-          "Cross Poison"
-        ],
-        "trainer": "Inae",
-        "types": [
-          "Poison",
-          "Steel"
-        ],
-        "sprite": "images/teams/pokemon/crobat.png?v=c6935688fa2f"
-      },
-      {
-        "name": "Lapras",
-        "item": null,
-        "level": 63,
-        "ability": "Water Absorb",
-        "ball": null,
-        "shiny": false,
-        "moves": [
-          "Freeze-Dry",
-          "Hydro Pump",
-          "Perish Song",
-          "Blizzard"
-        ],
-        "trainer": "Inae",
-        "types": [
-          "Water",
-          "Ice"
-        ],
-        "sprite": "images/teams/pokemon/lapras.png?v=e79f1c4c3fe6"
-      },
-      {
         "name": "Slowking",
-        "item": null,
+        "item": "Mental Herb",
         "level": 63,
-        "ability": "Oblivious",
+        "ability": "Regenerator",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Psyshock",
-          "Future Sight",
           "Heal Pulse",
-          "Hydro Pump"
+          "Scald",
+          "Safeguard",
+          "Teleport"
         ],
         "trainer": "Inae",
         "types": [
           "Water",
           "Psychic"
         ],
-        "sprite": "images/teams/pokemon/slowking.png?v=9d188ccbc9a9"
+        "sprite": "images/teams/pokemon/slowking.png?v=9d188ccbc9a9",
+        "itemSprite": "images/teams/items/mental_herb.png?v=5ec8cdd9006d"
+      },
+      {
+        "name": "Lapras",
+        "item": "Clear Amulet",
+        "level": 63,
+        "ability": "Water Absorb",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Freeze-Dry",
+          "Blizzard",
+          "Body Press",
+          "Surf"
+        ],
+        "trainer": "Inae",
+        "types": [
+          "Water",
+          "Ice"
+        ],
+        "sprite": "images/teams/pokemon/lapras.png?v=e79f1c4c3fe6",
+        "itemSprite": "images/teams/items/clear_amulet.png?v=e3aac958daa1"
+      },
+      {
+        "name": "Camerupt",
+        "item": "Assault Vest",
+        "level": 63,
+        "ability": "Sap Sipper",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Rock Slide",
+          "Liquidation",
+          "Heavy Slam",
+          "Jaw Lock"
+        ],
+        "trainer": "Inae",
+        "types": [
+          "Water",
+          "Rock"
+        ],
+        "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f",
+        "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
+      },
+      {
+        "name": "Slowbro",
+        "item": "Safety Goggles",
+        "level": 63,
+        "ability": "Regenerator",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Trick Room",
+          "Heal Pulse",
+          "Teleport",
+          "Scald"
+        ],
+        "trainer": "Rob",
+        "types": [
+          "Water",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/slowbro.png?v=109761e649fa",
+        "itemSprite": "images/teams/items/safety_goggles.png?v=0940f86670f3"
+      },
+      {
+        "name": "Azumarill",
+        "item": "Sitrus Berry",
+        "level": 63,
+        "ability": "Huge Power",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Belly Drum",
+          "Aqua Jet",
+          "Liquidation",
+          "Play Rough"
+        ],
+        "trainer": "Rob",
+        "types": [
+          "Water",
+          "Fairy"
+        ],
+        "sprite": "images/teams/pokemon/azumarill.png?v=a6f3a5202b34",
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+      },
+      {
+        "name": "Octillery",
+        "item": "Life Orb",
+        "level": 63,
+        "ability": "Mega Launcher",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Snipe Shot",
+          "Dark Pulse",
+          "Aura Sphere",
+          "Flash Cannon"
+        ],
+        "trainer": "Rob",
+        "types": [
+          "Water"
+        ],
+        "sprite": "images/teams/pokemon/octillery.png?v=5b3f3e8b6c25",
+        "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
       },
       {
         "name": "Gyarados",
         "item": "Wacan Berry",
-        "level": 60,
+        "level": 67,
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
@@ -3616,7 +4810,7 @@ window.TEAMS_DATA = [
       {
         "name": "Crobat",
         "item": "Sitrus Berry",
-        "level": 60,
+        "level": 67,
         "ability": "Levitate",
         "ball": null,
         "shiny": false,
@@ -3637,7 +4831,7 @@ window.TEAMS_DATA = [
       {
         "name": "Camerupt",
         "item": "Weakness Policy",
-        "level": 60,
+        "level": 67,
         "ability": "Sap Sipper",
         "ball": null,
         "shiny": false,
@@ -3652,13 +4846,13 @@ window.TEAMS_DATA = [
           "Water",
           "Rock"
         ],
-        "sprite": "images/teams/pokemon/camerupt.png?v=66310c4184d6",
+        "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f",
         "itemSprite": "images/teams/items/weakness_policy.png?v=e84279238c11"
       },
       {
         "name": "Dachsbun",
         "item": "Sitrus Berry",
-        "level": 60,
+        "level": 67,
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
@@ -3679,7 +4873,7 @@ window.TEAMS_DATA = [
       {
         "name": "Swampert",
         "item": "Rocky Helmet",
-        "level": 60,
+        "level": 67,
         "ability": "Rough Skin",
         "ball": null,
         "shiny": false,
@@ -3700,7 +4894,7 @@ window.TEAMS_DATA = [
       {
         "name": "Sharpedo",
         "item": "Focus Sash",
-        "level": 60,
+        "level": 67,
         "ability": "Solid Rock",
         "ball": null,
         "shiny": false,
@@ -3721,7 +4915,7 @@ window.TEAMS_DATA = [
       {
         "name": "Slowking",
         "item": "Sitrus Berry",
-        "level": 60,
+        "level": 67,
         "ability": "Regenerator",
         "ball": null,
         "shiny": false,
@@ -3742,7 +4936,7 @@ window.TEAMS_DATA = [
       {
         "name": "Omastar",
         "item": "Rindo Berry",
-        "level": 60,
+        "level": 67,
         "ability": "Weak Armor",
         "ball": null,
         "shiny": false,
@@ -3763,7 +4957,7 @@ window.TEAMS_DATA = [
       {
         "name": "Kingdra",
         "item": "Weakness Policy",
-        "level": 60,
+        "level": 67,
         "ability": "Sturdy",
         "ball": null,
         "shiny": false,
@@ -3784,7 +4978,7 @@ window.TEAMS_DATA = [
       {
         "name": "Tyranitar",
         "item": "Rocky Helmet",
-        "level": 60,
+        "level": 67,
         "ability": "Sand Stream",
         "ball": null,
         "shiny": false,
@@ -3805,7 +4999,7 @@ window.TEAMS_DATA = [
       {
         "name": "Slugma",
         "item": "Eviolite",
-        "level": 60,
+        "level": 67,
         "ability": "Earth Eater",
         "ball": null,
         "shiny": false,
@@ -3825,7 +5019,7 @@ window.TEAMS_DATA = [
       {
         "name": "Feraligatr",
         "item": "Life Orb",
-        "level": 60,
+        "level": 67,
         "ability": "Sheer Force",
         "ball": null,
         "shiny": false,

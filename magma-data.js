@@ -15,12 +15,12 @@ window.TEAMS_DATA = [
             {
               "name": "Growlithe",
               "item": null,
-              "level": 30,
+              "level": 33,
               "ability": "Intimidate",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Helping Hand",
+                "Flame Charge",
                 "Agility",
                 "Fire Fang",
                 "Retaliate"
@@ -34,21 +34,21 @@ window.TEAMS_DATA = [
             {
               "name": "Nidorino",
               "item": null,
-              "level": 30,
+              "level": 34,
               "ability": "Poison Point",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Fury Attack",
                 "Toxic Spikes",
-                "Poison Fang",
-                "Double Kick"
+                "Bulldoze",
+                "Helping Hand",
+                "Sludge"
               ],
               "trainer": "Trevor",
               "types": [
                 "Poison"
               ],
-              "sprite": "images/teams/pokemon/nidorino.png?v=8614f6c2ea87"
+              "sprite": "images/teams/pokemon/nidorino.png?v=c13051eb7e8d"
             }
           ],
           "battleType": "Doubles"
@@ -58,7 +58,7 @@ window.TEAMS_DATA = [
             {
               "name": "Arcanine",
               "item": "Salac Berry",
-              "level": 30,
+              "level": 36,
               "ability": "Intimidate",
               "ball": null,
               "shiny": false,
@@ -78,7 +78,7 @@ window.TEAMS_DATA = [
             {
               "name": "Nidoking",
               "item": "Charcoal",
-              "level": 30,
+              "level": 36,
               "ability": "Poison Point",
               "ball": null,
               "shiny": false,
@@ -200,12 +200,12 @@ window.TEAMS_DATA = [
       {
         "name": "Growlithe",
         "item": null,
-        "level": 30,
+        "level": 33,
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Helping Hand",
+          "Flame Charge",
           "Agility",
           "Fire Fang",
           "Retaliate"
@@ -219,21 +219,21 @@ window.TEAMS_DATA = [
       {
         "name": "Nidorino",
         "item": null,
-        "level": 30,
+        "level": 34,
         "ability": "Poison Point",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Fury Attack",
           "Toxic Spikes",
-          "Poison Fang",
-          "Double Kick"
+          "Bulldoze",
+          "Helping Hand",
+          "Sludge"
         ],
         "trainer": "Trevor",
         "types": [
           "Poison"
         ],
-        "sprite": "images/teams/pokemon/nidorino.png?v=8614f6c2ea87"
+        "sprite": "images/teams/pokemon/nidorino.png?v=c13051eb7e8d"
       },
       {
         "name": "Arcanine",
@@ -280,7 +280,7 @@ window.TEAMS_DATA = [
       {
         "name": "Arcanine",
         "item": "Salac Berry",
-        "level": 30,
+        "level": 36,
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
@@ -300,7 +300,7 @@ window.TEAMS_DATA = [
       {
         "name": "Nidoking",
         "item": "Charcoal",
-        "level": 30,
+        "level": 36,
         "ability": "Poison Point",
         "ball": null,
         "shiny": false,
@@ -381,15 +381,15 @@ window.TEAMS_DATA = [
             {
               "name": "Vulpix",
               "item": null,
-              "level": 30,
+              "level": 33,
               "ability": "Flash Fire",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Confuse Ray",
-                "Will-O-Wisp",
                 "Extrasensory",
-                "Moonlight"
+                "Draining Kiss",
+                "Moonlight",
+                "Flamethrower"
               ],
               "trainer": "Asuka",
               "types": [
@@ -401,15 +401,15 @@ window.TEAMS_DATA = [
             {
               "name": "Nidorina",
               "item": null,
-              "level": 30,
+              "level": 34,
               "ability": "Poison Point",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Fury Swipes",
                 "Toxic Spikes",
-                "Poison Fang",
-                "Double Kick"
+                "Bulldoze",
+                "Helping Hand",
+                "Sludge"
               ],
               "trainer": "Asuka",
               "types": [
@@ -425,7 +425,7 @@ window.TEAMS_DATA = [
             {
               "name": "Ninetales",
               "item": "Sitrus Berry",
-              "level": 30,
+              "level": 36,
               "ability": "Drought",
               "ball": null,
               "shiny": false,
@@ -446,7 +446,7 @@ window.TEAMS_DATA = [
             {
               "name": "Nidoqueen",
               "item": "Chesto Berry",
-              "level": 30,
+              "level": 36,
               "ability": "Poison Point",
               "ball": null,
               "shiny": false,
@@ -461,7 +461,7 @@ window.TEAMS_DATA = [
                 "Poison",
                 "Ground"
               ],
-              "sprite": "images/teams/pokemon/nidoqueen.png?v=a736b4fd66a0",
+              "sprite": "images/teams/pokemon/nidoqueen.png?v=2e4a080fb58c",
               "itemSprite": "images/teams/items/chesto_berry.png?v=25e40105ac2e"
             }
           ],
@@ -511,7 +511,7 @@ window.TEAMS_DATA = [
                 "Poison",
                 "Ground"
               ],
-              "sprite": "images/teams/pokemon/nidoqueen.png?v=a736b4fd66a0",
+              "sprite": "images/teams/pokemon/nidoqueen.png?v=2e4a080fb58c",
               "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
             }
           ],
@@ -558,7 +558,7 @@ window.TEAMS_DATA = [
                 "Poison",
                 "Ground"
               ],
-              "sprite": "images/teams/pokemon/nidoqueen.png?v=a736b4fd66a0",
+              "sprite": "images/teams/pokemon/nidoqueen.png?v=2e4a080fb58c",
               "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
             }
           ],
@@ -570,15 +570,15 @@ window.TEAMS_DATA = [
       {
         "name": "Vulpix",
         "item": null,
-        "level": 30,
+        "level": 33,
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Confuse Ray",
-          "Will-O-Wisp",
           "Extrasensory",
-          "Moonlight"
+          "Draining Kiss",
+          "Moonlight",
+          "Flamethrower"
         ],
         "trainer": "Asuka",
         "types": [
@@ -590,15 +590,15 @@ window.TEAMS_DATA = [
       {
         "name": "Nidorina",
         "item": null,
-        "level": 30,
+        "level": 34,
         "ability": "Poison Point",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Fury Swipes",
           "Toxic Spikes",
-          "Poison Fang",
-          "Double Kick"
+          "Bulldoze",
+          "Helping Hand",
+          "Sludge"
         ],
         "trainer": "Asuka",
         "types": [
@@ -644,7 +644,7 @@ window.TEAMS_DATA = [
           "Poison",
           "Ground"
         ],
-        "sprite": "images/teams/pokemon/nidoqueen.png?v=a736b4fd66a0",
+        "sprite": "images/teams/pokemon/nidoqueen.png?v=2e4a080fb58c",
         "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       }
     ],
@@ -652,7 +652,7 @@ window.TEAMS_DATA = [
       {
         "name": "Ninetales",
         "item": "Sitrus Berry",
-        "level": 30,
+        "level": 36,
         "ability": "Drought",
         "ball": null,
         "shiny": false,
@@ -673,7 +673,7 @@ window.TEAMS_DATA = [
       {
         "name": "Nidoqueen",
         "item": "Chesto Berry",
-        "level": 30,
+        "level": 36,
         "ability": "Poison Point",
         "ball": null,
         "shiny": false,
@@ -688,7 +688,7 @@ window.TEAMS_DATA = [
           "Poison",
           "Ground"
         ],
-        "sprite": "images/teams/pokemon/nidoqueen.png?v=a736b4fd66a0",
+        "sprite": "images/teams/pokemon/nidoqueen.png?v=2e4a080fb58c",
         "itemSprite": "images/teams/items/chesto_berry.png?v=25e40105ac2e"
       },
       {
@@ -730,7 +730,7 @@ window.TEAMS_DATA = [
           "Poison",
           "Ground"
         ],
-        "sprite": "images/teams/pokemon/nidoqueen.png?v=a736b4fd66a0",
+        "sprite": "images/teams/pokemon/nidoqueen.png?v=2e4a080fb58c",
         "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       }
     ],
@@ -811,7 +811,7 @@ window.TEAMS_DATA = [
                 "Fire",
                 "Fighting"
               ],
-              "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e",
+              "sprite": "images/teams/pokemon/granbull.png?v=dc601af7ff95",
               "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
             },
             {
@@ -831,7 +831,7 @@ window.TEAMS_DATA = [
               "types": [
                 "Fire"
               ],
-              "sprite": "images/teams/pokemon/magmar.png?v=d8d0bd845880",
+              "sprite": "images/teams/pokemon/magmar.png?v=ec450bd746b2",
               "itemSprite": "images/teams/items/eviolite.png?v=000a3192429c"
             }
           ],
@@ -899,7 +899,7 @@ window.TEAMS_DATA = [
                 "Fire",
                 "Fighting"
               ],
-              "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e",
+              "sprite": "images/teams/pokemon/granbull.png?v=dc601af7ff95",
               "itemSprite": "images/teams/items/passho_berry.png?v=2b9fc5ee9e14"
             },
             {
@@ -919,7 +919,7 @@ window.TEAMS_DATA = [
               "types": [
                 "Fire"
               ],
-              "sprite": "images/teams/pokemon/magmar.png?v=d8d0bd845880",
+              "sprite": "images/teams/pokemon/magmar.png?v=ec450bd746b2",
               "itemSprite": "images/teams/items/eviolite.png?v=000a3192429c"
             }
           ],
@@ -934,7 +934,7 @@ window.TEAMS_DATA = [
             {
               "name": "Houndoom",
               "item": "Weakness Policy",
-              "level": 53,
+              "level": 54,
               "ability": "Unnerve",
               "ball": null,
               "shiny": false,
@@ -955,7 +955,7 @@ window.TEAMS_DATA = [
             {
               "name": "Absol",
               "item": "Sitrus Berry",
-              "level": 53,
+              "level": 54,
               "ability": "Pressure",
               "ball": null,
               "shiny": false,
@@ -975,7 +975,7 @@ window.TEAMS_DATA = [
             {
               "name": "Granbull",
               "item": "Passho Berry",
-              "level": 53,
+              "level": 55,
               "ability": "Intimidate",
               "ball": null,
               "shiny": false,
@@ -990,13 +990,13 @@ window.TEAMS_DATA = [
                 "Fire",
                 "Fighting"
               ],
-              "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e",
+              "sprite": "images/teams/pokemon/granbull.png?v=dc601af7ff95",
               "itemSprite": "images/teams/items/passho_berry.png?v=2b9fc5ee9e14"
             },
             {
               "name": "Magmortar",
               "item": "Focus Sash",
-              "level": 53,
+              "level": 55,
               "ability": "Flame Body",
               "ball": null,
               "shiny": false,
@@ -1010,7 +1010,7 @@ window.TEAMS_DATA = [
               "types": [
                 "Fire"
               ],
-              "sprite": "images/teams/pokemon/magmortar.png?v=3860a79a2f37",
+              "sprite": "images/teams/pokemon/magmortar.png?v=a9ad19090e80",
               "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
             }
           ],
@@ -1077,7 +1077,7 @@ window.TEAMS_DATA = [
                 "Fire",
                 "Fighting"
               ],
-              "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e",
+              "sprite": "images/teams/pokemon/granbull.png?v=dc601af7ff95",
               "itemSprite": "images/teams/items/passho_berry.png?v=2b9fc5ee9e14"
             },
             {
@@ -1097,7 +1097,7 @@ window.TEAMS_DATA = [
               "types": [
                 "Fire"
               ],
-              "sprite": "images/teams/pokemon/magmortar.png?v=3860a79a2f37",
+              "sprite": "images/teams/pokemon/magmortar.png?v=a9ad19090e80",
               "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
             }
           ],
@@ -1165,7 +1165,7 @@ window.TEAMS_DATA = [
           "Fire",
           "Fighting"
         ],
-        "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e",
+        "sprite": "images/teams/pokemon/granbull.png?v=dc601af7ff95",
         "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       },
       {
@@ -1185,13 +1185,13 @@ window.TEAMS_DATA = [
         "types": [
           "Fire"
         ],
-        "sprite": "images/teams/pokemon/magmar.png?v=d8d0bd845880",
+        "sprite": "images/teams/pokemon/magmar.png?v=ec450bd746b2",
         "itemSprite": "images/teams/items/eviolite.png?v=000a3192429c"
       },
       {
         "name": "Houndoom",
         "item": "Weakness Policy",
-        "level": 53,
+        "level": 54,
         "ability": "Unnerve",
         "ball": null,
         "shiny": false,
@@ -1212,7 +1212,7 @@ window.TEAMS_DATA = [
       {
         "name": "Absol",
         "item": "Sitrus Berry",
-        "level": 53,
+        "level": 54,
         "ability": "Pressure",
         "ball": null,
         "shiny": false,
@@ -1232,7 +1232,7 @@ window.TEAMS_DATA = [
       {
         "name": "Granbull",
         "item": "Passho Berry",
-        "level": 53,
+        "level": 55,
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
@@ -1247,13 +1247,13 @@ window.TEAMS_DATA = [
           "Fire",
           "Fighting"
         ],
-        "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e",
+        "sprite": "images/teams/pokemon/granbull.png?v=dc601af7ff95",
         "itemSprite": "images/teams/items/passho_berry.png?v=2b9fc5ee9e14"
       },
       {
         "name": "Magmortar",
         "item": "Focus Sash",
-        "level": 53,
+        "level": 55,
         "ability": "Flame Body",
         "ball": null,
         "shiny": false,
@@ -1267,7 +1267,7 @@ window.TEAMS_DATA = [
         "types": [
           "Fire"
         ],
-        "sprite": "images/teams/pokemon/magmortar.png?v=3860a79a2f37",
+        "sprite": "images/teams/pokemon/magmortar.png?v=a9ad19090e80",
         "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
       }
     ],
@@ -1332,7 +1332,7 @@ window.TEAMS_DATA = [
           "Fire",
           "Fighting"
         ],
-        "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e",
+        "sprite": "images/teams/pokemon/granbull.png?v=dc601af7ff95",
         "itemSprite": "images/teams/items/passho_berry.png?v=2b9fc5ee9e14"
       },
       {
@@ -1352,7 +1352,7 @@ window.TEAMS_DATA = [
         "types": [
           "Fire"
         ],
-        "sprite": "images/teams/pokemon/magmar.png?v=d8d0bd845880",
+        "sprite": "images/teams/pokemon/magmar.png?v=ec450bd746b2",
         "itemSprite": "images/teams/items/eviolite.png?v=000a3192429c"
       },
       {
@@ -1414,7 +1414,7 @@ window.TEAMS_DATA = [
           "Fire",
           "Fighting"
         ],
-        "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e",
+        "sprite": "images/teams/pokemon/granbull.png?v=dc601af7ff95",
         "itemSprite": "images/teams/items/passho_berry.png?v=2b9fc5ee9e14"
       },
       {
@@ -1434,7 +1434,7 @@ window.TEAMS_DATA = [
         "types": [
           "Fire"
         ],
-        "sprite": "images/teams/pokemon/magmortar.png?v=3860a79a2f37",
+        "sprite": "images/teams/pokemon/magmortar.png?v=a9ad19090e80",
         "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
       }
     ],
@@ -1464,9 +1464,9 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Acid Armor",
-                "Snarl",
                 "Rock Slide",
+                "Rock Blast",
+                "Haze",
                 "Venoshock"
               ],
               "trainer": "Magnus",
@@ -1502,10 +1502,10 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
+                "Stomping Tantrum",
                 "Screech",
-                "Smack Down",
                 "Crunch",
-                "Earthquake"
+                "Roar"
               ],
               "trainer": "Magnus",
               "types": [
@@ -1531,7 +1531,7 @@ window.TEAMS_DATA = [
               "types": [
                 "Fire"
               ],
-              "sprite": "images/teams/pokemon/rapidash.png?v=33eb16e716b3"
+              "sprite": "images/teams/pokemon/rapidash.png?v=33b041780eb7"
             },
             {
               "name": "Donphan",
@@ -1541,10 +1541,10 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Assurance",
-                "Knock Off",
-                "Slam",
-                "Stomping Tantrum"
+                "Stomping Tantrum",
+                "Thunder Fang",
+                "Charm",
+                "Rock Slide"
               ],
               "trainer": "Magnus",
               "types": [
@@ -1560,8 +1560,8 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Flame Wheel",
-                "Swagger",
+                "Dig",
+                "Screech",
                 "Bulldoze",
                 "Crunch"
               ],
@@ -1615,7 +1615,7 @@ window.TEAMS_DATA = [
               "types": [
                 "Fire"
               ],
-              "sprite": "images/teams/pokemon/rapidash.png?v=33eb16e716b3",
+              "sprite": "images/teams/pokemon/rapidash.png?v=33b041780eb7",
               "itemSprite": "images/teams/items/expert_belt.png?v=3ccf6a09b9dc"
             },
             {
@@ -1713,7 +1713,7 @@ window.TEAMS_DATA = [
             {
               "name": "Mightyena",
               "item": null,
-              "level": 53,
+              "level": 54,
               "ability": "Intimidate",
               "ball": null,
               "shiny": false,
@@ -1737,9 +1737,9 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Iron Head",
-                "Venoshock",
+                "Anchor Shot",
                 "Iron Tail",
+                "Roost",
                 "Confuse Ray"
               ],
               "trainer": "Magnus",
@@ -1757,9 +1757,9 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
+                "Flare Blitz",
                 "Jaw Lock",
-                "Heat Wave",
-                "Earth Power",
+                "Hyper Fang",
                 "Earthquake"
               ],
               "trainer": "Magnus",
@@ -1777,7 +1777,7 @@ window.TEAMS_DATA = [
             {
               "name": "Swampert",
               "item": "Rocky Helmet",
-              "level": 50,
+              "level": 57,
               "ability": "Rough Skin",
               "ball": null,
               "shiny": false,
@@ -1798,7 +1798,7 @@ window.TEAMS_DATA = [
             {
               "name": "Tyranitar",
               "item": "Assault Vest",
-              "level": 50,
+              "level": 57,
               "ability": "Sand Stream",
               "ball": null,
               "shiny": false,
@@ -1819,7 +1819,7 @@ window.TEAMS_DATA = [
             {
               "name": "Arcanine",
               "item": "Leftovers",
-              "level": 50,
+              "level": 57,
               "ability": "Intimidate",
               "ball": null,
               "shiny": false,
@@ -1839,7 +1839,7 @@ window.TEAMS_DATA = [
             {
               "name": "Rapidash",
               "item": "Life Orb",
-              "level": 50,
+              "level": 57,
               "ability": "Flame Body",
               "ball": null,
               "shiny": false,
@@ -1853,13 +1853,13 @@ window.TEAMS_DATA = [
               "types": [
                 "Fire"
               ],
-              "sprite": "images/teams/pokemon/rapidash.png?v=33eb16e716b3",
+              "sprite": "images/teams/pokemon/rapidash.png?v=33b041780eb7",
               "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
             },
             {
               "name": "Dachsbun",
               "item": "Black Glasses",
-              "level": 50,
+              "level": 57,
               "ability": "Strong Jaw",
               "ball": null,
               "shiny": false,
@@ -1880,7 +1880,7 @@ window.TEAMS_DATA = [
             {
               "name": "Sharpedo",
               "item": "Focus Sash",
-              "level": 50,
+              "level": 57,
               "ability": "Earth Eater",
               "ball": null,
               "shiny": false,
@@ -1910,15 +1910,15 @@ window.TEAMS_DATA = [
             {
               "name": "Dachsbun",
               "item": null,
-              "level": 60,
-              "ability": null,
+              "level": 64,
+              "ability": "Intimidate",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Thunder Fang",
                 "Take Down",
                 "Sucker Punch",
-                "Play Rough"
+                "Play Rough",
+                "Super Fang"
               ],
               "trainer": "Magnus",
               "displayName": "Howlyena",
@@ -1930,15 +1930,15 @@ window.TEAMS_DATA = [
             {
               "name": "Swampert",
               "item": null,
-              "level": 60,
+              "level": 64,
               "ability": "Rough Skin",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Endeavor",
-                "Spiky Shield",
                 "Knock Off",
-                "Earth Power"
+                "Earth Power",
+                "Body Press",
+                "Earthquake"
               ],
               "trainer": "Magnus",
               "types": [
@@ -1950,33 +1950,33 @@ window.TEAMS_DATA = [
             {
               "name": "Camerupt",
               "item": null,
-              "level": 60,
+              "level": 65,
               "ability": "Solid Rock",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Smack Down",
                 "Stone Edge",
+                "Body Press",
                 "Fissure",
-                "Rain Dance"
+                "Hyper Voice"
               ],
               "trainer": "Magnus",
               "types": [
                 "Water",
                 "Rock"
               ],
-              "sprite": "images/teams/pokemon/camerupt.png?v=66310c4184d6"
+              "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f"
             },
             {
               "name": "Gyarados",
               "item": null,
-              "level": 60,
+              "level": 64,
               "ability": "Intimidate",
               "ball": null,
               "shiny": false,
               "moves": [
+                "Hurricane",
                 "Thrash",
-                "Dragon Dance",
                 "Hyper Beam",
                 "Acrobatics"
               ],
@@ -1990,15 +1990,15 @@ window.TEAMS_DATA = [
             {
               "name": "Crobat",
               "item": null,
-              "level": 60,
+              "level": 64,
               "ability": "Levitate",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Bite",
-                "Haze",
-                "Venoshock",
-                "Confuse Ray"
+                "Roost",
+                "Confuse Ray",
+                "Poison Jab",
+                "Acrobatics"
               ],
               "trainer": "Inae",
               "types": [
@@ -2010,22 +2010,22 @@ window.TEAMS_DATA = [
             {
               "name": "Camerupt",
               "item": null,
-              "level": 60,
+              "level": 65,
               "ability": "Solid Rock",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Smack Down",
                 "Stone Edge",
+                "Body Press",
                 "Fissure",
-                "Rain Dance"
+                "Hyper Voice"
               ],
               "trainer": "Inae",
               "types": [
                 "Water",
                 "Rock"
               ],
-              "sprite": "images/teams/pokemon/camerupt.png?v=66310c4184d6"
+              "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f"
             }
           ],
           "battleType": "Doubles"
@@ -2035,7 +2035,7 @@ window.TEAMS_DATA = [
             {
               "name": "Dachsbun",
               "item": "Sitrus Berry",
-              "level": 60,
+              "level": 67,
               "ability": "Intimidate",
               "ball": null,
               "shiny": false,
@@ -2056,7 +2056,7 @@ window.TEAMS_DATA = [
             {
               "name": "Swampert",
               "item": "Rocky Helmet",
-              "level": 60,
+              "level": 67,
               "ability": "Rough Skin",
               "ball": null,
               "shiny": false,
@@ -2077,7 +2077,7 @@ window.TEAMS_DATA = [
             {
               "name": "Sharpedo",
               "item": "Focus Sash",
-              "level": 60,
+              "level": 67,
               "ability": "Solid Rock",
               "ball": null,
               "shiny": false,
@@ -2098,7 +2098,7 @@ window.TEAMS_DATA = [
             {
               "name": "Gyarados",
               "item": "Wacan Berry",
-              "level": 60,
+              "level": 67,
               "ability": "Intimidate",
               "ball": null,
               "shiny": false,
@@ -2119,7 +2119,7 @@ window.TEAMS_DATA = [
             {
               "name": "Crobat",
               "item": "Sitrus Berry",
-              "level": 60,
+              "level": 67,
               "ability": "Levitate",
               "ball": null,
               "shiny": false,
@@ -2140,7 +2140,7 @@ window.TEAMS_DATA = [
             {
               "name": "Camerupt",
               "item": "Weakness Policy",
-              "level": 60,
+              "level": 67,
               "ability": "Sap Sipper",
               "ball": null,
               "shiny": false,
@@ -2155,7 +2155,7 @@ window.TEAMS_DATA = [
                 "Water",
                 "Rock"
               ],
-              "sprite": "images/teams/pokemon/camerupt.png?v=66310c4184d6",
+              "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f",
               "itemSprite": "images/teams/items/weakness_policy.png?v=e84279238c11"
             }
           ],
@@ -2170,15 +2170,15 @@ window.TEAMS_DATA = [
             {
               "name": "Tyranitar",
               "item": null,
-              "level": 60,
+              "level": 64,
               "ability": "Sand Stream",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Thrash",
+                "Jaw Lock",
                 "Sandstorm",
-                "Hyper Beam",
-                "Giga Impact"
+                "Stealth Rock",
+                "Stone Edge"
               ],
               "trainer": "Magnus",
               "types": [
@@ -2190,15 +2190,15 @@ window.TEAMS_DATA = [
             {
               "name": "Slugma",
               "item": null,
-              "level": 60,
+              "level": 64,
               "ability": "Poison Point",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Body Slam",
-                "Recover",
                 "Sludge Wave",
-                "Earth Power"
+                "Earth Power",
+                "Belch",
+                "Shore Up"
               ],
               "trainer": "Magnus",
               "types": [
@@ -2209,15 +2209,15 @@ window.TEAMS_DATA = [
             {
               "name": "Feraligatr",
               "item": null,
-              "level": 60,
+              "level": 65,
               "ability": "Blaze",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Flamethrower",
-                "Dragon Pulse",
                 "Inferno",
-                "Fire Blast"
+                "Fire Blast",
+                "Scale Shot",
+                "Scorching Sands"
               ],
               "trainer": "Magnus",
               "types": [
@@ -2229,15 +2229,15 @@ window.TEAMS_DATA = [
             {
               "name": "Slowbro",
               "item": null,
-              "level": 60,
+              "level": 64,
               "ability": "Oblivious",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Future Sight",
-                "Rain Dance",
                 "Heal Pulse",
-                "Hydro Pump"
+                "Hydro Pump",
+                "Body Press",
+                "Iron Defense"
               ],
               "trainer": "Inae",
               "types": [
@@ -2249,15 +2249,15 @@ window.TEAMS_DATA = [
             {
               "name": "Omastar",
               "item": null,
-              "level": 60,
+              "level": 64,
               "ability": "Swift Swim",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Brine",
                 "Protect",
                 "Rock Blast",
-                "Surf"
+                "Surf",
+                "Shell Smash"
               ],
               "trainer": "Inae",
               "types": [
@@ -2269,15 +2269,15 @@ window.TEAMS_DATA = [
             {
               "name": "Steelix",
               "item": null,
-              "level": 60,
+              "level": 65,
               "ability": "Rock Head",
               "ball": null,
               "shiny": false,
               "moves": [
-                "Iron Tail",
                 "Stone Edge",
                 "Double-Edge",
-                "Magnet Rise"
+                "Magnet Rise",
+                "Iron Head"
               ],
               "trainer": "Inae",
               "types": [
@@ -2294,7 +2294,7 @@ window.TEAMS_DATA = [
             {
               "name": "Tyranitar",
               "item": "Rocky Helmet",
-              "level": 60,
+              "level": 67,
               "ability": "Sand Stream",
               "ball": null,
               "shiny": false,
@@ -2315,7 +2315,7 @@ window.TEAMS_DATA = [
             {
               "name": "Slugma",
               "item": "Eviolite",
-              "level": 60,
+              "level": 67,
               "ability": "Earth Eater",
               "ball": null,
               "shiny": false,
@@ -2335,7 +2335,7 @@ window.TEAMS_DATA = [
             {
               "name": "Feraligatr",
               "item": "Life Orb",
-              "level": 60,
+              "level": 67,
               "ability": "Sheer Force",
               "ball": null,
               "shiny": false,
@@ -2356,7 +2356,7 @@ window.TEAMS_DATA = [
             {
               "name": "Slowking",
               "item": "Sitrus Berry",
-              "level": 60,
+              "level": 67,
               "ability": "Regenerator",
               "ball": null,
               "shiny": false,
@@ -2377,7 +2377,7 @@ window.TEAMS_DATA = [
             {
               "name": "Omastar",
               "item": "Rindo Berry",
-              "level": 60,
+              "level": 67,
               "ability": "Weak Armor",
               "ball": null,
               "shiny": false,
@@ -2398,7 +2398,7 @@ window.TEAMS_DATA = [
             {
               "name": "Kingdra",
               "item": "Weakness Policy",
-              "level": 60,
+              "level": 67,
               "ability": "Sturdy",
               "ball": null,
               "shiny": false,
@@ -2430,9 +2430,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Acid Armor",
-          "Snarl",
           "Rock Slide",
+          "Rock Blast",
+          "Haze",
           "Venoshock"
         ],
         "trainer": "Magnus",
@@ -2468,10 +2468,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Stomping Tantrum",
           "Screech",
-          "Smack Down",
           "Crunch",
-          "Earthquake"
+          "Roar"
         ],
         "trainer": "Magnus",
         "types": [
@@ -2497,7 +2497,7 @@ window.TEAMS_DATA = [
         "types": [
           "Fire"
         ],
-        "sprite": "images/teams/pokemon/rapidash.png?v=33eb16e716b3"
+        "sprite": "images/teams/pokemon/rapidash.png?v=33b041780eb7"
       },
       {
         "name": "Donphan",
@@ -2507,10 +2507,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Assurance",
-          "Knock Off",
-          "Slam",
-          "Stomping Tantrum"
+          "Stomping Tantrum",
+          "Thunder Fang",
+          "Charm",
+          "Rock Slide"
         ],
         "trainer": "Magnus",
         "types": [
@@ -2526,8 +2526,8 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Flame Wheel",
-          "Swagger",
+          "Dig",
+          "Screech",
           "Bulldoze",
           "Crunch"
         ],
@@ -2542,7 +2542,7 @@ window.TEAMS_DATA = [
       {
         "name": "Mightyena",
         "item": null,
-        "level": 53,
+        "level": 54,
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
@@ -2566,9 +2566,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Iron Head",
-          "Venoshock",
+          "Anchor Shot",
           "Iron Tail",
+          "Roost",
           "Confuse Ray"
         ],
         "trainer": "Magnus",
@@ -2586,9 +2586,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Flare Blitz",
           "Jaw Lock",
-          "Heat Wave",
-          "Earth Power",
+          "Hyper Fang",
           "Earthquake"
         ],
         "trainer": "Magnus",
@@ -2601,15 +2601,15 @@ window.TEAMS_DATA = [
       {
         "name": "Dachsbun",
         "item": null,
-        "level": 60,
-        "ability": null,
+        "level": 64,
+        "ability": "Intimidate",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Thunder Fang",
           "Take Down",
           "Sucker Punch",
-          "Play Rough"
+          "Play Rough",
+          "Super Fang"
         ],
         "trainer": "Magnus",
         "displayName": "Howlyena",
@@ -2621,15 +2621,15 @@ window.TEAMS_DATA = [
       {
         "name": "Swampert",
         "item": null,
-        "level": 60,
+        "level": 64,
         "ability": "Rough Skin",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Endeavor",
-          "Spiky Shield",
           "Knock Off",
-          "Earth Power"
+          "Earth Power",
+          "Body Press",
+          "Earthquake"
         ],
         "trainer": "Magnus",
         "types": [
@@ -2641,33 +2641,33 @@ window.TEAMS_DATA = [
       {
         "name": "Camerupt",
         "item": null,
-        "level": 60,
+        "level": 65,
         "ability": "Solid Rock",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Smack Down",
           "Stone Edge",
+          "Body Press",
           "Fissure",
-          "Rain Dance"
+          "Hyper Voice"
         ],
         "trainer": "Magnus",
         "types": [
           "Water",
           "Rock"
         ],
-        "sprite": "images/teams/pokemon/camerupt.png?v=66310c4184d6"
+        "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f"
       },
       {
         "name": "Gyarados",
         "item": null,
-        "level": 60,
+        "level": 64,
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
         "moves": [
+          "Hurricane",
           "Thrash",
-          "Dragon Dance",
           "Hyper Beam",
           "Acrobatics"
         ],
@@ -2681,15 +2681,15 @@ window.TEAMS_DATA = [
       {
         "name": "Crobat",
         "item": null,
-        "level": 60,
+        "level": 64,
         "ability": "Levitate",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Bite",
-          "Haze",
-          "Venoshock",
-          "Confuse Ray"
+          "Roost",
+          "Confuse Ray",
+          "Poison Jab",
+          "Acrobatics"
         ],
         "trainer": "Inae",
         "types": [
@@ -2701,35 +2701,35 @@ window.TEAMS_DATA = [
       {
         "name": "Camerupt",
         "item": null,
-        "level": 60,
+        "level": 65,
         "ability": "Solid Rock",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Smack Down",
           "Stone Edge",
+          "Body Press",
           "Fissure",
-          "Rain Dance"
+          "Hyper Voice"
         ],
         "trainer": "Inae",
         "types": [
           "Water",
           "Rock"
         ],
-        "sprite": "images/teams/pokemon/camerupt.png?v=66310c4184d6"
+        "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f"
       },
       {
         "name": "Tyranitar",
         "item": null,
-        "level": 60,
+        "level": 64,
         "ability": "Sand Stream",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Thrash",
+          "Jaw Lock",
           "Sandstorm",
-          "Hyper Beam",
-          "Giga Impact"
+          "Stealth Rock",
+          "Stone Edge"
         ],
         "trainer": "Magnus",
         "types": [
@@ -2741,15 +2741,15 @@ window.TEAMS_DATA = [
       {
         "name": "Slugma",
         "item": null,
-        "level": 60,
+        "level": 64,
         "ability": "Poison Point",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Body Slam",
-          "Recover",
           "Sludge Wave",
-          "Earth Power"
+          "Earth Power",
+          "Belch",
+          "Shore Up"
         ],
         "trainer": "Magnus",
         "types": [
@@ -2760,15 +2760,15 @@ window.TEAMS_DATA = [
       {
         "name": "Feraligatr",
         "item": null,
-        "level": 60,
+        "level": 65,
         "ability": "Blaze",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Flamethrower",
-          "Dragon Pulse",
           "Inferno",
-          "Fire Blast"
+          "Fire Blast",
+          "Scale Shot",
+          "Scorching Sands"
         ],
         "trainer": "Magnus",
         "types": [
@@ -2780,15 +2780,15 @@ window.TEAMS_DATA = [
       {
         "name": "Slowbro",
         "item": null,
-        "level": 60,
+        "level": 64,
         "ability": "Oblivious",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Future Sight",
-          "Rain Dance",
           "Heal Pulse",
-          "Hydro Pump"
+          "Hydro Pump",
+          "Body Press",
+          "Iron Defense"
         ],
         "trainer": "Inae",
         "types": [
@@ -2800,15 +2800,15 @@ window.TEAMS_DATA = [
       {
         "name": "Omastar",
         "item": null,
-        "level": 60,
+        "level": 64,
         "ability": "Swift Swim",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Brine",
           "Protect",
           "Rock Blast",
-          "Surf"
+          "Surf",
+          "Shell Smash"
         ],
         "trainer": "Inae",
         "types": [
@@ -2820,15 +2820,15 @@ window.TEAMS_DATA = [
       {
         "name": "Steelix",
         "item": null,
-        "level": 60,
+        "level": 65,
         "ability": "Rock Head",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Iron Tail",
           "Stone Edge",
           "Double-Edge",
-          "Magnet Rise"
+          "Magnet Rise",
+          "Iron Head"
         ],
         "trainer": "Inae",
         "types": [
@@ -2876,7 +2876,7 @@ window.TEAMS_DATA = [
         "types": [
           "Fire"
         ],
-        "sprite": "images/teams/pokemon/rapidash.png?v=33eb16e716b3",
+        "sprite": "images/teams/pokemon/rapidash.png?v=33b041780eb7",
         "itemSprite": "images/teams/items/expert_belt.png?v=3ccf6a09b9dc"
       },
       {
@@ -2965,7 +2965,7 @@ window.TEAMS_DATA = [
       {
         "name": "Swampert",
         "item": "Rocky Helmet",
-        "level": 50,
+        "level": 57,
         "ability": "Rough Skin",
         "ball": null,
         "shiny": false,
@@ -2986,7 +2986,7 @@ window.TEAMS_DATA = [
       {
         "name": "Tyranitar",
         "item": "Assault Vest",
-        "level": 50,
+        "level": 57,
         "ability": "Sand Stream",
         "ball": null,
         "shiny": false,
@@ -3007,7 +3007,7 @@ window.TEAMS_DATA = [
       {
         "name": "Arcanine",
         "item": "Leftovers",
-        "level": 50,
+        "level": 57,
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
@@ -3027,7 +3027,7 @@ window.TEAMS_DATA = [
       {
         "name": "Rapidash",
         "item": "Life Orb",
-        "level": 50,
+        "level": 57,
         "ability": "Flame Body",
         "ball": null,
         "shiny": false,
@@ -3041,13 +3041,13 @@ window.TEAMS_DATA = [
         "types": [
           "Fire"
         ],
-        "sprite": "images/teams/pokemon/rapidash.png?v=33eb16e716b3",
+        "sprite": "images/teams/pokemon/rapidash.png?v=33b041780eb7",
         "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
       },
       {
         "name": "Dachsbun",
         "item": "Black Glasses",
-        "level": 50,
+        "level": 57,
         "ability": "Strong Jaw",
         "ball": null,
         "shiny": false,
@@ -3068,7 +3068,7 @@ window.TEAMS_DATA = [
       {
         "name": "Sharpedo",
         "item": "Focus Sash",
-        "level": 50,
+        "level": 57,
         "ability": "Earth Eater",
         "ball": null,
         "shiny": false,
@@ -3089,7 +3089,7 @@ window.TEAMS_DATA = [
       {
         "name": "Dachsbun",
         "item": "Sitrus Berry",
-        "level": 60,
+        "level": 67,
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
@@ -3110,7 +3110,7 @@ window.TEAMS_DATA = [
       {
         "name": "Swampert",
         "item": "Rocky Helmet",
-        "level": 60,
+        "level": 67,
         "ability": "Rough Skin",
         "ball": null,
         "shiny": false,
@@ -3131,7 +3131,7 @@ window.TEAMS_DATA = [
       {
         "name": "Sharpedo",
         "item": "Focus Sash",
-        "level": 60,
+        "level": 67,
         "ability": "Solid Rock",
         "ball": null,
         "shiny": false,
@@ -3152,7 +3152,7 @@ window.TEAMS_DATA = [
       {
         "name": "Gyarados",
         "item": "Wacan Berry",
-        "level": 60,
+        "level": 67,
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
@@ -3173,7 +3173,7 @@ window.TEAMS_DATA = [
       {
         "name": "Crobat",
         "item": "Sitrus Berry",
-        "level": 60,
+        "level": 67,
         "ability": "Levitate",
         "ball": null,
         "shiny": false,
@@ -3194,7 +3194,7 @@ window.TEAMS_DATA = [
       {
         "name": "Camerupt",
         "item": "Weakness Policy",
-        "level": 60,
+        "level": 67,
         "ability": "Sap Sipper",
         "ball": null,
         "shiny": false,
@@ -3209,13 +3209,13 @@ window.TEAMS_DATA = [
           "Water",
           "Rock"
         ],
-        "sprite": "images/teams/pokemon/camerupt.png?v=66310c4184d6",
+        "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f",
         "itemSprite": "images/teams/items/weakness_policy.png?v=e84279238c11"
       },
       {
         "name": "Tyranitar",
         "item": "Rocky Helmet",
-        "level": 60,
+        "level": 67,
         "ability": "Sand Stream",
         "ball": null,
         "shiny": false,
@@ -3236,7 +3236,7 @@ window.TEAMS_DATA = [
       {
         "name": "Slugma",
         "item": "Eviolite",
-        "level": 60,
+        "level": 67,
         "ability": "Earth Eater",
         "ball": null,
         "shiny": false,
@@ -3256,7 +3256,7 @@ window.TEAMS_DATA = [
       {
         "name": "Feraligatr",
         "item": "Life Orb",
-        "level": 60,
+        "level": 67,
         "ability": "Sheer Force",
         "ball": null,
         "shiny": false,
@@ -3277,7 +3277,7 @@ window.TEAMS_DATA = [
       {
         "name": "Slowking",
         "item": "Sitrus Berry",
-        "level": 60,
+        "level": 67,
         "ability": "Regenerator",
         "ball": null,
         "shiny": false,
@@ -3298,7 +3298,7 @@ window.TEAMS_DATA = [
       {
         "name": "Omastar",
         "item": "Rindo Berry",
-        "level": 60,
+        "level": 67,
         "ability": "Weak Armor",
         "ball": null,
         "shiny": false,
@@ -3319,7 +3319,7 @@ window.TEAMS_DATA = [
       {
         "name": "Kingdra",
         "item": "Weakness Policy",
-        "level": 60,
+        "level": 67,
         "ability": "Sturdy",
         "ball": null,
         "shiny": false,

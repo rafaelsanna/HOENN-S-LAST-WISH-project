@@ -87,7 +87,7 @@
     image-rendering: pixelated;
     transform: scale(1.5);
 }
-.dex-tile { background: url("images/pokedex.png") no-repeat; }
+.dex-tile { background: url("images/pokedex.png?v=36ec31a9df22") no-repeat; }
 .dex-types { display: flex; gap: .28rem; justify-content: center; }
 .dex-types .type { padding: .2rem .56rem; font: 600 .76rem/1.3 Roboto, sans-serif; }
 .dex-types :is(.type-ground,.type-fire,.type-water,.type-flying,.type-grass) { color: #111823; }
@@ -141,8 +141,8 @@ body:has(#pokemon-modal[open]) { overflow: hidden; }
 .dex-card .dex-frame { visibility: hidden; }
 .dex-card:is(:hover, :focus-visible) .dex-art:has(.dex-frame) > :first-child { visibility: hidden; }
 .dex-card:is(:hover, :focus-visible) .dex-frame { visibility: visible; }
-.dex-tile.dex-frame { background-image: url("images/dex-frames.png"); }
-.dex-tile.dex-shiny { background-image: url("images/dex-shiny.png"); }
+.dex-tile.dex-frame { background-image: url("images/dex-frames.png?v=7362c030e9ba"); }
+.dex-tile.dex-shiny { background-image: url("images/dex-shiny.png?v=c15fe32d0c28"); }
 @media (max-width: 520px) {
     #pokemon-modal .dex-name-row { justify-content: center; }
     #pokemon-modal .pokemon-sprite-large .dex-tile { transform: scale(1.7); }

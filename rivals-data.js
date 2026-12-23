@@ -77,7 +77,7 @@ window.TEAMS_DATA = [
                 "types": [
                   "Water"
                 ],
-                "sprite": "images/teams/pokemon/bulbasaur.png?v=3abe70bf8113"
+                "sprite": "images/teams/pokemon/bulbasaur.png?v=f25dc43020d9"
               },
               {
                 "name": "Bulbasaur",
@@ -94,7 +94,7 @@ window.TEAMS_DATA = [
                 "types": [
                   "Water"
                 ],
-                "sprite": "images/teams/pokemon/bulbasaur.png?v=3abe70bf8113"
+                "sprite": "images/teams/pokemon/bulbasaur.png?v=f25dc43020d9"
               }
             ]
           },
@@ -202,7 +202,7 @@ window.TEAMS_DATA = [
                 "types": [
                   "Water"
                 ],
-                "sprite": "images/teams/pokemon/bulbasaur.png?v=3abe70bf8113"
+                "sprite": "images/teams/pokemon/bulbasaur.png?v=f25dc43020d9"
               },
               {
                 "name": "Bulbasaur",
@@ -220,7 +220,7 @@ window.TEAMS_DATA = [
                 "types": [
                   "Water"
                 ],
-                "sprite": "images/teams/pokemon/bulbasaur.png?v=3abe70bf8113"
+                "sprite": "images/teams/pokemon/bulbasaur.png?v=f25dc43020d9"
               }
             ]
           },
@@ -324,7 +324,7 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Detect",
+                  "Magical Leaf",
                   "Sand Attack",
                   "Leaf Tornado",
                   "Aerial Ace"
@@ -383,7 +383,7 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Detect",
+                  "Magical Leaf",
                   "Sand Attack",
                   "Leaf Tornado",
                   "Aerial Ace"
@@ -448,17 +448,17 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Mud Shot",
                   "Mud Sport",
                   "Spikes",
-                  "Bubble Beam"
+                  "Bubble Beam",
+                  "Dig"
                 ],
                 "trainer": "Zenno",
                 "types": [
                   "Water",
                   "Ground"
                 ],
-                "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1"
+                "sprite": "images/teams/pokemon/ivysaur.png?v=4c6ba5e05ecf"
               },
               {
                 "name": "Vulpix",
@@ -508,17 +508,17 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Mud Shot",
                   "Mud Sport",
                   "Spikes",
-                  "Bubble Beam"
+                  "Bubble Beam",
+                  "Dig"
                 ],
                 "trainer": "Zinnia",
                 "types": [
                   "Water",
                   "Ground"
                 ],
-                "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1"
+                "sprite": "images/teams/pokemon/ivysaur.png?v=4c6ba5e05ecf"
               }
             ]
           },
@@ -574,8 +574,8 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Twister",
-                  "Bite",
+                  "Smokescreen",
+                  "Rock Smash",
                   "Scary Face",
                   "Fire Fang"
                 ],
@@ -633,8 +633,8 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Twister",
-                  "Bite",
+                  "Smokescreen",
+                  "Rock Smash",
                   "Scary Face",
                   "Fire Fang"
                 ],
@@ -842,7 +842,7 @@ window.TEAMS_DATA = [
                   "Water",
                   "Ground"
                 ],
-                "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1",
+                "sprite": "images/teams/pokemon/ivysaur.png?v=4c6ba5e05ecf",
                 "itemSprite": "images/teams/items/mystic_water.png?v=fc112e6c7f00"
               },
               {
@@ -905,7 +905,7 @@ window.TEAMS_DATA = [
                   "Water",
                   "Ground"
                 ],
-                "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1",
+                "sprite": "images/teams/pokemon/ivysaur.png?v=4c6ba5e05ecf",
                 "itemSprite": "images/teams/items/mystic_water.png?v=fc112e6c7f00"
               }
             ]
@@ -1058,10 +1058,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Incinerate",
                   "Confuse Ray",
                   "Will-O-Wisp",
-                  "Extrasensory"
+                  "Extrasensory",
+                  "Draining Kiss"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -1078,9 +1078,9 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Bubble Beam",
-                  "Spark",
                   "Rain Dance",
+                  "Water Pulse",
+                  "Electroweb",
                   "Body Slam"
                 ],
                 "trainer": "Zenno",
@@ -1098,8 +1098,8 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Protect",
                   "Rest",
+                  "Bug Bite",
                   "Endure",
                   "Iron Defense"
                 ],
@@ -1118,9 +1118,9 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Air Cutter",
                   "Slash",
                   "Trop Kick",
-                  "Acrobatics",
                   "Bounce"
                 ],
                 "trainer": "Zenno",
@@ -1137,10 +1137,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Incinerate",
                   "Confuse Ray",
                   "Will-O-Wisp",
-                  "Extrasensory"
+                  "Extrasensory",
+                  "Draining Kiss"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -1157,9 +1157,9 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Bubble Beam",
-                  "Spark",
                   "Rain Dance",
+                  "Water Pulse",
+                  "Electroweb",
                   "Body Slam"
                 ],
                 "trainer": "Zinnia",
@@ -1177,8 +1177,8 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Protect",
                   "Rest",
+                  "Bug Bite",
                   "Endure",
                   "Iron Defense"
                 ],
@@ -1197,9 +1197,9 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
+                  "Air Cutter",
                   "Slash",
                   "Trop Kick",
-                  "Acrobatics",
                   "Bounce"
                 ],
                 "trainer": "Zinnia",
@@ -1222,10 +1222,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Incinerate",
                   "Confuse Ray",
                   "Will-O-Wisp",
-                  "Extrasensory"
+                  "Extrasensory",
+                  "Draining Kiss"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -1262,8 +1262,8 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Protect",
                   "Rest",
+                  "Bug Bite",
                   "Endure",
                   "Iron Defense"
                 ],
@@ -1282,9 +1282,9 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Ancient Power",
                   "Take Down",
                   "Crunch",
+                  "Stomp",
                   "Aqua Ring"
                 ],
                 "trainer": "Zenno",
@@ -1292,7 +1292,7 @@ window.TEAMS_DATA = [
                   "Water",
                   "Ground"
                 ],
-                "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1"
+                "sprite": "images/teams/pokemon/ivysaur.png?v=4c6ba5e05ecf"
               },
               {
                 "name": "Vulpix",
@@ -1302,10 +1302,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Incinerate",
                   "Confuse Ray",
                   "Will-O-Wisp",
-                  "Extrasensory"
+                  "Extrasensory",
+                  "Draining Kiss"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -1342,8 +1342,8 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Protect",
                   "Rest",
+                  "Bug Bite",
                   "Endure",
                   "Iron Defense"
                 ],
@@ -1362,9 +1362,9 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Ancient Power",
                   "Take Down",
                   "Crunch",
+                  "Stomp",
                   "Aqua Ring"
                 ],
                 "trainer": "Zinnia",
@@ -1372,7 +1372,7 @@ window.TEAMS_DATA = [
                   "Water",
                   "Ground"
                 ],
-                "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1"
+                "sprite": "images/teams/pokemon/ivysaur.png?v=4c6ba5e05ecf"
               }
             ]
           },
@@ -1388,10 +1388,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Thunder Wave",
-                  "Bubble Beam",
-                  "Spark",
-                  "Rain Dance"
+                  "Shock Wave",
+                  "Rain Dance",
+                  "Water Pulse",
+                  "Electroweb"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -1428,8 +1428,8 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Protect",
                   "Rest",
+                  "Bug Bite",
                   "Endure",
                   "Iron Defense"
                 ],
@@ -1448,9 +1448,9 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Fire Fang",
                   "Fire Spin",
                   "Crunch",
+                  "Will-O-Wisp",
                   "Dragon Tail"
                 ],
                 "trainer": "Zenno",
@@ -1467,10 +1467,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Thunder Wave",
-                  "Bubble Beam",
-                  "Spark",
-                  "Rain Dance"
+                  "Shock Wave",
+                  "Rain Dance",
+                  "Water Pulse",
+                  "Electroweb"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -1507,8 +1507,8 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Protect",
                   "Rest",
+                  "Bug Bite",
                   "Endure",
                   "Iron Defense"
                 ],
@@ -1527,9 +1527,9 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Fire Fang",
                   "Fire Spin",
                   "Crunch",
+                  "Will-O-Wisp",
                   "Dragon Tail"
                 ],
                 "trainer": "Zinnia",
@@ -1799,7 +1799,7 @@ window.TEAMS_DATA = [
                   "Water",
                   "Ground"
                 ],
-                "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1",
+                "sprite": "images/teams/pokemon/ivysaur.png?v=4c6ba5e05ecf",
                 "itemSprite": "images/teams/items/mystic_water.png?v=fc112e6c7f00"
               },
               {
@@ -1883,7 +1883,7 @@ window.TEAMS_DATA = [
                   "Water",
                   "Ground"
                 ],
-                "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1",
+                "sprite": "images/teams/pokemon/ivysaur.png?v=4c6ba5e05ecf",
                 "itemSprite": "images/teams/items/mystic_water.png?v=fc112e6c7f00"
               }
             ]
@@ -2098,7 +2098,7 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Earth Power",
+                  "Parabolic Charge",
                   "Wild Charge",
                   "Hydro Pump",
                   "Perish Song"
@@ -2157,10 +2157,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Focus Energy",
-                  "Energy Ball",
-                  "Air Slash",
-                  "Tailwind"
+                  "Detect",
+                  "Tailwind",
+                  "Razor Wind",
+                  "Jump Kick"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -2197,7 +2197,7 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Earth Power",
+                  "Parabolic Charge",
                   "Wild Charge",
                   "Hydro Pump",
                   "Perish Song"
@@ -2256,10 +2256,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Focus Energy",
-                  "Energy Ball",
-                  "Air Slash",
-                  "Tailwind"
+                  "Detect",
+                  "Tailwind",
+                  "Razor Wind",
+                  "Jump Kick"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -2322,10 +2322,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Bulk Up",
-                  "Role Play",
-                  "Zen Headbutt",
-                  "Horn Leech"
+                  "Stomping Tantrum",
+                  "Smart Strike",
+                  "Horn Leech",
+                  "Jump Kick"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -2338,7 +2338,7 @@ window.TEAMS_DATA = [
                 "name": "Dachsbun",
                 "item": null,
                 "level": 48,
-                "ability": null,
+                "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
                 "moves": [
@@ -2362,9 +2362,9 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Dragon Tail",
                   "Rain Dance",
                   "Roar",
+                  "Scald",
                   "Earthquake"
                 ],
                 "trainer": "Zenno",
@@ -2422,10 +2422,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Bulk Up",
-                  "Role Play",
-                  "Zen Headbutt",
-                  "Horn Leech"
+                  "Stomping Tantrum",
+                  "Smart Strike",
+                  "Horn Leech",
+                  "Jump Kick"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -2438,7 +2438,7 @@ window.TEAMS_DATA = [
                 "name": "Dachsbun",
                 "item": null,
                 "level": 48,
-                "ability": null,
+                "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
                 "moves": [
@@ -2462,9 +2462,9 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Dragon Tail",
                   "Rain Dance",
                   "Roar",
+                  "Scald",
                   "Earthquake"
                 ],
                 "trainer": "Zinnia",
@@ -2488,10 +2488,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Confuse Ray",
-                  "Bulk Up",
-                  "Role Play",
-                  "Zen Headbutt"
+                  "Seed Bomb",
+                  "Stomping Tantrum",
+                  "Smart Strike",
+                  "Horn Leech"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -2508,7 +2508,7 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Earth Power",
+                  "Parabolic Charge",
                   "Wild Charge",
                   "Hydro Pump",
                   "Perish Song"
@@ -2543,7 +2543,7 @@ window.TEAMS_DATA = [
                 "name": "Dachsbun",
                 "item": null,
                 "level": 48,
-                "ability": null,
+                "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
                 "moves": [
@@ -2567,10 +2567,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Lava Plume",
+                  "Roar",
                   "Dragon Breath",
-                  "Flamethrower",
-                  "Dragon Pulse"
+                  "Dragon Cheer",
+                  "Flamethrower"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -2587,10 +2587,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Confuse Ray",
-                  "Bulk Up",
-                  "Role Play",
-                  "Zen Headbutt"
+                  "Seed Bomb",
+                  "Stomping Tantrum",
+                  "Smart Strike",
+                  "Horn Leech"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -2607,7 +2607,7 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Earth Power",
+                  "Parabolic Charge",
                   "Wild Charge",
                   "Hydro Pump",
                   "Perish Song"
@@ -2642,7 +2642,7 @@ window.TEAMS_DATA = [
                 "name": "Dachsbun",
                 "item": null,
                 "level": 48,
-                "ability": null,
+                "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
                 "moves": [
@@ -2666,10 +2666,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Lava Plume",
+                  "Roar",
                   "Dragon Breath",
-                  "Flamethrower",
-                  "Dragon Pulse"
+                  "Dragon Cheer",
+                  "Flamethrower"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -3423,9 +3423,9 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Energy Ball",
-                  "Air Slash",
                   "Tailwind",
+                  "Razor Wind",
+                  "Jump Kick",
                   "Hurricane"
                 ],
                 "trainer": "Zenno",
@@ -3522,9 +3522,9 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Energy Ball",
-                  "Air Slash",
                   "Tailwind",
+                  "Razor Wind",
+                  "Jump Kick",
                   "Hurricane"
                 ],
                 "trainer": "Zinnia",
@@ -3548,10 +3548,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Role Play",
-                  "Zen Headbutt",
                   "Horn Leech",
-                  "Imprison"
+                  "Jump Kick",
+                  "Imprison",
+                  "Skill Swap"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -3627,10 +3627,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Dragon Tail",
-                  "Rain Dance",
                   "Roar",
-                  "Earthquake"
+                  "Scald",
+                  "Earthquake",
+                  "Aqua Tail"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -3647,10 +3647,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Role Play",
-                  "Zen Headbutt",
                   "Horn Leech",
-                  "Imprison"
+                  "Jump Kick",
+                  "Imprison",
+                  "Skill Swap"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -3726,10 +3726,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Dragon Tail",
-                  "Rain Dance",
                   "Roar",
-                  "Earthquake"
+                  "Scald",
+                  "Earthquake",
+                  "Aqua Tail"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -3752,10 +3752,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Role Play",
-                  "Zen Headbutt",
                   "Horn Leech",
-                  "Imprison"
+                  "Jump Kick",
+                  "Imprison",
+                  "Skill Swap"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -3831,10 +3831,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Lava Plume",
                   "Dragon Breath",
+                  "Dragon Cheer",
                   "Flamethrower",
-                  "Dragon Pulse"
+                  "Sunny Day"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -3851,10 +3851,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Role Play",
-                  "Zen Headbutt",
                   "Horn Leech",
-                  "Imprison"
+                  "Jump Kick",
+                  "Imprison",
+                  "Skill Swap"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -3930,10 +3930,10 @@ window.TEAMS_DATA = [
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Lava Plume",
                   "Dragon Breath",
+                  "Dragon Cheer",
                   "Flamethrower",
-                  "Dragon Pulse"
+                  "Sunny Day"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -4601,15 +4601,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Dachsbun",
                 "item": null,
-                "level": 59,
-                "ability": null,
+                "level": 68,
+                "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Thunder Fang",
-                  "Take Down",
                   "Sucker Punch",
-                  "Play Rough"
+                  "Play Rough",
+                  "Super Fang",
+                  "Lash Out"
                 ],
                 "trainer": "Zenno",
                 "displayName": "Howlyena",
@@ -4621,15 +4621,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Ninetales",
                 "item": null,
-                "level": 60,
+                "level": 69,
                 "ability": "Flash Fire",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Moonblast",
-                  "Inferno",
+                  "Alluring Voice",
                   "Calm Mind",
-                  "Fire Blast"
+                  "Sunny Day",
+                  "Overheat"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -4641,15 +4641,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Politoed",
                 "item": null,
-                "level": 61,
+                "level": 70,
                 "ability": "Volt Absorb",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Belly Drum",
-                  "Thunderbolt",
-                  "Double-Edge",
-                  "Thunder"
+                  "Thunder",
+                  "Zap Cannon",
+                  "Weather Ball",
+                  "Encore"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -4661,15 +4661,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Gardevoir",
                 "item": null,
-                "level": 61,
+                "level": 70,
                 "ability": "Shield Dust",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Bug Buzz",
-                  "Moonblast",
                   "Roost",
-                  "Rage Powder"
+                  "Rage Powder",
+                  "Pollen Puff",
+                  "Hurricane"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -4681,15 +4681,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Obstagoon",
                 "item": null,
-                "level": 62,
+                "level": 71,
                 "ability": "Reckless",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Retaliate",
-                  "Shadow Claw",
-                  "Night Slash",
-                  "Quick Guard"
+                  "Quick Guard",
+                  "Agility",
+                  "Sucker Punch",
+                  "Giga Impact"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -4700,15 +4700,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Blaziken",
                 "item": null,
-                "level": 63,
+                "level": 72,
                 "ability": "Speed Boost",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Tailwind",
-                  "Hurricane",
                   "Leaf Storm",
-                  "Brave Bird"
+                  "Brave Bird",
+                  "Close Combat",
+                  "Solar Blade"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -4720,15 +4720,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Dachsbun",
                 "item": null,
-                "level": 59,
-                "ability": null,
+                "level": 68,
+                "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Thunder Fang",
-                  "Take Down",
                   "Sucker Punch",
-                  "Play Rough"
+                  "Play Rough",
+                  "Super Fang",
+                  "Lash Out"
                 ],
                 "trainer": "Zinnia",
                 "displayName": "Howlyena",
@@ -4740,15 +4740,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Ninetales",
                 "item": null,
-                "level": 60,
+                "level": 69,
                 "ability": "Flash Fire",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Moonblast",
-                  "Inferno",
+                  "Alluring Voice",
                   "Calm Mind",
-                  "Fire Blast"
+                  "Sunny Day",
+                  "Overheat"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -4760,15 +4760,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Politoed",
                 "item": null,
-                "level": 61,
+                "level": 70,
                 "ability": "Volt Absorb",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Belly Drum",
-                  "Thunderbolt",
-                  "Double-Edge",
-                  "Thunder"
+                  "Thunder",
+                  "Zap Cannon",
+                  "Weather Ball",
+                  "Encore"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -4780,15 +4780,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Gardevoir",
                 "item": null,
-                "level": 61,
+                "level": 70,
                 "ability": "Shield Dust",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Bug Buzz",
-                  "Moonblast",
                   "Roost",
-                  "Rage Powder"
+                  "Rage Powder",
+                  "Pollen Puff",
+                  "Hurricane"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -4800,15 +4800,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Obstagoon",
                 "item": null,
-                "level": 62,
+                "level": 71,
                 "ability": "Reckless",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Retaliate",
-                  "Shadow Claw",
-                  "Night Slash",
-                  "Quick Guard"
+                  "Quick Guard",
+                  "Agility",
+                  "Sucker Punch",
+                  "Giga Impact"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -4819,15 +4819,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Blaziken",
                 "item": null,
-                "level": 63,
+                "level": 72,
                 "ability": "Speed Boost",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Tailwind",
-                  "Hurricane",
                   "Leaf Storm",
-                  "Brave Bird"
+                  "Brave Bird",
+                  "Close Combat",
+                  "Solar Blade"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -4845,15 +4845,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Wyrdeer",
                 "item": null,
-                "level": 59,
+                "level": 68,
                 "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Zen Headbutt",
-                  "Horn Leech",
-                  "Imprison",
-                  "Double-Edge"
+                  "Grassy Glide",
+                  "High Horsepower",
+                  "Megahorn",
+                  "Psychic Terrain"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -4865,15 +4865,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Ninetales",
                 "item": null,
-                "level": 60,
+                "level": 69,
                 "ability": "Flash Fire",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Moonblast",
-                  "Inferno",
+                  "Alluring Voice",
                   "Calm Mind",
-                  "Fire Blast"
+                  "Sunny Day",
+                  "Overheat"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -4885,15 +4885,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Gardevoir",
                 "item": null,
-                "level": 61,
+                "level": 70,
                 "ability": "Shield Dust",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Bug Buzz",
-                  "Moonblast",
                   "Roost",
-                  "Rage Powder"
+                  "Rage Powder",
+                  "Pollen Puff",
+                  "Hurricane"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -4905,15 +4905,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Dachsbun",
                 "item": null,
-                "level": 61,
-                "ability": null,
+                "level": 70,
+                "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Thunder Fang",
-                  "Take Down",
-                  "Sucker Punch",
-                  "Play Rough"
+                  "Play Rough",
+                  "Super Fang",
+                  "Lash Out",
+                  "Foul Play"
                 ],
                 "trainer": "Zenno",
                 "displayName": "Howlyena",
@@ -4925,15 +4925,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Obstagoon",
                 "item": null,
-                "level": 62,
+                "level": 71,
                 "ability": "Reckless",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Retaliate",
-                  "Shadow Claw",
-                  "Night Slash",
-                  "Quick Guard"
+                  "Quick Guard",
+                  "Agility",
+                  "Sucker Punch",
+                  "Giga Impact"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -4944,15 +4944,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Venusaur",
                 "item": null,
-                "level": 63,
+                "level": 72,
                 "ability": "Torrent",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Earthquake",
                   "Hydro Pump",
                   "Headlong Rush",
-                  "Fissure"
+                  "Hyper Voice",
+                  "Wave Crash"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -4964,15 +4964,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Wyrdeer",
                 "item": null,
-                "level": 59,
+                "level": 68,
                 "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Zen Headbutt",
-                  "Horn Leech",
-                  "Imprison",
-                  "Double-Edge"
+                  "Grassy Glide",
+                  "High Horsepower",
+                  "Megahorn",
+                  "Psychic Terrain"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -4984,15 +4984,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Ninetales",
                 "item": null,
-                "level": 60,
+                "level": 69,
                 "ability": "Flash Fire",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Moonblast",
-                  "Inferno",
+                  "Alluring Voice",
                   "Calm Mind",
-                  "Fire Blast"
+                  "Sunny Day",
+                  "Overheat"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -5004,15 +5004,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Gardevoir",
                 "item": null,
-                "level": 61,
+                "level": 70,
                 "ability": "Shield Dust",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Bug Buzz",
-                  "Moonblast",
                   "Roost",
-                  "Rage Powder"
+                  "Rage Powder",
+                  "Pollen Puff",
+                  "Hurricane"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -5024,15 +5024,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Dachsbun",
                 "item": null,
-                "level": 61,
-                "ability": null,
+                "level": 70,
+                "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Thunder Fang",
-                  "Take Down",
-                  "Sucker Punch",
-                  "Play Rough"
+                  "Play Rough",
+                  "Super Fang",
+                  "Lash Out",
+                  "Foul Play"
                 ],
                 "trainer": "Zinnia",
                 "displayName": "Howlyena",
@@ -5044,15 +5044,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Obstagoon",
                 "item": null,
-                "level": 62,
+                "level": 71,
                 "ability": "Reckless",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Retaliate",
-                  "Shadow Claw",
-                  "Night Slash",
-                  "Quick Guard"
+                  "Quick Guard",
+                  "Agility",
+                  "Sucker Punch",
+                  "Giga Impact"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -5063,15 +5063,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Venusaur",
                 "item": null,
-                "level": 63,
+                "level": 72,
                 "ability": "Torrent",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Earthquake",
                   "Hydro Pump",
                   "Headlong Rush",
-                  "Fissure"
+                  "Hyper Voice",
+                  "Wave Crash"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -5089,15 +5089,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Wyrdeer",
                 "item": null,
-                "level": 59,
+                "level": 68,
                 "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Zen Headbutt",
-                  "Horn Leech",
-                  "Imprison",
-                  "Double-Edge"
+                  "Grassy Glide",
+                  "High Horsepower",
+                  "Megahorn",
+                  "Psychic Terrain"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -5109,15 +5109,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Politoed",
                 "item": null,
-                "level": 60,
+                "level": 69,
                 "ability": "Volt Absorb",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Belly Drum",
-                  "Thunderbolt",
                   "Double-Edge",
-                  "Thunder"
+                  "Thunder",
+                  "Zap Cannon",
+                  "Weather Ball"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -5129,15 +5129,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Gardevoir",
                 "item": null,
-                "level": 61,
+                "level": 70,
                 "ability": "Shield Dust",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Bug Buzz",
-                  "Moonblast",
                   "Roost",
-                  "Rage Powder"
+                  "Rage Powder",
+                  "Pollen Puff",
+                  "Hurricane"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -5149,15 +5149,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Dachsbun",
                 "item": null,
-                "level": 61,
-                "ability": null,
+                "level": 70,
+                "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Thunder Fang",
-                  "Take Down",
-                  "Sucker Punch",
-                  "Play Rough"
+                  "Play Rough",
+                  "Super Fang",
+                  "Lash Out",
+                  "Foul Play"
                 ],
                 "trainer": "Zenno",
                 "displayName": "Howlyena",
@@ -5169,15 +5169,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Obstagoon",
                 "item": null,
-                "level": 62,
+                "level": 71,
                 "ability": "Reckless",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Retaliate",
-                  "Shadow Claw",
-                  "Night Slash",
-                  "Quick Guard"
+                  "Quick Guard",
+                  "Agility",
+                  "Sucker Punch",
+                  "Giga Impact"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -5188,15 +5188,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Blaziken",
                 "item": null,
-                "level": 63,
+                "level": 72,
                 "ability": "Speed Boost",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Tailwind",
-                  "Hurricane",
                   "Leaf Storm",
-                  "Brave Bird"
+                  "Brave Bird",
+                  "Close Combat",
+                  "Solar Blade"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -5208,15 +5208,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Wyrdeer",
                 "item": null,
-                "level": 59,
+                "level": 68,
                 "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Zen Headbutt",
-                  "Horn Leech",
-                  "Imprison",
-                  "Double-Edge"
+                  "Grassy Glide",
+                  "High Horsepower",
+                  "Megahorn",
+                  "Psychic Terrain"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -5228,15 +5228,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Politoed",
                 "item": null,
-                "level": 60,
+                "level": 69,
                 "ability": "Volt Absorb",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Belly Drum",
-                  "Thunderbolt",
                   "Double-Edge",
-                  "Thunder"
+                  "Thunder",
+                  "Zap Cannon",
+                  "Weather Ball"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -5248,15 +5248,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Gardevoir",
                 "item": null,
-                "level": 61,
+                "level": 70,
                 "ability": "Shield Dust",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Bug Buzz",
-                  "Moonblast",
                   "Roost",
-                  "Rage Powder"
+                  "Rage Powder",
+                  "Pollen Puff",
+                  "Hurricane"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -5268,15 +5268,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Dachsbun",
                 "item": null,
-                "level": 61,
-                "ability": null,
+                "level": 70,
+                "ability": "Intimidate",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Thunder Fang",
-                  "Take Down",
-                  "Sucker Punch",
-                  "Play Rough"
+                  "Play Rough",
+                  "Super Fang",
+                  "Lash Out",
+                  "Foul Play"
                 ],
                 "trainer": "Zinnia",
                 "displayName": "Howlyena",
@@ -5288,15 +5288,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Obstagoon",
                 "item": null,
-                "level": 62,
+                "level": 71,
                 "ability": "Reckless",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Retaliate",
-                  "Shadow Claw",
-                  "Night Slash",
-                  "Quick Guard"
+                  "Quick Guard",
+                  "Agility",
+                  "Sucker Punch",
+                  "Giga Impact"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -5307,15 +5307,15 @@ window.TEAMS_DATA = [
               {
                 "name": "Blaziken",
                 "item": null,
-                "level": 63,
+                "level": 72,
                 "ability": "Speed Boost",
                 "ball": null,
                 "shiny": false,
                 "moves": [
-                  "Tailwind",
-                  "Hurricane",
                   "Leaf Storm",
-                  "Brave Bird"
+                  "Brave Bird",
+                  "Close Combat",
+                  "Solar Blade"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -6149,7 +6149,7 @@ window.TEAMS_DATA = [
         "types": [
           "Water"
         ],
-        "sprite": "images/teams/pokemon/bulbasaur.png?v=3abe70bf8113"
+        "sprite": "images/teams/pokemon/bulbasaur.png?v=f25dc43020d9"
       },
       {
         "name": "Bulbasaur",
@@ -6166,7 +6166,7 @@ window.TEAMS_DATA = [
         "types": [
           "Water"
         ],
-        "sprite": "images/teams/pokemon/bulbasaur.png?v=3abe70bf8113"
+        "sprite": "images/teams/pokemon/bulbasaur.png?v=f25dc43020d9"
       },
       {
         "name": "Totodile",
@@ -6250,7 +6250,7 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Detect",
+          "Magical Leaf",
           "Sand Attack",
           "Leaf Tornado",
           "Aerial Ace"
@@ -6309,7 +6309,7 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Detect",
+          "Magical Leaf",
           "Sand Attack",
           "Leaf Tornado",
           "Aerial Ace"
@@ -6368,17 +6368,17 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Mud Shot",
           "Mud Sport",
           "Spikes",
-          "Bubble Beam"
+          "Bubble Beam",
+          "Dig"
         ],
         "trainer": "Zenno",
         "types": [
           "Water",
           "Ground"
         ],
-        "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1"
+        "sprite": "images/teams/pokemon/ivysaur.png?v=4c6ba5e05ecf"
       },
       {
         "name": "Vulpix",
@@ -6428,17 +6428,17 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Mud Shot",
           "Mud Sport",
           "Spikes",
-          "Bubble Beam"
+          "Bubble Beam",
+          "Dig"
         ],
         "trainer": "Zinnia",
         "types": [
           "Water",
           "Ground"
         ],
-        "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1"
+        "sprite": "images/teams/pokemon/ivysaur.png?v=4c6ba5e05ecf"
       },
       {
         "name": "Oddish",
@@ -6488,8 +6488,8 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Twister",
-          "Bite",
+          "Smokescreen",
+          "Rock Smash",
           "Scary Face",
           "Fire Fang"
         ],
@@ -6547,8 +6547,8 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Twister",
-          "Bite",
+          "Smokescreen",
+          "Rock Smash",
           "Scary Face",
           "Fire Fang"
         ],
@@ -6566,10 +6566,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Incinerate",
           "Confuse Ray",
           "Will-O-Wisp",
-          "Extrasensory"
+          "Extrasensory",
+          "Draining Kiss"
         ],
         "trainer": "Zenno",
         "types": [
@@ -6586,9 +6586,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Bubble Beam",
-          "Spark",
           "Rain Dance",
+          "Water Pulse",
+          "Electroweb",
           "Body Slam"
         ],
         "trainer": "Zenno",
@@ -6606,8 +6606,8 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Protect",
           "Rest",
+          "Bug Bite",
           "Endure",
           "Iron Defense"
         ],
@@ -6626,9 +6626,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Air Cutter",
           "Slash",
           "Trop Kick",
-          "Acrobatics",
           "Bounce"
         ],
         "trainer": "Zenno",
@@ -6645,10 +6645,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Incinerate",
           "Confuse Ray",
           "Will-O-Wisp",
-          "Extrasensory"
+          "Extrasensory",
+          "Draining Kiss"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -6665,9 +6665,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Bubble Beam",
-          "Spark",
           "Rain Dance",
+          "Water Pulse",
+          "Electroweb",
           "Body Slam"
         ],
         "trainer": "Zinnia",
@@ -6685,8 +6685,8 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Protect",
           "Rest",
+          "Bug Bite",
           "Endure",
           "Iron Defense"
         ],
@@ -6705,9 +6705,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
+          "Air Cutter",
           "Slash",
           "Trop Kick",
-          "Acrobatics",
           "Bounce"
         ],
         "trainer": "Zinnia",
@@ -6724,10 +6724,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Incinerate",
           "Confuse Ray",
           "Will-O-Wisp",
-          "Extrasensory"
+          "Extrasensory",
+          "Draining Kiss"
         ],
         "trainer": "Zenno",
         "types": [
@@ -6764,8 +6764,8 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Protect",
           "Rest",
+          "Bug Bite",
           "Endure",
           "Iron Defense"
         ],
@@ -6784,9 +6784,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Ancient Power",
           "Take Down",
           "Crunch",
+          "Stomp",
           "Aqua Ring"
         ],
         "trainer": "Zenno",
@@ -6794,7 +6794,7 @@ window.TEAMS_DATA = [
           "Water",
           "Ground"
         ],
-        "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1"
+        "sprite": "images/teams/pokemon/ivysaur.png?v=4c6ba5e05ecf"
       },
       {
         "name": "Vulpix",
@@ -6804,10 +6804,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Incinerate",
           "Confuse Ray",
           "Will-O-Wisp",
-          "Extrasensory"
+          "Extrasensory",
+          "Draining Kiss"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -6844,8 +6844,8 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Protect",
           "Rest",
+          "Bug Bite",
           "Endure",
           "Iron Defense"
         ],
@@ -6864,9 +6864,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Ancient Power",
           "Take Down",
           "Crunch",
+          "Stomp",
           "Aqua Ring"
         ],
         "trainer": "Zinnia",
@@ -6874,7 +6874,7 @@ window.TEAMS_DATA = [
           "Water",
           "Ground"
         ],
-        "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1"
+        "sprite": "images/teams/pokemon/ivysaur.png?v=4c6ba5e05ecf"
       },
       {
         "name": "Poliwhirl",
@@ -6884,10 +6884,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Thunder Wave",
-          "Bubble Beam",
-          "Spark",
-          "Rain Dance"
+          "Shock Wave",
+          "Rain Dance",
+          "Water Pulse",
+          "Electroweb"
         ],
         "trainer": "Zenno",
         "types": [
@@ -6924,8 +6924,8 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Protect",
           "Rest",
+          "Bug Bite",
           "Endure",
           "Iron Defense"
         ],
@@ -6944,9 +6944,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Fire Fang",
           "Fire Spin",
           "Crunch",
+          "Will-O-Wisp",
           "Dragon Tail"
         ],
         "trainer": "Zenno",
@@ -6963,10 +6963,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Thunder Wave",
-          "Bubble Beam",
-          "Spark",
-          "Rain Dance"
+          "Shock Wave",
+          "Rain Dance",
+          "Water Pulse",
+          "Electroweb"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -7003,8 +7003,8 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Protect",
           "Rest",
+          "Bug Bite",
           "Endure",
           "Iron Defense"
         ],
@@ -7023,9 +7023,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Fire Fang",
           "Fire Spin",
           "Crunch",
+          "Will-O-Wisp",
           "Dragon Tail"
         ],
         "trainer": "Zinnia",
@@ -7062,7 +7062,7 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Earth Power",
+          "Parabolic Charge",
           "Wild Charge",
           "Hydro Pump",
           "Perish Song"
@@ -7121,10 +7121,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Focus Energy",
-          "Energy Ball",
-          "Air Slash",
-          "Tailwind"
+          "Detect",
+          "Tailwind",
+          "Razor Wind",
+          "Jump Kick"
         ],
         "trainer": "Zenno",
         "types": [
@@ -7161,7 +7161,7 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Earth Power",
+          "Parabolic Charge",
           "Wild Charge",
           "Hydro Pump",
           "Perish Song"
@@ -7220,10 +7220,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Focus Energy",
-          "Energy Ball",
-          "Air Slash",
-          "Tailwind"
+          "Detect",
+          "Tailwind",
+          "Razor Wind",
+          "Jump Kick"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -7280,10 +7280,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Bulk Up",
-          "Role Play",
-          "Zen Headbutt",
-          "Horn Leech"
+          "Stomping Tantrum",
+          "Smart Strike",
+          "Horn Leech",
+          "Jump Kick"
         ],
         "trainer": "Zenno",
         "types": [
@@ -7296,7 +7296,7 @@ window.TEAMS_DATA = [
         "name": "Dachsbun",
         "item": null,
         "level": 48,
-        "ability": null,
+        "ability": "Intimidate",
         "ball": null,
         "shiny": false,
         "moves": [
@@ -7320,9 +7320,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Dragon Tail",
           "Rain Dance",
           "Roar",
+          "Scald",
           "Earthquake"
         ],
         "trainer": "Zenno",
@@ -7380,10 +7380,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Bulk Up",
-          "Role Play",
-          "Zen Headbutt",
-          "Horn Leech"
+          "Stomping Tantrum",
+          "Smart Strike",
+          "Horn Leech",
+          "Jump Kick"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -7396,7 +7396,7 @@ window.TEAMS_DATA = [
         "name": "Dachsbun",
         "item": null,
         "level": 48,
-        "ability": null,
+        "ability": "Intimidate",
         "ball": null,
         "shiny": false,
         "moves": [
@@ -7420,9 +7420,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Dragon Tail",
           "Rain Dance",
           "Roar",
+          "Scald",
           "Earthquake"
         ],
         "trainer": "Zinnia",
@@ -7440,10 +7440,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Confuse Ray",
-          "Bulk Up",
-          "Role Play",
-          "Zen Headbutt"
+          "Seed Bomb",
+          "Stomping Tantrum",
+          "Smart Strike",
+          "Horn Leech"
         ],
         "trainer": "Zenno",
         "types": [
@@ -7460,7 +7460,7 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Earth Power",
+          "Parabolic Charge",
           "Wild Charge",
           "Hydro Pump",
           "Perish Song"
@@ -7495,7 +7495,7 @@ window.TEAMS_DATA = [
         "name": "Dachsbun",
         "item": null,
         "level": 48,
-        "ability": null,
+        "ability": "Intimidate",
         "ball": null,
         "shiny": false,
         "moves": [
@@ -7519,10 +7519,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Lava Plume",
+          "Roar",
           "Dragon Breath",
-          "Flamethrower",
-          "Dragon Pulse"
+          "Dragon Cheer",
+          "Flamethrower"
         ],
         "trainer": "Zenno",
         "types": [
@@ -7539,10 +7539,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Confuse Ray",
-          "Bulk Up",
-          "Role Play",
-          "Zen Headbutt"
+          "Seed Bomb",
+          "Stomping Tantrum",
+          "Smart Strike",
+          "Horn Leech"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -7559,7 +7559,7 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Earth Power",
+          "Parabolic Charge",
           "Wild Charge",
           "Hydro Pump",
           "Perish Song"
@@ -7594,7 +7594,7 @@ window.TEAMS_DATA = [
         "name": "Dachsbun",
         "item": null,
         "level": 48,
-        "ability": null,
+        "ability": "Intimidate",
         "ball": null,
         "shiny": false,
         "moves": [
@@ -7618,10 +7618,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Lava Plume",
+          "Roar",
           "Dragon Breath",
-          "Flamethrower",
-          "Dragon Pulse"
+          "Dragon Cheer",
+          "Flamethrower"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -7717,9 +7717,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Energy Ball",
-          "Air Slash",
           "Tailwind",
+          "Razor Wind",
+          "Jump Kick",
           "Hurricane"
         ],
         "trainer": "Zenno",
@@ -7816,9 +7816,9 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Energy Ball",
-          "Air Slash",
           "Tailwind",
+          "Razor Wind",
+          "Jump Kick",
           "Hurricane"
         ],
         "trainer": "Zinnia",
@@ -7836,10 +7836,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Role Play",
-          "Zen Headbutt",
           "Horn Leech",
-          "Imprison"
+          "Jump Kick",
+          "Imprison",
+          "Skill Swap"
         ],
         "trainer": "Zenno",
         "types": [
@@ -7915,10 +7915,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Dragon Tail",
-          "Rain Dance",
           "Roar",
-          "Earthquake"
+          "Scald",
+          "Earthquake",
+          "Aqua Tail"
         ],
         "trainer": "Zenno",
         "types": [
@@ -7935,10 +7935,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Role Play",
-          "Zen Headbutt",
           "Horn Leech",
-          "Imprison"
+          "Jump Kick",
+          "Imprison",
+          "Skill Swap"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8014,10 +8014,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Dragon Tail",
-          "Rain Dance",
           "Roar",
-          "Earthquake"
+          "Scald",
+          "Earthquake",
+          "Aqua Tail"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8034,10 +8034,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Role Play",
-          "Zen Headbutt",
           "Horn Leech",
-          "Imprison"
+          "Jump Kick",
+          "Imprison",
+          "Skill Swap"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8113,10 +8113,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Lava Plume",
           "Dragon Breath",
+          "Dragon Cheer",
           "Flamethrower",
-          "Dragon Pulse"
+          "Sunny Day"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8133,10 +8133,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Role Play",
-          "Zen Headbutt",
           "Horn Leech",
-          "Imprison"
+          "Jump Kick",
+          "Imprison",
+          "Skill Swap"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8212,10 +8212,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Lava Plume",
           "Dragon Breath",
+          "Dragon Cheer",
           "Flamethrower",
-          "Dragon Pulse"
+          "Sunny Day"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8227,15 +8227,15 @@ window.TEAMS_DATA = [
       {
         "name": "Dachsbun",
         "item": null,
-        "level": 59,
-        "ability": null,
+        "level": 68,
+        "ability": "Intimidate",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Thunder Fang",
-          "Take Down",
           "Sucker Punch",
-          "Play Rough"
+          "Play Rough",
+          "Super Fang",
+          "Lash Out"
         ],
         "trainer": "Zenno",
         "displayName": "Howlyena",
@@ -8247,15 +8247,15 @@ window.TEAMS_DATA = [
       {
         "name": "Ninetales",
         "item": null,
-        "level": 60,
+        "level": 69,
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Moonblast",
-          "Inferno",
+          "Alluring Voice",
           "Calm Mind",
-          "Fire Blast"
+          "Sunny Day",
+          "Overheat"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8267,15 +8267,15 @@ window.TEAMS_DATA = [
       {
         "name": "Politoed",
         "item": null,
-        "level": 61,
+        "level": 70,
         "ability": "Volt Absorb",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Belly Drum",
-          "Thunderbolt",
-          "Double-Edge",
-          "Thunder"
+          "Thunder",
+          "Zap Cannon",
+          "Weather Ball",
+          "Encore"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8287,15 +8287,15 @@ window.TEAMS_DATA = [
       {
         "name": "Gardevoir",
         "item": null,
-        "level": 61,
+        "level": 70,
         "ability": "Shield Dust",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Bug Buzz",
-          "Moonblast",
           "Roost",
-          "Rage Powder"
+          "Rage Powder",
+          "Pollen Puff",
+          "Hurricane"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8307,15 +8307,15 @@ window.TEAMS_DATA = [
       {
         "name": "Obstagoon",
         "item": null,
-        "level": 62,
+        "level": 71,
         "ability": "Reckless",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Retaliate",
-          "Shadow Claw",
-          "Night Slash",
-          "Quick Guard"
+          "Quick Guard",
+          "Agility",
+          "Sucker Punch",
+          "Giga Impact"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8326,15 +8326,15 @@ window.TEAMS_DATA = [
       {
         "name": "Blaziken",
         "item": null,
-        "level": 63,
+        "level": 72,
         "ability": "Speed Boost",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Tailwind",
-          "Hurricane",
           "Leaf Storm",
-          "Brave Bird"
+          "Brave Bird",
+          "Close Combat",
+          "Solar Blade"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8346,15 +8346,15 @@ window.TEAMS_DATA = [
       {
         "name": "Dachsbun",
         "item": null,
-        "level": 59,
-        "ability": null,
+        "level": 68,
+        "ability": "Intimidate",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Thunder Fang",
-          "Take Down",
           "Sucker Punch",
-          "Play Rough"
+          "Play Rough",
+          "Super Fang",
+          "Lash Out"
         ],
         "trainer": "Zinnia",
         "displayName": "Howlyena",
@@ -8366,15 +8366,15 @@ window.TEAMS_DATA = [
       {
         "name": "Ninetales",
         "item": null,
-        "level": 60,
+        "level": 69,
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Moonblast",
-          "Inferno",
+          "Alluring Voice",
           "Calm Mind",
-          "Fire Blast"
+          "Sunny Day",
+          "Overheat"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8386,15 +8386,15 @@ window.TEAMS_DATA = [
       {
         "name": "Politoed",
         "item": null,
-        "level": 61,
+        "level": 70,
         "ability": "Volt Absorb",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Belly Drum",
-          "Thunderbolt",
-          "Double-Edge",
-          "Thunder"
+          "Thunder",
+          "Zap Cannon",
+          "Weather Ball",
+          "Encore"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8406,15 +8406,15 @@ window.TEAMS_DATA = [
       {
         "name": "Gardevoir",
         "item": null,
-        "level": 61,
+        "level": 70,
         "ability": "Shield Dust",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Bug Buzz",
-          "Moonblast",
           "Roost",
-          "Rage Powder"
+          "Rage Powder",
+          "Pollen Puff",
+          "Hurricane"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8426,15 +8426,15 @@ window.TEAMS_DATA = [
       {
         "name": "Obstagoon",
         "item": null,
-        "level": 62,
+        "level": 71,
         "ability": "Reckless",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Retaliate",
-          "Shadow Claw",
-          "Night Slash",
-          "Quick Guard"
+          "Quick Guard",
+          "Agility",
+          "Sucker Punch",
+          "Giga Impact"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8445,15 +8445,15 @@ window.TEAMS_DATA = [
       {
         "name": "Blaziken",
         "item": null,
-        "level": 63,
+        "level": 72,
         "ability": "Speed Boost",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Tailwind",
-          "Hurricane",
           "Leaf Storm",
-          "Brave Bird"
+          "Brave Bird",
+          "Close Combat",
+          "Solar Blade"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8465,15 +8465,15 @@ window.TEAMS_DATA = [
       {
         "name": "Wyrdeer",
         "item": null,
-        "level": 59,
+        "level": 68,
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Zen Headbutt",
-          "Horn Leech",
-          "Imprison",
-          "Double-Edge"
+          "Grassy Glide",
+          "High Horsepower",
+          "Megahorn",
+          "Psychic Terrain"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8485,15 +8485,15 @@ window.TEAMS_DATA = [
       {
         "name": "Ninetales",
         "item": null,
-        "level": 60,
+        "level": 69,
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Moonblast",
-          "Inferno",
+          "Alluring Voice",
           "Calm Mind",
-          "Fire Blast"
+          "Sunny Day",
+          "Overheat"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8505,15 +8505,15 @@ window.TEAMS_DATA = [
       {
         "name": "Gardevoir",
         "item": null,
-        "level": 61,
+        "level": 70,
         "ability": "Shield Dust",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Bug Buzz",
-          "Moonblast",
           "Roost",
-          "Rage Powder"
+          "Rage Powder",
+          "Pollen Puff",
+          "Hurricane"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8525,15 +8525,15 @@ window.TEAMS_DATA = [
       {
         "name": "Dachsbun",
         "item": null,
-        "level": 61,
-        "ability": null,
+        "level": 70,
+        "ability": "Intimidate",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Thunder Fang",
-          "Take Down",
-          "Sucker Punch",
-          "Play Rough"
+          "Play Rough",
+          "Super Fang",
+          "Lash Out",
+          "Foul Play"
         ],
         "trainer": "Zenno",
         "displayName": "Howlyena",
@@ -8545,15 +8545,15 @@ window.TEAMS_DATA = [
       {
         "name": "Obstagoon",
         "item": null,
-        "level": 62,
+        "level": 71,
         "ability": "Reckless",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Retaliate",
-          "Shadow Claw",
-          "Night Slash",
-          "Quick Guard"
+          "Quick Guard",
+          "Agility",
+          "Sucker Punch",
+          "Giga Impact"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8564,15 +8564,15 @@ window.TEAMS_DATA = [
       {
         "name": "Venusaur",
         "item": null,
-        "level": 63,
+        "level": 72,
         "ability": "Torrent",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Earthquake",
           "Hydro Pump",
           "Headlong Rush",
-          "Fissure"
+          "Hyper Voice",
+          "Wave Crash"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8584,15 +8584,15 @@ window.TEAMS_DATA = [
       {
         "name": "Wyrdeer",
         "item": null,
-        "level": 59,
+        "level": 68,
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Zen Headbutt",
-          "Horn Leech",
-          "Imprison",
-          "Double-Edge"
+          "Grassy Glide",
+          "High Horsepower",
+          "Megahorn",
+          "Psychic Terrain"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8604,15 +8604,15 @@ window.TEAMS_DATA = [
       {
         "name": "Ninetales",
         "item": null,
-        "level": 60,
+        "level": 69,
         "ability": "Flash Fire",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Moonblast",
-          "Inferno",
+          "Alluring Voice",
           "Calm Mind",
-          "Fire Blast"
+          "Sunny Day",
+          "Overheat"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8624,15 +8624,15 @@ window.TEAMS_DATA = [
       {
         "name": "Gardevoir",
         "item": null,
-        "level": 61,
+        "level": 70,
         "ability": "Shield Dust",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Bug Buzz",
-          "Moonblast",
           "Roost",
-          "Rage Powder"
+          "Rage Powder",
+          "Pollen Puff",
+          "Hurricane"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8644,15 +8644,15 @@ window.TEAMS_DATA = [
       {
         "name": "Dachsbun",
         "item": null,
-        "level": 61,
-        "ability": null,
+        "level": 70,
+        "ability": "Intimidate",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Thunder Fang",
-          "Take Down",
-          "Sucker Punch",
-          "Play Rough"
+          "Play Rough",
+          "Super Fang",
+          "Lash Out",
+          "Foul Play"
         ],
         "trainer": "Zinnia",
         "displayName": "Howlyena",
@@ -8664,15 +8664,15 @@ window.TEAMS_DATA = [
       {
         "name": "Obstagoon",
         "item": null,
-        "level": 62,
+        "level": 71,
         "ability": "Reckless",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Retaliate",
-          "Shadow Claw",
-          "Night Slash",
-          "Quick Guard"
+          "Quick Guard",
+          "Agility",
+          "Sucker Punch",
+          "Giga Impact"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8683,15 +8683,15 @@ window.TEAMS_DATA = [
       {
         "name": "Venusaur",
         "item": null,
-        "level": 63,
+        "level": 72,
         "ability": "Torrent",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Earthquake",
           "Hydro Pump",
           "Headlong Rush",
-          "Fissure"
+          "Hyper Voice",
+          "Wave Crash"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8703,15 +8703,15 @@ window.TEAMS_DATA = [
       {
         "name": "Wyrdeer",
         "item": null,
-        "level": 59,
+        "level": 68,
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Zen Headbutt",
-          "Horn Leech",
-          "Imprison",
-          "Double-Edge"
+          "Grassy Glide",
+          "High Horsepower",
+          "Megahorn",
+          "Psychic Terrain"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8723,15 +8723,15 @@ window.TEAMS_DATA = [
       {
         "name": "Politoed",
         "item": null,
-        "level": 60,
+        "level": 69,
         "ability": "Volt Absorb",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Belly Drum",
-          "Thunderbolt",
           "Double-Edge",
-          "Thunder"
+          "Thunder",
+          "Zap Cannon",
+          "Weather Ball"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8743,15 +8743,15 @@ window.TEAMS_DATA = [
       {
         "name": "Gardevoir",
         "item": null,
-        "level": 61,
+        "level": 70,
         "ability": "Shield Dust",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Bug Buzz",
-          "Moonblast",
           "Roost",
-          "Rage Powder"
+          "Rage Powder",
+          "Pollen Puff",
+          "Hurricane"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8763,15 +8763,15 @@ window.TEAMS_DATA = [
       {
         "name": "Dachsbun",
         "item": null,
-        "level": 61,
-        "ability": null,
+        "level": 70,
+        "ability": "Intimidate",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Thunder Fang",
-          "Take Down",
-          "Sucker Punch",
-          "Play Rough"
+          "Play Rough",
+          "Super Fang",
+          "Lash Out",
+          "Foul Play"
         ],
         "trainer": "Zenno",
         "displayName": "Howlyena",
@@ -8783,15 +8783,15 @@ window.TEAMS_DATA = [
       {
         "name": "Obstagoon",
         "item": null,
-        "level": 62,
+        "level": 71,
         "ability": "Reckless",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Retaliate",
-          "Shadow Claw",
-          "Night Slash",
-          "Quick Guard"
+          "Quick Guard",
+          "Agility",
+          "Sucker Punch",
+          "Giga Impact"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8802,15 +8802,15 @@ window.TEAMS_DATA = [
       {
         "name": "Blaziken",
         "item": null,
-        "level": 63,
+        "level": 72,
         "ability": "Speed Boost",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Tailwind",
-          "Hurricane",
           "Leaf Storm",
-          "Brave Bird"
+          "Brave Bird",
+          "Close Combat",
+          "Solar Blade"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8822,15 +8822,15 @@ window.TEAMS_DATA = [
       {
         "name": "Wyrdeer",
         "item": null,
-        "level": 59,
+        "level": 68,
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Zen Headbutt",
-          "Horn Leech",
-          "Imprison",
-          "Double-Edge"
+          "Grassy Glide",
+          "High Horsepower",
+          "Megahorn",
+          "Psychic Terrain"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8842,15 +8842,15 @@ window.TEAMS_DATA = [
       {
         "name": "Politoed",
         "item": null,
-        "level": 60,
+        "level": 69,
         "ability": "Volt Absorb",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Belly Drum",
-          "Thunderbolt",
           "Double-Edge",
-          "Thunder"
+          "Thunder",
+          "Zap Cannon",
+          "Weather Ball"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8862,15 +8862,15 @@ window.TEAMS_DATA = [
       {
         "name": "Gardevoir",
         "item": null,
-        "level": 61,
+        "level": 70,
         "ability": "Shield Dust",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Bug Buzz",
-          "Moonblast",
           "Roost",
-          "Rage Powder"
+          "Rage Powder",
+          "Pollen Puff",
+          "Hurricane"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8882,15 +8882,15 @@ window.TEAMS_DATA = [
       {
         "name": "Dachsbun",
         "item": null,
-        "level": 61,
-        "ability": null,
+        "level": 70,
+        "ability": "Intimidate",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Thunder Fang",
-          "Take Down",
-          "Sucker Punch",
-          "Play Rough"
+          "Play Rough",
+          "Super Fang",
+          "Lash Out",
+          "Foul Play"
         ],
         "trainer": "Zinnia",
         "displayName": "Howlyena",
@@ -8902,15 +8902,15 @@ window.TEAMS_DATA = [
       {
         "name": "Obstagoon",
         "item": null,
-        "level": 62,
+        "level": 71,
         "ability": "Reckless",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Retaliate",
-          "Shadow Claw",
-          "Night Slash",
-          "Quick Guard"
+          "Quick Guard",
+          "Agility",
+          "Sucker Punch",
+          "Giga Impact"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8921,15 +8921,15 @@ window.TEAMS_DATA = [
       {
         "name": "Blaziken",
         "item": null,
-        "level": 63,
+        "level": 72,
         "ability": "Speed Boost",
         "ball": null,
         "shiny": false,
         "moves": [
-          "Tailwind",
-          "Hurricane",
           "Leaf Storm",
-          "Brave Bird"
+          "Brave Bird",
+          "Close Combat",
+          "Solar Blade"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8992,7 +8992,7 @@ window.TEAMS_DATA = [
         "types": [
           "Water"
         ],
-        "sprite": "images/teams/pokemon/bulbasaur.png?v=3abe70bf8113"
+        "sprite": "images/teams/pokemon/bulbasaur.png?v=f25dc43020d9"
       },
       {
         "name": "Bulbasaur",
@@ -9010,7 +9010,7 @@ window.TEAMS_DATA = [
         "types": [
           "Water"
         ],
-        "sprite": "images/teams/pokemon/bulbasaur.png?v=3abe70bf8113"
+        "sprite": "images/teams/pokemon/bulbasaur.png?v=f25dc43020d9"
       },
       {
         "name": "Totodile",
@@ -9232,7 +9232,7 @@ window.TEAMS_DATA = [
           "Water",
           "Ground"
         ],
-        "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1",
+        "sprite": "images/teams/pokemon/ivysaur.png?v=4c6ba5e05ecf",
         "itemSprite": "images/teams/items/mystic_water.png?v=fc112e6c7f00"
       },
       {
@@ -9295,7 +9295,7 @@ window.TEAMS_DATA = [
           "Water",
           "Ground"
         ],
-        "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1",
+        "sprite": "images/teams/pokemon/ivysaur.png?v=4c6ba5e05ecf",
         "itemSprite": "images/teams/items/mystic_water.png?v=fc112e6c7f00"
       },
       {
@@ -9669,7 +9669,7 @@ window.TEAMS_DATA = [
           "Water",
           "Ground"
         ],
-        "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1",
+        "sprite": "images/teams/pokemon/ivysaur.png?v=4c6ba5e05ecf",
         "itemSprite": "images/teams/items/mystic_water.png?v=fc112e6c7f00"
       },
       {
@@ -9753,7 +9753,7 @@ window.TEAMS_DATA = [
           "Water",
           "Ground"
         ],
-        "sprite": "images/teams/pokemon/ivysaur.png?v=1b2507f590b1",
+        "sprite": "images/teams/pokemon/ivysaur.png?v=4c6ba5e05ecf",
         "itemSprite": "images/teams/items/mystic_water.png?v=fc112e6c7f00"
       },
       {
@@ -11972,14 +11972,14 @@ window.TEAMS_DATA = [
               "moves": [
                 "Growl",
                 "Helping Hand",
-                "Covet",
+                "Tackle",
                 "Sand Attack"
               ],
               "trainer": "Luka",
               "types": [
                 "Normal"
               ],
-              "sprite": "images/teams/pokemon/eevee.png?v=9c59086cf56e"
+              "sprite": "images/teams/pokemon/eevee.png?v=08da049896e0"
             }
           ],
           "battleType": "Doubles"
@@ -12015,14 +12015,14 @@ window.TEAMS_DATA = [
               "moves": [
                 "Growl",
                 "Helping Hand",
-                "Covet",
+                "Tackle",
                 "Sand Attack"
               ],
               "trainer": "Luka",
               "types": [
                 "Normal"
               ],
-              "sprite": "images/teams/pokemon/eevee.png?v=9c59086cf56e"
+              "sprite": "images/teams/pokemon/eevee.png?v=08da049896e0"
             }
           ],
           "battleType": "Doubles"
@@ -12204,14 +12204,14 @@ window.TEAMS_DATA = [
       },
       {
         "id": "petalburg-gym",
-        "label": "Petalburg Gym · Follow-up battle",
+        "label": "Petalburg City · After the fifth Gym",
         "casual": {
           "members": [
             {
               "name": "Scovillain",
               "item": "Lum Berry",
               "level": 45,
-              "ability": null,
+              "ability": "Thick Fat",
               "ball": null,
               "shiny": false,
               "moves": [
@@ -12452,8 +12452,8 @@ window.TEAMS_DATA = [
             {
               "name": "Scovillain",
               "item": "Leftovers",
-              "level": 62,
-              "ability": null,
+              "level": 71,
+              "ability": "Thick Fat",
               "ball": null,
               "shiny": false,
               "moves": [
@@ -12474,7 +12474,7 @@ window.TEAMS_DATA = [
             {
               "name": "Dustox",
               "item": "Clear Amulet",
-              "level": 62,
+              "level": 71,
               "ability": "Intimidate",
               "ball": null,
               "shiny": false,
@@ -12495,7 +12495,7 @@ window.TEAMS_DATA = [
             {
               "name": "Relicanth",
               "item": "Mental Herb",
-              "level": 62,
+              "level": 71,
               "ability": "Water Absorb",
               "ball": null,
               "shiny": true,
@@ -12516,7 +12516,7 @@ window.TEAMS_DATA = [
             {
               "name": "Flygon",
               "item": "Never-Melt Ice",
-              "level": 62,
+              "level": 71,
               "ability": "Ice Body",
               "ball": null,
               "shiny": false,
@@ -12537,7 +12537,7 @@ window.TEAMS_DATA = [
             {
               "name": "Umbreon",
               "item": "Sitrus Berry",
-              "level": 64,
+              "level": 73,
               "ability": "Synchronize",
               "ball": null,
               "shiny": false,
@@ -12557,7 +12557,7 @@ window.TEAMS_DATA = [
             {
               "name": "Pidgeot",
               "item": "Twisted Spoon",
-              "level": 64,
+              "level": 73,
               "ability": "Magic Bounce",
               "ball": null,
               "shiny": false,
@@ -13565,6 +13565,268 @@ window.TEAMS_DATA = [
           ],
           "battleType": "Singles"
         }
+      },
+      {
+        "id": "petalburg-champion",
+        "label": "Petalburg City · Champion battle",
+        "casual": {
+          "members": [
+            {
+              "name": "Umbreon",
+              "item": "Sitrus Berry",
+              "level": 80,
+              "ability": "Synchronize",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Foul Play",
+                "Wish",
+                "Helping Hand",
+                "Protect"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Dark"
+              ],
+              "sprite": "images/teams/pokemon/umbreon.png?v=1b1f40ea9588",
+              "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+            },
+            {
+              "name": "Kleavor",
+              "item": "Hard Stone",
+              "level": 80,
+              "ability": "Swarm",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Stone Axe",
+                "X-Scissor",
+                "Brick Break",
+                "Protect"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Bug",
+                "Rock"
+              ],
+              "sprite": "images/teams/pokemon/kleavor.png?v=40549d3b2b08",
+              "itemSprite": "images/teams/items/hard_stone.png?v=7bdbfb3d732a"
+            },
+            {
+              "name": "Flygon",
+              "item": "Never-Melt Ice",
+              "level": 80,
+              "ability": "Levitate",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Ice Beam",
+                "Dragon Pulse",
+                "Tailwind",
+                "Protect"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Ice",
+                "Dragon"
+              ],
+              "sprite": "images/teams/pokemon/flygon.png?v=9b9db986d654",
+              "itemSprite": "images/teams/items/never_melt_ice.png?v=16e7be56e6c6"
+            },
+            {
+              "name": "Ursaluna",
+              "item": "Sitrus Berry",
+              "level": 80,
+              "ability": "Guts",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Rock Slide",
+                "Poltergeist",
+                "Body Slam",
+                "Protect"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Ghost",
+                "Normal"
+              ],
+              "sprite": "images/teams/pokemon/ursaluna.png?v=9f5daa18753a",
+              "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+            },
+            {
+              "name": "Raikou",
+              "item": "Magnet",
+              "level": 80,
+              "ability": "Pressure",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Thunderbolt",
+                "Aura Sphere",
+                "Shadow Ball",
+                "Protect"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Electric"
+              ],
+              "sprite": "images/teams/pokemon/raikou.png?v=c02c25472183",
+              "itemSprite": "images/teams/items/magnet.png?v=988631502149"
+            },
+            {
+              "name": "Pidgeot",
+              "item": "Sharp Beak",
+              "level": 80,
+              "ability": "Magic Bounce",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Hurricane",
+                "Roost",
+                "Psyshock",
+                "Protect"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Flying",
+                "Psychic"
+              ],
+              "sprite": "images/teams/pokemon/pidgeot.png?v=a33739962e78",
+              "itemSprite": "images/teams/items/sharp_beak.png?v=4694911694b1"
+            }
+          ],
+          "battleType": "Doubles"
+        },
+        "hard": {
+          "members": [
+            {
+              "name": "Umbreon",
+              "item": "Sitrus Berry",
+              "level": 80,
+              "ability": "Synchronize",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Foul Play",
+                "Wish",
+                "Helping Hand",
+                "Protect"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Dark"
+              ],
+              "sprite": "images/teams/pokemon/umbreon.png?v=1b1f40ea9588",
+              "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+            },
+            {
+              "name": "Kleavor",
+              "item": "Expert Belt",
+              "level": 80,
+              "ability": "Sharpness",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Stone Axe",
+                "X-Scissor",
+                "Close Combat",
+                "Protect"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Bug",
+                "Rock"
+              ],
+              "sprite": "images/teams/pokemon/kleavor.png?v=40549d3b2b08",
+              "itemSprite": "images/teams/items/expert_belt.png?v=3ccf6a09b9dc"
+            },
+            {
+              "name": "Flygon",
+              "item": "White Herb",
+              "level": 80,
+              "ability": "Levitate",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Blizzard",
+                "Draco Meteor",
+                "Tailwind",
+                "Protect"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Ice",
+                "Dragon"
+              ],
+              "sprite": "images/teams/pokemon/flygon.png?v=9b9db986d654",
+              "itemSprite": "images/teams/items/white_herb.png?v=5ec8cdd9006d"
+            },
+            {
+              "name": "Ursaluna",
+              "item": "Toxic Orb",
+              "level": 80,
+              "ability": "Guts",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Stone Axe",
+                "X-Scissor",
+                "Close Combat",
+                "Protect"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Ghost",
+                "Normal"
+              ],
+              "sprite": "images/teams/pokemon/ursaluna.png?v=9f5daa18753a",
+              "itemSprite": "images/teams/items/toxic_orb.png?v=694b9eae4a61"
+            },
+            {
+              "name": "Raikou",
+              "item": "Air Balloon",
+              "level": 80,
+              "ability": "Pressure",
+              "ball": null,
+              "shiny": true,
+              "moves": [
+                "Protect",
+                "Facade",
+                "Play Rough",
+                "Poltergeist"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Electric"
+              ],
+              "sprite": "images/teams/pokemon/raikou.png?v=c02c25472183",
+              "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"
+            },
+            {
+              "name": "Pidgeot",
+              "item": "Life Orb",
+              "level": 80,
+              "ability": "No Guard",
+              "ball": null,
+              "shiny": false,
+              "moves": [
+                "Hurricane",
+                "Psyshock",
+                "Focus Blast",
+                "Protect"
+              ],
+              "trainer": "Luka",
+              "types": [
+                "Flying",
+                "Psychic"
+              ],
+              "sprite": "images/teams/pokemon/pidgeot.png?v=a33739962e78",
+              "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
+            }
+          ],
+          "battleType": "Doubles"
+        }
       }
     ],
     "casual": [
@@ -13597,14 +13859,14 @@ window.TEAMS_DATA = [
         "moves": [
           "Growl",
           "Helping Hand",
-          "Covet",
+          "Tackle",
           "Sand Attack"
         ],
         "trainer": "Luka",
         "types": [
           "Normal"
         ],
-        "sprite": "images/teams/pokemon/eevee.png?v=9c59086cf56e"
+        "sprite": "images/teams/pokemon/eevee.png?v=08da049896e0"
       },
       {
         "name": "Raticate",
@@ -13688,7 +13950,7 @@ window.TEAMS_DATA = [
         "name": "Scovillain",
         "item": "Lum Berry",
         "level": 45,
-        "ability": null,
+        "ability": "Thick Fat",
         "ball": null,
         "shiny": false,
         "moves": [
@@ -13789,8 +14051,8 @@ window.TEAMS_DATA = [
       {
         "name": "Scovillain",
         "item": "Leftovers",
-        "level": 62,
-        "ability": null,
+        "level": 71,
+        "ability": "Thick Fat",
         "ball": null,
         "shiny": false,
         "moves": [
@@ -13811,7 +14073,7 @@ window.TEAMS_DATA = [
       {
         "name": "Dustox",
         "item": "Clear Amulet",
-        "level": 62,
+        "level": 71,
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
@@ -13832,7 +14094,7 @@ window.TEAMS_DATA = [
       {
         "name": "Relicanth",
         "item": "Mental Herb",
-        "level": 62,
+        "level": 71,
         "ability": "Water Absorb",
         "ball": null,
         "shiny": true,
@@ -13853,7 +14115,7 @@ window.TEAMS_DATA = [
       {
         "name": "Flygon",
         "item": "Never-Melt Ice",
-        "level": 62,
+        "level": 71,
         "ability": "Ice Body",
         "ball": null,
         "shiny": false,
@@ -13874,7 +14136,7 @@ window.TEAMS_DATA = [
       {
         "name": "Umbreon",
         "item": "Sitrus Berry",
-        "level": 64,
+        "level": 73,
         "ability": "Synchronize",
         "ball": null,
         "shiny": false,
@@ -13894,7 +14156,7 @@ window.TEAMS_DATA = [
       {
         "name": "Pidgeot",
         "item": "Twisted Spoon",
-        "level": 64,
+        "level": 73,
         "ability": "Magic Bounce",
         "ball": null,
         "shiny": false,
@@ -14311,6 +14573,130 @@ window.TEAMS_DATA = [
           "Fairy"
         ],
         "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df"
+      },
+      {
+        "name": "Umbreon",
+        "item": "Sitrus Berry",
+        "level": 80,
+        "ability": "Synchronize",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Foul Play",
+          "Wish",
+          "Helping Hand",
+          "Protect"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Dark"
+        ],
+        "sprite": "images/teams/pokemon/umbreon.png?v=1b1f40ea9588",
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+      },
+      {
+        "name": "Kleavor",
+        "item": "Hard Stone",
+        "level": 80,
+        "ability": "Swarm",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Stone Axe",
+          "X-Scissor",
+          "Brick Break",
+          "Protect"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Bug",
+          "Rock"
+        ],
+        "sprite": "images/teams/pokemon/kleavor.png?v=40549d3b2b08",
+        "itemSprite": "images/teams/items/hard_stone.png?v=7bdbfb3d732a"
+      },
+      {
+        "name": "Flygon",
+        "item": "Never-Melt Ice",
+        "level": 80,
+        "ability": "Levitate",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Ice Beam",
+          "Dragon Pulse",
+          "Tailwind",
+          "Protect"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Ice",
+          "Dragon"
+        ],
+        "sprite": "images/teams/pokemon/flygon.png?v=9b9db986d654",
+        "itemSprite": "images/teams/items/never_melt_ice.png?v=16e7be56e6c6"
+      },
+      {
+        "name": "Ursaluna",
+        "item": "Sitrus Berry",
+        "level": 80,
+        "ability": "Guts",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Rock Slide",
+          "Poltergeist",
+          "Body Slam",
+          "Protect"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Ghost",
+          "Normal"
+        ],
+        "sprite": "images/teams/pokemon/ursaluna.png?v=9f5daa18753a",
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+      },
+      {
+        "name": "Raikou",
+        "item": "Magnet",
+        "level": 80,
+        "ability": "Pressure",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Thunderbolt",
+          "Aura Sphere",
+          "Shadow Ball",
+          "Protect"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Electric"
+        ],
+        "sprite": "images/teams/pokemon/raikou.png?v=c02c25472183",
+        "itemSprite": "images/teams/items/magnet.png?v=988631502149"
+      },
+      {
+        "name": "Pidgeot",
+        "item": "Sharp Beak",
+        "level": 80,
+        "ability": "Magic Bounce",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Hurricane",
+          "Roost",
+          "Psyshock",
+          "Protect"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Flying",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/pidgeot.png?v=a33739962e78",
+        "itemSprite": "images/teams/items/sharp_beak.png?v=4694911694b1"
       }
     ],
     "hard": [
@@ -14343,14 +14729,14 @@ window.TEAMS_DATA = [
         "moves": [
           "Growl",
           "Helping Hand",
-          "Covet",
+          "Tackle",
           "Sand Attack"
         ],
         "trainer": "Luka",
         "types": [
           "Normal"
         ],
-        "sprite": "images/teams/pokemon/eevee.png?v=9c59086cf56e"
+        "sprite": "images/teams/pokemon/eevee.png?v=08da049896e0"
       },
       {
         "name": "Raticate",
@@ -15085,6 +15471,130 @@ window.TEAMS_DATA = [
           "Fairy"
         ],
         "sprite": "images/teams/pokemon/gardevoir.png?v=9c9e6bc214df"
+      },
+      {
+        "name": "Umbreon",
+        "item": "Sitrus Berry",
+        "level": 80,
+        "ability": "Synchronize",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Foul Play",
+          "Wish",
+          "Helping Hand",
+          "Protect"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Dark"
+        ],
+        "sprite": "images/teams/pokemon/umbreon.png?v=1b1f40ea9588",
+        "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
+      },
+      {
+        "name": "Kleavor",
+        "item": "Expert Belt",
+        "level": 80,
+        "ability": "Sharpness",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Stone Axe",
+          "X-Scissor",
+          "Close Combat",
+          "Protect"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Bug",
+          "Rock"
+        ],
+        "sprite": "images/teams/pokemon/kleavor.png?v=40549d3b2b08",
+        "itemSprite": "images/teams/items/expert_belt.png?v=3ccf6a09b9dc"
+      },
+      {
+        "name": "Flygon",
+        "item": "White Herb",
+        "level": 80,
+        "ability": "Levitate",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Blizzard",
+          "Draco Meteor",
+          "Tailwind",
+          "Protect"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Ice",
+          "Dragon"
+        ],
+        "sprite": "images/teams/pokemon/flygon.png?v=9b9db986d654",
+        "itemSprite": "images/teams/items/white_herb.png?v=5ec8cdd9006d"
+      },
+      {
+        "name": "Ursaluna",
+        "item": "Toxic Orb",
+        "level": 80,
+        "ability": "Guts",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Stone Axe",
+          "X-Scissor",
+          "Close Combat",
+          "Protect"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Ghost",
+          "Normal"
+        ],
+        "sprite": "images/teams/pokemon/ursaluna.png?v=9f5daa18753a",
+        "itemSprite": "images/teams/items/toxic_orb.png?v=694b9eae4a61"
+      },
+      {
+        "name": "Raikou",
+        "item": "Air Balloon",
+        "level": 80,
+        "ability": "Pressure",
+        "ball": null,
+        "shiny": true,
+        "moves": [
+          "Protect",
+          "Facade",
+          "Play Rough",
+          "Poltergeist"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Electric"
+        ],
+        "sprite": "images/teams/pokemon/raikou.png?v=c02c25472183",
+        "itemSprite": "images/teams/items/air_balloon.png?v=891ab7dc2e87"
+      },
+      {
+        "name": "Pidgeot",
+        "item": "Life Orb",
+        "level": 80,
+        "ability": "No Guard",
+        "ball": null,
+        "shiny": false,
+        "moves": [
+          "Hurricane",
+          "Psyshock",
+          "Focus Blast",
+          "Protect"
+        ],
+        "trainer": "Luka",
+        "types": [
+          "Flying",
+          "Psychic"
+        ],
+        "sprite": "images/teams/pokemon/pidgeot.png?v=a33739962e78",
+        "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
       }
     ],
     "casualBattleType": "Doubles",

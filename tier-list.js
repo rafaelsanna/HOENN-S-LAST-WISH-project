@@ -325,7 +325,7 @@
         const atlas = new Image();
         const picks = ranks.flatMap(([, entries]) => entries);
         const needsAtlas = picks.some(pick => !pick.sprite);
-        if (needsAtlas) atlas.src = 'images/pokedex.png';
+        if (needsAtlas) atlas.src = 'images/pokedex.png?v=36ec31a9df22';
         for (const pick of picks) {
             if (!pick.sprite) continue;
             const sprite = new Image();

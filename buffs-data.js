@@ -49,7 +49,7 @@ window.HLW_BUFFS = {
             "tags": ["rework"],
             "type": "normal",
             "category": "status",
-            "summary": "For five turns, moves on both sides always hit. One-hit KO moves are the exception.",
+            "summary": "For five turns, most moves on both sides bypass normal accuracy checks. One-hit KO moves still use their usual accuracy rules.",
             "changes": []
         },
         {
@@ -128,7 +128,7 @@ window.HLW_BUFFS = {
     "pokemon": [
         {
             "name": "Gengar",
-            "sprite": "images/teams/pokemon/gengar.png?v=b2c0ddac9831",
+            "sprite": "images/teams/pokemon/gengar.png?v=1837c3de9ff0",
             "order": 94,
             "changes": [
                 ["Ability 1", "Cursed Body", "Levitate"],
@@ -200,7 +200,7 @@ window.HLW_BUFFS = {
         },
         {
             "name": "Arbok",
-            "sprite": "images/teams/pokemon/arbok.png",
+            "sprite": "images/teams/pokemon/arbok.png?v=50a3cacce3f5",
             "order": 24,
             "changes": [
                 ["Hidden Ability", "Unnerve", "Strong Jaw"]
@@ -213,7 +213,7 @@ window.HLW_BUFFS = {
         },
         {
             "name": "Raichu",
-            "sprite": "images/teams/pokemon/raichu.png",
+            "sprite": "images/teams/pokemon/raichu.png?v=3375eb380751",
             "order": 26,
             "changes": [
                 ["Ability 2", "Lightning Rod"],
@@ -226,7 +226,7 @@ window.HLW_BUFFS = {
         },
         {
             "name": "Sandslash",
-            "sprite": "images/teams/pokemon/sandslash.png",
+            "sprite": "images/teams/pokemon/sandslash.png?v=d4a3ca6e7144",
             "order": 28,
             "changes": [
                 ["Speed", "65", "75"],
@@ -239,7 +239,7 @@ window.HLW_BUFFS = {
         },
         {
             "name": "Victreebel",
-            "sprite": "images/teams/pokemon/victreebel.png",
+            "sprite": "images/teams/pokemon/victreebel.png?v=32b6fe81b339",
             "order": 71,
             "changes": [
                 ["Ability 2", "Innards Out"]
@@ -253,7 +253,7 @@ window.HLW_BUFFS = {
         },
         {
             "name": "Dewgong",
-            "sprite": "images/teams/pokemon/dewgong.png",
+            "sprite": "images/teams/pokemon/dewgong.png?v=85aba4935cc7",
             "order": 87,
             "changes": [
                 ["Attack", "70", "50"],
@@ -282,7 +282,7 @@ window.HLW_BUFFS = {
         },
         {
             "name": "Electabuzz",
-            "sprite": "images/teams/pokemon/electabuzz.png",
+            "sprite": "images/teams/pokemon/electabuzz.png?v=fba445159962",
             "order": 125,
             "changes": [
                 ["Ability 2", "Minus"]
@@ -290,7 +290,7 @@ window.HLW_BUFFS = {
         },
         {
             "name": "Magmar",
-            "sprite": "images/teams/pokemon/magmar.png",
+            "sprite": "images/teams/pokemon/magmar.png?v=ec450bd746b2",
             "order": 126,
             "changes": [
                 ["Ability 2", "Flash Fire"]
@@ -298,7 +298,7 @@ window.HLW_BUFFS = {
         },
         {
             "name": "Magmortar",
-            "sprite": "images/teams/pokemon/magmortar.png",
+            "sprite": "images/teams/pokemon/magmortar.png?v=a9ad19090e80",
             "order": 126.1,
             "changes": [
                 ["Ability 2", "Mega Launcher"]
@@ -331,7 +331,7 @@ window.HLW_BUFFS = {
         },
         {
             "name": "Vaporeon",
-            "sprite": "images/teams/pokemon/vaporeon.png",
+            "sprite": "images/teams/pokemon/vaporeon.png?v=8d2b69866c93",
             "order": 134,
             "changes": [
                 ["Attack", "65", "40"],
@@ -348,7 +348,7 @@ window.HLW_BUFFS = {
         },
         {
             "name": "Jolteon",
-            "sprite": "images/teams/pokemon/jolteon.png",
+            "sprite": "images/teams/pokemon/jolteon.png?v=3a1367480582",
             "order": 134.1,
             "changes": [
                 ["Ability 2", "Lightning Rod"],
@@ -363,7 +363,7 @@ window.HLW_BUFFS = {
         },
         {
             "name": "Flareon",
-            "sprite": "images/teams/pokemon/flareon.png",
+            "sprite": "images/teams/pokemon/flareon.png?v=cc19c94a4fd0",
             "order": 134.2,
             "changes": [
                 ["Speed", "65", "85"],
@@ -393,7 +393,7 @@ window.HLW_BUFFS = {
         },
         {
             "name": "Umbreon",
-            "sprite": "images/teams/pokemon/umbreon.png",
+            "sprite": "images/teams/pokemon/umbreon.png?v=1b1f40ea9588",
             "order": 134.4,
             "changes": [
                 ["Ability 2", "Inner Focus"],
@@ -426,7 +426,7 @@ window.HLW_BUFFS = {
         },
         {
             "name": "Leafeon",
-            "sprite": "images/teams/pokemon/leafeon.png",
+            "sprite": "images/teams/pokemon/leafeon.png?v=f4f5d38de73f",
             "order": 134.5,
             "changes": [
                 ["Ability 2", "Chlorophyll"],
@@ -441,7 +441,7 @@ window.HLW_BUFFS = {
         },
         {
             "name": "Sylveon",
-            "sprite": "images/teams/pokemon/sylveon.png",
+            "sprite": "images/teams/pokemon/sylveon.png?v=15f5ba20f66a",
             "order": 134.7,
             "changes": [
                 ["Ability 2", "Healer"]
@@ -463,8 +463,8 @@ window.HLW_BUFFS = {
             "moves": [
                 [0, "Fire Spin"],
                 [34, "Mystical Fire"],
-                [49, "Weather Ball"],
-                [60, "Overheat"]
+                [50, "Weather Ball"],
+                [74, "Overheat"]
             ]
         },
         {
@@ -514,7 +514,7 @@ window.HLW_BUFFS = {
         },
         {
             "name": "Wailord",
-            "sprite": "images/teams/pokemon/wailord.png",
+            "sprite": "images/teams/pokemon/wailord.png?v=99d0da16ff3a",
             "order": 321,
             "changes": [
                 ["Attack", "90", "60"],
@@ -541,15 +541,15 @@ window.HLW_BUFFS = {
                 ["HP", "70", "90"]
             ],
             "moves": [
-                [45, "Wood Hammer"],
-                [50, "Hammer Arm"],
-                [50, "Head Smash"],
-                [60, "Stone Edge"]
+                [58, "Hammer Arm"],
+                [60, "Stone Edge"],
+                [64, "Wood Hammer"],
+                [80, "Head Smash"]
             ]
         },
         {
             "name": "Sableye",
-            "sprite": "images/teams/pokemon/sableye.png",
+            "sprite": "images/teams/pokemon/sableye.png?v=0be168134c92",
             "order": 302,
             "changes": [
                 ["HP", "50", "60"],
@@ -559,7 +559,7 @@ window.HLW_BUFFS = {
         },
         {
             "name": "Tropius",
-            "sprite": "images/teams/pokemon/tropius.png",
+            "sprite": "images/teams/pokemon/tropius.png?v=ecf8e27e5c62",
             "order": 357,
             "changes": [
                 ["Sp. Atk", "72", "92"],
@@ -571,7 +571,7 @@ window.HLW_BUFFS = {
         },
         {
             "name": "Scyther",
-            "sprite": "images/teams/pokemon/scyther.png",
+            "sprite": "images/teams/pokemon/scyther.png?v=ff3307be8052",
             "order": 123,
             "changes": [
                 ["Ability 1", "Swarm", "Sharpness"]
@@ -584,7 +584,7 @@ window.HLW_BUFFS = {
         },
         {
             "name": "Golduck",
-            "sprite": "images/teams/pokemon/golduck.png",
+            "sprite": "images/teams/pokemon/golduck.png?v=4dd7824d248c",
             "order": 55,
             "typesBefore": [
                 "water"
@@ -603,7 +603,7 @@ window.HLW_BUFFS = {
         },
         {
             "name": "Parasect",
-            "sprite": "images/teams/pokemon/parasect.png",
+            "sprite": "images/teams/pokemon/parasect.png?v=db2146d59216",
             "order": 47,
             "changes": [
                 ["HP", "60", "80"]
@@ -632,7 +632,7 @@ window.HLW_BUFFS = {
         },
         {
             "name": "Exploud",
-            "sprite": "images/teams/pokemon/exploud.png",
+            "sprite": "images/teams/pokemon/exploud.png?v=04466e07fb9d",
             "order": 295,
             "changes": [
                 ["Ability 2", "Scrappy"],
@@ -727,7 +727,7 @@ window.HLW_BUFFS = {
         },
         {
             "name": "Donphan",
-            "sprite": "images/teams/pokemon/donphan.png",
+            "sprite": "images/teams/pokemon/donphan.png?v=a5807f472025",
             "order": 232,
             "changes": [
                 ["Ability 2", "Sand Veil"],
@@ -736,7 +736,7 @@ window.HLW_BUFFS = {
         },
         {
             "name": "Octillery",
-            "sprite": "images/teams/pokemon/octillery.png",
+            "sprite": "images/teams/pokemon/octillery.png?v=5b3f3e8b6c25",
             "order": 224,
             "changes": [
                 ["Hidden Ability", "Moody", "Mega Launcher"]
@@ -830,7 +830,7 @@ window.HLW_BUFFS = {
         },
         {
             "name": "Armaldo",
-            "sprite": "images/teams/pokemon/armaldo.png",
+            "sprite": "images/teams/pokemon/armaldo.png?v=3eb2dfff3f80",
             "order": 348,
             "changes": [
                 ["Speed", "45", "65"],
@@ -847,7 +847,7 @@ window.HLW_BUFFS = {
         },
         {
             "name": "Rapidash",
-            "sprite": "images/teams/pokemon/rapidash.png",
+            "sprite": "images/teams/pokemon/rapidash.png?v=33b041780eb7",
             "order": 78,
             "changes": [
                 ["Speed", "105", "115"],
@@ -880,7 +880,13 @@ window.HLW_BUFFS = {
                 "normal"
             ],
             "typesAfter": ["ground", "flying"],
-            "changes": [],
+            "changes": [
+                ["Two-Segment Attack", "100", "125"],
+                ["Two-Segment Sp. Atk", "85", "65"],
+                ["Three-Segment Attack", "100", "65"],
+                ["Three-Segment Sp. Atk", "85", "125"]
+            ],
+            "summary": "The Two-Segment Form favors physical attacks. The Three-Segment Form favors special attacks.",
             "moves": [
                 [26, "Spikes"],
                 [34, "Air Slash"],
@@ -912,9 +918,9 @@ window.HLW_BUFFS = {
                 ["Ability 2", "Tough Claws"]
             ],
             "moves": [
-                [22, "Fake Out"],
                 [60, "Double-Edge"],
                 [65, "Facade"],
+                [70, "Fake Out"],
                 [80, "Swords Dance"]
             ]
         },
@@ -1174,7 +1180,7 @@ window.HLW_BUFFS = {
                 [20, "Arm Thrust"],
                 [34, "Bullet Seed"],
                 [40, "Rock Blast"],
-                [44, "Tail Slap"]
+                [50, "Tail Slap"]
             ]
         },
         {
@@ -1343,6 +1349,12 @@ window.HLW_BUFFS = {
             "affected": "Shiftry, Blastoise, Octillery"
         },
         {
+            "name": "Fire Mane",
+            "kind": "buff",
+            "summary": "A custom Ability that boosts the damage of Fire-type attacks by 50%.",
+            "affected": "Sunflora"
+        },
+        {
             "name": "Sharpness",
             "kind": "buff",
             "summary": "Boosts the power of slicing moves by 50%.",
@@ -1403,7 +1415,7 @@ window.HLW_BUFFS = {
             "name": "Illuminate",
             "kind": "rework",
             "summary": "Uses Flash when it enters battle. Put it first in your party and it lights up dark caves, too.",
-            "details": ["How does Flash work?", "For five turns, moves on both sides always hit, except one-hit KO moves. Illuminate also prevents accuracy drops."]
+            "details": ["How does Flash work?", "For five turns, most moves on both sides bypass normal accuracy checks. One-hit KO moves still use their usual accuracy rules. Illuminate also prevents accuracy drops."]
         },
         {
             "name": "Stench",
@@ -1894,6 +1906,27 @@ window.HLW_BUFFS = {
             "category": "status",
             "changes": [
                 ["PP", "5", "15"]
+            ]
+        },
+        {
+            "move": "Mountain Gale",
+            "tags": ["rework"],
+            "type": "ice",
+            "category": "physical",
+            "summary": "Hits both opposing Pokémon in doubles. Each target has a 30% chance to flinch on a successful hit.",
+            "changes": [
+                ["Target", "One opponent", "Both opponents"]
+            ]
+        },
+        {
+            "move": "Esper Wing",
+            "tags": ["rework", "pp"],
+            "type": "psychic",
+            "category": "special",
+            "summary": "Retains its increased critical-hit ratio while raising the user's Speed less reliably.",
+            "changes": [
+                ["Chance to raise Speed", "100%", "66%"],
+                ["PP", "10", "20"]
             ]
         }
     ],

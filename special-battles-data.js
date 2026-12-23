@@ -107,7 +107,7 @@ window.TEAMS_DATA = [
           "Bug",
           "Flying"
         ],
-        "sprite": "images/teams/pokemon/scyther.png?v=363075462057"
+        "sprite": "images/teams/pokemon/scyther.png?v=ff3307be8052"
       },
       {
         "name": "Delcatty",
@@ -228,15 +228,15 @@ window.TEAMS_DATA = [
       {
         "name": "Staryu",
         "item": null,
-        "level": 25,
-        "ability": "Illuminate",
+        "level": 22,
+        "ability": "Natural Cure",
         "ball": null,
         "shiny": false,
         "moves": [
+          "Flash",
           "Water Gun",
-          "Psybeam",
-          "Swift",
-          "Protect"
+          "Confusion",
+          "Swift"
         ],
         "trainer": "Aurora",
         "types": [
@@ -247,15 +247,15 @@ window.TEAMS_DATA = [
       {
         "name": "Bayleef",
         "item": null,
-        "level": 25,
+        "level": 23,
         "ability": "Magic Guard",
         "ball": null,
         "shiny": false,
         "moves": [
           "Sleep Powder",
-          "Safeguard",
+          "Protect",
           "Confusion",
-          "Swift"
+          "Fairy Wind"
         ],
         "trainer": "Aurora",
         "types": [
@@ -267,15 +267,15 @@ window.TEAMS_DATA = [
       {
         "name": "Chinchou",
         "item": null,
-        "level": 25,
-        "ability": "Illuminate",
+        "level": 22,
+        "ability": "Volt Absorb",
         "ball": null,
         "shiny": false,
         "moves": [
+          "Flash",
           "Thunder Wave",
           "Spark",
-          "Water Pulse",
-          "Confuse Ray"
+          "Water Gun"
         ],
         "trainer": "Aurora",
         "types": [
@@ -287,7 +287,7 @@ window.TEAMS_DATA = [
       {
         "name": "Kirlia",
         "item": null,
-        "level": 25,
+        "level": 23,
         "ability": "Shed Skin",
         "ball": null,
         "shiny": false,
@@ -295,7 +295,7 @@ window.TEAMS_DATA = [
           "Sleep Powder",
           "Struggle Bug",
           "Dig",
-          "Protect"
+          "String Shot"
         ],
         "trainer": "Aurora",
         "types": [
@@ -374,7 +374,7 @@ window.TEAMS_DATA = [
         "types": [
           "Psychic"
         ],
-        "sprite": "images/teams/pokemon/alakazam.png?v=9638349faded"
+        "sprite": "images/teams/pokemon/alakazam.png?v=8ef96bb6a6a1"
       },
       {
         "name": "Medicham",
@@ -498,7 +498,7 @@ window.TEAMS_DATA = [
         "types": [
           "Psychic"
         ],
-        "sprite": "images/teams/pokemon/alakazam.png?v=9638349faded",
+        "sprite": "images/teams/pokemon/alakazam.png?v=8ef96bb6a6a1",
         "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
       },
       {
@@ -1212,10 +1212,10 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Rollout",
-                "Defense Curl",
+                "Baby-Doll Eyes",
                 "Bubble Beam",
-                "Charm"
+                "Charm",
+                "Fake Tears"
               ],
               "trainer": "Jolene",
               "types": [
@@ -1256,10 +1256,10 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Rollout",
-                "Defense Curl",
+                "Baby-Doll Eyes",
                 "Bubble Beam",
-                "Charm"
+                "Charm",
+                "Fake Tears"
               ],
               "trainer": "Jolene",
               "types": [
@@ -1324,8 +1324,8 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Fury Swipes",
                 "Helping Hand",
+                "Mud Shot",
                 "Quick Attack",
                 "Follow Me"
               ],
@@ -1370,8 +1370,8 @@ window.TEAMS_DATA = [
               "ball": null,
               "shiny": false,
               "moves": [
-                "Fury Swipes",
                 "Helping Hand",
+                "Mud Shot",
                 "Quick Attack",
                 "Follow Me"
               ],
@@ -1436,10 +1436,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Rollout",
-          "Defense Curl",
+          "Baby-Doll Eyes",
           "Bubble Beam",
-          "Charm"
+          "Charm",
+          "Fake Tears"
         ],
         "trainer": "Jolene",
         "types": [
@@ -1495,8 +1495,8 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Fury Swipes",
           "Helping Hand",
+          "Mud Shot",
           "Quick Attack",
           "Follow Me"
         ],
@@ -1557,10 +1557,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Rollout",
-          "Defense Curl",
+          "Baby-Doll Eyes",
           "Bubble Beam",
-          "Charm"
+          "Charm",
+          "Fake Tears"
         ],
         "trainer": "Jolene",
         "types": [
@@ -1616,8 +1616,8 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Fury Swipes",
           "Helping Hand",
+          "Mud Shot",
           "Quick Attack",
           "Follow Me"
         ],
@@ -1698,7 +1698,7 @@ window.TEAMS_DATA = [
         "types": [
           "Fairy"
         ],
-        "sprite": "images/teams/pokemon/clefairy.png?v=aa8d3eba46f4",
+        "sprite": "images/teams/pokemon/clefairy.png?v=8ef2225ae99e",
         "itemSprite": "images/teams/items/eviolite.png?v=000a3192429c"
       },
       {
@@ -1775,7 +1775,7 @@ window.TEAMS_DATA = [
         "types": [
           "Fairy"
         ],
-        "sprite": "images/teams/pokemon/clefairy.png?v=aa8d3eba46f4",
+        "sprite": "images/teams/pokemon/clefairy.png?v=8ef2225ae99e",
         "itemSprite": "images/teams/items/eviolite.png?v=000a3192429c"
       },
       {
@@ -2352,7 +2352,7 @@ window.TEAMS_DATA = [
         "types": [
           "Fairy"
         ],
-        "sprite": "images/teams/pokemon/clefable.png?v=0eb99c6f3288",
+        "sprite": "images/teams/pokemon/clefable.png?v=e18f09248239",
         "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
       },
       {
@@ -2476,7 +2476,7 @@ window.TEAMS_DATA = [
         "types": [
           "Fairy"
         ],
-        "sprite": "images/teams/pokemon/clefable.png?v=0eb99c6f3288",
+        "sprite": "images/teams/pokemon/clefable.png?v=e18f09248239",
         "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
       },
       {
@@ -2672,7 +2672,7 @@ window.TEAMS_DATA = [
         "types": [
           "Fighting"
         ],
-        "sprite": "images/teams/pokemon/hitmonchan.png?v=3306de34dbf9",
+        "sprite": "images/teams/pokemon/hitmonchan.png?v=64cda2debece",
         "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
       }
     ],
@@ -2796,7 +2796,7 @@ window.TEAMS_DATA = [
         "types": [
           "Fighting"
         ],
-        "sprite": "images/teams/pokemon/hitmonchan.png?v=3306de34dbf9",
+        "sprite": "images/teams/pokemon/hitmonchan.png?v=64cda2debece",
         "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
       }
     ],
@@ -2932,7 +2932,7 @@ window.TEAMS_DATA = [
           "Poison",
           "Fairy"
         ],
-        "sprite": "images/teams/pokemon/bellossom.png?v=7901ebf5f37b",
+        "sprite": "images/teams/pokemon/bellossom.png?v=b2a4f65144ff",
         "itemSprite": "images/teams/items/terrain_extender.png?v=0997b24e42eb"
       },
       {
@@ -2977,7 +2977,7 @@ window.TEAMS_DATA = [
           "Poison",
           "Fairy"
         ],
-        "sprite": "images/teams/pokemon/bellossom.png?v=7901ebf5f37b",
+        "sprite": "images/teams/pokemon/bellossom.png?v=b2a4f65144ff",
         "itemSprite": "images/teams/items/terrain_extender.png?v=0997b24e42eb"
       },
       {
@@ -3033,7 +3033,7 @@ window.TEAMS_DATA = [
           "Grass",
           "Fairy"
         ],
-        "sprite": "images/teams/pokemon/vileplume.png?v=4d61d71ac209",
+        "sprite": "images/teams/pokemon/vileplume.png?v=081d1d7d3cd9",
         "itemSprite": "images/teams/items/terrain_extender.png?v=0997b24e42eb"
       },
       {
@@ -3078,7 +3078,7 @@ window.TEAMS_DATA = [
           "Grass",
           "Fairy"
         ],
-        "sprite": "images/teams/pokemon/vileplume.png?v=4d61d71ac209",
+        "sprite": "images/teams/pokemon/vileplume.png?v=081d1d7d3cd9",
         "itemSprite": "images/teams/items/terrain_extender.png?v=0997b24e42eb"
       },
       {
@@ -3301,10 +3301,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Sand Tomb",
-          "Slash",
-          "Dig",
-          "Gyro Ball"
+          "Swords Dance",
+          "Sandstorm",
+          "Earthquake",
+          "Rock Slide"
         ],
         "trainer": "Adam",
         "types": [
@@ -3362,10 +3362,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Sand Tomb",
-          "Slash",
-          "Dig",
-          "Gyro Ball"
+          "Swords Dance",
+          "Sandstorm",
+          "Earthquake",
+          "Rock Slide"
         ],
         "trainer": "Adam",
         "types": [
@@ -3415,17 +3415,17 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Night Shade",
-          "Sucker Punch",
           "Dark Pulse",
-          "Shadow Ball"
+          "Shadow Sneak",
+          "Pain Split",
+          "Sludge Bomb"
         ],
         "trainer": "Clair",
         "types": [
           "Ghost",
           "Poison"
         ],
-        "sprite": "images/teams/pokemon/gengar.png?v=b2c0ddac9831"
+        "sprite": "images/teams/pokemon/gengar.png?v=1837c3de9ff0"
       },
       {
         "name": "Alakazam",
@@ -3435,16 +3435,16 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Psychic",
-          "Role Play",
           "Future Sight",
-          "Calm Mind"
+          "Psychic Noise",
+          "Expanding Force",
+          "Psychic Terrain"
         ],
         "trainer": "Clair",
         "types": [
           "Psychic"
         ],
-        "sprite": "images/teams/pokemon/alakazam.png?v=9638349faded"
+        "sprite": "images/teams/pokemon/alakazam.png?v=8ef96bb6a6a1"
       },
       {
         "name": "Machamp",
@@ -3476,17 +3476,17 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Night Shade",
-          "Sucker Punch",
           "Dark Pulse",
-          "Shadow Ball"
+          "Shadow Sneak",
+          "Pain Split",
+          "Sludge Bomb"
         ],
         "trainer": "Clair",
         "types": [
           "Ghost",
           "Poison"
         ],
-        "sprite": "images/teams/pokemon/gengar.png?v=b2c0ddac9831"
+        "sprite": "images/teams/pokemon/gengar.png?v=1837c3de9ff0"
       },
       {
         "name": "Alakazam",
@@ -3496,16 +3496,16 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Psychic",
-          "Role Play",
           "Future Sight",
-          "Calm Mind"
+          "Psychic Noise",
+          "Expanding Force",
+          "Psychic Terrain"
         ],
         "trainer": "Clair",
         "types": [
           "Psychic"
         ],
-        "sprite": "images/teams/pokemon/alakazam.png?v=9638349faded"
+        "sprite": "images/teams/pokemon/alakazam.png?v=8ef96bb6a6a1"
       },
       {
         "name": "Machamp",
@@ -3548,17 +3548,17 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Night Shade",
-          "Sucker Punch",
           "Dark Pulse",
-          "Shadow Ball"
+          "Shadow Sneak",
+          "Pain Split",
+          "Sludge Bomb"
         ],
         "trainer": "Lewis",
         "types": [
           "Ghost",
           "Poison"
         ],
-        "sprite": "images/teams/pokemon/gengar.png?v=b2c0ddac9831",
+        "sprite": "images/teams/pokemon/gengar.png?v=1837c3de9ff0",
         "itemSprite": "images/teams/items/ability_shield.png?v=65bbc3799d80"
       },
       {
@@ -3569,16 +3569,16 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Psychic",
-          "Role Play",
           "Future Sight",
-          "Calm Mind"
+          "Psychic Noise",
+          "Expanding Force",
+          "Psychic Terrain"
         ],
         "trainer": "Lewis",
         "types": [
           "Psychic"
         ],
-        "sprite": "images/teams/pokemon/alakazam.png?v=9638349faded",
+        "sprite": "images/teams/pokemon/alakazam.png?v=8ef96bb6a6a1",
         "itemSprite": "images/teams/items/ability_shield.png?v=65bbc3799d80"
       },
       {
@@ -3609,17 +3609,17 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Night Shade",
-          "Sucker Punch",
           "Dark Pulse",
-          "Shadow Ball"
+          "Shadow Sneak",
+          "Pain Split",
+          "Sludge Bomb"
         ],
         "trainer": "Ward",
         "types": [
           "Ghost",
           "Poison"
         ],
-        "sprite": "images/teams/pokemon/gengar.png?v=b2c0ddac9831",
+        "sprite": "images/teams/pokemon/gengar.png?v=1837c3de9ff0",
         "itemSprite": "images/teams/items/ability_shield.png?v=65bbc3799d80"
       },
       {
@@ -3630,16 +3630,16 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Psychic",
-          "Role Play",
           "Future Sight",
-          "Calm Mind"
+          "Psychic Noise",
+          "Expanding Force",
+          "Psychic Terrain"
         ],
         "trainer": "Ward",
         "types": [
           "Psychic"
         ],
-        "sprite": "images/teams/pokemon/alakazam.png?v=9638349faded",
+        "sprite": "images/teams/pokemon/alakazam.png?v=8ef96bb6a6a1",
         "itemSprite": "images/teams/items/ability_shield.png?v=65bbc3799d80"
       },
       {
@@ -3673,17 +3673,17 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Night Shade",
-          "Sucker Punch",
           "Dark Pulse",
-          "Shadow Ball"
+          "Shadow Sneak",
+          "Pain Split",
+          "Sludge Bomb"
         ],
         "trainer": "Lewis",
         "types": [
           "Ghost",
           "Poison"
         ],
-        "sprite": "images/teams/pokemon/gengar.png?v=b2c0ddac9831",
+        "sprite": "images/teams/pokemon/gengar.png?v=1837c3de9ff0",
         "itemSprite": "images/teams/items/ability_shield.png?v=65bbc3799d80"
       },
       {
@@ -3694,16 +3694,16 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Psychic",
-          "Role Play",
           "Future Sight",
-          "Calm Mind"
+          "Psychic Noise",
+          "Expanding Force",
+          "Psychic Terrain"
         ],
         "trainer": "Lewis",
         "types": [
           "Psychic"
         ],
-        "sprite": "images/teams/pokemon/alakazam.png?v=9638349faded",
+        "sprite": "images/teams/pokemon/alakazam.png?v=8ef96bb6a6a1",
         "itemSprite": "images/teams/items/ability_shield.png?v=65bbc3799d80"
       },
       {
@@ -3734,17 +3734,17 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Night Shade",
-          "Sucker Punch",
           "Dark Pulse",
-          "Shadow Ball"
+          "Shadow Sneak",
+          "Pain Split",
+          "Sludge Bomb"
         ],
         "trainer": "Ward",
         "types": [
           "Ghost",
           "Poison"
         ],
-        "sprite": "images/teams/pokemon/gengar.png?v=b2c0ddac9831",
+        "sprite": "images/teams/pokemon/gengar.png?v=1837c3de9ff0",
         "itemSprite": "images/teams/items/ability_shield.png?v=65bbc3799d80"
       },
       {
@@ -3755,16 +3755,16 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Psychic",
-          "Role Play",
           "Future Sight",
-          "Calm Mind"
+          "Psychic Noise",
+          "Expanding Force",
+          "Psychic Terrain"
         ],
         "trainer": "Ward",
         "types": [
           "Psychic"
         ],
-        "sprite": "images/teams/pokemon/alakazam.png?v=9638349faded",
+        "sprite": "images/teams/pokemon/alakazam.png?v=8ef96bb6a6a1",
         "itemSprite": "images/teams/items/ability_shield.png?v=65bbc3799d80"
       },
       {
@@ -3810,10 +3810,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Power Trick",
+          "Jump Kick",
           "Recover",
-          "Counter",
-          "Axe Kick"
+          "Agility",
+          "Counter"
         ],
         "trainer": "Daniel",
         "types": [
@@ -3839,7 +3839,7 @@ window.TEAMS_DATA = [
         "types": [
           "Fighting"
         ],
-        "sprite": "images/teams/pokemon/hitmonlee.png?v=706541189a1b"
+        "sprite": "images/teams/pokemon/hitmonlee.png?v=6b28165e8116"
       },
       {
         "name": "Machamp",
@@ -3852,7 +3852,7 @@ window.TEAMS_DATA = [
           "Dual Chop",
           "Bulk Up",
           "Seismic Toss",
-          "Dynamic Punch"
+          "Drain Punch"
         ],
         "trainer": "Daniel",
         "types": [
@@ -3871,10 +3871,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Power Trick",
+          "Jump Kick",
           "Recover",
-          "Counter",
-          "Axe Kick"
+          "Agility",
+          "Counter"
         ],
         "trainer": "Daniel",
         "types": [
@@ -3900,7 +3900,7 @@ window.TEAMS_DATA = [
         "types": [
           "Fighting"
         ],
-        "sprite": "images/teams/pokemon/hitmonlee.png?v=706541189a1b"
+        "sprite": "images/teams/pokemon/hitmonlee.png?v=6b28165e8116"
       },
       {
         "name": "Machamp",
@@ -3913,7 +3913,7 @@ window.TEAMS_DATA = [
           "Dual Chop",
           "Bulk Up",
           "Seismic Toss",
-          "Dynamic Punch"
+          "Drain Punch"
         ],
         "trainer": "Daniel",
         "types": [
@@ -3962,10 +3962,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Dig",
           "Close Combat",
           "Counter",
-          "Endeavor"
+          "Endeavor",
+          "Rolling Kick"
         ],
         "trainer": "Miyagi",
         "types": [
@@ -3981,10 +3981,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Power Trick",
+          "Jump Kick",
           "Recover",
-          "Counter",
-          "Axe Kick"
+          "Agility",
+          "Counter"
         ],
         "trainer": "Miyagi",
         "types": [
@@ -4023,10 +4023,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Dig",
           "Close Combat",
           "Counter",
-          "Endeavor"
+          "Endeavor",
+          "Rolling Kick"
         ],
         "trainer": "Miyagi",
         "types": [
@@ -4042,10 +4042,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Power Trick",
+          "Jump Kick",
           "Recover",
-          "Counter",
-          "Axe Kick"
+          "Agility",
+          "Counter"
         ],
         "trainer": "Miyagi",
         "types": [
@@ -4245,7 +4245,7 @@ window.TEAMS_DATA = [
         "types": [
           "Fighting"
         ],
-        "sprite": "images/teams/pokemon/hitmonchan.png?v=3306de34dbf9",
+        "sprite": "images/teams/pokemon/hitmonchan.png?v=64cda2debece",
         "itemSprite": "images/teams/items/punching_glove.png?v=5b71a6d66083"
       }
     ],
@@ -4289,7 +4289,7 @@ window.TEAMS_DATA = [
         "types": [
           "Fighting"
         ],
-        "sprite": "images/teams/pokemon/hitmonchan.png?v=3306de34dbf9",
+        "sprite": "images/teams/pokemon/hitmonchan.png?v=64cda2debece",
         "itemSprite": "images/teams/items/punching_glove.png?v=5b71a6d66083"
       }
     ],
@@ -4315,10 +4315,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Nasty Plot",
           "Helping Hand",
-          "Last Resort",
-          "Double-Edge"
+          "Work Up",
+          "Nasty Plot",
+          "Tail Slap"
         ],
         "trainer": "Ren",
         "types": [
@@ -4363,7 +4363,7 @@ window.TEAMS_DATA = [
           "Grass",
           "Fairy"
         ],
-        "sprite": "images/teams/pokemon/vileplume.png?v=4d61d71ac209"
+        "sprite": "images/teams/pokemon/vileplume.png?v=081d1d7d3cd9"
       },
       {
         "name": "Obstagoon",
@@ -4392,10 +4392,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Stomp",
-          "Roar",
           "Supersonic",
-          "Uproar"
+          "Parting Shot",
+          "Uproar",
+          "Psychic Noise"
         ],
         "trainer": "Ren",
         "types": [
@@ -4411,10 +4411,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Lava Plume",
           "Dragon Breath",
+          "Dragon Cheer",
           "Flamethrower",
-          "Dragon Pulse"
+          "Sunny Day"
         ],
         "trainer": "Ren",
         "types": [
@@ -4482,7 +4482,7 @@ window.TEAMS_DATA = [
           "Grass",
           "Fairy"
         ],
-        "sprite": "images/teams/pokemon/vileplume.png?v=4d61d71ac209"
+        "sprite": "images/teams/pokemon/vileplume.png?v=081d1d7d3cd9"
       },
       {
         "name": "Obstagoon",
@@ -4583,10 +4583,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Astonish",
-          "Mean Look",
+          "Metal Sound",
           "Poison Fang",
-          "Metal Claw"
+          "Metal Claw",
+          "Acid Armor"
         ],
         "trainer": "Mike",
         "types": [
@@ -4603,10 +4603,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Echoed Voice",
-          "Howl",
+          "Disarming Voice",
           "Rest",
-          "Sleep Talk"
+          "Sleep Talk",
+          "Snarl"
         ],
         "trainer": "Mike",
         "types": [
@@ -4644,10 +4644,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Astonish",
-          "Mean Look",
+          "Metal Sound",
           "Poison Fang",
-          "Metal Claw"
+          "Metal Claw",
+          "Acid Armor"
         ],
         "trainer": "Mike",
         "types": [
@@ -4664,10 +4664,10 @@ window.TEAMS_DATA = [
         "ball": null,
         "shiny": false,
         "moves": [
-          "Echoed Voice",
-          "Howl",
+          "Disarming Voice",
           "Rest",
-          "Sleep Talk"
+          "Sleep Talk",
+          "Snarl"
         ],
         "trainer": "Mike",
         "types": [
@@ -5134,7 +5134,7 @@ window.TEAMS_DATA = [
           "Water",
           "Rock"
         ],
-        "sprite": "images/teams/pokemon/camerupt.png?v=66310c4184d6",
+        "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f",
         "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
       },
       {
@@ -5154,7 +5154,7 @@ window.TEAMS_DATA = [
         "types": [
           "Ice"
         ],
-        "sprite": "images/teams/pokemon/torkoal.png?v=1bec1d583656",
+        "sprite": "images/teams/pokemon/torkoal.png?v=c632e0b8a377",
         "itemSprite": "images/teams/items/rocky_helmet.png?v=aa9b2e438794"
       },
       {
@@ -5220,7 +5220,7 @@ window.TEAMS_DATA = [
           "Water",
           "Rock"
         ],
-        "sprite": "images/teams/pokemon/camerupt.png?v=66310c4184d6",
+        "sprite": "images/teams/pokemon/camerupt.png?v=49743ebfef0f",
         "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
       },
       {
@@ -5240,7 +5240,7 @@ window.TEAMS_DATA = [
         "types": [
           "Ice"
         ],
-        "sprite": "images/teams/pokemon/torkoal.png?v=1bec1d583656",
+        "sprite": "images/teams/pokemon/torkoal.png?v=c632e0b8a377",
         "itemSprite": "images/teams/items/rocky_helmet.png?v=aa9b2e438794"
       },
       {
@@ -5276,6 +5276,7 @@ window.TEAMS_DATA = [
     "location": "Aurora Grove · Final battle",
     "role": "Special Battle",
     "type": "Psychic",
+    "spoilerTitle": "Aurora’s Final Battle",
     "casual": [
       {
         "name": "Starmie",
@@ -5536,7 +5537,6 @@ window.TEAMS_DATA = [
     "hardBattleType": "Doubles",
     "trainerSprites": [
       "images/teams/trainers/aurora.png?v=467792154f7c"
-    ],
-    "spoilerTitle": "Aurora’s Final Battle"
+    ]
   }
 ];

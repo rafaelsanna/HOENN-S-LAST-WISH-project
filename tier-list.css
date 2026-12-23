@@ -123,7 +123,7 @@
 .pick-heading .tier-art { --art-size: 96px; flex-shrink: 0; }
 .tier-atlas {
     display: block;
-    background-image: url("images/pokedex.png");
+    background-image: url("images/pokedex.png?v=36ec31a9df22");
     background-repeat: no-repeat;
     background-size: calc(var(--art-size) * 16) auto;
     background-position: calc(var(--art-size) * var(--tile-x)) calc(var(--art-size) * var(--tile-y));

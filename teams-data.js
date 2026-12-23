@@ -70,7 +70,7 @@ window.TEAMS_DATA = [
       {
         "name": "Lileep",
         "item": "Focus Band",
-        "level": 14,
+        "level": 15,
         "ability": "Storm Drain",
         "ball": "Safari Ball",
         "shiny": false,
@@ -90,7 +90,7 @@ window.TEAMS_DATA = [
       {
         "name": "Gligar",
         "item": "Salac Berry",
-        "level": 14,
+        "level": 15,
         "ability": "Hyper Cutter",
         "ball": "Safari Ball",
         "shiny": false,
@@ -694,7 +694,7 @@ window.TEAMS_DATA = [
           "Bug",
           "Flying"
         ],
-        "sprite": "images/teams/pokemon/scyther.png?v=363075462057"
+        "sprite": "images/teams/pokemon/scyther.png?v=ff3307be8052"
       },
       {
         "name": "Pidgeotto",
@@ -722,7 +722,7 @@ window.TEAMS_DATA = [
           "Poison",
           "Fairy"
         ],
-        "sprite": "images/teams/pokemon/bellossom.png?v=7901ebf5f37b"
+        "sprite": "images/teams/pokemon/bellossom.png?v=b2a4f65144ff"
       },
       {
         "name": "Vileplume",
@@ -736,7 +736,7 @@ window.TEAMS_DATA = [
           "Grass",
           "Fairy"
         ],
-        "sprite": "images/teams/pokemon/vileplume.png?v=4d61d71ac209"
+        "sprite": "images/teams/pokemon/vileplume.png?v=081d1d7d3cd9"
       },
       {
         "name": "Sylveon",
@@ -877,7 +877,7 @@ window.TEAMS_DATA = [
             "Fire",
             "Fighting"
           ],
-          "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e",
+          "sprite": "images/teams/pokemon/granbull.png?v=dc601af7ff95",
           "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
         }
       ],
@@ -1003,7 +1003,7 @@ window.TEAMS_DATA = [
             "Fire",
             "Fighting"
           ],
-          "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e",
+          "sprite": "images/teams/pokemon/granbull.png?v=dc601af7ff95",
           "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
         }
       ],
@@ -1179,7 +1179,7 @@ window.TEAMS_DATA = [
         "types": [
           "Electric"
         ],
-        "sprite": "images/teams/pokemon/electabuzz.png?v=aa3e43157a40",
+        "sprite": "images/teams/pokemon/electabuzz.png?v=fba445159962",
         "itemSprite": "images/teams/items/eviolite.png?v=000a3192429c"
       },
       {
@@ -1283,7 +1283,7 @@ window.TEAMS_DATA = [
           "Poison",
           "Ground"
         ],
-        "sprite": "images/teams/pokemon/nidoqueen.png?v=a736b4fd66a0"
+        "sprite": "images/teams/pokemon/nidoqueen.png?v=2e4a080fb58c"
       },
       {
         "name": "Nidoking",
@@ -1519,7 +1519,7 @@ window.TEAMS_DATA = [
           "types": [
             "Electric"
           ],
-          "sprite": "images/teams/pokemon/electabuzz.png?v=aa3e43157a40",
+          "sprite": "images/teams/pokemon/electabuzz.png?v=fba445159962",
           "itemSprite": "images/teams/items/eviolite.png?v=000a3192429c"
         },
         {
@@ -1579,7 +1579,7 @@ window.TEAMS_DATA = [
           "Fire",
           "Fighting"
         ],
-        "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e"
+        "sprite": "images/teams/pokemon/granbull.png?v=dc601af7ff95"
       },
       {
         "name": "Flareon",
@@ -1715,7 +1715,7 @@ window.TEAMS_DATA = [
           "Fire",
           "Fighting"
         ],
-        "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e",
+        "sprite": "images/teams/pokemon/granbull.png?v=dc601af7ff95",
         "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
       },
       {
@@ -1819,7 +1819,7 @@ window.TEAMS_DATA = [
           "Water",
           "Poison"
         ],
-        "sprite": "images/teams/pokemon/tentacruel.png?v=dfe9a4a6ca9f"
+        "sprite": "images/teams/pokemon/tentacruel.png?v=198d3f91b388"
       },
       {
         "name": "Slowbro",
@@ -1912,7 +1912,7 @@ window.TEAMS_DATA = [
             "Fire",
             "Fighting"
           ],
-          "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e",
+          "sprite": "images/teams/pokemon/granbull.png?v=dc601af7ff95",
           "itemSprite": "images/teams/items/life_orb.png?v=43ed3efe30b3"
         },
         {
@@ -2038,7 +2038,7 @@ window.TEAMS_DATA = [
             "Fire",
             "Fighting"
           ],
-          "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e",
+          "sprite": "images/teams/pokemon/granbull.png?v=dc601af7ff95",
           "itemSprite": "images/teams/items/assault_vest.png?v=1e1d2f74fb4a"
         },
         {
@@ -2138,7 +2138,7 @@ window.TEAMS_DATA = [
         "types": [
           "Normal"
         ],
-        "sprite": "images/teams/pokemon/eevee.png?v=9c59086cf56e",
+        "sprite": "images/teams/pokemon/eevee.png?v=08da049896e0",
         "itemSprite": "images/teams/items/eviolite.png?v=000a3192429c"
       },
       {
@@ -2313,7 +2313,7 @@ window.TEAMS_DATA = [
           "Ghost",
           "Normal"
         ],
-        "sprite": "images/teams/pokemon/ursaluna.png?v=0279a2d65ec8",
+        "sprite": "images/teams/pokemon/ursaluna.png?v=9f5daa18753a",
         "itemSprite": "images/teams/items/flame_orb.png?v=ca8e42db782e"
       },
       {
@@ -2397,7 +2397,7 @@ window.TEAMS_DATA = [
           "Fire",
           "Fighting"
         ],
-        "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e"
+        "sprite": "images/teams/pokemon/granbull.png?v=dc601af7ff95"
       },
       {
         "name": "Crobat",
@@ -2729,7 +2729,7 @@ window.TEAMS_DATA = [
       {
         "name": "Wigglytuff",
         "item": null,
-        "level": 47,
+        "level": 50,
         "ability": "Cute Charm",
         "ball": "Quick Ball",
         "shiny": false,
@@ -2748,7 +2748,7 @@ window.TEAMS_DATA = [
       {
         "name": "Altaria",
         "item": null,
-        "level": 48,
+        "level": 50,
         "ability": "Natural Cure",
         "ball": "Quick Ball",
         "shiny": false,
@@ -2767,7 +2767,7 @@ window.TEAMS_DATA = [
       {
         "name": "Gliscor",
         "item": null,
-        "level": 48,
+        "level": 50,
         "ability": "Hyper Cutter",
         "ball": "Quick Ball",
         "shiny": false,
@@ -2786,7 +2786,7 @@ window.TEAMS_DATA = [
       {
         "name": "Mantine",
         "item": null,
-        "level": 48,
+        "level": 50,
         "ability": "Swift Swim",
         "ball": "Quick Ball",
         "shiny": false,
@@ -2805,8 +2805,8 @@ window.TEAMS_DATA = [
       {
         "name": "Tropius",
         "item": null,
-        "level": 49,
-        "ability": "Chlorophyll",
+        "level": 51,
+        "ability": "Thick Fat",
         "ball": "Quick Ball",
         "shiny": false,
         "moves": [
@@ -2824,7 +2824,7 @@ window.TEAMS_DATA = [
       {
         "name": "Arboliva",
         "item": "Heavy-Duty Boots",
-        "level": 50,
+        "level": 51,
         "ability": "Water Bubble",
         "ball": "Quick Ball",
         "shiny": false,
@@ -2847,7 +2847,7 @@ window.TEAMS_DATA = [
       {
         "name": "Wigglytuff",
         "item": "Sitrus Berry",
-        "level": 50,
+        "level": 53,
         "ability": "Competitive",
         "ball": "Quick Ball",
         "shiny": false,
@@ -2867,7 +2867,7 @@ window.TEAMS_DATA = [
       {
         "name": "Altaria",
         "item": "Babiri Berry",
-        "level": 50,
+        "level": 53,
         "ability": "Pixilate",
         "ball": "Quick Ball",
         "shiny": false,
@@ -2887,7 +2887,7 @@ window.TEAMS_DATA = [
       {
         "name": "Gliscor",
         "item": "Toxic Orb",
-        "level": 50,
+        "level": 53,
         "ability": "Poison Heal",
         "ball": "Quick Ball",
         "shiny": false,
@@ -2907,7 +2907,7 @@ window.TEAMS_DATA = [
       {
         "name": "Gyarados",
         "item": "Wacan Berry",
-        "level": 50,
+        "level": 53,
         "ability": "Intimidate",
         "ball": "Quick Ball",
         "shiny": false,
@@ -2927,7 +2927,7 @@ window.TEAMS_DATA = [
       {
         "name": "Blaziken",
         "item": "Yache Berry",
-        "level": 50,
+        "level": 53,
         "ability": "Speed Boost",
         "ball": "Quick Ball",
         "shiny": false,
@@ -2947,7 +2947,7 @@ window.TEAMS_DATA = [
       {
         "name": "Arboliva",
         "item": "Heavy-Duty Boots",
-        "level": 50,
+        "level": 53,
         "ability": "Water Bubble",
         "ball": "Quick Ball",
         "shiny": false,
@@ -3223,7 +3223,7 @@ window.TEAMS_DATA = [
             "Dragon",
             "Flying"
           ],
-          "sprite": "images/teams/pokemon/dragonite.png?v=1c39821cd743",
+          "sprite": "images/teams/pokemon/dragonite.png?v=cab84e6cfee6",
           "itemSprite": "images/teams/items/weakness_policy.png?v=e84279238c11"
         },
         {
@@ -3344,7 +3344,7 @@ window.TEAMS_DATA = [
         "types": [
           "Fairy"
         ],
-        "sprite": "images/teams/pokemon/clefable.png?v=0eb99c6f3288",
+        "sprite": "images/teams/pokemon/clefable.png?v=e18f09248239",
         "itemSprite": "images/teams/items/chesto_berry.png?v=25e40105ac2e"
       },
       {
@@ -3434,7 +3434,7 @@ window.TEAMS_DATA = [
       {
         "name": "Sylveon",
         "item": "Assault Vest",
-        "level": 55,
+        "level": 61,
         "ability": "Pixilate",
         "ball": "Dream Ball",
         "shiny": false,
@@ -3454,7 +3454,7 @@ window.TEAMS_DATA = [
       {
         "name": "Clefable",
         "item": "Ability Shield",
-        "level": 55,
+        "level": 61,
         "ability": "Magic Guard",
         "ball": "Dream Ball",
         "shiny": false,
@@ -3468,13 +3468,13 @@ window.TEAMS_DATA = [
         "types": [
           "Fairy"
         ],
-        "sprite": "images/teams/pokemon/clefable.png?v=0eb99c6f3288",
+        "sprite": "images/teams/pokemon/clefable.png?v=e18f09248239",
         "itemSprite": "images/teams/items/ability_shield.png?v=65bbc3799d80"
       },
       {
         "name": "Gorebyss",
         "item": "Focus Sash",
-        "level": 55,
+        "level": 61,
         "ability": "Cursed Body",
         "ball": "Dream Ball",
         "shiny": false,
@@ -3495,7 +3495,7 @@ window.TEAMS_DATA = [
       {
         "name": "Umbreon",
         "item": "Leftovers",
-        "level": 55,
+        "level": 61,
         "ability": "Synchronize",
         "ball": "Moon Ball",
         "shiny": false,
@@ -3515,7 +3515,7 @@ window.TEAMS_DATA = [
       {
         "name": "Absol",
         "item": "Life Orb",
-        "level": 55,
+        "level": 61,
         "ability": "Magic Bounce",
         "ball": "Moon Ball",
         "shiny": false,
@@ -3535,7 +3535,7 @@ window.TEAMS_DATA = [
       {
         "name": "Huntail",
         "item": "White Herb",
-        "level": 55,
+        "level": 61,
         "ability": "Strong Jaw",
         "ball": "Moon Ball",
         "shiny": false,
@@ -3568,7 +3568,7 @@ window.TEAMS_DATA = [
           "Poison",
           "Fairy"
         ],
-        "sprite": "images/teams/pokemon/bellossom.png?v=7901ebf5f37b"
+        "sprite": "images/teams/pokemon/bellossom.png?v=b2a4f65144ff"
       },
       {
         "name": "Mawile",
@@ -3694,7 +3694,7 @@ window.TEAMS_DATA = [
           "types": [
             "Fairy"
           ],
-          "sprite": "images/teams/pokemon/clefable.png?v=0eb99c6f3288",
+          "sprite": "images/teams/pokemon/clefable.png?v=e18f09248239",
           "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
         },
         {
@@ -3818,7 +3818,7 @@ window.TEAMS_DATA = [
           "types": [
             "Fairy"
           ],
-          "sprite": "images/teams/pokemon/clefable.png?v=0eb99c6f3288",
+          "sprite": "images/teams/pokemon/clefable.png?v=e18f09248239",
           "itemSprite": "images/teams/items/ability_shield.png?v=65bbc3799d80"
         },
         {
@@ -3926,7 +3926,7 @@ window.TEAMS_DATA = [
       {
         "name": "Pelipper",
         "item": "Damp Rock",
-        "level": 59,
+        "level": 67,
         "ability": "Drizzle",
         "ball": "Dive Ball",
         "shiny": false,
@@ -3946,7 +3946,7 @@ window.TEAMS_DATA = [
       {
         "name": "Venusaur",
         "item": "Sitrus Berry",
-        "level": 59,
+        "level": 67,
         "ability": "Swift Swim",
         "ball": "Dive Ball",
         "shiny": false,
@@ -3966,7 +3966,7 @@ window.TEAMS_DATA = [
       {
         "name": "Ludicolo",
         "item": "Focus Band",
-        "level": 60,
+        "level": 67,
         "ability": "Swift Swim",
         "ball": "Dive Ball",
         "shiny": false,
@@ -3986,7 +3986,7 @@ window.TEAMS_DATA = [
       {
         "name": "Starmie",
         "item": "Wise Glasses",
-        "level": 61,
+        "level": 68,
         "ability": "Illuminate",
         "ball": "Dive Ball",
         "shiny": false,
@@ -4006,7 +4006,7 @@ window.TEAMS_DATA = [
       {
         "name": "Lanturn",
         "item": "Lum Berry",
-        "level": 61,
+        "level": 68,
         "ability": "Volt Absorb",
         "ball": "Dive Ball",
         "shiny": false,
@@ -4026,7 +4026,7 @@ window.TEAMS_DATA = [
       {
         "name": "Cursola",
         "item": "Mystic Water",
-        "level": 62,
+        "level": 68,
         "ability": "Liquid Voice",
         "ball": "Dive Ball",
         "shiny": false,
@@ -4048,7 +4048,7 @@ window.TEAMS_DATA = [
       {
         "name": "Pelipper",
         "item": "Damp Rock",
-        "level": 60,
+        "level": 70,
         "ability": "Drizzle",
         "ball": "Dive Ball",
         "shiny": false,
@@ -4068,7 +4068,7 @@ window.TEAMS_DATA = [
       {
         "name": "Cursola",
         "item": "Sitrus Berry",
-        "level": 60,
+        "level": 70,
         "ability": "Liquid Voice",
         "ball": "Dive Ball",
         "shiny": false,
@@ -4088,7 +4088,7 @@ window.TEAMS_DATA = [
       {
         "name": "Venusaur",
         "item": "Rindo Berry",
-        "level": 60,
+        "level": 70,
         "ability": "Swift Swim",
         "ball": "Dive Ball",
         "shiny": false,
@@ -4108,7 +4108,7 @@ window.TEAMS_DATA = [
       {
         "name": "Ludicolo",
         "item": "Life Orb",
-        "level": 60,
+        "level": 70,
         "ability": "Swift Swim",
         "ball": "Dive Ball",
         "shiny": false,
@@ -4128,7 +4128,7 @@ window.TEAMS_DATA = [
       {
         "name": "Armaldo",
         "item": "Assault Vest",
-        "level": 60,
+        "level": 70,
         "ability": "Swift Swim",
         "ball": "Dive Ball",
         "shiny": false,
@@ -4148,7 +4148,7 @@ window.TEAMS_DATA = [
       {
         "name": "Lanturn",
         "item": "Air Balloon",
-        "level": null,
+        "level": 70,
         "ability": "Volt Absorb",
         "ball": null,
         "shiny": false,
@@ -4221,7 +4221,7 @@ window.TEAMS_DATA = [
         "types": [
           "Electric"
         ],
-        "sprite": "images/teams/pokemon/jolteon.png?v=1a3779dfa387"
+        "sprite": "images/teams/pokemon/jolteon.png?v=3a1367480582"
       },
       {
         "name": "Lanturn",
@@ -4249,7 +4249,7 @@ window.TEAMS_DATA = [
           "Grass",
           "Fairy"
         ],
-        "sprite": "images/teams/pokemon/vileplume.png?v=4d61d71ac209"
+        "sprite": "images/teams/pokemon/vileplume.png?v=081d1d7d3cd9"
       },
       {
         "name": "Cradily",
@@ -4517,7 +4517,7 @@ window.TEAMS_DATA = [
             "Water",
             "Psychic"
           ],
-          "sprite": "images/teams/pokemon/golduck.png?v=fdd842b6a27b",
+          "sprite": "images/teams/pokemon/golduck.png?v=4dd7824d248c",
           "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
         },
         {

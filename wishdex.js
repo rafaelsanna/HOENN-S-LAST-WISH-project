@@ -84,8 +84,14 @@ window.renderDexProfile = function (pokemon, pokemonByName) {
         const moves = set.map(function (move) {
             const sourceHint = recommendations.moves[move]?.[1];
             const learned = pokemon.moveset.find(entry => entry.move === move);
+            const machine = /^(TM|HM)(\d+)$/.exec(sourceHint || '');
+            const data = window.HLW_MACHINES;
+            const machineIndex = machine && data
+                ? Number(machine[2]) - 1 + (machine[1] === 'HM' ? data.tms.length : 0)
+                : -1;
+            const compatible = machineIndex < 0 || data.byName[pokemon.name]?.includes(machineIndex);
             const source = learned ? (learned.level === 0 ? 'On evolution' : 'Lv. ' + learned.level)
-                : sourceHint;
+                : compatible ? sourceHint : null;
             return '<li title="' + escapeHtml(source || 'Recommended move') + '">' + moveHtml(move) + '</li>';
         }).join('');
         return '<section class="pokemon-moveset"><h3>Recommended Set</h3>' +

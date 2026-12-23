@@ -68,7 +68,8 @@
     <main class="guide-page">
         <div class="page-heading">
             <h1>Quality of Life</h1>
-            <p>Controls and settings for patch&nbsp;0.9.1 · <a href="https://docs.google.com/spreadsheets/d/1m-Odz6r7YLsyuA7sznMbcbzC6AvCG2SNT5GG7vP1MRg/edit?gid=1605379588#gid=1605379588" target="_blank" rel="noopener noreferrer">Full documentation</a></p>
+            <p>Controls and settings for the 0.9.1 build · <a href="https://docs.google.com/spreadsheets/d/1m-Odz6r7YLsyuA7sznMbcbzC6AvCG2SNT5GG7vP1MRg/edit?gid=1605379588#gid=1605379588" target="_blank" rel="noopener noreferrer">Full documentation</a></p>
+            <p>Earlier patch versions may differ. Check the version listed by the <a href="index.html#applypatch">patcher</a>.</p>
         </div>
 
         <div class="guide-content">
@@ -87,11 +88,13 @@
                     <div>
                         <h3>In the field</h3>
                         <dl class="shortcuts">
-                            <div><dt>Open the Bag</dt><dd><kbd>A</kbd> + <kbd>START</kbd></dd></div>
+                            <div><dt>Open the Bag</dt><dd><kbd>START</kbd> + <kbd>A</kbd></dd></div>
                             <div><dt>Open your party</dt><dd><kbd>L</kbd> + <kbd>START</kbd></dd></div>
                             <div><dt>Open Options</dt><dd><kbd>R</kbd> + <kbd>START</kbd></dd></div>
                             <div><dt>Toggle Auto Run</dt><dd><kbd>L</kbd> + <kbd>B</kbd></dd></div>
-                            <div><dt>Switch bikes while riding</dt><dd><kbd>L</kbd></dd></div>
+                            <div><dt>Switch bikes while riding</dt><dd><kbd>L</kbd> + <kbd>R</kbd></dd></div>
+                            <div><dt>Previous radio track</dt><dd><kbd>L</kbd> + <kbd>A</kbd></dd></div>
+                            <div><dt>Next radio track</dt><dd><kbd>R</kbd> + <kbd>A</kbd></dd></div>
                             <div><dt>Use a registered item</dt><dd><kbd>SELECT</kbd> <span>or</span> <kbd>L</kbd> <span>or</span> <kbd>R</kbd></dd></div>
                         </dl>
                     </div>
@@ -101,6 +104,9 @@
                             <div><dt>Open the PC from your party</dt><dd><kbd>START</kbd></dd></div>
                             <div><dt>Relearn a move on the Moves screen</dt><dd><kbd>START</kbd></dd></div>
                             <div><dt>Check IVs on the stats screen</dt><dd><kbd>START</kbd></dd></div>
+                            <div><dt>Cycle stat graphs on the stats screen</dt><dd><kbd>SELECT</kbd></dd></div>
+                            <div><dt>Cycle party or Summary themes</dt><dd><kbd>L</kbd> <span>or</span> <kbd>R</kbd></dd></div>
+                            <div><dt>Reorder the field icon menu</dt><dd><kbd>SELECT</kbd></dd></div>
                             <div><dt>Open the Pokédex from the stats screen</dt><dd><kbd>A</kbd></dd></div>
                             <div><dt>Open Configuration in Options</dt><dd><kbd>R</kbd></dd></div>
                             <div><dt>Throw the last Poké Ball you used</dt><dd><kbd>R</kbd></dd></div>
@@ -128,6 +134,9 @@
                         <li>Choose Casual or Hard under NPC Teams. <a href="teams.html">Compare teams</a> before your next fight.</li>
                         <li>Infinite Candy gives one level per use up to the cap. You can also adjust level caps and battle items. Hard locks some settings, including level caps.</li>
                         <li>Set Battle Speed to 2× or 4× in General to speed up fights. Menus stay at normal speed.</li>
+                        <li>Choose instant HP bars, type-colored move names, faster battle introductions and whether to play passive Pokémon animations in the General settings.</li>
+                        <li>Reusable TMs are enabled by default. You can choose to consume TMs after teaching a move by turning Reusable TMs off in Configuration.</li>
+                        <li>Configuration also lets you enable move-effectiveness hints, opposing Pokémon types and the Battle Info screen, which you can open with <kbd>START</kbd> during a battle.</li>
                         <li>Physical and special moves use the modern split. You’ll find moves and Abilities from Generations 1–9. <a href="buffs.html">See what changed</a>.</li>
                         <li>Nuzlocke rules are a separate setting. <a href="#faq-nuzlocke">Check the rules</a> before you start.</li>
                     </ul>
@@ -145,6 +154,8 @@
                     <details>
                         <summary>What else has changed?</summary>
                         <p>The Bag holds more items. The PokéNav is disabled, and the DexNav works like it does in Omega Ruby and Alpha Sapphire.</p>
+                        <p>Choose whether to enable dynamic night lighting, a warmer Night Mode screen tint and partner Pokémon sprites for Surf and Fly in General settings. You can also choose between the icon-based and classic text Start menus.</p>
+                        <p>The party and Summary screens have 16 color themes. Press <kbd>L</kbd> or <kbd>R</kbd> to cycle them. Press <kbd>SELECT</kbd> on the Summary stats screen to cycle stat graphs.</p>
                         <p>Hoenn’s Last Wish uses Pokémon Emerald Expansion v1.13.3, with a dark menu theme, animated Gen IV-style Pokémon sprites and Trainer sprites in the style of FireRed and LeafGreen.</p>
                     </details>
                 </section>
@@ -236,7 +247,6 @@
                 <details id="faq-legacy-saves">
                     <summary>Can I transfer my save from version 0.4.x or earlier to 0.9.1?</summary>
                     <p><strong>No.</strong> Save files from version 0.4.7 and earlier are incompatible with 0.9.1. The game has changed significantly, including a completely reworked opening. Loading an old save or save state can cause crashes, so you must start a new game in 0.9.1.</p>
-                    <p>Version 0.4.7 has been discontinued. We recommend starting your adventure in 0.9.1 to experience the updated game.</p>
                 </details>
                 <details>
                     <summary>Can I keep my save when I update?</summary>
@@ -244,7 +254,7 @@
                 </details>
                 <details>
                     <summary>Why is a move or Ability different from the Buffs page?</summary>
-                    <p>The <a href="buffs.html">Buffs page</a> may include changes planned for future updates. Check your installed patch version before reporting a discrepancy.</p>
+                    <p>The <a href="buffs.html">Buffs page</a> describes the 0.9.1 build. Earlier patches may differ. Check your installed patch version before reporting a discrepancy.</p>
                 </details>
                 <details>
                     <summary>What are the Shiny odds?</summary>
@@ -257,7 +267,7 @@
                 <details id="faq-nuzlocke">
                     <summary>Does Hard mode turn on Nuzlocke rules?</summary>
                     <p>No. NPC Teams sets the difficulty of Trainer battles. Nuzlocke has its own setting in Configuration.</p>
-                    <p>Normal Nuzlocke lets you catch one non-Shiny per route, plus any Shinies. Hard Nuzlocke only lets you catch the first Pokémon you encounter on each route. Read the in-game warning before enabling it. In development builds a team wipe can erase your save.</p>
+                    <p>Normal Nuzlocke lets you catch one non-Shiny per route, plus any Shinies. Hard Nuzlocke only lets you catch the first Pokémon you encounter on each route. Read the in-game warning before enabling it. In Hard Nuzlocke, fainted Pokémon are permanently lost and a full party wipe erases the save. In Normal Nuzlocke, you may choose to continue after a party wipe.</p>
                 </details>
                 <details>
                     <summary>Is there a randomizer?</summary>

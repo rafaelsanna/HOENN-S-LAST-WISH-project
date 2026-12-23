@@ -7,7 +7,7 @@ window.TEAMS_DATA = [
     "type": "Bug",
     "location": "Ever Grande City · Elite Four",
     "hardSummary": "Singles / Doubles 50/50",
-    "hardNote": "Singles and Doubles are equally likely. Prepare for both formats. You can’t bring two Pokémon of the same species or give two Pokémon the same held item.",
+    "hardNote": "Hard battles use a 50/50 roll between Singles and Doubles. Both possible teams are shown because the format cannot be predicted before the battle. Species Clause and Item Clause are enforced, so there are no duplicate species or held items.",
     "tipsDescription": "Good options to bring include Salamence with Intimidate to soften physical pressure, and Breloom with Mach Punch and Rock Tomb for priority and coverage. Tsubaki's Hard team is built around repeated setup: Ninjask uses Protect, Substitute, Speed Boost and Swords Dance, then tries to pass its boosts to a sweeper with Baton Pass. Delcatty, Kleavor and Gallade can all stack Swords Dance, while Kleavor's Sharpness boosts its Stone Axe and Gallade's X-Scissor. In Singles, remove Ninjask before it can pass boosts; in Doubles, pressure both Pokémon immediately. Stealth Rock or other chip is valuable for breaking Focus Sashes, and you also need a reliable answer to Shedinja's Wonder Guard and Weavile's priority.",
     "tips": [
       {
@@ -43,7 +43,7 @@ window.TEAMS_DATA = [
       {
         "name": "Shedinja",
         "item": "Focus Sash",
-        "level": 65,
+        "level": 70,
         "ability": "Wonder Guard",
         "ball": null,
         "shiny": false,
@@ -63,7 +63,7 @@ window.TEAMS_DATA = [
       {
         "name": "Ninjask",
         "item": "Mental Herb",
-        "level": 65,
+        "level": 70,
         "ability": "Speed Boost",
         "ball": null,
         "shiny": false,
@@ -83,7 +83,7 @@ window.TEAMS_DATA = [
       {
         "name": "Kleavor",
         "item": "Lum Berry",
-        "level": 65,
+        "level": 70,
         "ability": "Sharpness",
         "ball": null,
         "shiny": false,
@@ -103,7 +103,7 @@ window.TEAMS_DATA = [
       {
         "name": "Weavile",
         "item": "Heavy-Duty Boots",
-        "level": 65,
+        "level": 70,
         "ability": "Pressure",
         "ball": null,
         "shiny": false,
@@ -123,7 +123,7 @@ window.TEAMS_DATA = [
       {
         "name": "Gallade",
         "item": "Sitrus Berry",
-        "level": 65,
+        "level": 70,
         "ability": "Sharpness",
         "ball": null,
         "shiny": false,
@@ -143,7 +143,7 @@ window.TEAMS_DATA = [
       {
         "name": "Delcatty",
         "item": "Expert Belt",
-        "level": 65,
+        "level": 70,
         "ability": "Sharpness",
         "ball": null,
         "shiny": false,
@@ -170,7 +170,7 @@ window.TEAMS_DATA = [
           {
             "name": "Shedinja",
             "item": "Focus Sash",
-            "level": 70,
+            "level": 75,
             "ability": "Wonder Guard",
             "ball": null,
             "shiny": false,
@@ -190,7 +190,7 @@ window.TEAMS_DATA = [
           {
             "name": "Ninjask",
             "item": "Focus Sash",
-            "level": 70,
+            "level": 75,
             "ability": "Speed Boost",
             "ball": null,
             "shiny": false,
@@ -210,7 +210,7 @@ window.TEAMS_DATA = [
           {
             "name": "Delcatty",
             "item": "Focus Sash",
-            "level": 70,
+            "level": 75,
             "ability": "Cute Charm",
             "ball": null,
             "shiny": false,
@@ -230,7 +230,7 @@ window.TEAMS_DATA = [
           {
             "name": "Kleavor",
             "item": "Life Orb",
-            "level": 70,
+            "level": 75,
             "ability": "Sharpness",
             "ball": null,
             "shiny": false,
@@ -250,7 +250,7 @@ window.TEAMS_DATA = [
           {
             "name": "Weavile",
             "item": "Heavy-Duty Boots",
-            "level": 70,
+            "level": 75,
             "ability": "Pressure",
             "ball": null,
             "shiny": false,
@@ -270,7 +270,7 @@ window.TEAMS_DATA = [
           {
             "name": "Gallade",
             "item": "Life Orb",
-            "level": 70,
+            "level": 75,
             "ability": "Sharpness",
             "ball": null,
             "shiny": false,
@@ -296,7 +296,7 @@ window.TEAMS_DATA = [
           {
             "name": "Shedinja",
             "item": "Focus Sash",
-            "level": 70,
+            "level": 75,
             "ability": "Wonder Guard",
             "ball": null,
             "shiny": false,
@@ -316,7 +316,7 @@ window.TEAMS_DATA = [
           {
             "name": "Ninjask",
             "item": "Focus Sash",
-            "level": 70,
+            "level": 75,
             "ability": "Speed Boost",
             "ball": null,
             "shiny": false,
@@ -336,7 +336,7 @@ window.TEAMS_DATA = [
           {
             "name": "Delcatty",
             "item": "Focus Sash",
-            "level": 70,
+            "level": 75,
             "ability": "Cute Charm",
             "ball": null,
             "shiny": false,
@@ -356,7 +356,7 @@ window.TEAMS_DATA = [
           {
             "name": "Kleavor",
             "item": "Life Orb",
-            "level": 70,
+            "level": 75,
             "ability": "Sharpness",
             "ball": null,
             "shiny": false,
@@ -376,7 +376,7 @@ window.TEAMS_DATA = [
           {
             "name": "Weavile",
             "item": "Heavy-Duty Boots",
-            "level": 70,
+            "level": 75,
             "ability": "Pressure",
             "ball": null,
             "shiny": false,
@@ -396,7 +396,7 @@ window.TEAMS_DATA = [
           {
             "name": "Gallade",
             "item": "Life Orb",
-            "level": 70,
+            "level": 75,
             "ability": "Sharpness",
             "ball": null,
             "shiny": false,
@@ -427,7 +427,7 @@ window.TEAMS_DATA = [
     "type": "Ice",
     "location": "Ever Grande City · Elite Four",
     "hardSummary": "Singles / Doubles 50/50",
-    "hardNote": "Singles and Doubles are equally likely. Prepare for both formats. You can’t bring two Pokémon of the same species or give two Pokémon the same held item.",
+    "hardNote": "Hard battles use a 50/50 roll between Singles and Doubles. Both possible teams are shown because the format cannot be predicted before the battle. Species Clause and Item Clause are enforced, so there are no duplicate species or held items.",
     "tipsDescription": "Skarmory, Salamence with Levitate, Delcatty with Sharpness, Aggron, Crobat and Probopass are options worth considering for this battle, while Scizor offers useful Steel pressure. Stark's Hard variants build around Snow Warning and weather control: Torkoal sets snow with Icy Rock and can create Aurora Veil, Jumpluff can use Huge Power and Belly Drum, and Cloyster can turn White Herb and Shell Smash into a sweep. Froslass adds Spikes, Will-O-Wisp, Destiny Bond and Perish Song, while Lapras and Mamoswine punish teams that give the snow turns to build momentum. Bring ways to stop setup, break defensive screens and control the weather before the Ice attackers become too fast or too bulky to handle.",
     "tips": [
       {
@@ -532,7 +532,7 @@ window.TEAMS_DATA = [
       {
         "name": "Torkoal",
         "item": "Icy Rock",
-        "level": 66,
+        "level": 71,
         "ability": "Snow Warning",
         "ball": null,
         "shiny": false,
@@ -545,21 +545,21 @@ window.TEAMS_DATA = [
         "types": [
           "Ice"
         ],
-        "sprite": "images/teams/pokemon/torkoal.png?v=1bec1d583656",
+        "sprite": "images/teams/pokemon/torkoal.png?v=c632e0b8a377",
         "itemSprite": "images/teams/items/icy_rock.png?v=a212244ac803"
       },
       {
         "name": "Cacturne",
         "item": "Chople Berry",
-        "level": 66,
-        "ability": "Snow Cloak",
+        "level": 71,
+        "ability": "Refrigerate",
         "ball": null,
         "shiny": false,
         "moves": [
           "Spiky Shield",
           "Drain Punch",
           "Sucker Punch",
-          "Avalanche"
+          "Body Slam"
         ],
         "types": [
           "Ice",
@@ -571,7 +571,7 @@ window.TEAMS_DATA = [
       {
         "name": "Jumpluff",
         "item": "Babiri Berry",
-        "level": 66,
+        "level": 71,
         "ability": "Huge Power",
         "ball": null,
         "shiny": false,
@@ -591,7 +591,7 @@ window.TEAMS_DATA = [
       {
         "name": "Mamoswine",
         "item": "Lum Berry",
-        "level": 66,
+        "level": 71,
         "ability": "Snow Cloak",
         "ball": null,
         "shiny": false,
@@ -611,7 +611,7 @@ window.TEAMS_DATA = [
       {
         "name": "Froslass",
         "item": "Spell Tag",
-        "level": 66,
+        "level": 71,
         "ability": "Snow Cloak",
         "ball": null,
         "shiny": false,
@@ -631,7 +631,7 @@ window.TEAMS_DATA = [
       {
         "name": "Typhlosion",
         "item": "Heavy-Duty Boots",
-        "level": 66,
+        "level": 71,
         "ability": "Slush Rush",
         "ball": null,
         "shiny": false,
@@ -656,8 +656,8 @@ window.TEAMS_DATA = [
         "members": [
           {
             "name": "Torkoal",
-            "item": "Icy Rock",
-            "level": 70,
+            "item": "Light Clay",
+            "level": 75,
             "ability": "Snow Warning",
             "ball": null,
             "shiny": false,
@@ -670,18 +670,38 @@ window.TEAMS_DATA = [
             "types": [
               "Ice"
             ],
-            "sprite": "images/teams/pokemon/torkoal.png?v=1bec1d583656",
-            "itemSprite": "images/teams/items/icy_rock.png?v=a212244ac803"
+            "sprite": "images/teams/pokemon/torkoal.png?v=c632e0b8a377",
+            "itemSprite": "images/teams/items/light_clay.png?v=5e02cd5cc1c8"
+          },
+          {
+            "name": "Cacturne",
+            "item": "Chople Berry",
+            "level": 75,
+            "ability": "Refrigerate",
+            "ball": null,
+            "shiny": false,
+            "moves": [
+              "Pursuit",
+              "Explosion",
+              "Return",
+              "Sucker Punch"
+            ],
+            "types": [
+              "Ice",
+              "Dark"
+            ],
+            "sprite": "images/teams/pokemon/cacturne.png?v=a62b1d716e72",
+            "itemSprite": "images/teams/items/chople_berry.png?v=f801cf57ddd5"
           },
           {
             "name": "Jumpluff",
-            "item": "Sitrus Berry",
-            "level": 70,
+            "item": "Focus Sash",
+            "level": 75,
             "ability": "Huge Power",
             "ball": null,
             "shiny": false,
             "moves": [
-              "Belly Drum",
+              "Triple Axel",
               "Ice Shard",
               "Play Rough",
               "Close Combat"
@@ -691,32 +711,12 @@ window.TEAMS_DATA = [
               "Ice"
             ],
             "sprite": "images/teams/pokemon/jumpluff.png?v=5c4253681c03",
-            "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
-          },
-          {
-            "name": "Cloyster",
-            "item": "White Herb",
-            "level": 70,
-            "ability": "Skill Link",
-            "ball": null,
-            "shiny": false,
-            "moves": [
-              "Shell Smash",
-              "Icicle Spear",
-              "Liquidation",
-              "Rock Blast"
-            ],
-            "types": [
-              "Water",
-              "Ice"
-            ],
-            "sprite": "images/teams/pokemon/cloyster.png?v=b2dcfe88fa20",
-            "itemSprite": "images/teams/items/white_herb.png?v=5ec8cdd9006d"
+            "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
           },
           {
             "name": "Typhlosion",
             "item": "Life Orb",
-            "level": 70,
+            "level": 75,
             "ability": "Slush Rush",
             "ball": null,
             "shiny": false,
@@ -734,8 +734,8 @@ window.TEAMS_DATA = [
           },
           {
             "name": "Froslass",
-            "item": "Focus Sash",
-            "level": 70,
+            "item": "Bright Powder",
+            "level": 75,
             "ability": "Snow Cloak",
             "ball": null,
             "shiny": false,
@@ -750,12 +750,12 @@ window.TEAMS_DATA = [
               "Ghost"
             ],
             "sprite": "images/teams/pokemon/froslass.png?v=5161bad2afcf",
-            "itemSprite": "images/teams/items/focus_sash.png?v=f1ce58ca310e"
+            "itemSprite": "images/teams/items/bright_powder.png?v=c9956d2e76d5"
           },
           {
             "name": "Mamoswine",
             "item": "Assault Vest",
-            "level": 70,
+            "level": 75,
             "ability": "Snow Cloak",
             "ball": null,
             "shiny": false,
@@ -780,8 +780,8 @@ window.TEAMS_DATA = [
         "members": [
           {
             "name": "Torkoal",
-            "item": "Icy Rock",
-            "level": 70,
+            "item": "Light Clay",
+            "level": 75,
             "ability": "Snow Warning",
             "ball": null,
             "shiny": false,
@@ -794,13 +794,33 @@ window.TEAMS_DATA = [
             "types": [
               "Ice"
             ],
-            "sprite": "images/teams/pokemon/torkoal.png?v=1bec1d583656",
-            "itemSprite": "images/teams/items/icy_rock.png?v=a212244ac803"
+            "sprite": "images/teams/pokemon/torkoal.png?v=c632e0b8a377",
+            "itemSprite": "images/teams/items/light_clay.png?v=5e02cd5cc1c8"
+          },
+          {
+            "name": "Cacturne",
+            "item": "Chople Berry",
+            "level": 75,
+            "ability": "Refrigerate",
+            "ball": null,
+            "shiny": false,
+            "moves": [
+              "Fake Out",
+              "Explosion",
+              "Spiky Shield",
+              "Parting Shot"
+            ],
+            "types": [
+              "Ice",
+              "Dark"
+            ],
+            "sprite": "images/teams/pokemon/cacturne.png?v=a62b1d716e72",
+            "itemSprite": "images/teams/items/chople_berry.png?v=f801cf57ddd5"
           },
           {
             "name": "Jumpluff",
-            "item": "Sitrus Berry",
-            "level": 70,
+            "item": "Babiri Berry",
+            "level": 75,
             "ability": "Huge Power",
             "ball": null,
             "shiny": false,
@@ -808,39 +828,19 @@ window.TEAMS_DATA = [
               "Belly Drum",
               "Ice Shard",
               "Play Rough",
-              "Close Combat"
+              "Mountain Gale"
             ],
             "types": [
               "Fairy",
               "Ice"
             ],
             "sprite": "images/teams/pokemon/jumpluff.png?v=5c4253681c03",
-            "itemSprite": "images/teams/items/sitrus_berry.png?v=2ab75d45df42"
-          },
-          {
-            "name": "Cloyster",
-            "item": "White Herb",
-            "level": 70,
-            "ability": "Skill Link",
-            "ball": null,
-            "shiny": false,
-            "moves": [
-              "Shell Smash",
-              "Icicle Spear",
-              "Liquidation",
-              "Rock Blast"
-            ],
-            "types": [
-              "Water",
-              "Ice"
-            ],
-            "sprite": "images/teams/pokemon/cloyster.png?v=b2dcfe88fa20",
-            "itemSprite": "images/teams/items/white_herb.png?v=5ec8cdd9006d"
+            "itemSprite": "images/teams/items/babiri_berry.png?v=5541cf051218"
           },
           {
             "name": "Typhlosion",
             "item": "Throat Spray",
-            "level": 70,
+            "level": 75,
             "ability": "Refrigerate",
             "ball": null,
             "shiny": false,
@@ -859,7 +859,7 @@ window.TEAMS_DATA = [
           {
             "name": "Froslass",
             "item": "Focus Sash",
-            "level": 70,
+            "level": 75,
             "ability": "Snow Cloak",
             "ball": null,
             "shiny": false,
@@ -879,7 +879,7 @@ window.TEAMS_DATA = [
           {
             "name": "Mamoswine",
             "item": "Life Orb",
-            "level": 70,
+            "level": 75,
             "ability": "Snow Cloak",
             "ball": null,
             "shiny": false,
@@ -910,13 +910,13 @@ window.TEAMS_DATA = [
     "type": "Ghost",
     "location": "Ever Grande City · Elite Four",
     "hardSummary": "Singles / Doubles 50/50",
-    "hardNote": "Singles and Doubles are equally likely. Prepare for both formats. You can’t bring two Pokémon of the same species or give two Pokémon the same held item.",
+    "hardNote": "Hard battles use a 50/50 roll between Singles and Doubles. Both possible teams are shown because the format cannot be predicted before the battle. Species Clause and Item Clause are enforced, so there are no duplicate species or held items.",
     "tipsDescription": "In Hard Singles, watch for Persian’s Nasty Plot, Chimecho’s Shadow Tag and Xatu’s Calm Mind. In Hard Doubles, Persian can use Fake Out while Chimecho sets Trick Room. Xatu’s Dazzling protects its side from priority moves, so plan a regular attack to take it down. Avoid burning Ursaluna or lowering Annihilape’s stats. Bring a Dark type for Ghost attacks and a physical attacker to target Xatu’s low Defense.",
     "tips": [
       {
         "name": "Huntail",
         "note": null,
-        "ability": "Intimidate",
+        "ability": "Cursed Body",
         "item": null,
         "level": null,
         "moves": [],
@@ -1020,14 +1020,14 @@ window.TEAMS_DATA = [
           "Ghost",
           "Normal"
         ],
-        "sprite": "images/teams/pokemon/ursaluna.png?v=0279a2d65ec8"
+        "sprite": "images/teams/pokemon/ursaluna.png?v=9f5daa18753a"
       }
     ],
     "casual": [
       {
         "name": "Chimecho",
         "item": "Mental Herb",
-        "level": 67,
+        "level": 72,
         "ability": "Levitate",
         "ball": null,
         "shiny": false,
@@ -1047,7 +1047,7 @@ window.TEAMS_DATA = [
       {
         "name": "Persian",
         "item": "Spell Tag",
-        "level": 67,
+        "level": 72,
         "ability": "Infiltrator",
         "ball": null,
         "shiny": false,
@@ -1066,7 +1066,7 @@ window.TEAMS_DATA = [
       {
         "name": "Xatu",
         "item": "Twisted Spoon",
-        "level": 66,
+        "level": 71,
         "ability": "Levitate",
         "ball": null,
         "shiny": false,
@@ -1086,7 +1086,7 @@ window.TEAMS_DATA = [
       {
         "name": "Annihilape",
         "item": "Sitrus Berry",
-        "level": 67,
+        "level": 72,
         "ability": "Defiant",
         "ball": null,
         "shiny": false,
@@ -1106,7 +1106,7 @@ window.TEAMS_DATA = [
       {
         "name": "Relicanth",
         "item": "Leftovers",
-        "level": 67,
+        "level": 72,
         "ability": "Swift Swim",
         "ball": null,
         "shiny": false,
@@ -1126,7 +1126,7 @@ window.TEAMS_DATA = [
       {
         "name": "Ursaluna",
         "item": "Flame Orb",
-        "level": 67,
+        "level": 72,
         "ability": "Guts",
         "ball": null,
         "shiny": false,
@@ -1140,7 +1140,7 @@ window.TEAMS_DATA = [
           "Ghost",
           "Normal"
         ],
-        "sprite": "images/teams/pokemon/ursaluna.png?v=0279a2d65ec8",
+        "sprite": "images/teams/pokemon/ursaluna.png?v=9f5daa18753a",
         "itemSprite": "images/teams/items/flame_orb.png?v=ca8e42db782e"
       }
     ],
@@ -1153,7 +1153,7 @@ window.TEAMS_DATA = [
           {
             "name": "Persian",
             "item": "Covert Cloak",
-            "level": 70,
+            "level": 75,
             "ability": "Levitate",
             "ball": null,
             "shiny": false,
@@ -1172,7 +1172,7 @@ window.TEAMS_DATA = [
           {
             "name": "Chimecho",
             "item": "Focus Sash",
-            "level": 70,
+            "level": 75,
             "ability": "Shadow Tag",
             "ball": null,
             "shiny": false,
@@ -1192,7 +1192,7 @@ window.TEAMS_DATA = [
           {
             "name": "Xatu",
             "item": "Life Orb",
-            "level": 70,
+            "level": 75,
             "ability": "Mind's Eye",
             "ball": null,
             "shiny": false,
@@ -1212,7 +1212,7 @@ window.TEAMS_DATA = [
           {
             "name": "Annihilape",
             "item": "Leftovers",
-            "level": 70,
+            "level": 75,
             "ability": "Defiant",
             "ball": null,
             "shiny": false,
@@ -1232,7 +1232,7 @@ window.TEAMS_DATA = [
           {
             "name": "Relicanth",
             "item": "Life Orb",
-            "level": 70,
+            "level": 75,
             "ability": "Storm Drain",
             "ball": null,
             "shiny": false,
@@ -1252,7 +1252,7 @@ window.TEAMS_DATA = [
           {
             "name": "Ursaluna",
             "item": "Flame Orb",
-            "level": 70,
+            "level": 75,
             "ability": "Guts",
             "ball": null,
             "shiny": false,
@@ -1266,7 +1266,7 @@ window.TEAMS_DATA = [
               "Ghost",
               "Normal"
             ],
-            "sprite": "images/teams/pokemon/ursaluna.png?v=0279a2d65ec8",
+            "sprite": "images/teams/pokemon/ursaluna.png?v=9f5daa18753a",
             "itemSprite": "images/teams/items/flame_orb.png?v=ca8e42db782e"
           }
         ]
@@ -1278,7 +1278,7 @@ window.TEAMS_DATA = [
           {
             "name": "Chimecho",
             "item": "Focus Sash",
-            "level": 70,
+            "level": 75,
             "ability": "Levitate",
             "ball": null,
             "shiny": false,
@@ -1298,7 +1298,7 @@ window.TEAMS_DATA = [
           {
             "name": "Persian",
             "item": "Covert Cloak",
-            "level": 70,
+            "level": 75,
             "ability": "Levitate",
             "ball": null,
             "shiny": false,
@@ -1317,7 +1317,7 @@ window.TEAMS_DATA = [
           {
             "name": "Xatu",
             "item": "Ability Shield",
-            "level": 70,
+            "level": 75,
             "ability": "Dazzling",
             "ball": null,
             "shiny": false,
@@ -1337,7 +1337,7 @@ window.TEAMS_DATA = [
           {
             "name": "Annihilape",
             "item": "Assault Vest",
-            "level": 70,
+            "level": 75,
             "ability": "Defiant",
             "ball": null,
             "shiny": false,
@@ -1357,7 +1357,7 @@ window.TEAMS_DATA = [
           {
             "name": "Relicanth",
             "item": "Power Herb",
-            "level": 70,
+            "level": 75,
             "ability": "Storm Drain",
             "ball": null,
             "shiny": false,
@@ -1377,7 +1377,7 @@ window.TEAMS_DATA = [
           {
             "name": "Ursaluna",
             "item": "Flame Orb",
-            "level": 70,
+            "level": 75,
             "ability": "Guts",
             "ball": null,
             "shiny": false,
@@ -1391,7 +1391,7 @@ window.TEAMS_DATA = [
               "Ghost",
               "Normal"
             ],
-            "sprite": "images/teams/pokemon/ursaluna.png?v=0279a2d65ec8",
+            "sprite": "images/teams/pokemon/ursaluna.png?v=9f5daa18753a",
             "itemSprite": "images/teams/items/flame_orb.png?v=ca8e42db782e"
           }
         ]
@@ -1408,7 +1408,7 @@ window.TEAMS_DATA = [
     "type": "Dragon",
     "location": "Ever Grande City · Elite Four",
     "hardSummary": "Singles / Doubles 50/50",
-    "hardNote": "Singles and Doubles are equally likely. Prepare for both formats. You can’t bring two Pokémon of the same species or give two Pokémon the same held item.",
+    "hardNote": "Hard battles use a 50/50 roll between Singles and Doubles. Both possible teams are shown because the format cannot be predicted before the battle. Species Clause and Item Clause are enforced, so there are no duplicate species or held items.",
     "tipsDescription": "Mawile, Jumpluff, Charizard, Altaria, Salamence, Torkoal and Flygon are options to consider for Daemon's battle. His Hard variants combine Dragon pressure with unusual coverage and speed control. Kingdra can use Focus Energy with Sniper and Scope Lens in Singles, or Icy Wind and Muddy Water in Doubles; Charizard can lead Tailwind or spread Heat Wave, while Dragonite can use Dragon Dance or trigger Weakness Policy. Dragonami can also set up, and Flygon's Levitate makes Ground-based answers less reliable. In Doubles, respect the combination of Tailwind, Icy Wind and spread attacks, and in Singles do not give Dragonite or Kingdra the free turn they need to snowball.",
     "tips": [
       {
@@ -1492,7 +1492,7 @@ window.TEAMS_DATA = [
         "types": [
           "Ice"
         ],
-        "sprite": "images/teams/pokemon/torkoal.png?v=1bec1d583656"
+        "sprite": "images/teams/pokemon/torkoal.png?v=c632e0b8a377"
       },
       {
         "name": "Flygon",
@@ -1513,7 +1513,7 @@ window.TEAMS_DATA = [
       {
         "name": "Kingdra",
         "item": "Mental Herb",
-        "level": 68,
+        "level": 73,
         "ability": "Damp",
         "ball": null,
         "shiny": false,
@@ -1533,7 +1533,7 @@ window.TEAMS_DATA = [
       {
         "name": "Flygon",
         "item": "Life Orb",
-        "level": 68,
+        "level": 73,
         "ability": "Levitate",
         "ball": null,
         "shiny": false,
@@ -1553,7 +1553,7 @@ window.TEAMS_DATA = [
       {
         "name": "Charizard",
         "item": "Sitrus Berry",
-        "level": 68,
+        "level": 73,
         "ability": "Serene Grace",
         "ball": null,
         "shiny": false,
@@ -1573,7 +1573,7 @@ window.TEAMS_DATA = [
       {
         "name": "Dragonite",
         "item": "Expert Belt",
-        "level": 68,
+        "level": 73,
         "ability": "Multiscale",
         "ball": null,
         "shiny": false,
@@ -1587,13 +1587,13 @@ window.TEAMS_DATA = [
           "Dragon",
           "Flying"
         ],
-        "sprite": "images/teams/pokemon/dragonite.png?v=1c39821cd743",
+        "sprite": "images/teams/pokemon/dragonite.png?v=cab84e6cfee6",
         "itemSprite": "images/teams/items/expert_belt.png?v=3ccf6a09b9dc"
       },
       {
         "name": "Sceptile",
         "item": "Safety Goggles",
-        "level": 68,
+        "level": 73,
         "ability": "Poison Touch",
         "ball": null,
         "shiny": false,
@@ -1613,7 +1613,7 @@ window.TEAMS_DATA = [
       {
         "name": "Pawmot",
         "item": "Assault Vest",
-        "level": 68,
+        "level": 73,
         "ability": "Multiscale",
         "ball": null,
         "shiny": false,
@@ -1641,7 +1641,7 @@ window.TEAMS_DATA = [
           {
             "name": "Kingdra",
             "item": "Scope Lens",
-            "level": 70,
+            "level": 75,
             "ability": "Sniper",
             "ball": null,
             "shiny": false,
@@ -1661,7 +1661,7 @@ window.TEAMS_DATA = [
           {
             "name": "Charizard",
             "item": "Focus Sash",
-            "level": 70,
+            "level": 75,
             "ability": "Serene Grace",
             "ball": null,
             "shiny": false,
@@ -1681,7 +1681,7 @@ window.TEAMS_DATA = [
           {
             "name": "Dragonite",
             "item": "Heavy-Duty Boots",
-            "level": 70,
+            "level": 75,
             "ability": "Multiscale",
             "ball": null,
             "shiny": false,
@@ -1695,13 +1695,13 @@ window.TEAMS_DATA = [
               "Dragon",
               "Flying"
             ],
-            "sprite": "images/teams/pokemon/dragonite.png?v=1c39821cd743",
+            "sprite": "images/teams/pokemon/dragonite.png?v=cab84e6cfee6",
             "itemSprite": "images/teams/items/heavy_duty_boots.png?v=71428d95f93f"
           },
           {
             "name": "Pawmot",
             "item": "Heavy-Duty Boots",
-            "level": 70,
+            "level": 75,
             "ability": "Multiscale",
             "ball": null,
             "shiny": false,
@@ -1722,7 +1722,7 @@ window.TEAMS_DATA = [
           {
             "name": "Flygon",
             "item": "Choice Band",
-            "level": 70,
+            "level": 75,
             "ability": "Levitate",
             "ball": null,
             "shiny": false,
@@ -1742,7 +1742,7 @@ window.TEAMS_DATA = [
           {
             "name": "Sceptile",
             "item": "Choice Specs",
-            "level": 70,
+            "level": 75,
             "ability": "Toxic Debris",
             "ball": null,
             "shiny": false,
@@ -1768,7 +1768,7 @@ window.TEAMS_DATA = [
           {
             "name": "Charizard",
             "item": "Focus Sash",
-            "level": 70,
+            "level": 75,
             "ability": "Levitate",
             "ball": null,
             "shiny": false,
@@ -1788,7 +1788,7 @@ window.TEAMS_DATA = [
           {
             "name": "Kingdra",
             "item": "Leftovers",
-            "level": 70,
+            "level": 75,
             "ability": "Damp",
             "ball": null,
             "shiny": false,
@@ -1808,7 +1808,7 @@ window.TEAMS_DATA = [
           {
             "name": "Dragonite",
             "item": "Weakness Policy",
-            "level": 70,
+            "level": 75,
             "ability": "Multiscale",
             "ball": null,
             "shiny": false,
@@ -1822,13 +1822,13 @@ window.TEAMS_DATA = [
               "Dragon",
               "Flying"
             ],
-            "sprite": "images/teams/pokemon/dragonite.png?v=1c39821cd743",
+            "sprite": "images/teams/pokemon/dragonite.png?v=cab84e6cfee6",
             "itemSprite": "images/teams/items/weakness_policy.png?v=e84279238c11"
           },
           {
             "name": "Pawmot",
             "item": "Leftovers",
-            "level": 70,
+            "level": 75,
             "ability": "Multiscale",
             "ball": null,
             "shiny": false,
@@ -1849,7 +1849,7 @@ window.TEAMS_DATA = [
           {
             "name": "Flygon",
             "item": "Life Orb",
-            "level": 70,
+            "level": 75,
             "ability": "Levitate",
             "ball": null,
             "shiny": false,
@@ -1869,7 +1869,7 @@ window.TEAMS_DATA = [
           {
             "name": "Sceptile",
             "item": "Life Orb",
-            "level": 70,
+            "level": 75,
             "ability": "Toxic Debris",
             "ball": null,
             "shiny": false,
@@ -1901,7 +1901,7 @@ window.TEAMS_DATA = [
     "location": "Ever Grande City · Champion",
     "hardSummary": "Multiple Hard variants",
     "hardNote": "Champion Hard has multiple prepared battle variants. Each available format and team is listed below.",
-    "tipsDescription": "Stella has three difficult Hard variants, so the right preparation depends on which plan you meet. HO (Hyper Offensive) Tailwind is a Singles team where Crobat sets Tailwind, Scizor and Skarmory can use Swords Dance, Mawile has Huge Power, Metagross can activate Weakness Policy, and Salamence can use Dragon Dance. Balance Hazards uses Forretress to place Spikes and Toxic Spikes, Magnezone can trap Steel Pokémon with Magnet Pull, Shiftry carries broad special coverage, and Steelix can become stronger with Curse. Trick Room Doubles uses Probopass to set Trick Room and Wide Guard, then lets Mawile, Aggron, Steelix and Metagross exploit the slower speed order while Salamence applies spread damage. Study all three possibilities, prepare hazard control and answers for both Tailwind and Trick Room. Salamence was designed to feel like a final boss, combining a pseudo-legendary stat profile with Dragon/Steel typing, so it demands specific preparation. In Hard, every Salamence has Levitate, so Ground moves normally miss. Mold Breaker users or Gravity can remove that protection and make Ground attacks viable, while Gravity can also allow Dugtrio's Arena Trap to work. Magnezone with Magnet Pull is the most consistent Salamence check: in the Balance Hazards variant, it traps Salamence, its Air Balloon keeps it safe from Earthquake, and Body Press deals massive damage. Granbull's Intimidate and Close Combat can also deal heavy damage, while Skarmory resists both of Salamence's STAB types and can punish it with High Jump Kick. Dugtrio becomes one of the best revenge killers once Levitate has been bypassed, because Arena Trap can keep Salamence from escaping. Chimecho can help against physical versions with Will-O-Wisp, and Sableye can do the same with Prankster. Sharpedo, Swampert, Steelix and Gliscor add further pressure as well.",
+    "tipsDescription": "Stella has three difficult Hard variants, so the right preparation depends on which plan you meet. HO (Hyper Offensive) Tailwind is a Singles team where Crobat sets Tailwind, Scizor and Skarmory can use Swords Dance, Mawile has Huge Power, Metagross can activate Weakness Policy, and Salamence can use Dragon Dance. Balance Hazards uses Forretress to place Spikes and Toxic Spikes, Magnezone can trap Steel Pokémon with Magnet Pull, Shiftry carries broad special coverage, and Steelix can become stronger with Curse. Trick Room Doubles uses Probopass to set Trick Room and Wide Guard, then lets Mawile, Aggron, Steelix and Metagross exploit the slower speed order while Salamence applies spread damage. Study all three possibilities, prepare hazard control and answers for both Tailwind and Trick Room. Salamence was designed to feel like a final boss, combining a pseudo-legendary stat profile with Dragon/Steel typing, so it demands specific preparation. In Hard, every Salamence has Levitate, so Ground moves normally miss. Mold Breaker users or Gravity can remove that protection and make Ground attacks viable, while Gravity can also allow Dugtrio's Arena Trap to work. Magnezone with Magnet Pull is the most consistent Salamence check: in the Balance Hazzards variant, it traps Salamence, its Air Balloon keeps it safe from Earthquake, and Body Press deals massive damage. Granbull's Intimidate and Close Combat can also deal heavy damage, while Skarmory resists both of Salamence's STAB types and can punish it with High Jump Kick. Dugtrio becomes one of the best revenge killers once Levitate has been bypassed, because Arena Trap can keep Salamence from escaping. Chimecho can help against physical versions with Will-O-Wisp, and Sableye can do the same with Prankster. Sharpedo, Swampert, Steelix and Gliscor add further pressure as well.",
     "tips": [
       {
         "name": "Dugtrio",
@@ -1956,7 +1956,7 @@ window.TEAMS_DATA = [
           "Fire",
           "Fighting"
         ],
-        "sprite": "images/teams/pokemon/granbull.png?v=67b71b9a519e"
+        "sprite": "images/teams/pokemon/granbull.png?v=dc601af7ff95"
       },
       {
         "name": "Swampert",
@@ -2075,7 +2075,7 @@ window.TEAMS_DATA = [
       {
         "name": "Probopass",
         "item": "Sitrus Berry",
-        "level": 69,
+        "level": 74,
         "ability": "Sturdy",
         "ball": null,
         "shiny": false,
@@ -2095,7 +2095,7 @@ window.TEAMS_DATA = [
       {
         "name": "Skarmory",
         "item": "Rocky Helmet",
-        "level": 69,
+        "level": 74,
         "ability": "Weak Armor",
         "ball": null,
         "shiny": false,
@@ -2115,7 +2115,7 @@ window.TEAMS_DATA = [
       {
         "name": "Shiftry",
         "item": "Air Balloon",
-        "level": 69,
+        "level": 74,
         "ability": "Mega Launcher",
         "ball": null,
         "shiny": false,
@@ -2135,7 +2135,7 @@ window.TEAMS_DATA = [
       {
         "name": "Crobat",
         "item": "Metal Coat",
-        "level": 69,
+        "level": 74,
         "ability": "Levitate",
         "ball": null,
         "shiny": false,
@@ -2155,7 +2155,7 @@ window.TEAMS_DATA = [
       {
         "name": "Metagross",
         "item": "Expert Belt",
-        "level": 69,
+        "level": 74,
         "ability": "Clear Body",
         "ball": null,
         "shiny": false,
@@ -2175,7 +2175,7 @@ window.TEAMS_DATA = [
       {
         "name": "Salamence",
         "item": "King's Rock",
-        "level": 70,
+        "level": 75,
         "ability": "Intimidate",
         "ball": null,
         "shiny": false,
@@ -2202,7 +2202,7 @@ window.TEAMS_DATA = [
           {
             "name": "Crobat",
             "item": "Leftovers",
-            "level": 70,
+            "level": 75,
             "ability": "Levitate",
             "ball": null,
             "shiny": false,
@@ -2222,7 +2222,7 @@ window.TEAMS_DATA = [
           {
             "name": "Scizor",
             "item": "Occa Berry",
-            "level": 70,
+            "level": 75,
             "ability": "Technician",
             "ball": null,
             "shiny": false,
@@ -2242,7 +2242,7 @@ window.TEAMS_DATA = [
           {
             "name": "Skarmory",
             "item": "Life Orb",
-            "level": 70,
+            "level": 75,
             "ability": "Weak Armor",
             "ball": null,
             "shiny": false,
@@ -2262,7 +2262,7 @@ window.TEAMS_DATA = [
           {
             "name": "Mawile",
             "item": "Air Balloon",
-            "level": 70,
+            "level": 75,
             "ability": "Huge Power",
             "ball": null,
             "shiny": false,
@@ -2282,7 +2282,7 @@ window.TEAMS_DATA = [
           {
             "name": "Metagross",
             "item": "Weakness Policy",
-            "level": 70,
+            "level": 75,
             "ability": "Clear Body",
             "ball": null,
             "shiny": false,
@@ -2302,7 +2302,7 @@ window.TEAMS_DATA = [
           {
             "name": "Salamence",
             "item": "Leftovers",
-            "level": 70,
+            "level": 75,
             "ability": "Levitate",
             "ball": null,
             "shiny": false,
@@ -2328,7 +2328,7 @@ window.TEAMS_DATA = [
           {
             "name": "Forretress",
             "item": "Leftovers",
-            "level": 70,
+            "level": 75,
             "ability": "Sturdy",
             "ball": null,
             "shiny": false,
@@ -2348,7 +2348,7 @@ window.TEAMS_DATA = [
           {
             "name": "Magnezone",
             "item": "Air Balloon",
-            "level": 70,
+            "level": 75,
             "ability": "Magnet Pull",
             "ball": null,
             "shiny": false,
@@ -2368,7 +2368,7 @@ window.TEAMS_DATA = [
           {
             "name": "Shiftry",
             "item": "Air Balloon",
-            "level": 70,
+            "level": 75,
             "ability": "Mega Launcher",
             "ball": null,
             "shiny": false,
@@ -2388,7 +2388,7 @@ window.TEAMS_DATA = [
           {
             "name": "Steelix",
             "item": "Leftovers",
-            "level": 70,
+            "level": 75,
             "ability": "Sturdy",
             "ball": null,
             "shiny": false,
@@ -2408,7 +2408,7 @@ window.TEAMS_DATA = [
           {
             "name": "Metagross",
             "item": "Rocky Helmet",
-            "level": 70,
+            "level": 75,
             "ability": "Clear Body",
             "ball": null,
             "shiny": false,
@@ -2428,7 +2428,7 @@ window.TEAMS_DATA = [
           {
             "name": "Salamence",
             "item": "Leftovers",
-            "level": 70,
+            "level": 75,
             "ability": "Levitate",
             "ball": null,
             "shiny": false,
@@ -2454,7 +2454,7 @@ window.TEAMS_DATA = [
           {
             "name": "Probopass",
             "item": "Leftovers",
-            "level": 70,
+            "level": 75,
             "ability": "Levitate",
             "ball": null,
             "shiny": false,
@@ -2474,7 +2474,7 @@ window.TEAMS_DATA = [
           {
             "name": "Mawile",
             "item": "Life Orb",
-            "level": 70,
+            "level": 75,
             "ability": "Huge Power",
             "ball": null,
             "shiny": false,
@@ -2494,7 +2494,7 @@ window.TEAMS_DATA = [
           {
             "name": "Aggron",
             "item": "Assault Vest",
-            "level": 70,
+            "level": 75,
             "ability": "Sturdy",
             "ball": null,
             "shiny": false,
@@ -2513,7 +2513,7 @@ window.TEAMS_DATA = [
           {
             "name": "Steelix",
             "item": "Leftovers",
-            "level": 70,
+            "level": 75,
             "ability": "Sheer Force",
             "ball": null,
             "shiny": false,
@@ -2533,7 +2533,7 @@ window.TEAMS_DATA = [
           {
             "name": "Metagross",
             "item": "Life Orb",
-            "level": 70,
+            "level": 75,
             "ability": "Clear Body",
             "ball": null,
             "shiny": false,
@@ -2553,7 +2553,7 @@ window.TEAMS_DATA = [
           {
             "name": "Salamence",
             "item": "Life Orb",
-            "level": 70,
+            "level": 75,
             "ability": "Levitate",
             "ball": null,
             "shiny": false,

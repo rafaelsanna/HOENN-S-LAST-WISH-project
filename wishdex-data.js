@@ -4,8 +4,8 @@ window.WISHDEX_DATA = [
     "id": 1,
     "name": "Bulbasaur",
     "species": "Toad Pokémon",
-    "sprite": "images/wishdex/01.png?v=51b3edebf85b",
-    "frameSprite": "images/wishdex/01-frame.png?v=9688fed4acb8",
+    "sprite": "images/wishdex/01.png?v=b90990eb3a2e",
+    "frameSprite": "images/wishdex/01-frame.png?v=7ab08c0dfe87",
     "shinySprite": "images/wishdex/01-shiny.png?v=38e5ca74ea90",
     "spriteArtists": [
       "Rafael Sanna"
@@ -135,9 +135,9 @@ window.WISHDEX_DATA = [
     "id": 2,
     "name": "Ivysaur",
     "species": "Toad Pokémon",
-    "sprite": "images/wishdex/02.png?v=ad3942b5003e",
-    "frameSprite": "images/wishdex/02-frame.png?v=f6ff881775ea",
-    "shinySprite": "images/wishdex/02-shiny.png?v=9e2d161742e3",
+    "sprite": "images/wishdex/02.png?v=373b3ec5e350",
+    "frameSprite": "images/wishdex/02-frame.png?v=d3af9c24c06d",
+    "shinySprite": "images/wishdex/02-shiny.png?v=32151814cc9e",
     "spriteArtists": [
       "Rafael Sanna"
     ],
@@ -2563,7 +2563,7 @@ window.WISHDEX_DATA = [
     "name": "Gloom",
     "species": "Weed Pokémon",
     "sprite": "images/wishdex/21.png?v=ef13e51dd1e0",
-    "frameSprite": "images/wishdex/21-frame.png?v=43d121178df5",
+    "frameSprite": "images/wishdex/21-frame.png?v=7541f0571179",
     "shinySprite": "images/wishdex/21-shiny.png?v=ad776243ff9e",
     "spriteArtists": [
       "Eric Serbinenko"
@@ -2694,9 +2694,9 @@ window.WISHDEX_DATA = [
     "id": 22,
     "name": "Vileplume",
     "species": "Flower Pokémon",
-    "sprite": "images/wishdex/22.png?v=095073374f4d",
-    "frameSprite": "images/wishdex/22-frame.png?v=916000baaba2",
-    "shinySprite": "images/wishdex/22-shiny.png?v=e730d2aa8375",
+    "sprite": "images/wishdex/22.png?v=4d34102ce595",
+    "frameSprite": "images/wishdex/22-frame.png?v=bbba40c4293e",
+    "shinySprite": "images/wishdex/22-shiny.png?v=5115d73f28c9",
     "spriteArtists": [
       "Eric Serbinenko"
     ],
@@ -2818,9 +2818,9 @@ window.WISHDEX_DATA = [
     "id": 23,
     "name": "Bellossom",
     "species": "Flower Pokémon",
-    "sprite": "images/wishdex/23.png?v=daa27fd8a576",
-    "frameSprite": "images/wishdex/23-frame.png?v=a3097af514c4",
-    "shinySprite": "images/wishdex/23-shiny.png?v=eec8a579e848",
+    "sprite": "images/wishdex/23.png?v=b1c7efcf2642",
+    "frameSprite": "images/wishdex/23-frame.png?v=3006b015b9c0",
+    "shinySprite": "images/wishdex/23-shiny.png?v=354a17f7207d",
     "spriteArtists": [
       "Rafael Sanna"
     ],
@@ -4232,7 +4232,7 @@ window.WISHDEX_DATA = [
     "name": "Igglybuff",
     "species": "Balloon Pokémon",
     "sprite": "images/wishdex/32.png?v=2bd8e39f027b",
-    "frameSprite": "images/wishdex/32-frame.png?v=a1ae2f04757a",
+    "frameSprite": "images/wishdex/32-frame.png?v=a85e4f07c83f",
     "shinySprite": "images/wishdex/32-shiny.png?v=ea60a4d20ab0",
     "spriteArtists": [
       "Rafael Sanna"
@@ -4978,9 +4978,9 @@ window.WISHDEX_DATA = [
     "id": 37,
     "name": "Wooper",
     "species": "Mud Fish Pokémon",
-    "sprite": "images/wishdex/37.png?v=3a2ddaf5d405",
-    "frameSprite": "images/wishdex/37-frame.png?v=ed17acb4f608",
-    "shinySprite": "images/wishdex/37-shiny.png?v=015240a55a90",
+    "sprite": "images/wishdex/37.png?v=0f0fc929844f",
+    "frameSprite": "images/wishdex/37-frame.png?v=09cdc4862130",
+    "shinySprite": "images/wishdex/37-shiny.png?v=c99ccfedc634",
     "spriteArtists": [
       "Gerbo"
     ],
@@ -4998,7 +4998,7 @@ window.WISHDEX_DATA = [
     "description": "Wooper usually live in water but come out onto land seeking food occasionally. On land, they coat their bodies with a gooey, toxic film.",
     "evolutions": [
       {
-        "target": "an undiscovered Pokémon",
+        "target": "Mossire",
         "method": "Level 20"
       }
     ],
@@ -5009,64 +5009,323 @@ window.WISHDEX_DATA = [
       },
       {
         "level": 1,
-        "move": "Water Gun"
+        "move": "Absorb"
       },
       {
-        "level": 4,
-        "move": "Rain Dance"
+        "level": 3,
+        "move": "Mud-Slap"
       },
       {
-        "level": 8,
+        "level": 5,
+        "move": "Growth"
+      },
+      {
+        "level": 7,
         "move": "Mud Shot"
       },
       {
-        "level": 12,
+        "level": 9,
+        "move": "Ingrain"
+      },
+      {
+        "level": 11,
         "move": "Mist"
       },
       {
-        "level": 12,
-        "move": "Haze"
+        "level": 13,
+        "move": "Mega Drain"
       },
       {
-        "level": 16,
-        "move": "Slam"
+        "level": 15,
+        "move": "Chilling Water"
       },
       {
-        "level": 21,
+        "level": 17,
+        "move": "Bulldoze"
+      },
+      {
+        "level": 19,
         "move": "Yawn"
       },
       {
-        "level": 24,
-        "move": "Aqua Tail"
+        "level": 21,
+        "move": "Acid Spray"
       },
       {
-        "level": 28,
-        "move": "Muddy Water"
+        "level": 23,
+        "move": "Mud Bomb"
       },
       {
-        "level": 32,
+        "level": 25,
+        "move": "Slack Off"
+      },
+      {
+        "level": 27,
+        "move": "Leech Seed"
+      },
+      {
+        "level": 29,
+        "move": "Haze"
+      },
+      {
+        "level": 31,
+        "move": "Giga Drain"
+      },
+      {
+        "level": 33,
+        "move": "Clear Smog"
+      },
+      {
+        "level": 35,
+        "move": "Stockpile"
+      },
+      {
+        "level": 35,
+        "move": "Spit Up"
+      },
+      {
+        "level": 35,
+        "move": "Swallow"
+      },
+      {
+        "level": 37,
         "move": "Amnesia"
       },
       {
-        "level": 36,
+        "level": 39,
+        "move": "Synthesis"
+      },
+      {
+        "level": 41,
         "move": "Toxic"
       },
       {
-        "level": 40,
-        "move": "Earthquake"
+        "level": 43,
+        "move": "After You"
+      },
+      {
+        "level": 45,
+        "move": "Weather Ball"
+      },
+      {
+        "level": 47,
+        "move": "Earth Power"
+      },
+      {
+        "level": 49,
+        "move": "Grassy Terrain"
+      },
+      {
+        "level": 51,
+        "move": "Aromatherapy"
+      },
+      {
+        "level": 53,
+        "move": "Spikes"
+      },
+      {
+        "level": 55,
+        "move": "Body Slam"
+      },
+      {
+        "level": 57,
+        "move": "Energy Ball"
+      },
+      {
+        "level": 59,
+        "move": "Muddy Water"
+      },
+      {
+        "level": 62,
+        "move": "Strength Sap"
+      },
+      {
+        "level": 65,
+        "move": "Recover"
       }
     ],
-    "hp": 55,
-    "attack": 45,
-    "defense": 45,
-    "speed": 15,
-    "spAttack": 25,
-    "spDefense": 25
+    "hp": 60,
+    "attack": 15,
+    "defense": 20,
+    "speed": 30,
+    "spAttack": 40,
+    "spDefense": 45
   },
   {
     "id": 38,
-    "hidden": true,
-    "sprite": "images/wishdex/hidden-2.png?v=ed32ee30930b"
+    "name": "Mossire",
+    "species": "Water Fish Pokémon",
+    "sprite": "images/wishdex/38.png?v=09aac4fce78c",
+    "frameSprite": "images/wishdex/38-frame.png?v=a65e2fc750bf",
+    "shinySprite": "images/wishdex/38-shiny.png?v=9d308cd02cb6",
+    "spriteArtists": [
+      "Rafael Sanna"
+    ],
+    "types": [
+      "Grass",
+      "Ground"
+    ],
+    "height": "1.4 m",
+    "weight": "75 kg",
+    "abilities": [
+      "Thick Fat",
+      "Water Absorb",
+      "Unaware (Hidden)"
+    ],
+    "description": "A Mossire hunts by leaving its mouth wide open in water and waiting for its prey to blunder in. Because it doesn't move, it does not get very hungry.",
+    "evolutions": [],
+    "moveset": [
+      {
+        "level": 0,
+        "move": "Rototiller"
+      },
+      {
+        "level": 1,
+        "move": "Tail Whip"
+      },
+      {
+        "level": 1,
+        "move": "Absorb"
+      },
+      {
+        "level": 1,
+        "move": "Mud-Slap"
+      },
+      {
+        "level": 1,
+        "move": "Growth"
+      },
+      {
+        "level": 1,
+        "move": "Mud Shot"
+      },
+      {
+        "level": 1,
+        "move": "Ingrain"
+      },
+      {
+        "level": 11,
+        "move": "Mist"
+      },
+      {
+        "level": 13,
+        "move": "Mega Drain"
+      },
+      {
+        "level": 15,
+        "move": "Chilling Water"
+      },
+      {
+        "level": 17,
+        "move": "Bulldoze"
+      },
+      {
+        "level": 19,
+        "move": "Yawn"
+      },
+      {
+        "level": 22,
+        "move": "Acid Spray"
+      },
+      {
+        "level": 24,
+        "move": "Mud Bomb"
+      },
+      {
+        "level": 27,
+        "move": "Slack Off"
+      },
+      {
+        "level": 30,
+        "move": "Leech Seed"
+      },
+      {
+        "level": 33,
+        "move": "Haze"
+      },
+      {
+        "level": 36,
+        "move": "Giga Drain"
+      },
+      {
+        "level": 38,
+        "move": "Clear Smog"
+      },
+      {
+        "level": 40,
+        "move": "Stockpile"
+      },
+      {
+        "level": 40,
+        "move": "Spit Up"
+      },
+      {
+        "level": 40,
+        "move": "Swallow"
+      },
+      {
+        "level": 43,
+        "move": "Amnesia"
+      },
+      {
+        "level": 46,
+        "move": "Synthesis"
+      },
+      {
+        "level": 49,
+        "move": "Toxic"
+      },
+      {
+        "level": 52,
+        "move": "After You"
+      },
+      {
+        "level": 55,
+        "move": "Weather Ball"
+      },
+      {
+        "level": 57,
+        "move": "Earth Power"
+      },
+      {
+        "level": 58,
+        "move": "Grassy Terrain"
+      },
+      {
+        "level": 60,
+        "move": "Aromatherapy"
+      },
+      {
+        "level": 62,
+        "move": "Spikes"
+      },
+      {
+        "level": 64,
+        "move": "Body Slam"
+      },
+      {
+        "level": 67,
+        "move": "Energy Ball"
+      },
+      {
+        "level": 73,
+        "move": "Muddy Water"
+      },
+      {
+        "level": 76,
+        "move": "Strength Sap"
+      },
+      {
+        "level": 80,
+        "move": "Recover"
+      }
+    ],
+    "hp": 110,
+    "attack": 35,
+    "defense": 65,
+    "speed": 50,
+    "spAttack": 85,
+    "spDefense": 85
   },
   {
     "id": 39,
@@ -6199,7 +6458,7 @@ window.WISHDEX_DATA = [
     "name": "Gulpin",
     "species": "Stomach Pokémon",
     "sprite": "images/wishdex/46.png?v=dd9b0b3c263a",
-    "frameSprite": "images/wishdex/46-frame.png?v=3d322cab9954",
+    "frameSprite": "images/wishdex/46-frame.png?v=f7bf64cccf6c",
     "shinySprite": "images/wishdex/46-shiny.png?v=4d2f11ebc016",
     "spriteArtists": [
       "Eric Serbinenko"
@@ -6675,7 +6934,7 @@ window.WISHDEX_DATA = [
     "name": "Electrode",
     "species": "Geometric Pokémon",
     "sprite": "images/wishdex/49.png?v=359784e927c1",
-    "frameSprite": "images/wishdex/49-frame.png?v=ff7cd2ca2e9b",
+    "frameSprite": "images/wishdex/49-frame.png?v=44087f029c2b",
     "shinySprite": "images/wishdex/49-shiny.png?v=a29ee695e9c2",
     "spriteArtists": [
       "Kazioko"
@@ -7329,7 +7588,7 @@ window.WISHDEX_DATA = [
     "name": "Slugma",
     "species": "Lava Pokémon",
     "sprite": "images/wishdex/53.png?v=844222fd52cb",
-    "frameSprite": "images/wishdex/53-frame.png?v=b6581b06e2bc",
+    "frameSprite": "images/wishdex/53-frame.png?v=b5bb39ecaa61",
     "shinySprite": "images/wishdex/53-shiny.png?v=f996499440e9",
     "spriteArtists": [
       "Eric Serbinenko"
@@ -7513,7 +7772,7 @@ window.WISHDEX_DATA = [
     "name": "Magcargo",
     "species": "Toxic Shell Pokémon",
     "sprite": "images/wishdex/54.png?v=67cf31a4915c",
-    "frameSprite": "images/wishdex/54-frame.png?v=69873233fa3f",
+    "frameSprite": "images/wishdex/54-frame.png?v=d16d27ed002c",
     "shinySprite": "images/wishdex/54-shiny.png?v=cb9b0c564230",
     "spriteArtists": [
       "Eric Serbinenko"
@@ -7904,9 +8163,9 @@ window.WISHDEX_DATA = [
     "id": 56,
     "name": "Camerupt",
     "species": "Leviathan Pokémon",
-    "sprite": "images/wishdex/56.png?v=d8f4ab037bf1",
+    "sprite": "images/wishdex/56.png?v=2ead494b4cc6",
     "frameSprite": "images/wishdex/56-frame.png?v=fc8f34681ee1",
-    "shinySprite": "images/wishdex/56-shiny.png?v=35d9859237c9",
+    "shinySprite": "images/wishdex/56-shiny.png?v=f14589529d27",
     "spriteArtists": [
       "Doodleelias"
     ],
@@ -8736,7 +8995,7 @@ window.WISHDEX_DATA = [
   {
     "id": 61,
     "name": "Meowth",
-    "species": "Scratch Cat Pokémon",
+    "species": "Scratch Soul Pokémon",
     "sprite": "images/wishdex/61.png?v=f924b139dfff",
     "frameSprite": "images/wishdex/61-frame.png?v=70ca65660d3b",
     "shinySprite": "images/wishdex/61-shiny.png?v=27041f9af394",
@@ -9508,9 +9767,9 @@ window.WISHDEX_DATA = [
   {
     "id": 66,
     "name": "Granbull",
-    "species": "Inferno Pokémon",
-    "sprite": "images/wishdex/66.png?v=e0c2c6d2b8e4",
-    "frameSprite": "images/wishdex/66-frame.png?v=c416f854c7ce",
+    "species": "Berserker Pokémon",
+    "sprite": "images/wishdex/66.png?v=8506ef5d09d9",
+    "frameSprite": "images/wishdex/66-frame.png?v=01d363bd688e",
     "shinySprite": "images/wishdex/66-shiny.png?v=66729f82d6bb",
     "spriteArtists": [
       "Rafael Sanna"
@@ -10511,8 +10770,8 @@ window.WISHDEX_DATA = [
     "id": 72,
     "name": "Torkoal",
     "species": "Ice Turtle Pokémon",
-    "sprite": "images/wishdex/72.png?v=342f28bf5943",
-    "frameSprite": "images/wishdex/72-frame.png?v=207425e35870",
+    "sprite": "images/wishdex/72.png?v=491d7e73cec8",
+    "frameSprite": "images/wishdex/72-frame.png?v=4ca3e127e959",
     "shinySprite": "images/wishdex/72-shiny.png?v=91a306f54ec7",
     "spriteArtists": [
       "Eric Serbinenko"
@@ -11118,8 +11377,8 @@ window.WISHDEX_DATA = [
     "id": 76,
     "name": "Ursaluna",
     "species": "Cursed Bear Pokémon",
-    "sprite": "images/wishdex/76.png?v=7a5137da4314",
-    "frameSprite": "images/wishdex/76-frame.png?v=30442867092f",
+    "sprite": "images/wishdex/76.png?v=722f6943802b",
+    "frameSprite": "images/wishdex/76-frame.png?v=679cf73df68c",
     "shinySprite": "images/wishdex/76-shiny.png?v=981037564ba0",
     "spriteArtists": [
       "Asturis",
@@ -12963,7 +13222,7 @@ window.WISHDEX_DATA = [
   {
     "id": 90,
     "name": "Relicanth",
-    "species": "Longevity Pokémon",
+    "species": "Extinct Soul Pokémon",
     "sprite": "images/wishdex/90.png?v=f8d91e2b0fef",
     "frameSprite": "images/wishdex/90-frame.png?v=f11b6801f304",
     "shinySprite": "images/wishdex/90-shiny.png?v=11bf56c44b23",
@@ -15208,8 +15467,8 @@ window.WISHDEX_DATA = [
     "name": "Charmander",
     "species": "Magic Lizard Pokémon",
     "sprite": "images/wishdex/103.png?v=b010ba697d90",
-    "frameSprite": "images/wishdex/103-frame.png?v=7234555b06d2",
-    "shinySprite": null,
+    "frameSprite": "images/wishdex/103-frame.png?v=d9daf35d4d28",
+    "shinySprite": "images/wishdex/103-shiny.png?v=f0d0cf1ae188",
     "spriteArtists": [
       "Rafael Sanna"
     ],
@@ -15590,7 +15849,7 @@ window.WISHDEX_DATA = [
     "name": "Wartortle",
     "species": "Metal Turtle Pokémon",
     "sprite": "images/wishdex/107.png?v=f4f19c3aa64e",
-    "frameSprite": "images/wishdex/107-frame.png?v=430cfe176e0d",
+    "frameSprite": "images/wishdex/107-frame.png?v=ed14905d6dc6",
     "shinySprite": "images/wishdex/107-shiny.png?v=67eabfad6d0d",
     "spriteArtists": [
       "Rafael Sanna"
@@ -16852,7 +17111,7 @@ window.WISHDEX_DATA = [
     "name": "Natu",
     "species": "Premonition Pokémon",
     "sprite": "images/wishdex/117.png?v=0e8d7e650f68",
-    "frameSprite": "images/wishdex/117-frame.png?v=360defb7a77b",
+    "frameSprite": "images/wishdex/117-frame.png?v=f5bc9bc3f903",
     "shinySprite": "images/wishdex/117-shiny.png?v=3276df63610d",
     "spriteArtists": [
       "Rafael Sanna"
