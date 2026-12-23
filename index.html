@@ -574,21 +574,15 @@
         });
     </script>
 
-    <!-- TEMPORARY FLOATING PATCH 0.9.1 COUNTDOWN (apague este bloco inteiro quando lançar) -->
-    <div id="hlw-floating-cd" class="hlw-floating-cd" role="region" aria-label="Patch 0.9.1 countdown">
-        <button type="button" class="hlw-fcd-close" id="hlw-fcd-close" aria-label="Hide countdown">&times;</button>
+    <!-- FLOATING PATCH 0.9.1 RELEASE STATUS -->
+    <div id="hlw-floating-cd" class="hlw-floating-cd" role="region" aria-label="Patch 0.9.1 release status">
+        <button type="button" class="hlw-fcd-close" id="hlw-fcd-close" aria-label="Hide release status">&times;</button>
         <div class="hlw-fcd-badge"><i class="fas fa-star" aria-hidden="true"></i> Patch 0.9.1</div>
-        <div class="hlw-fcd-timer" role="timer" aria-live="polite">
-            <span id="fcd-d">00</span>d
-            <span id="fcd-h">00</span>h
-            <span id="fcd-m">00</span>m
-            <span id="fcd-s">00</span>s
-        </div>
-        <div class="hlw-fcd-sub" id="fcd-sub">until release</div>
+        <div class="hlw-fcd-status">RELEASED</div>
     </div>
 
-    <button type="button" id="hlw-fcd-reopen" class="hlw-fcd-reopen" aria-label="Show Patch 0.9.1 countdown" hidden>
-        <i class="fas fa-clock" aria-hidden="true"></i> 0.9.1
+    <button type="button" id="hlw-fcd-reopen" class="hlw-fcd-reopen" aria-label="Show Patch 0.9.1 release status" hidden>
+        <i class="fas fa-check" aria-hidden="true"></i> 0.9.1
     </button>
 
     <style>
@@ -632,21 +626,11 @@
             color: #d8b4fe;
             margin-bottom: 0.2rem;
         }
-        .hlw-fcd-timer {
+        .hlw-fcd-status {
             font-family: 'Tiny5', sans-serif;
             font-size: 1.25rem;
             letter-spacing: 0.03em;
             white-space: nowrap;
-        }
-        .hlw-fcd-sub {
-            font-family: 'Roboto', sans-serif;
-            font-size: 0.68rem;
-            color: rgba(255, 255, 255, 0.72);
-            margin-top: 0.15rem;
-        }
-        .hlw-fcd-sub a {
-            color: #d8b4fe;
-            text-decoration: underline;
         }
         .hlw-fcd-reopen {
             position: fixed;
@@ -688,11 +672,8 @@
                 font-size: 0.64rem;
                 margin-bottom: 0;
             }
-            .hlw-fcd-timer {
+            .hlw-fcd-status {
                 font-size: 0.92rem;
-            }
-            .hlw-fcd-sub {
-                display: none;
             }
             .hlw-fcd-close {
                 position: static;
@@ -711,19 +692,9 @@
 
     <script>
         (function () {
-            //
-            const targetDate = new Date("2026-12-23T18:00:00-03:00").getTime();
-
             const card = document.getElementById("hlw-floating-cd");
             const closeBtn = document.getElementById("hlw-fcd-close");
             const reopenBtn = document.getElementById("hlw-fcd-reopen");
-            const dEl = document.getElementById("fcd-d");
-            const hEl = document.getElementById("fcd-h");
-            const mEl = document.getElementById("fcd-m");
-            const sEl = document.getElementById("fcd-s");
-            const subEl = document.getElementById("fcd-sub");
-
-            const pad = (n) => String(n).padStart(2, "0");
 
             function hideCard() {
                 card.hidden = true;
@@ -743,26 +714,9 @@
 
             closeBtn.addEventListener("click", hideCard);
             reopenBtn.addEventListener("click", showCard);
-
-            function tick() {
-                const diff = targetDate - Date.now();
-                if (diff <= 0) {
-                    dEl.parentElement.textContent = "LIVE NOW!";
-                    subEl.innerHTML = '<a href="#applypatch">Apply patch 0.9.1</a>';
-                    clearInterval(timer);
-                    return;
-                }
-                dEl.textContent = pad(Math.floor(diff / 86400000));
-                hEl.textContent = pad(Math.floor((diff / 3600000) % 24));
-                mEl.textContent = pad(Math.floor((diff / 60000) % 60));
-                sEl.textContent = pad(Math.floor((diff / 1000) % 60));
-            }
-
-            const timer = setInterval(tick, 1000);
-            tick();
         })();
     </script>
-    <!-- END TEMPORARY FLOATING PATCH 0.9.1 COUNTDOWN -->
+    <!-- END FLOATING PATCH 0.9.1 RELEASE STATUS -->
 
     <!-- Ko-fi Floating Button -->
     <div id="kofi-floating-btn"></div>
