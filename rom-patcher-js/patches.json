@@ -1,17 +1,17 @@
 [
     {
-        "name": "HLW v0.9.1.bps",
+        "name": "HLW v0.9.1.2.bps",
         "type": "file",
-        "size": 27311467,
-        "sha256": "0590b143f7f66eb1d1e36c33b79bc121a5cfdfdae71bacb6d1108ff77644df28",
+        "size": 27304516,
+        "sha256": "d458ab5acd90d98de36d3da2b4460dc5e05a0139db6e45abf515fb364df569c3",
         "parts": [
             {
-                "name": "HLW v0.9.1.bps.part01",
+                "name": "HLW v0.9.1.2.bps.part01",
                 "size": 16777216
             },
             {
-                "name": "HLW v0.9.1.bps.part02",
-                "size": 10534251
+                "name": "HLW v0.9.1.2.bps.part02",
+                "size": 10527300
             }
         ]
     }

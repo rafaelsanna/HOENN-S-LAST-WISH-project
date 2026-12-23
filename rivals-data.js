@@ -147,14 +147,13 @@ window.TEAMS_DATA = [
               {
                 "name": "Torchic",
                 "item": null,
-                "level": 6,
+                "level": 5,
                 "ability": "Overgrow",
                 "ball": null,
                 "shiny": false,
                 "moves": [
                   "Scratch",
-                  "Growl",
-                  "Leafage"
+                  "Growl"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -165,14 +164,13 @@ window.TEAMS_DATA = [
               {
                 "name": "Torchic",
                 "item": null,
-                "level": 6,
+                "level": 5,
                 "ability": "Overgrow",
                 "ball": null,
                 "shiny": false,
                 "moves": [
                   "Scratch",
-                  "Growl",
-                  "Leafage"
+                  "Growl"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -189,14 +187,13 @@ window.TEAMS_DATA = [
               {
                 "name": "Bulbasaur",
                 "item": null,
-                "level": 6,
+                "level": 5,
                 "ability": "Torrent",
                 "ball": null,
                 "shiny": false,
                 "moves": [
                   "Tackle",
-                  "Growl",
-                  "Water Gun"
+                  "Growl"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -207,14 +204,13 @@ window.TEAMS_DATA = [
               {
                 "name": "Bulbasaur",
                 "item": null,
-                "level": 6,
+                "level": 5,
                 "ability": "Torrent",
                 "ball": null,
                 "shiny": false,
                 "moves": [
                   "Tackle",
-                  "Growl",
-                  "Water Gun"
+                  "Growl"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -231,14 +227,13 @@ window.TEAMS_DATA = [
               {
                 "name": "Totodile",
                 "item": null,
-                "level": 6,
+                "level": 5,
                 "ability": "Blaze",
                 "ball": null,
                 "shiny": false,
                 "moves": [
                   "Scratch",
-                  "Leer",
-                  "Ember"
+                  "Leer"
                 ],
                 "trainer": "Zenno",
                 "types": [
@@ -249,14 +244,13 @@ window.TEAMS_DATA = [
               {
                 "name": "Totodile",
                 "item": null,
-                "level": 6,
+                "level": 5,
                 "ability": "Blaze",
                 "ball": null,
                 "shiny": false,
                 "moves": [
                   "Scratch",
-                  "Leer",
-                  "Ember"
+                  "Leer"
                 ],
                 "trainer": "Zinnia",
                 "types": [
@@ -8943,14 +8937,13 @@ window.TEAMS_DATA = [
       {
         "name": "Torchic",
         "item": null,
-        "level": 6,
+        "level": 5,
         "ability": "Overgrow",
         "ball": null,
         "shiny": false,
         "moves": [
           "Scratch",
-          "Growl",
-          "Leafage"
+          "Growl"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8961,14 +8954,13 @@ window.TEAMS_DATA = [
       {
         "name": "Torchic",
         "item": null,
-        "level": 6,
+        "level": 5,
         "ability": "Overgrow",
         "ball": null,
         "shiny": false,
         "moves": [
           "Scratch",
-          "Growl",
-          "Leafage"
+          "Growl"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -8979,14 +8971,13 @@ window.TEAMS_DATA = [
       {
         "name": "Bulbasaur",
         "item": null,
-        "level": 6,
+        "level": 5,
         "ability": "Torrent",
         "ball": null,
         "shiny": false,
         "moves": [
           "Tackle",
-          "Growl",
-          "Water Gun"
+          "Growl"
         ],
         "trainer": "Zenno",
         "types": [
@@ -8997,14 +8988,13 @@ window.TEAMS_DATA = [
       {
         "name": "Bulbasaur",
         "item": null,
-        "level": 6,
+        "level": 5,
         "ability": "Torrent",
         "ball": null,
         "shiny": false,
         "moves": [
           "Tackle",
-          "Growl",
-          "Water Gun"
+          "Growl"
         ],
         "trainer": "Zinnia",
         "types": [
@@ -9015,14 +9005,13 @@ window.TEAMS_DATA = [
       {
         "name": "Totodile",
         "item": null,
-        "level": 6,
+        "level": 5,
         "ability": "Blaze",
         "ball": null,
         "shiny": false,
         "moves": [
           "Scratch",
-          "Leer",
-          "Ember"
+          "Leer"
         ],
         "trainer": "Zenno",
         "types": [
@@ -9033,14 +9022,13 @@ window.TEAMS_DATA = [
       {
         "name": "Totodile",
         "item": null,
-        "level": 6,
+        "level": 5,
         "ability": "Blaze",
         "ball": null,
         "shiny": false,
         "moves": [
           "Scratch",
-          "Leer",
-          "Ember"
+          "Leer"
         ],
         "trainer": "Zinnia",
         "types": [
