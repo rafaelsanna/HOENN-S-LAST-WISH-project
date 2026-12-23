@@ -211,7 +211,6 @@
                 <p class="patch-section-intro">
                     Choose a clean Pokémon Emerald (USA/Europe) ROM. Patching happens on your device.
                 </p>
-                <p class="patch-section-intro">The guides reflect the 0.9.1 build. The patch currently hosted here is 0.4.7; the 0.9.1 patch will be published separately.</p>
 
                 <div class="patch-panel">
                     <div class="patch-panel-title">Hoenn’s Last Wish</div>
@@ -431,18 +430,15 @@
 
     <!-- Scripts -->
     <script src="script.js?v=downloads-d1-1"></script>
-    <script type="text/javascript" src="rom-patcher-js/RomPatcher.webapp.js"></script>
+    <script type="text/javascript" src="rom-patcher-js/RomPatcher.webapp.js?v=8f8fc58e1ac9"></script>
     <script type="text/javascript">
         window.addEventListener('load', async function () {
             try {
                 /*
                  * Automatic patch detection:
-                 * Reads the local patch manifest and finds .bps files.
-                 * If there is more than one versioned patch, the highest version wins.
-                 *
-                 * Example:
-                 *   HLW v0.4.6.bps
-                 *   HLW v0.4.7.bps  <- selected automatically
+                 * Reads the local patch manifest and selects the highest version.
+                 * A patch with "parts" is stored in ordered chunks to stay below
+                 * the hosting limit and is assembled into the original BPS in memory.
                  */
                 const apiUrl =
                     './rom-patcher-js/patches.json';
@@ -540,6 +536,64 @@
                     );
                 }
 
+                async function loadSplitPatch() {
+                    if (!Array.isArray(patch.parts) || patch.parts.length === 0 ||
+                        !Number.isSafeInteger(patch.size) || patch.size <= 0 ||
+                        typeof patch.sha256 !== 'string' || !/^[a-f0-9]{64}$/i.test(patch.sha256)) {
+                        throw new Error('Invalid split patch manifest.');
+                    }
+
+                    const bytes = new Uint8Array(patch.size);
+                    let offset = 0;
+                    for (const part of patch.parts) {
+                        if (!part || typeof part.name !== 'string' || !part.name ||
+                            !Number.isSafeInteger(part.size) || part.size <= 0 ||
+                            offset + part.size > bytes.length) {
+                            throw new Error('Invalid patch part.');
+                        }
+
+                        const partUrl = './rom-patcher-js/' + encodeURIComponent(part.name) +
+                            '?v=' + patch.sha256;
+                        const partResponse = await fetch(partUrl);
+                        if (!partResponse.ok) {
+                            throw new Error('Could not download ' + part.name + '. HTTP ' + partResponse.status);
+                        }
+                        const chunk = new Uint8Array(await partResponse.arrayBuffer());
+                        if (chunk.length !== part.size) {
+                            throw new Error('Incorrect size for ' + part.name + '.');
+                        }
+                        bytes.set(chunk, offset);
+                        offset += chunk.length;
+                    }
+                    if (offset !== bytes.length) {
+                        throw new Error('The assembled patch is incomplete.');
+                    }
+
+                    // HTTPS browsers also verify the release SHA-256. The BPS
+                    // parser validates its own checksum in all supported browsers.
+                    if (window.crypto && window.crypto.subtle) {
+                        const digest = await window.crypto.subtle.digest('SHA-256', bytes);
+                        const actual = Array.from(new Uint8Array(digest),
+                            byte => byte.toString(16).padStart(2, '0')).join('');
+                        if (actual !== patch.sha256.toLowerCase()) {
+                            throw new Error('The assembled patch checksum does not match.');
+                        }
+                    }
+                    return bytes.buffer;
+                }
+
+                const patchInfo = {
+                    file: patchUrl,
+                    name: patchName,
+                    inputCrc32: 0x1f1c08fb,
+                    inputMd5: '605b89b67018abcea91e693a4dd25be3',
+                    description: 'Pokémon Emerald (USA/Europe) · Hoenn’s Last Wish',
+                    outputName: patchName + ' (Patched).gba'
+                };
+                if (patch.parts !== undefined) {
+                    patchInfo.loadArrayBuffer = loadSplitPatch;
+                }
+
                 RomPatcherWeb.initialize({
                     language: 'en',
                     requireValidation: true,
@@ -549,14 +603,7 @@
                             window.HLWDownloadCounter.track();
                         }
                     }
-                }, {
-                    file: patchUrl,
-                    name: patchName,
-                    inputCrc32: 0x1f1c08fb,
-                    inputMd5: '605b89b67018abcea91e693a4dd25be3',
-                    description: 'Pokémon Emerald (USA/Europe) · Hoenn’s Last Wish',
-                    outputName: patchName + ' (Patched).gba'
-                });
+                }, patchInfo);
 
             } catch (err) {
                 console.error('Rom Patcher JS failed to initialize:', err);

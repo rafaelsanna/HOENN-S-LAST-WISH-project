@@ -179,9 +179,17 @@ const RomPatcherWeb = (function () {
 		htmlElements.show('span-loading-embeded-patch');
 
 
-		fetch(decodeURI(embededPatchInfo.file))
-			.then(result => result.arrayBuffer()) // Gets the response and returns it as a blob
-			.then(arrayBuffer => {
+		// Allow the site to supply an assembled patch without changing its
+		// logical filename, validation settings, or normal loading UI.
+		const patchDownload = typeof embededPatchInfo.loadArrayBuffer === 'function'
+			? Promise.resolve().then(() => embededPatchInfo.loadArrayBuffer())
+			: fetch(decodeURI(embededPatchInfo.file)).then(result => {
+				if (!result.ok)
+					throw new Error('HTTP ' + result.status);
+				return result.arrayBuffer();
+			});
+
+		patchDownload.then(arrayBuffer => {
 				const fetchedFile = new BinFile(arrayBuffer);
 				if (ZIPManager.isZipFile(fetchedFile)) {
 					if (typeof embededPatchInfo.patches === 'object') {
