@@ -4505,6 +4505,12 @@ body.light-mode :is(.leader-team-card, .team-category-card):hover {
     color: var(--text-muted, #d0d0d0);
 }
 
+.boxart-disclosure {
+    margin-top: -1.5rem !important;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
 .boxart-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
