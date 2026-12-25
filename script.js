@@ -174,8 +174,8 @@ document.addEventListener('DOMContentLoaded', function () {
     const slideshowContainer = document.querySelector('.slideshow-container');
 
     if (slideshowImage && previousButton && nextButton) {
-        const screenshots = [0, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
-            .map(number => 'images/screenshots/Pokemon_HLW-' + number + '.png');
+        const screenshots = Array.from({ length: 21 }, (_, index) =>
+            'images/screenshots/gif0' + (index + 1) + '.gif');
         const AUTOPLAY_DELAY = 6500;
         const CLICK_GUARD_MS = 160;
 
@@ -236,7 +236,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
                 slideshowImage.classList.remove('is-switching');
                 console.error(
-                    'Screenshot not found:',
+                    'GIF not found:',
                     screenshots[currentSlide],
                     'Check filename capitalization on GitHub Pages.'
                 );
