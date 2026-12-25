@@ -171,23 +171,21 @@ document.addEventListener('DOMContentLoaded', function () {
     const slideshowImages = Array.from(document.querySelectorAll('.slideshow-image'));
     const previousButton = document.getElementById('prev-slide');
     const nextButton = document.getElementById('next-slide');
-    const slideshowContainer = document.querySelector('.slideshow-container');
     const slideshowTrack = document.querySelector('.simple-slideshow');
 
     if (slideshowImages.length === 3 && slideshowTrack && previousButton && nextButton) {
         const screenshots = Array.from({ length: 21 }, (_, index) =>
             'images/screenshots/gif0' + (index + 1) + '.gif');
-        const AUTOPLAY_DELAY = 6500;
+        const IDLE_DELAY = 60000;
         const CLICK_GUARD_MS = 160;
 
         // One cache token per page load: fresh media after a deploy, cached during this visit.
         const cacheToken = Date.now().toString(36);
 
         let currentSlide = 0;
-        let autoplayTimer = null;
+        let idleTimer = null;
         let lastManualNavigation = 0;
         let transitionId = 0;
-        let slideshowHovered = false;
 
         function urlFor(path) {
             return path + '?v=' + cacheToken;
@@ -251,22 +249,24 @@ document.addEventListener('DOMContentLoaded', function () {
             });
         }
 
-        function stopAutoplay() {
-            if (autoplayTimer !== null) {
-                clearTimeout(autoplayTimer);
-                autoplayTimer = null;
+        function stopIdleTimer() {
+            if (idleTimer !== null) {
+                clearTimeout(idleTimer);
+                idleTimer = null;
             }
         }
 
-        function scheduleAutoplay() {
-            stopAutoplay();
+        function scheduleIdleAdvance() {
+            stopIdleTimer();
 
-            if (document.hidden || slideshowHovered || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            if (document.hidden || !document.hasFocus() || activePointerId !== null ||
+                window.matchMedia('(prefers-reduced-motion: reduce)').matches)
+                return;
 
-            autoplayTimer = window.setTimeout(function () {
-                renderSlide(currentSlide + 1);
-                scheduleAutoplay();
-            }, AUTOPLAY_DELAY);
+            idleTimer = window.setTimeout(function () {
+                renderSlide(currentSlide + getVisibleSlideCount());
+                scheduleIdleAdvance();
+            }, IDLE_DELAY);
         }
 
         function manualMove(direction) {
@@ -274,9 +274,9 @@ document.addEventListener('DOMContentLoaded', function () {
             if (now - lastManualNavigation < CLICK_GUARD_MS) return;
 
             lastManualNavigation = now;
-            stopAutoplay();
+            stopIdleTimer();
             renderSlide(currentSlide + direction);
-            scheduleAutoplay();
+            scheduleIdleAdvance();
         }
 
         previousButton.addEventListener('click', () => manualMove(-1));
@@ -306,7 +306,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 const direction = dragDeltaX < 0 ? 1 : -1;
                 manualMove(direction * getVisibleSlideCount());
             }
-            scheduleAutoplay();
+            scheduleIdleAdvance();
         }
 
         slideshowTrack.addEventListener('pointerdown', function (event) {
@@ -317,7 +317,7 @@ document.addEventListener('DOMContentLoaded', function () {
             dragStartY = event.clientY;
             dragDeltaX = 0;
             isHorizontalDrag = false;
-            stopAutoplay();
+            stopIdleTimer();
             slideshowTrack.setPointerCapture(event.pointerId);
         });
 
@@ -344,25 +344,19 @@ document.addEventListener('DOMContentLoaded', function () {
         window.addEventListener('pointerup', event => finishDrag(event, true));
         window.addEventListener('pointercancel', event => finishDrag(event, false));
 
-        if (slideshowContainer) {
-            slideshowContainer.addEventListener('mouseenter', function () {
-                slideshowHovered = true;
-                stopAutoplay();
-            });
-
-            slideshowContainer.addEventListener('mouseleave', function () {
-                slideshowHovered = false;
-                scheduleAutoplay();
-            });
-        }
-
-        document.addEventListener('visibilitychange', function () {
-            if (document.hidden) stopAutoplay();
-            else scheduleAutoplay();
+        ['pointerdown', 'pointermove', 'keydown', 'touchstart', 'wheel', 'scroll'].forEach(eventName => {
+            document.addEventListener(eventName, scheduleIdleAdvance, { passive: true });
         });
 
+        document.addEventListener('visibilitychange', function () {
+            if (document.hidden) stopIdleTimer();
+            else scheduleIdleAdvance();
+        });
+        window.addEventListener('blur', stopIdleTimer);
+        window.addEventListener('focus', scheduleIdleAdvance);
+
         renderSlide(0);
-        scheduleAutoplay();
+        scheduleIdleAdvance();
     }
 
     /* =====================================================
