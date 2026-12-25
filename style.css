@@ -3833,7 +3833,7 @@ header nav { max-width: 1400px; }
 .nav-menu .header-animated { width: 100px; }
 .nav-menu .animated-header-img { height: 88px; }
 .nav-menu .nav-links { gap: 22px; }
-.nav-menu .nav-links-left { gap: 16px; }
+.nav-menu .nav-links-left { gap: 10px; }
 .nav-menu .nav-links a {
     letter-spacing: .01em;
     text-shadow: none;
