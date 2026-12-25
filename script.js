@@ -286,7 +286,9 @@ document.addEventListener('DOMContentLoaded', function () {
         function finishDrag(event, allowSlideChange) {
             if (activePointerId !== event.pointerId) return;
 
-            const threshold = Math.max(40, slideshowTrack.clientWidth * 0.06);
+            if (allowSlideChange)
+                dragDeltaX = event.clientX - dragStartX;
+            const threshold = Math.max(18, slideshowTrack.clientWidth * 0.015);
             const shouldChangeSlide = allowSlideChange && isHorizontalDrag && Math.abs(dragDeltaX) >= threshold;
 
             slideshowTrack.classList.remove('is-dragging');
@@ -331,9 +333,8 @@ document.addEventListener('DOMContentLoaded', function () {
             slideshowTrack.style.transform = 'translate3d(' + dragDeltaX + 'px, 0, 0)';
         });
 
-        slideshowTrack.addEventListener('pointerup', event => finishDrag(event, true));
-        slideshowTrack.addEventListener('pointercancel', event => finishDrag(event, false));
-        slideshowTrack.addEventListener('lostpointercapture', event => finishDrag(event, false));
+        window.addEventListener('pointerup', event => finishDrag(event, true));
+        window.addEventListener('pointercancel', event => finishDrag(event, false));
 
         if (slideshowContainer) {
             slideshowContainer.addEventListener('mouseenter', function () {
