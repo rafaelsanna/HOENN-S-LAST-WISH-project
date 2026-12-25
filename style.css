@@ -3828,7 +3828,7 @@ header nav { max-width: 1400px; }
         grid-template-rows: minmax(0, 1fr);
     }
     .nav-menu .nav-links { width: max-content; }
-    .nav-links-left { justify-self: end; }
+    .nav-links-left { justify-self: end; transform: translateX(24px); }
 }
 .nav-menu .header-animated { width: 100px; }
 .nav-menu .animated-header-img { height: 88px; }
