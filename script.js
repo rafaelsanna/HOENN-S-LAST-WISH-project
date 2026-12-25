@@ -286,7 +286,7 @@ document.addEventListener('DOMContentLoaded', function () {
         function finishDrag(event, allowSlideChange) {
             if (activePointerId !== event.pointerId) return;
 
-            const threshold = Math.max(60, slideshowTrack.clientWidth * 0.12);
+            const threshold = Math.max(40, slideshowTrack.clientWidth * 0.06);
             const shouldChangeSlide = allowSlideChange && isHorizontalDrag && Math.abs(dragDeltaX) >= threshold;
 
             slideshowTrack.classList.remove('is-dragging');
