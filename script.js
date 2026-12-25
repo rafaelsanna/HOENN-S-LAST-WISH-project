@@ -197,6 +197,12 @@ document.addEventListener('DOMContentLoaded', function () {
             return (index + screenshots.length) % screenshots.length;
         }
 
+        function getVisibleSlideCount() {
+            const count = slideshowImages.filter(image =>
+                window.getComputedStyle(image).display !== 'none').length;
+            return count || 1;
+        }
+
         function preload(index) {
             const preloadImage = new Image();
             preloadImage.src = urlFor(screenshots[normalizeIndex(index)]);
@@ -296,8 +302,10 @@ document.addEventListener('DOMContentLoaded', function () {
             activePointerId = null;
             isHorizontalDrag = false;
 
-            if (shouldChangeSlide)
-                manualMove(dragDeltaX < 0 ? 1 : -1);
+            if (shouldChangeSlide) {
+                const direction = dragDeltaX < 0 ? 1 : -1;
+                manualMove(direction * getVisibleSlideCount());
+            }
             scheduleAutoplay();
         }
 
