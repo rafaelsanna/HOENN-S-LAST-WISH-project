@@ -168,20 +168,18 @@ document.addEventListener('DOMContentLoaded', function () {
        Manual navigation cancels/resets it, so rapid clicks
        cannot create a stack of timers that later fires quickly.
        ===================================================== */
-    const slideshowImage = document.getElementById('slideshow-image');
+    const slideshowImages = Array.from(document.querySelectorAll('.slideshow-image'));
     const previousButton = document.getElementById('prev-slide');
     const nextButton = document.getElementById('next-slide');
     const slideshowContainer = document.querySelector('.slideshow-container');
 
-    if (slideshowImage && previousButton && nextButton) {
+    if (slideshowImages.length === 3 && previousButton && nextButton) {
         const screenshots = Array.from({ length: 21 }, (_, index) =>
             'images/screenshots/gif0' + (index + 1) + '.gif');
         const AUTOPLAY_DELAY = 6500;
         const CLICK_GUARD_MS = 160;
 
-        // One cache token per page load:
-        // forces a fresh screenshot set after a new deploy,
-        // but still lets the browser cache images during this visit.
+        // One cache token per page load: fresh media after a deploy, cached during this visit.
         const cacheToken = Date.now().toString(36);
 
         let currentSlide = 0;
@@ -206,43 +204,44 @@ document.addEventListener('DOMContentLoaded', function () {
         function renderSlide(index) {
             currentSlide = normalizeIndex(index);
             const thisTransition = ++transitionId;
-            const nextSrc = urlFor(screenshots[currentSlide]);
+            const visibleSlides = slideshowImages.map((image, offset) => {
+                const slideIndex = normalizeIndex(currentSlide + offset);
+                return {
+                    image,
+                    slideIndex,
+                    src: urlFor(screenshots[slideIndex])
+                };
+            });
 
-            slideshowImage.classList.add('is-switching');
+            slideshowImages.forEach(image => image.classList.add('is-switching'));
 
-            // Preload before swapping to avoid a blank flash.
-            const loader = new Image();
-
-            loader.onload = function () {
+            // Load the complete three-image group before swapping, avoiding a blank frame.
+            Promise.all(visibleSlides.map(slide => new Promise((resolve, reject) => {
+                const loader = new Image();
+                loader.onload = resolve;
+                loader.onerror = () => reject(slide);
+                loader.src = slide.src;
+            }))).then(() => {
                 if (thisTransition !== transitionId) return;
 
-                slideshowImage.src = nextSrc;
-                slideshowImage.alt =
-                    'In-Game Screenshot ' +
-                    (currentSlide + 1) +
-                    ' of ' +
-                    screenshots.length;
-
-                requestAnimationFrame(function () {
-                    slideshowImage.classList.remove('is-switching');
+                visibleSlides.forEach(({ image, slideIndex, src }) => {
+                    image.src = src;
+                    image.alt = 'In-Game Screenshot ' + (slideIndex + 1) + ' of ' + screenshots.length;
                 });
 
-                preload(currentSlide + 1);
-                preload(currentSlide - 1);
-            };
+                requestAnimationFrame(() => {
+                    slideshowImages.forEach(image => image.classList.remove('is-switching'));
+                });
 
-            loader.onerror = function () {
+                preload(currentSlide + slideshowImages.length);
+                preload(currentSlide - 1);
+            }).catch(slide => {
                 if (thisTransition !== transitionId) return;
 
-                slideshowImage.classList.remove('is-switching');
-                console.error(
-                    'GIF not found:',
-                    screenshots[currentSlide],
-                    'Check filename capitalization on GitHub Pages.'
-                );
-            };
-
-            loader.src = nextSrc;
+                slideshowImages.forEach(image => image.classList.remove('is-switching'));
+                console.error('GIF not found:', screenshots[slide.slideIndex],
+                    'Check filename capitalization on the site.');
+            });
         }
 
         function stopAutoplay() {
@@ -265,11 +264,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
         function manualMove(direction) {
             const now = Date.now();
-
-            // Prevent click-spam from creating visual/event queues.
-            if (now - lastManualNavigation < CLICK_GUARD_MS) {
-                return;
-            }
+            if (now - lastManualNavigation < CLICK_GUARD_MS) return;
 
             lastManualNavigation = now;
             stopAutoplay();
@@ -277,13 +272,8 @@ document.addEventListener('DOMContentLoaded', function () {
             scheduleAutoplay();
         }
 
-        previousButton.addEventListener('click', function () {
-            manualMove(-1);
-        });
-
-        nextButton.addEventListener('click', function () {
-            manualMove(1);
-        });
+        previousButton.addEventListener('click', () => manualMove(-1));
+        nextButton.addEventListener('click', () => manualMove(1));
 
         if (slideshowContainer) {
             slideshowContainer.addEventListener('mouseenter', function () {
@@ -298,14 +288,10 @@ document.addEventListener('DOMContentLoaded', function () {
         }
 
         document.addEventListener('visibilitychange', function () {
-            if (document.hidden) {
-                stopAutoplay();
-            } else {
-                scheduleAutoplay();
-            }
+            if (document.hidden) stopAutoplay();
+            else scheduleAutoplay();
         });
 
-        // Start from screenshot 0 and ensure the current deployment is used.
         renderSlide(0);
         scheduleAutoplay();
     }

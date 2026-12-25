@@ -4428,3 +4428,45 @@ body.light-mode :is(.leader-team-card, .team-category-card):hover {
     margin-left: auto;
     margin-right: auto;
 }
+
+
+/* Three-wide gameplay GIF carousel */
+.slideshow-container {
+    max-width: 1200px;
+}
+
+.simple-slideshow {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: center;
+    gap: 14px;
+    text-align: left;
+}
+
+.simple-slideshow .slideshow-image {
+    display: block;
+    width: 100%;
+    height: auto !important;
+    aspect-ratio: 3 / 2;
+    object-fit: contain;
+}
+
+@media (max-width: 900px) {
+    .simple-slideshow {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .simple-slideshow .slideshow-image:nth-child(3) {
+        display: none;
+    }
+}
+
+@media (max-width: 580px) {
+    .simple-slideshow {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .simple-slideshow .slideshow-image:nth-child(n + 2) {
+        display: none;
+    }
+}
