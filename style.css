@@ -4431,6 +4431,22 @@ body.light-mode :is(.leader-team-card, .team-category-card):hover {
 
 
 /* Three-wide gameplay GIF carousel */
+.simple-slideshow {
+    cursor: grab;
+    user-select: none;
+    touch-action: pan-y;
+    transition: transform 180ms ease;
+}
+
+.simple-slideshow.is-dragging {
+    cursor: grabbing;
+    transition: none;
+}
+
+.simple-slideshow .slideshow-image {
+    -webkit-user-drag: none;
+}
+
 .slideshow-container {
     max-width: 1200px;
 }

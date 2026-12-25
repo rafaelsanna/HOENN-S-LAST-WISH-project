@@ -172,8 +172,9 @@ document.addEventListener('DOMContentLoaded', function () {
     const previousButton = document.getElementById('prev-slide');
     const nextButton = document.getElementById('next-slide');
     const slideshowContainer = document.querySelector('.slideshow-container');
+    const slideshowTrack = document.querySelector('.simple-slideshow');
 
-    if (slideshowImages.length === 3 && previousButton && nextButton) {
+    if (slideshowImages.length === 3 && slideshowTrack && previousButton && nextButton) {
         const screenshots = Array.from({ length: 21 }, (_, index) =>
             'images/screenshots/gif0' + (index + 1) + '.gif');
         const AUTOPLAY_DELAY = 6500;
@@ -274,6 +275,65 @@ document.addEventListener('DOMContentLoaded', function () {
 
         previousButton.addEventListener('click', () => manualMove(-1));
         nextButton.addEventListener('click', () => manualMove(1));
+
+        slideshowImages.forEach(image => { image.draggable = false; });
+        let activePointerId = null;
+        let dragStartX = 0;
+        let dragStartY = 0;
+        let dragDeltaX = 0;
+        let isHorizontalDrag = false;
+
+        function finishDrag(event, allowSlideChange) {
+            if (activePointerId !== event.pointerId) return;
+
+            const threshold = Math.max(60, slideshowTrack.clientWidth * 0.12);
+            const shouldChangeSlide = allowSlideChange && isHorizontalDrag && Math.abs(dragDeltaX) >= threshold;
+
+            slideshowTrack.classList.remove('is-dragging');
+            slideshowTrack.style.transform = '';
+            activePointerId = null;
+            isHorizontalDrag = false;
+
+            if (shouldChangeSlide)
+                manualMove(dragDeltaX < 0 ? 1 : -1);
+            scheduleAutoplay();
+        }
+
+        slideshowTrack.addEventListener('pointerdown', function (event) {
+            if (!event.isPrimary || (event.pointerType === 'mouse' && event.button !== 0)) return;
+
+            activePointerId = event.pointerId;
+            dragStartX = event.clientX;
+            dragStartY = event.clientY;
+            dragDeltaX = 0;
+            isHorizontalDrag = false;
+            stopAutoplay();
+            slideshowTrack.setPointerCapture(event.pointerId);
+        });
+
+        slideshowTrack.addEventListener('pointermove', function (event) {
+            if (activePointerId !== event.pointerId) return;
+
+            dragDeltaX = event.clientX - dragStartX;
+            const deltaY = event.clientY - dragStartY;
+
+            if (!isHorizontalDrag) {
+                if (Math.max(Math.abs(dragDeltaX), Math.abs(deltaY)) < 8) return;
+                if (Math.abs(deltaY) >= Math.abs(dragDeltaX)) {
+                    finishDrag(event, false);
+                    return;
+                }
+
+                isHorizontalDrag = true;
+                slideshowTrack.classList.add('is-dragging');
+            }
+
+            slideshowTrack.style.transform = 'translate3d(' + dragDeltaX + 'px, 0, 0)';
+        });
+
+        slideshowTrack.addEventListener('pointerup', event => finishDrag(event, true));
+        slideshowTrack.addEventListener('pointercancel', event => finishDrag(event, false));
+        slideshowTrack.addEventListener('lostpointercapture', event => finishDrag(event, false));
 
         if (slideshowContainer) {
             slideshowContainer.addEventListener('mouseenter', function () {
