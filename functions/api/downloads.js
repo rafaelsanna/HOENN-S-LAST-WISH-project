@@ -1,3 +1,9 @@
+const HACKDEX_DOWNLOAD_BASELINE = 5300;
+
+function getHackDexDownloads(row) {
+    return Math.max(Number(row.hackdex_downloads) || 0, HACKDEX_DOWNLOAD_BASELINE);
+}
+
 function respond(data, status = 200) {
     return Response.json(data, {
         status,
@@ -18,10 +24,11 @@ export async function onRequestGet({ env }) {
         return respond({ error: "Counter not initialized" }, 503);
     }
 
+    const hackdex = getHackDexDownloads(row);
     return respond({
-        hackdex: row.hackdex_downloads,
+        hackdex,
         site: row.site_downloads,
-        total: row.hackdex_downloads + row.site_downloads
+        total: hackdex + row.site_downloads
     });
 }
 
@@ -41,9 +48,10 @@ export async function onRequestPost({ env, request }) {
         return respond({ error: "Counter not initialized" }, 503);
     }
 
+    const hackdex = getHackDexDownloads(row);
     return respond({
-        hackdex: row.hackdex_downloads,
+        hackdex,
         site: row.site_downloads,
-        total: row.hackdex_downloads + row.site_downloads
+        total: hackdex + row.site_downloads
     });
 }

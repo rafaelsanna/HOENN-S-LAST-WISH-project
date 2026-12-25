@@ -317,7 +317,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     if (downloadCount) {
         // HackDex reports its own download total separately from this site's counter.
-        const hackdexDownloads = 4400;
+        const hackdexDownloads = 5300;
         const localSiteCountKey = 'hlw-d1-download-count';
         const counterUrl =
             '/api/downloads';
