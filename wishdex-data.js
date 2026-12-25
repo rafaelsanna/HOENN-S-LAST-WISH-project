@@ -3876,7 +3876,7 @@ window.WISHDEX_DATA = [
     "weight": "11 kg",
     "abilities": [
       "Sharpness",
-      "Normalize",
+      "Infiltrator",
       "Wonder Skin (Hidden)"
     ],
     "description": "Behind its adorable, kitten-like face lies a lethal predator. Its bladed tail unfolds in an instant cute, then deadly, with no warning between.",

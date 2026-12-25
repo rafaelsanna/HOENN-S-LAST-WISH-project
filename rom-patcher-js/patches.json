@@ -9,6 +9,7 @@
     },
     {
         "name": "HLW v0.9.1.4.bps",
-        "type": "file"
+        "type": "file",
+        "sha256": "1f2f651c905c86c9394c2cd359129fce8f5345eb2e85804e81811d1d62e3b559"
     }
 ]

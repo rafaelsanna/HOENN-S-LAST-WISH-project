@@ -527,8 +527,9 @@
 
                 const patch = patchFiles[0];
                 const patchName = patch.name.replace(/\.bps$/i, '');
-                const patchUrl =
-                    './rom-patcher-js/' + encodeURIComponent(patch.name);
+                // Reissued patches can keep the same version and filename.
+                const patchUrl = './rom-patcher-js/' + encodeURIComponent(patch.name) +
+                    (patch.sha256 ? '?v=' + encodeURIComponent(patch.sha256) : '');
 
                 console.log('Automatic patch detected:', patch.name);
 
