@@ -192,8 +192,8 @@ header nav {
     width: auto;
     transition: transform 0.3s ease;
     cursor: pointer;
-    max-width: 100px;
-    object-fit: contain;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
     filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
 }
 
@@ -3275,8 +3275,8 @@ header nav {
 }
 
 .nav-menu .animated-header-img {
-    height: 76px;
-    max-width: 72px;
+    height: 118px;
+    max-width: 150px;
     object-fit: contain;
 }
 
@@ -3831,7 +3831,7 @@ header nav { max-width: 1400px; }
     .nav-links-left { justify-self: end; }
 }
 .nav-menu .header-animated { width: 100px; }
-.nav-menu .animated-header-img { height: 76px; max-width: 72px; }
+.nav-menu .animated-header-img { height: 88px; }
 .nav-menu .nav-links { gap: 22px; }
 .nav-menu .nav-links-left { gap: 16px; }
 .nav-menu .nav-links a {
@@ -3869,7 +3869,7 @@ header .theme-toggle i { margin: 0; }
     }
     .nav-menu { gap: 10px; }
     .nav-menu .header-animated { width: 72px; }
-    .nav-menu .animated-header-img { height: 64px; max-width: 60px; }
+    .nav-menu .animated-header-img { height: 74px; }
     .nav-menu .nav-links { gap: clamp(12px, 2vw - 11px, 16px); }
     .nav-menu .nav-links a { font-size: clamp(.91rem, 1.24vw, 1rem); }
     .logo-img { height: 46px; }
@@ -4485,4 +4485,60 @@ body.light-mode :is(.leader-team-card, .team-category-card):hover {
     .simple-slideshow .slideshow-image:nth-child(n + 2) {
         display: none;
     }
+}
+
+
+/* Box art gallery */
+.boxart-page {
+    min-height: 100vh;
+    padding: calc(var(--header-height, 100px) + 3rem) 0 4rem;
+    background: var(--page);
+}
+
+.boxart-page h1,
+.boxart-page > .container > p {
+    text-align: center;
+}
+
+.boxart-page > .container > p {
+    margin: 0 auto 2rem;
+    color: var(--text-muted, #d0d0d0);
+}
+
+.boxart-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.boxart-card {
+    margin: 0;
+    padding: 0.8rem;
+    border: 1px solid var(--rule, rgba(255, 255, 255, 0.2));
+    border-radius: 12px;
+    background: var(--bar, rgba(30, 30, 40, 0.75));
+}
+
+.boxart-card a {
+    display: block;
+}
+
+.boxart-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+.boxart-card figcaption {
+    padding: 0.8rem 0.25rem 0.2rem;
+    color: #fff;
+    font-family: 'Oxanium', sans-serif;
+    text-align: center;
+}
+
+@media (max-width: 760px) {
+    .boxart-grid { grid-template-columns: 1fr; }
+    .boxart-card { width: min(100%, 520px); margin-inline: auto; }
 }
