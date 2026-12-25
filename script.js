@@ -89,23 +89,31 @@ document.addEventListener('DOMContentLoaded', function () {
     });
 
     /* =====================================================
-       JIRACHI + CELEBI HEADER HOVER IMAGE
+       BOX ART HEADER CAROUSEL
        ===================================================== */
-    const animatedHeaderImage = document.querySelector('.animated-header-img');
+    const headerBoxArt = document.querySelector('.animated-header-img');
 
-    if (animatedHeaderImage) {
-        const normalImage = animatedHeaderImage.dataset.normal;
-        const hoverImage = animatedHeaderImage.dataset.hover;
+    if (headerBoxArt) {
+        const boxArts = [
+            'images/boxart/Pokemon_boxart_template_01.png',
+            'images/boxart/Pokemon_boxart_template_02.png',
+            'images/boxart/Pokemon_boxart_template_03.png'
+        ];
+        let currentBoxArt = 0;
 
-        if (normalImage && hoverImage) {
-            animatedHeaderImage.addEventListener('mouseenter', function () {
-                animatedHeaderImage.src = hoverImage;
-            });
+        boxArts.forEach(source => {
+            const preload = new Image();
+            preload.src = source;
+        });
 
-            animatedHeaderImage.addEventListener('mouseleave', function () {
-                animatedHeaderImage.src = normalImage;
-            });
-        }
+        headerBoxArt.src = boxArts[currentBoxArt];
+        headerBoxArt.alt = `Pokémon: Hoenn's Last Wish box art ${currentBoxArt + 1} of ${boxArts.length}`;
+
+        window.setInterval(() => {
+            currentBoxArt = (currentBoxArt + 1) % boxArts.length;
+            headerBoxArt.src = boxArts[currentBoxArt];
+            headerBoxArt.alt = `Pokémon: Hoenn's Last Wish box art ${currentBoxArt + 1} of ${boxArts.length}`;
+        }, 4000);
     }
 
     /* =====================================================

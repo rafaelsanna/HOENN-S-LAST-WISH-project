@@ -192,8 +192,8 @@ header nav {
     width: auto;
     transition: transform 0.3s ease;
     cursor: pointer;
-    image-rendering: pixelated;
-    image-rendering: crisp-edges;
+    max-width: 100px;
+    object-fit: contain;
     filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
 }
 
@@ -3275,8 +3275,8 @@ header nav {
 }
 
 .nav-menu .animated-header-img {
-    height: 118px;
-    max-width: 150px;
+    height: 76px;
+    max-width: 72px;
     object-fit: contain;
 }
 
@@ -3831,7 +3831,7 @@ header nav { max-width: 1400px; }
     .nav-links-left { justify-self: end; }
 }
 .nav-menu .header-animated { width: 100px; }
-.nav-menu .animated-header-img { height: 88px; }
+.nav-menu .animated-header-img { height: 76px; max-width: 72px; }
 .nav-menu .nav-links { gap: 22px; }
 .nav-menu .nav-links-left { gap: 16px; }
 .nav-menu .nav-links a {
@@ -3869,7 +3869,7 @@ header .theme-toggle i { margin: 0; }
     }
     .nav-menu { gap: 10px; }
     .nav-menu .header-animated { width: 72px; }
-    .nav-menu .animated-header-img { height: 74px; }
+    .nav-menu .animated-header-img { height: 64px; max-width: 60px; }
     .nav-menu .nav-links { gap: clamp(12px, 2vw - 11px, 16px); }
     .nav-menu .nav-links a { font-size: clamp(.91rem, 1.24vw, 1rem); }
     .logo-img { height: 46px; }
