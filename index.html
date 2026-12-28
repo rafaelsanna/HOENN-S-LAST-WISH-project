@@ -629,8 +629,9 @@
     <!-- FLOATING LATEST PATCH RELEASE -->
     <div id="hlw-floating-cd" class="hlw-floating-cd" role="region" aria-label="Patch 0.9.1.6 released 27/12/2026">
         <button type="button" class="hlw-fcd-close" id="hlw-fcd-close" aria-label="Hide latest patch information">&times;</button>
-        <div class="hlw-fcd-badge"><i class="fas fa-star" aria-hidden="true"></i> Patch 0.9.1.6</div>
-        <div class="hlw-fcd-status">27/12/2026</div>
+        <div class="hlw-fcd-badge"><i class="fas fa-star" aria-hidden="true"></i> Patch mais recente</div>
+        <div class="hlw-fcd-status">0.9.1.6</div>
+        <div class="hlw-fcd-date">Lançado em 27/12/2026</div>
     </div>
 
     <button type="button" id="hlw-fcd-reopen" class="hlw-fcd-reopen" aria-label="Show latest patch 0.9.1.6 released 27/12/2026" hidden>
@@ -680,8 +681,18 @@
         }
         .hlw-fcd-status {
             font-family: 'Tiny5', sans-serif;
-            font-size: 1.25rem;
-            letter-spacing: 0.03em;
+            font-size: 1.65rem;
+            line-height: 1.1;
+            letter-spacing: 0.05em;
+            white-space: nowrap;
+        }
+        .hlw-fcd-date {
+            margin-top: 0.22rem;
+            color: rgba(255, 255, 255, 0.68);
+            font-family: 'Oxanium', sans-serif;
+            font-size: 0.68rem;
+            font-weight: 600;
+            letter-spacing: 0.035em;
             white-space: nowrap;
         }
         .hlw-fcd-reopen {
@@ -713,25 +724,24 @@
             .hlw-floating-cd {
                 top: 72px;
                 right: 10px;
-                min-width: auto;
-                padding: 0.38rem 0.6rem 0.38rem 0.55rem;
+                min-width: 190px;
+                padding: 0.5rem 0.7rem;
                 border-radius: 10px;
-                display: flex;
-                align-items: center;
-                gap: 0.45rem;
             }
             .hlw-fcd-badge {
                 font-size: 0.64rem;
                 margin-bottom: 0;
             }
             .hlw-fcd-status {
-                font-size: 0.92rem;
+                font-size: 1.35rem;
+            }
+            .hlw-fcd-date {
+                font-size: 0.62rem;
             }
             .hlw-fcd-close {
-                position: static;
+                position: absolute;
                 font-size: 0.95rem;
-                padding: 0 2px;
-                order: 3;
+                padding: 2px 4px;
             }
             .hlw-fcd-reopen {
                 top: 72px;
