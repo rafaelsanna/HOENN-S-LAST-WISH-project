@@ -1,4 +1,4 @@
-const HACKDEX_DOWNLOAD_BASELINE = 6500;
+const HACKDEX_DOWNLOAD_BASELINE = 7700;
 
 function getHackDexDownloads(row) {
     return Math.max(Number(row.hackdex_downloads) || 0, HACKDEX_DOWNLOAD_BASELINE);
